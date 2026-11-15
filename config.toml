@@ -1,0 +1,27 @@
+seed = 42
+
+[paths]
+# relative paths are resolved from this file's folder
+zip = "~/Downloads/cholec80.zip"
+data = "../data"
+temp = "../data/tmp"
+outputs = "outputs"
+
+[split]
+train = [1, 32]
+val = [33, 40]
+test_pool = [41, 80]
+n_test = 15
+n_extra = 15
+
+[frames]
+fps = 25
+n_frames = 32
+min_per_phase = 4
+width = 448
+
+[models]
+writer = "mlx-community/Qwen2.5-VL-7B-Instruct-4bit"
+extractor = "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit"
+max_tokens = 1200
+max_tokens_review = 2000

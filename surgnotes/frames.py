@@ -1,0 +1,88 @@
+import json
+import shutil
+import subprocess
+import tempfile
+from contextlib import contextmanager
+from pathlib import Path
+
+from .labels import video_name
+
+
+def phase_aware_pick(segments, n=32, min_per=4):
+    """At least min_per frames in every phase present, the rest split by phase length"""
+    lengths = {s["phase"]: s["end_frame"] - s["start_frame"] + 1 for s in segments}
+    phases = [s["phase"] for s in segments]
+    counts = {p: min_per for p in phases}
+    extra = n - min_per * len(phases)
+    total = sum(lengths.values())
+    shares = {p: extra * lengths[p] / total for p in phases}
+    for p in phases:
+        counts[p] += int(shares[p])
+    left = n - sum(counts.values())
+    by_remainder = sorted(phases, key=lambda p: shares[p] - int(shares[p]), reverse=True)
+    for p in by_remainder[:left]:
+        counts[p] += 1
+    picked = []
+    for s in segments:
+        k = counts[s["phase"]]
+        span = s["end_frame"] - s["start_frame"] + 1
+        for i in range(k):
+            picked.append((s["start_frame"] + int((i + 0.5) / k * span), s["phase"]))
+    return sorted(picked)
+
+
+def uniform_pick(segments, n=32):
+    """n evenly spaced frames over the whole video"""
+    n_frames = segments[-1]["end_frame"] + 1
+    picked = []
+    for i in range(n):
+        f = int((i + 0.5) / n * n_frames)
+        phase = next(s["phase"] for s in segments if s["start_frame"] <= f <= s["end_frame"])
+        picked.append((f, phase))
+    return picked
+
+
+@contextmanager
+def unpacked_video(z, v, temp_dir):
+    """Copy one video out of the zip into a temp file that is removed afterwards"""
+    temp_dir = Path(temp_dir)
+    temp_dir.mkdir(parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(dir=temp_dir, suffix=".mp4") as tmp:
+        with z.open(f"videos/{video_name(v)}.mp4") as src:
+            shutil.copyfileobj(src, tmp, 16 * 1024 * 1024)
+        tmp.flush()
+        yield tmp.name
+
+
+def grab_frames(video_path, picked, out_dir, width=448, fps=25):
+    out_dir = Path(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    log = []
+    for k, (f, phase) in enumerate(picked):
+        path = out_dir / f"{k:02d}.jpg"
+        subprocess.run(
+            ["ffmpeg", "-v", "error", "-y", "-ss", f"{f / fps:.3f}", "-i", str(video_path),
+             "-frames:v", "1", "-vf", f"scale={width}:-2", "-q:v", "2", str(path)],
+            check=True,
+        )
+        log.append({"k": k, "frame": f, "time": round(f / fps, 2), "phase": phase, "file": str(path)})
+    return log
+
+
+def extract_video_frames(z, v, sheet, cfg):
+    """Phase-aware and uniform samples for one video, plus their frame logs"""
+    fc = cfg["frames"]
+    root = cfg["paths"]["data"] / "frames" / video_name(v)
+    settings = {"n": fc["n_frames"], "min_per_phase": fc["min_per_phase"], "width": fc["width"]}
+    log_path = root / "frames.json"
+    if log_path.exists() and json.loads(log_path.read_text()).get("settings") == settings:
+        return json.loads(log_path.read_text())
+    segs = sheet["segments"]
+    with unpacked_video(z, v, cfg["paths"]["temp"]) as video:
+        phase_log = grab_frames(video, phase_aware_pick(segs, fc["n_frames"], fc["min_per_phase"]),
+                                root / "phase", fc["width"], fc["fps"])
+        uniform_log = grab_frames(video, uniform_pick(segs, fc["n_frames"]),
+                                  root / "uniform", fc["width"], fc["fps"])
+    out = {"video": video_name(v), "settings": settings, "phase": phase_log, "uniform": uniform_log}
+    log_path.write_text(json.dumps(out, indent=1))
+    return out

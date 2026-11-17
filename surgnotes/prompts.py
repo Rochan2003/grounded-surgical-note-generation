@@ -1,7 +1,7 @@
 """All prompt text, bump PROMPT_VERSION whenever something here changes"""
 from .labels import PHASE_NAMES
 
-PROMPT_VERSION = "v1-draft"
+PROMPT_VERSION = "v1"
 
 TEMPLATE = (
     "Write the operative note with these sections:\n"
@@ -13,8 +13,8 @@ TEMPLATE = (
     "6. Specimen"
 )
 NOT_VISIBLE = (
-    "If something cannot be seen in the frames (for example blood loss, insufflation pressure "
-    "or patient position), write \"not visible\" instead of guessing."
+    "Only write what the frames or the timeline show. For anything they cannot show (for example "
+    "blood loss, insufflation pressure or patient position), write \"not visible\" instead of guessing."
 )
 STEP_LIST = ", ".join(PHASE_NAMES.values())
 
@@ -51,35 +51,45 @@ def intro(n):
 def note_messages(setup, not_visible=False):
     """S0 (and S3 with not_visible=True): frames + timeline -> note"""
     tail = "An automatic step detector produced this timeline of the operation:\n"
-    tail += timeline_text(setup["timeline"]) + "\n\n" + TEMPLATE
+    tail += timeline_text(setup["timeline"]) + "\n\n"
     if not_visible:
-        tail += "\n\n" + NOT_VISIBLE
+        tail += NOT_VISIBLE + "\n\n"
+    tail += TEMPLATE
     content = [{"type": "text", "text": intro(len(setup["frames"]))}] + frame_items(setup["frames"])
     content.append({"type": "text", "text": tail})
     return [{"role": "user", "content": content}]
 
 
-def observe_messages(setup):
-    """S1 call 1: frames only, one observation line per frame"""
-    text = (f"Below are {len(setup['frames'])} frames from a laparoscopic cholecystectomy video in time order, "
-            "each labelled with its time in the video.")
-    ask = ("For each frame, write one line that starts with its time in brackets, like [12:34], and describe "
-           "only what you can see: the instruments, the tissue and what is being done. "
-           "Do not guess anything you cannot see.")
-    content = [{"type": "text", "text": text}] + frame_items(setup["frames"]) + [{"type": "text", "text": ask}]
-    return [{"role": "user", "content": content}]
+def frame_observation_messages():
+    """S1 observe step, one frame at a time (so a frame gets the same observation in every setup)"""
+    text = ("This is one frame from a laparoscopic cholecystectomy video. In one line of at most 15 words, name "
+            "the instruments you can see (for example grasper, hook, clip applier, scissors, bipolar, irrigator, "
+            "specimen bag) and what is being done to which tissue. If you cannot tell, say so. Do not guess.")
+    return [{"role": "user", "content": [{"type": "image"}, {"type": "text", "text": text}]}]
 
 
-def write_from_observations_messages(setup, observations):
-    """S1 call 2: text only, write from the observations plus the timeline"""
+def grouped_observations(setup, obs_lines):
+    """Observation lines grouped under the detector's timeline steps"""
+    out = []
+    for s in setup["timeline"]:
+        out.append(f"{PHASE_NAMES[s['phase']]} ({mmss(s['start'])}-{mmss(s['end'])}):")
+        inside = [line for f, line in zip(setup["frames"], obs_lines) if s["start"] <= f["time_shown"] < s["end"]]
+        out += [f"  {line}" for line in inside] or ["  (no frames)"]
+    return "\n".join(out)
+
+
+def write_from_observations_messages(setup, obs_lines):
+    """S1 write step (text only) from the grouped observations"""
     text = (
-        "Below are observations made from frames of a laparoscopic cholecystectomy video, each with its frame "
-        "time, and a step timeline from an automatic detector.\n\n"
-        f"Observations:\n{observations}\n\n"
-        f"Timeline:\n{timeline_text(setup['timeline'])}\n\n"
-        "Write the operative note using only what the observations show. In section 1, end every sentence with "
-        "the frame time it is based on, in brackets, like [12:34]. Leave out any step that no observation "
-        "supports.\n\n" + TEMPLATE
+        "Below are observations made from frames of a laparoscopic cholecystectomy video. They are grouped "
+        "under the steps of a timeline from an automatic step detector.\n\n"
+        f"{grouped_observations(setup, obs_lines)}\n\n"
+        "Write the operative note using only what the observations show. In section 1, write one sentence per "
+        "step, starting with the step name and its time range and ending with one to three frames from that "
+        "step's group, for example:\n"
+        "- Calot triangle dissection (05:19-26:06): a hook dissects tissue near the gallbladder (F9, F10).\n"
+        "A sentence that cites no frame, more than three frames, or a frame from another step will be deleted. "
+        "Leave out any step whose frames show nothing that supports it.\n\n" + TEMPLATE
     )
     return [{"role": "user", "content": text}]
 

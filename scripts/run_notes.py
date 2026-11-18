@@ -1,0 +1,91 @@
+"""Write notes for setups x safeguards x videos. Finished notes are skipped so a stopped run can resume
+
+python scripts/run_notes.py --setups A,B,C,D --safeguards S0,S1,S3 --videos test
+python scripts/run_notes.py --setups A,C --safeguards S0 --sample uniform
+"""
+import argparse
+import json
+import sys
+import time
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from surgnotes import prompts
+from surgnotes.config import load_config
+from surgnotes.labels import video_name
+from surgnotes.runs import Log, input_hash, load_done, preflight, save
+from surgnotes.safeguards import SAFEGUARDS
+from surgnotes.setups import build_setup, check_setup
+
+
+def video_list(arg, data):
+    split = json.loads((data / "splits.json").read_text())
+    if arg in split:
+        return split[arg]
+    return [int(x) for x in arg.split(",")]
+
+
+def note_path(cfg, setup, sample, sg, v):
+    folder = setup if sample == "phase" else f"{setup}-{sample}"
+    return cfg["paths"]["outputs"] / "notes" / folder / sg / f"{video_name(v)}.json"
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--setups", default="A,B,C,D")
+    ap.add_argument("--safeguards", default="S0")
+    ap.add_argument("--videos", default="test")
+    ap.add_argument("--sample", default="phase", choices=["phase", "uniform"])
+    ap.add_argument("--allow-battery", action="store_true")
+    args = ap.parse_args()
+
+    cfg = load_config()
+    preflight(cfg, args.allow_battery)
+    data = cfg["paths"]["data"]
+    log = Log(cfg, "run_notes")
+    videos = video_list(args.videos, data)
+    jobs = [(sg, s, v) for sg in args.safeguards.split(",") for s in args.setups.split(",") for v in videos]
+    log(f"{len(jobs)} notes: safeguards {args.safeguards}, setups {args.setups}, sample {args.sample}, "
+        f"videos {videos}, prompts {prompts.PROMPT_VERSION}")
+
+    model = None
+    done = skipped = 0
+    t_start = time.time()
+    for sg, s, v in jobs:
+        sheet = json.loads((data / "fact_sheets" / f"{video_name(v)}.json").read_text())
+        frames = json.loads((data / "frames" / video_name(v) / "frames.json").read_text())
+        setup = build_setup(s, sheet, frames, args.sample)
+        check_setup(setup)
+        key = input_hash({"prompts": prompts.PROMPT_VERSION, "model": cfg["models"]["writer"],
+                          "max_tokens": cfg["models"]["max_tokens"], "safeguard": sg,
+                          "frames": [(f["file"], f["time_shown"]) for f in setup["frames"]],
+                          "timeline": setup["timeline"]})
+        path = note_path(cfg, s, args.sample, sg, v)
+        if load_done(path, key):
+            skipped += 1
+            continue
+        if model is None:
+            from surgnotes.vlm import Model
+            model = Model(cfg["models"]["writer"])
+        t0 = time.time()
+        rec = SAFEGUARDS[sg](model, setup, cfg)
+        rec.update({
+            "video": video_name(v), "setup": s, "sample": args.sample, "safeguard": sg,
+            "prompt_version": prompts.PROMPT_VERSION, "input_hash": key,
+            "timeline": setup["timeline"], "duration_shown": setup["duration_shown"],
+            "frame_log": {"n_frames": len(setup["frames"]), "width": cfg["frames"]["width"],
+                          "clipping_frames": setup["clipping_frames"],
+                          "times": [round(f["time_shown"], 2) for f in setup["frames"]]},
+            "seconds_total": round(time.time() - t0, 2),
+        })
+        save(path, rec)
+        done += 1
+        capped = any(c.get("hit_cap") for c in rec["calls"])
+        log(f"{sg} {s} {video_name(v)}: {rec['seconds_total']:.0f} s{' (hit cap)' if capped else ''} "
+            f"[{done + skipped}/{len(jobs)}]")
+    log(f"finished: {done} written, {skipped} already done, {(time.time() - t_start) / 60:.1f} min")
+
+
+if __name__ == "__main__":
+    main()

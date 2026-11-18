@@ -47,6 +47,11 @@ def unpacked_video(z, v, temp_dir):
     """Copy one video out of the zip into a temp file that is removed afterwards"""
     temp_dir = Path(temp_dir)
     temp_dir.mkdir(parents=True, exist_ok=True)
+    size = z.getinfo(f"videos/{video_name(v)}.mp4").file_size
+    free = shutil.disk_usage(temp_dir).free
+    if free < size + 3e9:
+        raise RuntimeError(f"not enough space to unpack {video_name(v)}: "
+                           f"{size / 1e9:.1f} GB needed, {free / 1e9:.1f} GB free")
     with tempfile.NamedTemporaryFile(dir=temp_dir, suffix=".mp4") as tmp:
         with z.open(f"videos/{video_name(v)}.mp4") as src:
             shutil.copyfileobj(src, tmp, 16 * 1024 * 1024)

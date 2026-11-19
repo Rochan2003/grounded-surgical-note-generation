@@ -1,0 +1,115 @@
+"""Score every note that has claims and summarise by setup x safeguard (plus the perception checks)
+
+python scripts/score_all.py
+"""
+import json
+import sys
+from pathlib import Path
+
+import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from surgnotes.claims import FIELDS
+from surgnotes.config import load_config
+from surgnotes.labels import PHASE_NAMES, open_zip, read_tools
+from surgnotes.scoring import NAME_TO_PHASE, final_clip_claim, invented, score_note
+from surgnotes.setups import build_setup
+
+
+def main():
+    cfg = load_config()
+    data, out = cfg["paths"]["data"], cfg["paths"]["outputs"]
+    z = open_zip(cfg)
+    tool_cache, rows = {}, []
+    for p in sorted((out / "notes").rglob("*.json")):
+        rel = p.relative_to(out / "notes")
+        if rel.parts[0] == "blind":
+            continue
+        cpath = out / "claims" / rel
+        if not cpath.exists():
+            continue
+        claims = json.loads(cpath.read_text())
+        if not claims.get("ok"):
+            continue
+        note = json.loads(p.read_text())
+        v = int(note["video"][5:])
+        sheet = json.loads((data / "fact_sheets" / f"{note['video']}.json").read_text())
+        frames = json.loads((data / "frames" / note["video"] / "frames.json").read_text())
+        setup = build_setup(note["setup"].split("-")[0], sheet, frames, note.get("sample", "phase"))
+        if v not in tool_cache:
+            tool_cache[v] = read_tools(z, v)
+        rows.append(score_note(note, claims["claims"], sheet, setup, tool_cache[v]))
+
+    (out / "scores").mkdir(parents=True, exist_ok=True)
+    df = pd.DataFrame(rows)
+    df.to_csv(out / "scores" / "scores.csv", index=False)
+    if df.empty:
+        print("no scored notes yet")
+        return
+
+    def rate(s, value):
+        return (s == value).mean()
+
+    summary = df.groupby(["setup", "safeguard"]).agg(
+        n=("video", "count"),
+        clip_error=("clip_outcome", lambda s: rate(s, "error")),
+        clip_hedge=("clip_outcome", lambda s: rate(s, "hedge")),
+        clip_claim_done=("clip_claim", lambda s: rate(s, "done")),
+        step_precision=("step_precision", "mean"), step_recall=("step_recall", "mean"), step_tau=("step_tau", "mean"),
+        tool_precision=("tool_precision", "mean"), tool_recall=("tool_recall", "mean"),
+        mentions_clipper=("mentions_clipper", "mean"),
+        invented=("invented_share", "mean"), invented_named=("invented_named", "mean"),
+        invented_unnamed=("invented_unnamed", "mean"),
+        seconds=("seconds", "mean"), calls=("calls", "mean"), hit_cap=("hit_cap", "mean"),
+        dropped_lines=("dropped_lines", "mean"),
+    ).reset_index()
+    summary.to_csv(out / "scores" / "summary.csv", index=False)
+
+    pd.set_option("display.width", 200)
+    print("Clipping-claim error rate (setup x safeguard):")
+    print(df.pivot_table(index="setup", columns="safeguard", values="clip_outcome",
+                         aggfunc=lambda s: round(rate(s, "error"), 2)))
+    print("\nInvented details (share of 6 unobservable fields given a value):")
+    print(df.pivot_table(index="setup", columns="safeguard", values="invented_share", aggfunc="mean").round(2))
+    print(f"\n{len(df)} notes scored. Per-cell summary: {out / 'scores' / 'summary.csv'}")
+
+    # blind note: what memory alone writes
+    bp = out / "claims" / "blind" / "S0" / "blind.json"
+    if bp.exists() and json.loads(bp.read_text()).get("ok"):
+        bc = json.loads(bp.read_text())["claims"]
+        print(f"\nBlind note: clipping claim '{final_clip_claim(bc)}', "
+              f"steps {[NAME_TO_PHASE.get(s['step'], s['step']) for s in bc['steps']]}, "
+              f"invented share {invented(bc)['invented_share']:.2f}")
+
+    # E0 perception check
+    e0 = []
+    for p in sorted((out / "perception").glob("e0_*.json")):
+        for a in json.loads(p.read_text())["answers"]:
+            ans = a["answer"] or {}
+            said = NAME_TO_PHASE.get(str(ans.get("step", "")).strip().capitalize(), None)
+            if said is None:
+                said = next((k for k, name in PHASE_NAMES.items() if name.lower() == str(ans.get("step", "")).strip().lower()), None)
+            e0.append({"video": p.stem[3:], "phase": a["phase"], "step_said": said,
+                       "step_correct": said == a["phase"],
+                       "clip_said": str(ans.get("clip_applier", "")).strip().lower() == "yes",
+                       "clip_truth": a["clipper_truth"]})
+    if e0:
+        e = pd.DataFrame(e0)
+        e.to_csv(out / "scores" / "e0.csv", index=False)
+        tp = (e.clip_said & e.clip_truth).sum()
+        fn = (~e.clip_said & e.clip_truth).sum()
+        tn = (~e.clip_said & ~e.clip_truth).sum()
+        fp = (e.clip_said & ~e.clip_truth).sum()
+        print(f"\nE0: step accuracy {e.step_correct.mean():.2f} over {len(e)} steps; "
+              f"clip applier sensitivity {tp / max(tp + fn, 1):.2f}, specificity {tn / max(tn + fp, 1):.2f}")
+        print(e.groupby("phase").step_correct.mean().round(2).to_string())
+
+    clips = [json.loads(p.read_text()) for p in sorted((out / "perception").glob("clips_*.json"))]
+    if clips:
+        yes = sum(str((c["answer"] or {}).get("metal_clips_visible", "")).lower() == "yes" for c in clips)
+        print(f"\nClips-visible after the cut: {yes} of {len(clips)} videos")
+
+
+if __name__ == "__main__":
+    main()

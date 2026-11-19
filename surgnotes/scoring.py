@@ -94,7 +94,10 @@ def invented(claims):
 
 def note_costs(note):
     calls = note["calls"]
+    text = note.get("raw_note", note["note"])
+    lines = [l.strip() for l in text.splitlines() if l.strip()]
     return {
+        "looped": any(c.get("hit_cap") for c in calls) and len(lines) - len(set(lines)) >= 10,
         "calls": sum(c.get("calls", 1) for c in calls),
         "seconds": round(sum(c["seconds"] for c in calls), 2),
         "prompt_tokens": sum(c["prompt_tokens"] for c in calls),

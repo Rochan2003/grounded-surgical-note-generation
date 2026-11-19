@@ -17,6 +17,20 @@ INSTRUCTIONS = f"""Read the operative note below and return JSON only, with exac
 Use only what the note says. Do not add anything."""
 
 
+def collapse_repeats(note, keep=2):
+    """Greedy decoding sometimes repeats a line, keep each line at most `keep` times"""
+    seen, out, dropped = {}, [], 0
+    for line in note.splitlines():
+        key = line.strip()
+        if key:
+            seen[key] = seen.get(key, 0) + 1
+            if seen[key] > keep:
+                dropped += 1
+                continue
+        out.append(line)
+    return "\n".join(out), dropped
+
+
 def extract_messages(note):
     return [{"role": "user", "content": INSTRUCTIONS + "\n\nNote:\n" + note}]
 

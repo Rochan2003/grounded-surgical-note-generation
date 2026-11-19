@@ -10,7 +10,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from surgnotes.claims import EXTRACTOR_VERSION, extract
+from surgnotes.claims import EXTRACTOR_VERSION, collapse_repeats, extract
 from surgnotes.config import load_config
 from surgnotes.runs import Log, input_hash, load_done, preflight, save
 
@@ -32,7 +32,8 @@ def main():
         rec = json.loads(p.read_text())
         rel = p.relative_to(out / "notes")
         path = out / "claims" / rel
-        key = input_hash({"extractor": cfg["models"]["extractor"], "version": EXTRACTOR_VERSION, "note": rec["note"]})
+        note, repeats = collapse_repeats(rec["note"])
+        key = input_hash({"extractor": cfg["models"]["extractor"], "version": EXTRACTOR_VERSION, "note": note})
         prev = load_done(path, key)
         if prev and prev.get("ok"):
             skipped += 1
@@ -40,9 +41,9 @@ def main():
         if model is None:
             from surgnotes.vlm import Model
             model = Model(cfg["models"]["extractor"])
-        claims, calls = extract(model, rec["note"])
+        claims, calls = extract(model, note)
         save(path, {"note_file": str(rel), "input_hash": key, "extractor_version": EXTRACTOR_VERSION,
-                    "claims": claims, "ok": claims is not None, "calls": calls})
+                    "claims": claims, "ok": claims is not None, "repeated_lines_dropped": repeats, "calls": calls})
         done += 1
         failed += claims is None
         log(f"{rel}: {'ok' if claims else 'FAILED'} in {sum(c['seconds'] for c in calls):.0f} s")

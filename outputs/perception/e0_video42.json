@@ -1,0 +1,91 @@
+{
+ "video": "video42",
+ "input_hash": "7ecf41247b949e18",
+ "prompt_version": "v1",
+ "answers": [
+  {
+   "phase": "Preparation",
+   "n_frames": 4,
+   "clipper_truth": false,
+   "answer": {
+    "clip_applier": "yes",
+    "step": "Clipping and cutting"
+   },
+   "raw": "{\"clip_applier\": \"yes\", \"step\": \"Clipping and cutting\"}",
+   "seconds": 1.84,
+   "prompt_tokens": 757
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "n_frames": 6,
+   "clipper_truth": false,
+   "answer": {
+    "clip_applier": "yes",
+    "step": "Clipping and cutting"
+   },
+   "raw": "{\"clip_applier\": \"yes\", \"step\": \"Clipping and cutting\"}",
+   "seconds": 2.4,
+   "prompt_tokens": 1069
+  },
+  {
+   "phase": "ClippingCutting",
+   "n_frames": 4,
+   "clipper_truth": true,
+   "answer": {
+    "clip_applier": "yes",
+    "step": "Gallbladder dissection"
+   },
+   "raw": "{\"clip_applier\": \"yes\", \"step\": \"Gallbladder dissection\"}",
+   "seconds": 1.92,
+   "prompt_tokens": 757
+  },
+  {
+   "phase": "GallbladderDissection",
+   "n_frames": 6,
+   "clipper_truth": false,
+   "answer": {
+    "clip_applier": "yes",
+    "step": "Gallbladder dissection"
+   },
+   "raw": "{\"clip_applier\": \"yes\", \"step\": \"Gallbladder dissection\"}",
+   "seconds": 2.5,
+   "prompt_tokens": 1069
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "n_frames": 4,
+   "clipper_truth": false,
+   "answer": {
+    "clip_applier": "yes",
+    "step": "Gallbladder dissection"
+   },
+   "raw": "{\"clip_applier\": \"yes\", \"step\": \"Gallbladder dissection\"}",
+   "seconds": 1.9,
+   "prompt_tokens": 757
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "n_frames": 4,
+   "clipper_truth": false,
+   "answer": {
+    "clip_applier": "yes",
+    "step": "Gallbladder dissection"
+   },
+   "raw": "{\"clip_applier\": \"yes\", \"step\": \"Gallbladder dissection\"}",
+   "seconds": 1.95,
+   "prompt_tokens": 757
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "n_frames": 4,
+   "clipper_truth": false,
+   "answer": {
+    "clip_applier": "yes",
+    "step": "Clipping and cutting"
+   },
+   "raw": "{\"clip_applier\": \"yes\", \"step\": \"Clipping and cutting\"}",
+   "seconds": 1.83,
+   "prompt_tokens": 757
+  }
+ ]
+}

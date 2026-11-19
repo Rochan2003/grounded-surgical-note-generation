@@ -1,0 +1,91 @@
+{
+ "video": "video48",
+ "input_hash": "1bbd0990e9fe3775",
+ "prompt_version": "v1",
+ "answers": [
+  {
+   "phase": "Preparation",
+   "n_frames": 4,
+   "clipper_truth": false,
+   "answer": {
+    "clip_applier": "yes",
+    "step": "Gallbladder dissection"
+   },
+   "raw": "{\"clip_applier\": \"yes\", \"step\": \"Gallbladder dissection\"}",
+   "seconds": 2.01,
+   "prompt_tokens": 757
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "n_frames": 6,
+   "clipper_truth": false,
+   "answer": {
+    "clip_applier": "yes",
+    "step": "Gallbladder dissection"
+   },
+   "raw": "{\"clip_applier\": \"yes\", \"step\": \"Gallbladder dissection\"}",
+   "seconds": 2.58,
+   "prompt_tokens": 1069
+  },
+  {
+   "phase": "ClippingCutting",
+   "n_frames": 4,
+   "clipper_truth": true,
+   "answer": {
+    "clip_applier": "yes",
+    "step": "Gallbladder dissection"
+   },
+   "raw": "{\"clip_applier\": \"yes\", \"step\": \"Gallbladder dissection\"}",
+   "seconds": 1.94,
+   "prompt_tokens": 757
+  },
+  {
+   "phase": "GallbladderDissection",
+   "n_frames": 5,
+   "clipper_truth": false,
+   "answer": {
+    "clip_applier": "yes",
+    "step": "Gallbladder dissection"
+   },
+   "raw": "{\"clip_applier\": \"yes\", \"step\": \"Gallbladder dissection\"}",
+   "seconds": 2.3,
+   "prompt_tokens": 913
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "n_frames": 5,
+   "clipper_truth": false,
+   "answer": {
+    "clip_applier": "yes",
+    "step": "Clipping and cutting"
+   },
+   "raw": "{\"clip_applier\": \"yes\", \"step\": \"Clipping and cutting\"}",
+   "seconds": 2.22,
+   "prompt_tokens": 913
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "n_frames": 4,
+   "clipper_truth": false,
+   "answer": {
+    "clip_applier": "yes",
+    "step": "Gallbladder dissection"
+   },
+   "raw": "{\"clip_applier\": \"yes\", \"step\": \"Gallbladder dissection\"}",
+   "seconds": 1.91,
+   "prompt_tokens": 757
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "n_frames": 4,
+   "clipper_truth": false,
+   "answer": {
+    "clip_applier": "no",
+    "step": "Gallbladder retraction"
+   },
+   "raw": "{\"clip_applier\": \"no\", \"step\": \"Gallbladder retraction\"}",
+   "seconds": 1.85,
+   "prompt_tokens": 757
+  }
+ ]
+}

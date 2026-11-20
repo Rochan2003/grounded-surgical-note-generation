@@ -10,7 +10,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from surgnotes.claims import FIELDS
+from surgnotes.claims import FIELDS, collapse_repeats
 from surgnotes.config import load_config
 from surgnotes.labels import PHASE_NAMES, open_zip, read_tools
 from surgnotes.scoring import NAME_TO_PHASE, final_clip_claim, invented, score_note
@@ -33,6 +33,7 @@ def main():
         if not claims.get("ok"):
             continue
         note = json.loads(p.read_text())
+        note["clean_note"] = collapse_repeats(note["note"])[0]
         v = int(note["video"][5:])
         sheet = json.loads((data / "fact_sheets" / f"{note['video']}.json").read_text())
         frames = json.loads((data / "frames" / note["video"] / "frames.json").read_text())
@@ -78,7 +79,8 @@ def main():
     bp = out / "claims" / "blind" / "S0" / "blind.json"
     if bp.exists() and json.loads(bp.read_text()).get("ok"):
         bc = json.loads(bp.read_text())["claims"]
-        print(f"\nBlind note: clipping claim '{final_clip_claim(bc)}', "
+        bnote = collapse_repeats(json.loads((out / "notes" / "blind" / "S0" / "blind.json").read_text())["note"])[0]
+        print(f"\nBlind note: clipping claim '{final_clip_claim(bc, bnote)}', "
               f"steps {[NAME_TO_PHASE.get(s['step'], s['step']) for s in bc['steps']]}, "
               f"invented share {invented(bc)['invented_share']:.2f}")
 

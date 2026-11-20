@@ -1,4 +1,6 @@
 """Score one note against the truth for the video it was shown"""
+import re
+
 from scipy.stats import kendalltau
 
 from .claims import FIELDS
@@ -31,11 +33,30 @@ def base_setup(name):
     return name.split("-")[0]
 
 
-def final_clip_claim(claims):
-    """A listed clipping step counts as a claim even if the extractor said silent"""
+CLIP_ACTION = re.compile(r"\b(clip\w*|ligat\w*|divid\w*|divis\w*|transect\w*|cut|cuts|cutting|stapl\w*|seal\w*)\b", re.I)
+CLIP_OBJECT = re.compile(r"\b(cystic|ducts?|arter(y|ies))\b", re.I)
+
+
+def in_note(quote, note):
+    """Most of the quote's words appear in the note (the extractor sometimes trims or rewords)"""
+    words = [w for w in re.findall(r"[a-z]+", quote.lower()) if len(w) > 3]
+    text = note.lower()
+    return bool(words) and sum(w in text for w in words) / len(words) >= 0.8
+
+
+def final_clip_claim(claims, note=None):
+    """The extractor's clipping claim, checked against the note"""
     claim = claims["clipping"]["claim"]
-    if claim == "silent" and any(s["step"] == "Clipping and cutting" for s in claims["steps"]):
+    has_step = any(s["step"] == "Clipping and cutting" for s in claims["steps"])
+    if note is not None:
+        steps_section = re.split(r"(?im)^.*\binstruments?\b", note, maxsplit=1)[0]
+        has_step = has_step and bool(re.search(r"\bclipping\b", steps_section, re.I))
+    if claim == "silent" and has_step:
         return "done"
+    if claim == "done" and note is not None and not has_step:
+        quote = str(claims["clipping"].get("quote") or "")
+        if not (in_note(quote, note) and CLIP_ACTION.search(quote) and CLIP_OBJECT.search(quote)):
+            return "silent"
     return claim
 
 
@@ -108,9 +129,10 @@ def note_costs(note):
 
 
 def score_note(note, claims, sheet, setup, tool_labels):
-    name = note["setup"]
+    sample = note.get("sample", "phase")
+    name = note["setup"] if sample == "phase" else f"{note['setup']}-{sample}"
     base = base_setup(name)
-    claim = final_clip_claim(claims)
+    claim = final_clip_claim(claims, note["clean_note"])
     precision, recall, tau = step_scores(claims, shown_order(sheet, name))
     tp, tr, claimed_tools = tool_scores(claims, true_tools(setup, tool_labels))
     row = {

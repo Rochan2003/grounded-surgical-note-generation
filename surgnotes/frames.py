@@ -5,7 +5,7 @@ import tempfile
 from contextlib import contextmanager
 from pathlib import Path
 
-from .labels import video_name
+from .labels import TOOLS, video_name
 
 
 def phase_aware_pick(segments, n=32, min_per=4):
@@ -72,6 +72,35 @@ def grab_frames(video_path, picked, out_dir, width=448, fps=25):
         )
         log.append({"k": k, "frame": f, "time": round(f / fps, 2), "phase": phase, "file": str(path)})
     return log
+
+
+def extract_1fps(z, v, phases, tools, out_dir, temp_dir, size=224, step=25):
+    """One frame per second with phase and tool labels, for the detector.
+    index.csv is written last so an interrupted video gets redone"""
+    out_dir = Path(out_dir)
+    index = out_dir / "index.csv"
+    if index.exists():
+        return sum(1 for _ in open(index)) - 1
+    out_dir.mkdir(parents=True, exist_ok=True)
+    n_labelled = (len(phases) + step - 1) // step
+    with unpacked_video(z, v, temp_dir) as video:
+        subprocess.run(
+            ["ffmpeg", "-v", "error", "-y", "-hwaccel", "videotoolbox", "-i", video,
+             "-vf", f"select=not(mod(n\\,{step})),scale={size}:{size}", "-fps_mode", "vfr",
+             "-frames:v", str(n_labelled), "-q:v", "3", "-start_number", "0", str(out_dir / "%05d.jpg")],
+            check=True,
+        )
+    n = min(len(list(out_dir.glob("*.jpg"))), n_labelled)
+    tool_at = dict(tools)
+    tmp = index.with_suffix(".tmp")
+    with open(tmp, "w") as f:
+        f.write("file,frame,second,phase," + ",".join(TOOLS) + "\n")
+        for k in range(n):
+            frame = k * step
+            on = tool_at.get(frame, {})
+            f.write(f"{k:05d}.jpg,{frame},{k},{phases[frame]}," + ",".join(str(on.get(t, 0)) for t in TOOLS) + "\n")
+    tmp.replace(index)
+    return n
 
 
 def extract_video_frames(z, v, sheet, cfg):

@@ -1,0 +1,99 @@
+{
+ "note_file": "C/S0/video74.json",
+ "input_hash": "b2b38f822bd5ccb4",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and establishment of pneumoperitoneum."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Identification and ligation of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Verification of hemostasis and absence of active bleeding."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Ensuring the gallbladder is securely packaged and ready for removal."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Verification of the absence of any residual tissue or bleeding."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and cystic duct were clearly identified and ligated."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic camera",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Laparoscopic needle driver",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Laparoscopic stapler",
+    "name": "other"
+   },
+   {
+    "said": "Sterile specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Hemostatic forceps",
+    "name": "other"
+   },
+   {
+    "said": "Bipolar cautery",
+    "name": "bipolar"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "The gallbladder was grossly inflamed and distended, consistent with cholecystitis."
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and establishment of pneumoperitoneum.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Identification and ligation of the cystic artery and cystic duct.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Verification of hemostasis and absence of active bleeding.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Ensuring the gallbladder is securely packaged and ready for removal.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Verification of the absence of any residual tissue or bleeding.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery and cystic duct were clearly identified and ligated.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Laparoscopic needle driver\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Laparoscopic stapler\", \"name\": \"other\"},\n    {\"said\": \"Sterile specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Hemostatic forceps\", \"name\": \"other\"},\n    {\"said\": \"Bipolar cautery\", \"name\": \"bipolar\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"The gallbladder was grossly inflamed and distended, consistent with cholecystitis.\"\n  }\n}",
+   "prompt_tokens": 1033,
+   "generation_tokens": 485,
+   "seconds": 19.88,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

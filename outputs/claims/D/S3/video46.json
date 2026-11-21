@@ -1,0 +1,87 @@
+{
+ "note_file": "D/S3/video46.json",
+ "input_hash": "1cbb14ab0b8bc9a7",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and camera."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Division of the cystic duct and cystic artery."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Dissection of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Verification of hemostasis."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Verification of the absence of any residual tissue or bleeding."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was successfully removed without any complications."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Division of the cystic duct and cystic artery."
+  },
+  "tools": [
+   {
+    "said": "clips",
+    "name": "clipper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "coagulation tools",
+    "name": "bipolar"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible in the video, but minimal blood loss was observed during the procedure.",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and camera.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Division of the cystic duct and cystic artery.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Verification of hemostasis.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Verification of the absence of any residual tissue or bleeding.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was successfully removed without any complications.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Division of the cystic duct and cystic artery.\"\n  },\n  \"tools\": [\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"coagulation tools\", \"name\": \"bipolar\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible in the video, but minimal blood loss was observed during the procedure.\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 959,
+   "generation_tokens": 400,
+   "seconds": 15.82,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

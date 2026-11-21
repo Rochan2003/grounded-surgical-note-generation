@@ -1,0 +1,99 @@
+{
+ "note_file": "B/S3/video42.json",
+ "input_hash": "917b9dcea3985a57",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Division of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Division of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Division of the gallbladder neck."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Ensuring the gallbladder is securely packaged and ready for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Verification of hemostasis."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Verification of the surgical site for any missed structures or bleeding points."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was found to be inflamed and distended."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Division of the cystic artery and cystic duct."
+  },
+  "tools": [
+   {
+    "said": "trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "stapler",
+    "name": "other"
+   },
+   {
+    "said": "specimen retrieval bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "suction device",
+    "name": "other"
+   },
+   {
+    "said": "camera and monitor",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "Not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Division of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Division of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Division of the gallbladder neck.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Ensuring the gallbladder is securely packaged and ready for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Verification of hemostasis.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Verification of the surgical site for any missed structures or bleeding points.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was found to be inflamed and distended.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Division of the cystic artery and cystic duct.\"},\n  \"tools\": [\n    {\"said\": \"trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"stapler\", \"name\": \"other\"},\n    {\"said\": \"specimen retrieval bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"suction device\", \"name\": \"other\"},\n    {\"said\": \"camera and monitor\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"Not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 1008,
+   "generation_tokens": 433,
+   "seconds": 17.24,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

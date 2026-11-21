@@ -1,0 +1,83 @@
+{
+ "note_file": "C-uniform/S0/video80.json",
+ "input_hash": "789a04dca8fd3c3c",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The patient is positioned and prepared for laparoscopic surgery."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon uses a combination of laparoscopic instruments to carefully dissect the Calot triangle, which is the area surrounding the gallbladder and its connections."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is carefully dissected from the surrounding tissues."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgical site is thoroughly cleaned to remove any residual tissue or blood."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure the surgical site is clear and ready for closure."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery were clearly visible and were ligated without any difficulty."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic stapler",
+    "name": "clipper"
+   },
+   {
+    "said": "coagulation device",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "endoscopic camera",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "sent for histopathological examination to confirm the absence of any gallbladder stones or other abnormalities"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The patient is positioned and prepared for laparoscopic surgery.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a combination of laparoscopic instruments to carefully dissect the Calot triangle, which is the area surrounding the gallbladder and its connections.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is carefully dissected from the surrounding tissues.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgical site is thoroughly cleaned to remove any residual tissue or blood.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure the surgical site is clear and ready for closure.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were clearly visible and were ligated without any difficulty.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic stapler\", \"name\": \"clipper\"},\n    {\"said\": \"coagulation device\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"endoscopic camera\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"sent for histopathological examination to confirm the absence of any gallbladder stones or other abnormalities\"\n  }\n}",
+   "prompt_tokens": 1024,
+   "generation_tokens": 431,
+   "seconds": 17.55,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "note_file": "D/S3/video57.json",
+ "input_hash": "ec94313838f81051",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and sets up the laparoscopic instruments."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the structures within the Calot triangle, including the cystic duct and artery."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct and artery are clipped and cut to ensure a secure ligation."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon carefully separates the gallbladder from the surrounding structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans the area and coagulates any remaining bleeding points."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure all structures are clear and there is no residual tissue."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery are clipped and cut to ensure a secure ligation."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "clips",
+    "name": "clipper"
+   },
+   {
+    "said": "retractors",
+    "name": "other"
+   },
+   {
+    "said": "Sterile specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Carbon dioxide insufflation system",
+    "name": "other"
+   },
+   {
+    "said": "Camera and video recording system",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "sent for histopathological examination to confirm the diagnosis"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the structures within the Calot triangle, including the cystic duct and artery.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery are clipped and cut to ensure a secure ligation.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon carefully separates the gallbladder from the surrounding structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon cleans the area and coagulates any remaining bleeding points.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure all structures are clear and there is no residual tissue.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery are clipped and cut to ensure a secure ligation.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"retractors\", \"name\": \"other\"},\n    {\"said\": \"Sterile specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Carbon dioxide insufflation system\", \"name\": \"other\"},\n    {\"said\": \"Camera and video recording system\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"sent for histopathological examination to confirm the diagnosis\"\n  }\n}",
+   "prompt_tokens": 1053,
+   "generation_tokens": 462,
+   "seconds": 18.51,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

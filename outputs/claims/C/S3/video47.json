@@ -1,0 +1,87 @@
+{
+ "note_file": "C/S3/video47.json",
+ "input_hash": "3f70ddfa0e2bb68e",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and sets up the laparoscopic instruments and camera."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the Calot triangle, which is the area where the cystic duct and artery are located."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon continues to dissect the gallbladder, ensuring that all structures are adequately mobilized and the cystic duct and artery are fully exposed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a sterile specimen bag, ready for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans the area and coagulates any remaining bleeding points to ensure hemostasis."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure that the area is clear and ready for the final steps of the procedure."
+   },
+   {
+    "step": "other",
+    "quote": "The abdomen is insufflated with carbon dioxide to create a working space."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery are fully exposed."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "specimen retrieval bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "harmonic scalpel",
+    "name": "other"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "suction device",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible in the provided frames, but typically, the estimated blood loss during a laparoscopic cholecystectomy is minimal, usually less than 100 mL.",
+   "insufflation_pressure": "Not visible in the provided frames, but typically used in laparoscopic cholecystectomy include a harmonic scalpel, bipolar forceps, and a suction device.",
+   "patient_position": "Not visible in the provided frames, but typically used in laparoscopic cholecystectomy include a harmonic scalpel, bipolar forceps, and a suction device.",
+   "trocar_sites": "Not visible in the provided frames, but typically used in laparoscopic cholecystectomy include a harmonic scalpel, bipolar forceps, and a suction device.",
+   "anesthesia": "Not visible in the provided frames, but potential complications include bleeding, injury to surrounding structures, and infection.",
+   "pathology": "The gallbladder is sent for histopathological examination to confirm the diagnosis and rule out any associated conditions."
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments and camera.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, which is the area where the cystic duct and artery are located.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon continues to dissect the gallbladder, ensuring that all structures are adequately mobilized and the cystic duct and artery are fully exposed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag, ready for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon cleans the area and coagulates any remaining bleeding points to ensure hemostasis.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure that the area is clear and ready for the final steps of the procedure.\"},\n    {\"step\": \"other\", \"quote\": \"The abdomen is insufflated with carbon dioxide to create a working space.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery are fully exposed.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"specimen retrieval bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"harmonic scalpel\", \"name\": \"other\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"suction device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible in the provided frames, but typically, the estimated blood loss during a laparoscopic cholecystectomy is minimal, usually less than 100 mL.\",\n    \"insufflation_pressure\": \"Not visible in the provided frames, but typically used in laparoscopic cholecystectomy include a harmonic scalpel, bipolar forceps, and a suction device.\",\n    \"patient_position\": \"Not visible in the provided frames, but typically used in laparoscopic cholecystectomy include a harmonic scalpel, bipolar forceps, and a suction device.\",\n    \"trocar_sites\": \"Not visible in the provided frames, but typically used in laparoscopic cholecystectomy include a harmonic scalpel, bipolar forceps, and a suction device.\",\n    \"anesthesia\": \"Not visible in the provided frames, but potential complications include bleeding, injury to surrounding structures, and infection.\",\n    \"pathology\": \"The gallbladder is sent for histopathological examination to confirm the diagnosis and rule out any associated conditions.\"\n  }\n}",
+   "prompt_tokens": 979,
+   "generation_tokens": 613,
+   "seconds": 24.61,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

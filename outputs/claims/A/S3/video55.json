@@ -1,0 +1,99 @@
+{
+ "note_file": "A/S3/video55.json",
+ "input_hash": "05664f337a743046",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the Calot triangle, which includes the gallbladder, cystic duct, and cystic artery."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic artery and cystic duct are clipped and cut to ensure a safe separation of the gallbladder from the liver."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon continues to dissect the gallbladder, ensuring that all remaining tissue and structures are removed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is carefully packed into a sterile bag, ready for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgical site is cleaned and any remaining blood or tissue is coagulated to prevent bleeding and ensure a clean wound."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure that all structures are clear and that the surgical site is ready for closure."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and cystic duct are clipped and cut to ensure a safe separation of the gallbladder from the liver."
+  },
+  "tools": [
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "clamps",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "laparoscopic stapler",
+    "name": "clipper"
+   },
+   {
+    "said": "stapler",
+    "name": "clipper"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, which includes the gallbladder, cystic duct, and cystic artery.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic artery and cystic duct are clipped and cut to ensure a safe separation of the gallbladder from the liver.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon continues to dissect the gallbladder, ensuring that all remaining tissue and structures are removed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is carefully packed into a sterile bag, ready for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgical site is cleaned and any remaining blood or tissue is coagulated to prevent bleeding and ensure a clean wound.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure that all structures are clear and that the surgical site is ready for closure.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery and cystic duct are clipped and cut to ensure a safe separation of the gallbladder from the liver.\"\n  },\n  \"tools\": [\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clamps\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic clips\", \"name\": \"clipper\"},\n    {\"said\": \"laparoscopic stapler\", \"name\": \"clipper\"},\n    {\"said\": \"stapler\", \"name\": \"clipper\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 920,
+   "generation_tokens": 523,
+   "seconds": 20.94,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

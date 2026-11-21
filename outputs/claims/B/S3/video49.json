@@ -1,0 +1,91 @@
+{
+ "note_file": "B/S3/video49.json",
+ "input_hash": "9bc3fb8031b1a62a",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and sets up the laparoscopic instruments and camera."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon makes an incision and begins dissecting the Calot triangle, which includes the cystic duct, cystic artery, and the common bile duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon continues the dissection, ensuring the gallbladder is completely separated from the surrounding structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon packs the gallbladder into a retrieval bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans the area and uses a coagulation device to stop any bleeding."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the gallbladder to ensure all structures are clear and no residual tissue remains."
+   },
+   {
+    "step": "other",
+    "quote": "The surgeon prepares the patient and sets up the laparoscopic instruments and camera."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery were clearly visible and intact."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic camera",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "Versaseal device",
+    "name": "other"
+   },
+   {
+    "said": "retrieval bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "laparoscopic trocars",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments and camera.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The surgeon makes an incision and begins dissecting the Calot triangle, which includes the cystic duct, cystic artery, and the common bile duct.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon continues the dissection, ensuring the gallbladder is completely separated from the surrounding structures.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The surgeon packs the gallbladder into a retrieval bag.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgeon cleans the area and uses a coagulation device to stop any bleeding.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The surgeon retracts the gallbladder to ensure all structures are clear and no residual tissue remains.\"},\n    {\"step\": \"other\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments and camera.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were clearly visible and intact.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"Versaseal device\", \"name\": \"other\"},\n    {\"said\": \"retrieval bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"laparoscopic trocars\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 817,
+   "generation_tokens": 464,
+   "seconds": 17.82,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

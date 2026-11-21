@@ -1,0 +1,91 @@
+{
+ "note_file": "C-uniform/S0/video55.json",
+ "input_hash": "b0250ff8ef36292e",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The patient is positioned and prepared for laparoscopic surgery."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon identifies the Calot triangle, which is the area where the cystic duct and artery join the common bile duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon proceeds to dissect the gallbladder from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon inspects the area for any remaining tissue or bleeding."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure the area is clear and there are no remaining structures."
+   },
+   {
+    "step": "other",
+    "quote": "The abdomen is accessed through several small incisions."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery were clearly visible and isolated."
+  },
+  "tools": [
+   {
+    "said": "Laparoscope",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Bipolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Hemostatic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "Suction device",
+    "name": "irrigator"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The patient is positioned and prepared for laparoscopic surgery.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon identifies the Calot triangle, which is the area where the cystic duct and artery join the common bile duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon proceeds to dissect the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon inspects the area for any remaining tissue or bleeding.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure the area is clear and there are no remaining structures.\"},\n    {\"step\": \"other\", \"quote\": \"The abdomen is accessed through several small incisions.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were clearly visible and isolated.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscope\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Hemostatic clips\", \"name\": \"clipper\"},\n    {\"said\": \"Suction device\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1030,
+   "generation_tokens": 453,
+   "seconds": 18.76,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

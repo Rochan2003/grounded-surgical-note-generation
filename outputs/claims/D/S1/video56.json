@@ -1,0 +1,95 @@
+{
+ "note_file": "D/S1/video56.json",
+ "input_hash": "bf5b8b470398b460",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being dissected from the liver using a grasper and a hook (F3, F4)."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected and removed using surgical scissors and forceps (F5, F7, F8)."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected and removed using a grasper and scissors (F11, F12, F13, F14)."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being handled and placed in a specimen bag using forceps and scissors (F16, F17, F18, F19, F20)."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being dissected and coagulated using bipolar forceps, scissors, and a suction device (F21, F22, F23, F24)."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being retracted using sponges and forceps (F25, F26, F27, F28)."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was successfully removed during the procedure. The gallbladder was dissected and coagulated, and the tissue was handled and placed in a specimen bag. The gallbladder was retracted using sponges and forceps."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed during the procedure. The gallbladder was dissected and coagulated, and the tissue was handled and placed in a specimen bag. The gallbladder was retracted using sponges and forceps."
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "sponges",
+    "name": "other"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected from the liver using a grasper and a hook (F3, F4).\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being dissected and removed using surgical scissors and forceps (F5, F7, F8).\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is being dissected and removed using a grasper and scissors (F11, F12, F13, F14).\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being handled and placed in a specimen bag using forceps and scissors (F16, F17, F18, F19, F20).\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and coagulated using bipolar forceps, scissors, and a suction device (F21, F22, F23, F24).\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is being retracted using sponges and forceps (F25, F26, F27, F28).\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was successfully removed during the procedure. The gallbladder was dissected and coagulated, and the tissue was handled and placed in a specimen bag. The gallbladder was retracted using sponges and forceps.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder was successfully removed during the procedure. The gallbladder was dissected and coagulated, and the tissue was handled and placed in a specimen bag. The gallbladder was retracted using sponges and forceps.\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"sponges\", \"name\": \"other\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 834,
+   "generation_tokens": 604,
+   "seconds": 23.23,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

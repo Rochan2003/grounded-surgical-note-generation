@@ -1,0 +1,83 @@
+{
+ "note_file": "C/S3/video68.json",
+ "input_hash": "4978a5f3718d9d63",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The common bile duct and the cystic artery are carefully dissected and ligated."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct is divided and the gallbladder is separated from the liver bed."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is completely detached from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Any small bleeding points are coagulated using a bipolar forceps."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The final inspection of the surgical site is conducted to confirm there are no complications."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery were clearly visualized and ligated without any difficulty."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The common bile duct and the cystic artery are carefully dissected and ligated.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct is divided and the gallbladder is separated from the liver bed.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is completely detached from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Any small bleeding points are coagulated using a bipolar forceps.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The final inspection of the surgical site is conducted to confirm there are no complications.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were clearly visualized and ligated without any difficulty.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1034,
+   "generation_tokens": 410,
+   "seconds": 16.72,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

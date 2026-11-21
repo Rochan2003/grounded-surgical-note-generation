@@ -1,0 +1,91 @@
+{
+ "note_file": "B/S0/video43.json",
+ "input_hash": "75fdc33189cd7449",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Division of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Division of the gallbladder's vascular pedicle."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Ensuring the gallbladder is securely packaged and ready for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Ensuring the surgical site is clean and free of debris."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Ensuring the retraction is adequate for the next steps."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and cystic duct were clearly identified and divided without any complications."
+  },
+  "tools": [
+   {
+    "said": "trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "needle holders",
+    "name": "bipolar"
+   },
+   {
+    "said": "stapler",
+    "name": "other"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "retraction devices",
+    "name": "other"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Division of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Division of the gallbladder's vascular pedicle.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Ensuring the gallbladder is securely packaged and ready for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Ensuring the surgical site is clean and free of debris.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Ensuring the retraction is adequate for the next steps.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery and cystic duct were clearly identified and divided without any complications.\"\n  },\n  \"tools\": [\n    {\"said\": \"trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"needle holders\", \"name\": \"bipolar\"},\n    {\"said\": \"stapler\", \"name\": \"other\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"retraction devices\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1047,
+   "generation_tokens": 406,
+   "seconds": 16.39,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

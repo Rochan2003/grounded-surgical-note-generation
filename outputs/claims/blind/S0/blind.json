@@ -1,0 +1,95 @@
+{
+ "note_file": "blind/S0/blind.json",
+ "input_hash": "32bef9b7f02f89af",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The patient is positioned in the supine position with a slight Trendelenburg tilt."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is identified and the cystic artery and cystic duct are ligated and divided."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected free and removed through a small incision in the right upper quadrant."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is dissected free and removed through a small incision in the right upper quadrant."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The incisions are closed with sutures and the abdomen is deflated."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The patient is turned to the supine position and the incisions are closed."
+   },
+   {
+    "step": "other",
+    "quote": "The patient is extubated and transferred to the recovery room."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder is identified and the cystic artery and cystic duct are ligated and divided."
+  },
+  "tools": [
+   {
+    "said": "trocar",
+    "name": "other"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "bipolar",
+    "name": "bipolar"
+   },
+   {
+    "said": "hook",
+    "name": "other"
+   },
+   {
+    "said": "sutures",
+    "name": "other"
+   },
+   {
+    "said": "camera",
+    "name": "other"
+   },
+   {
+    "said": "stapler",
+    "name": "other"
+   },
+   {
+    "said": "cannulas",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "supine",
+   "trocar_sites": "3",
+   "anesthesia": "general",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 72,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The patient is positioned in the supine position with a slight Trendelenburg tilt.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is identified and the cystic artery and cystic duct are ligated and divided.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected free and removed through a small incision in the right upper quadrant.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is dissected free and removed through a small incision in the right upper quadrant.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The incisions are closed with sutures and the abdomen is deflated.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The patient is turned to the supine position and the incisions are closed.\"},\n    {\"step\": \"other\", \"quote\": \"The patient is extubated and transferred to the recovery room.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is identified and the cystic artery and cystic duct are ligated and divided.\"\n  },\n  \"tools\": [\n    {\"said\": \"trocar\", \"name\": \"trocar_sites\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"bipolar\", \"name\": \"bipolar\"},\n    {\"said\": \"hook\", \"name\": \"other\"},\n    {\"said\": \"sutures\", \"name\": \"other\"},\n    {\"said\": \"camera\", \"name\": \"other\"},\n    {\"said\": \"stapler\", \"name\": \"other\"},\n    {\"said\": \"cannulas\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"supine\",\n    \"trocar_sites\": \"3\",\n    \"anesthesia\": \"general\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 846,
+   "generation_tokens": 464,
+   "seconds": 18.25,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "note_file": "D/S3/video74.json",
+ "input_hash": "65f4a11caefb3821",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The cystic artery and cystic duct are clamped and divided."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic artery and cystic duct are clipped and divided."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is completely detached from the liver bed, and the cystic structures are removed."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area is inspected to ensure there are no active bleeding points."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is securely placed in the container."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon inspects the area to ensure there are no residual structures."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and cystic duct are clamped and divided."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "laparoscopic cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "sterile gloves",
+    "name": "other"
+   },
+   {
+    "said": "sterile drapes",
+    "name": "other"
+   },
+   {
+    "said": "sterile surgical instruments",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 94,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The cystic artery and cystic duct are clamped and divided.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The cystic artery and cystic duct are clipped and divided.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is completely detached from the liver bed, and the cystic structures are removed.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area is inspected to ensure there are no active bleeding points.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is securely placed in the container.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon inspects the area to ensure there are no residual structures.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery and cystic duct are clamped and divided.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic clips\", \"name\": \"clipper\"},\n    {\"said\": \"laparoscopic cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"sterile gloves\", \"name\": \"other\"},\n    {\"said\": \"sterile drapes\", \"name\": \"other\"},\n    {\"said\": \"sterile surgical instruments\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 900,
+   "generation_tokens": 460,
+   "seconds": 18.29,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

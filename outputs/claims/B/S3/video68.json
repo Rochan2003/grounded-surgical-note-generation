@@ -1,0 +1,103 @@
+{
+ "note_file": "B/S3/video68.json",
+ "input_hash": "dd9663c0ed8d0584",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and sets up the laparoscopic instruments and camera."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon makes an incision and begins dissecting the Calot triangle, which includes the gallbladder, cystic duct, and cystic artery."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon carefully separates the gallbladder from the surrounding structures, ensuring no damage to the bile ducts and blood vessels."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon packs the gallbladder into a sterile bag, ready for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans the area and coagulates any remaining blood vessels to prevent bleeding."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the remaining tissue to ensure a clear view and to complete the dissection."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "laparoscopic camera",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "sterile surgical gloves",
+    "name": "other"
+   },
+   {
+    "said": "sterile surgical drapes",
+    "name": "other"
+   },
+   {
+    "said": "sterile surgical instruments",
+    "name": "other"
+   },
+   {
+    "said": "sterile surgical sutures",
+    "name": "other"
+   },
+   {
+    "said": "sterile surgical clips",
+    "name": "clipper"
+   },
+   {
+    "said": "sterile surgical packing material",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments and camera.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The surgeon makes an incision and begins dissecting the Calot triangle, which includes the gallbladder, cystic duct, and cystic artery.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon carefully separates the gallbladder from the surrounding structures, ensuring no damage to the bile ducts and blood vessels.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The surgeon packs the gallbladder into a sterile bag, ready for removal.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgeon cleans the area and coagulates any remaining blood vessels to prevent bleeding.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The surgeon retracts the remaining tissue to ensure a clear view and to complete the dissection.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"silent\",\n    \"quote\": \"\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"sterile surgical gloves\", \"name\": \"other\"},\n    {\"said\": \"sterile surgical drapes\", \"name\": \"other\"},\n    {\"said\": \"sterile surgical instruments\", \"name\": \"other\"},\n    {\"said\": \"sterile surgical sutures\", \"name\": \"other\"},\n    {\"said\": \"sterile surgical clips\", \"name\": \"clipper\"},\n    {\"said\": \"sterile surgical packing material\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 806,
+   "generation_tokens": 494,
+   "seconds": 19.12,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

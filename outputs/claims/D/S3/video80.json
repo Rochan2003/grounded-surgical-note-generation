@@ -1,0 +1,87 @@
+{
+ "note_file": "D/S3/video80.json",
+ "input_hash": "b3356462cecd9e67",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical site."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the structures within the Calot triangle, which includes the cystic duct, cystic artery, and the common bile duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses a clip applicator to occlude the cystic duct and artery."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon carefully separates the gallbladder from the surrounding structures, including the liver and the surrounding peritoneum."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon places the gallbladder into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon uses a combination of blunt and sharp dissection techniques to clean the surgical site."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the gallbladder and surrounding structures to ensure that the surgical site is clear and free of any blood clots or other debris."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The surgeon uses a clip applicator to occlude the cystic duct and artery."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "laparoscopic coagulation device",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "sterile specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical site.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the structures within the Calot triangle, which includes the cystic duct, cystic artery, and the common bile duct.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon uses a clip applicator to occlude the cystic duct and artery.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon carefully separates the gallbladder from the surrounding structures, including the liver and the surrounding peritoneum.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon places the gallbladder into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon uses a combination of blunt and sharp dissection techniques to clean the surgical site.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon retracts the gallbladder and surrounding structures to ensure that the surgical site is clear and free of any blood clots or other debris.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The surgeon uses a clip applicator to occlude the cystic duct and artery.\"},\n  \"tools\": [\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"laparoscopic coagulation device\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"sterile specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 1126,
+   "generation_tokens": 466,
+   "seconds": 18.4,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

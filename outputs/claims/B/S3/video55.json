@@ -1,0 +1,91 @@
+{
+ "note_file": "B/S3/video55.json",
+ "input_hash": "57c53eef96531ee2",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The patient is prepared for the laparoscopic cholecystectomy."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon begins by dissecting the Calot triangle, which involves identifying and ligating the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected from the surrounding structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a sterile specimen bag, ready for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area is cleaned and any remaining bleeding points are coagulated to ensure hemostasis."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure a clear view of the surgical field and to facilitate the removal of the gallbladder."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and cystic duct were clearly identified and ligated."
+  },
+  "tools": [
+   {
+    "said": "Laparoscope",
+    "name": "irrigator"
+   },
+   {
+    "said": "Bipolar Forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Surgical Clips",
+    "name": "clipper"
+   },
+   {
+    "said": "Specimen Bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Hemostatic Forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Suction Device",
+    "name": "other"
+   },
+   {
+    "said": "Dissection Tools",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The patient is prepared for the laparoscopic cholecystectomy.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon begins by dissecting the Calot triangle, which involves identifying and ligating the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected from the surrounding structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag, ready for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area is cleaned and any remaining bleeding points are coagulated to ensure hemostasis.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure a clear view of the surgical field and to facilitate the removal of the gallbladder.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery and cystic duct were clearly identified and ligated.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscope\", \"name\": \"irrigator\"},\n    {\"said\": \"Bipolar Forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Surgical Clips\", \"name\": \"clipper\"},\n    {\"said\": \"Specimen Bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Hemostatic Forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Suction Device\", \"name\": \"other\"},\n    {\"said\": \"Dissection Tools\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 975,
+   "generation_tokens": 455,
+   "seconds": 18.26,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "note_file": "A/S3/video41.json",
+ "input_hash": "2c4a97c5db0cbeb2",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and sets up the laparoscopic instruments."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the structures within the Calot triangle, which includes the cystic duct, cystic artery, and the common bile duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic artery and duct are clipped and cut to isolate the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon carefully separates the gallbladder from the surrounding structures, including the liver and the surrounding peritoneum."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans the area and coagulates any remaining bleeding points."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon packs the gallbladder into a sterile bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the gallbladder to ensure all structures are clear and no tissue is left behind."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and duct are clipped and cut to isolate the gallbladder."
+  },
+  "tools": [
+   {
+    "said": "Scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Clip Applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "Coagulation Device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Retractor",
+    "name": "hook"
+   },
+   {
+    "said": "Sterile Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Sterile Bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the structures within the Calot triangle, which includes the cystic duct, cystic artery, and the common bile duct.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The cystic artery and duct are clipped and cut to isolate the gallbladder.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon carefully separates the gallbladder from the surrounding structures, including the liver and the surrounding peritoneum.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgeon cleans the area and coagulates any remaining bleeding points.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon packs the gallbladder into a sterile bag.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The surgeon retracts the gallbladder to ensure all structures are clear and no tissue is left behind.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery and duct are clipped and cut to isolate the gallbladder.\"\n  },\n  \"tools\": [\n    {\"said\": \"Scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Clip Applicator\", \"name\": \"clipper\"},\n    {\"said\": \"Coagulation Device\", \"name\": \"bipolar\"},\n    {\"said\": \"Retractor\", \"name\": \"hook\"},\n    {\"said\": \"Sterile Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Sterile Bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 979,
+   "generation_tokens": 473,
+   "seconds": 18.76,
+   "peak_memory_gb": 5.3,
+   "hit_cap": false
+  }
+ ]
+}

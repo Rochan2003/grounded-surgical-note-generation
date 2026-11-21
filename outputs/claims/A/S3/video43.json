@@ -1,0 +1,131 @@
+{
+ "note_file": "A/S3/video43.json",
+ "input_hash": "998486db84740490",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Division of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Cutting of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Division of the short gastric vessels."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Ensuring the gallbladder is securely packed and ready for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Verification of hemostasis."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Final inspection of the liver bed for any residual bleeding or injury."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Division of the cystic artery and cystic duct."
+  },
+  "tools": [
+   {
+    "said": "trocar and cannula",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "laparoscopic needle driver",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "laparoscopic specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "laparoscopic coagulation device",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic liver retractor",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic liver hook",
+    "name": "hook"
+   },
+   {
+    "said": "laparoscopic liver needle driver",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic liver forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic liver scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic liver needle driver",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic liver forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic liver scissors",
+    "name": "scissors"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "10 mm trocar and cannula in the umbilicus, 5 mm trocar and cannula in the right upper quadrant, 5 mm trocar and cannula in the right lower quadrant, 5 mm trocar and cannula in the left upper quadrant, 5 mm trocar and cannula in the left lower quadrant.",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 62,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Division of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Cutting of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Division of the short gastric vessels.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Ensuring the gallbladder is securely packed and ready for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Verification of hemostasis.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Final inspection of the liver bed for any residual bleeding or injury.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Division of the cystic artery and cystic duct.\"\n  },\n  \"tools\": [\n    {\"said\": \"trocar and cannula\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic clips\", \"name\": \"clipper\"},\n    {\"said\": \"laparoscopic needle driver\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"laparoscopic specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"laparoscopic coagulation device\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic liver retractor\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic liver hook\", \"name\": \"hook\"},\n    {\"said\": \"laparoscopic liver needle driver\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic liver forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic liver scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic liver needle driver\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic liver forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic liver scissors\", \"name\": \"scissors\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"10 mm trocar and cannula in the umbilicus, 5 mm trocar and cannula in the right upper quadrant, 5 mm trocar and cannula in the right lower quadrant, 5 mm trocar and cannula in the left upper quadrant, 5 mm trocar and cannula in the left lower quadrant.\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 1019,
+   "generation_tokens": 661,
+   "seconds": 26.08,
+   "peak_memory_gb": 5.3,
+   "hit_cap": false
+  }
+ ]
+}

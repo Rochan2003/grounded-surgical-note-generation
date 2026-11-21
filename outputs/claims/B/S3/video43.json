@@ -1,0 +1,107 @@
+{
+ "note_file": "B/S3/video43.json",
+ "input_hash": "df7e3705b49330a0",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Division of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Division of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Sealing the bag to prevent spillage."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Verification of hemostasis."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Verification of retraction and hemostasis."
+   },
+   {
+    "step": "other",
+    "quote": "Placement of retraction sutures to maintain retraction of the liver and other structures."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and cystic duct were clearly identified and divided without any complications."
+  },
+  "tools": [
+   {
+    "said": "trocar and cannula",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic needle driver",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic monopolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic bipolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic suction and irrigation device",
+    "name": "irrigator"
+   },
+   {
+    "said": "laparoscopic specimen retrieval bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "laparoscopic retractor",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic suturing device",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic trocar and cannula",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Division of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Division of the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Sealing the bag to prevent spillage.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Verification of hemostasis.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Verification of retraction and hemostasis.\"},\n    {\"step\": \"other\", \"quote\": \"Placement of retraction sutures to maintain retraction of the liver and other structures.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The cystic artery and cystic duct were clearly identified and divided without any complications.\"},\n  \"tools\": [\n    {\"said\": \"trocar and cannula\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic needle driver\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic monopolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic suction and irrigation device\", \"name\": \"irrigator\"},\n    {\"said\": \"laparoscopic specimen retrieval bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"laparoscopic retractor\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic suturing device\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic trocar and cannula\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 1068,
+   "generation_tokens": 489,
+   "seconds": 19.46,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

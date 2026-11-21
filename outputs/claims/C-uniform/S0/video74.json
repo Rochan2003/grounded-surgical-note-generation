@@ -1,0 +1,95 @@
+{
+ "note_file": "C-uniform/S0/video74.json",
+ "input_hash": "c7abc6f3dabc0624",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and establishment of pneumoperitoneum."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Identification and division of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Complete dissection of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Verification of hemostasis and absence of active bleeding."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Verification of the retraction and absence of any remaining tissue."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Identification and division of the cystic artery and cystic duct."
+  },
+  "tools": [
+   {
+    "said": "Hemostatic Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Bipolar Scissors",
+    "name": "bipolar"
+   },
+   {
+    "said": "Monopolar Scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Bipolar Forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Hemostatic Clips",
+    "name": "clipper"
+   },
+   {
+    "said": "Specimen Bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Suction Device",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and establishment of pneumoperitoneum.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Identification and division of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Complete dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Verification of hemostasis and absence of active bleeding.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Verification of the retraction and absence of any remaining tissue.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Identification and division of the cystic artery and cystic duct.\"\n  },\n  \"tools\": [\n    {\"said\": \"Hemostatic Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Bipolar Scissors\", \"name\": \"bipolar\"},\n    {\"said\": \"Monopolar Scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Bipolar Forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Hemostatic Clips\", \"name\": \"clipper\"},\n    {\"said\": \"Specimen Bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Suction Device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 970,
+   "generation_tokens": 438,
+   "seconds": 17.98,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

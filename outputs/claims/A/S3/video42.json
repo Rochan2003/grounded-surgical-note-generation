@@ -1,0 +1,87 @@
+{
+ "note_file": "A/S3/video42.json",
+ "input_hash": "55f0d761dc6cbad6",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and sets up the laparoscopic instruments and camera."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully isolates the gallbladder from the surrounding structures, including the liver and the cystic duct and artery."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses a clip applicator to occlude the cystic duct and artery."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon continues to dissect the gallbladder from the surrounding tissues, ensuring that all structures are carefully separated to avoid any damage."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon packs the gallbladder into a sterile bag, ensuring that all the tissue is contained and ready for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans the area and coagulates any remaining bleeding points to ensure hemostasis."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the gallbladder to ensure that all structures are clear and that the area is ready for the final steps of the procedure."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery were successfully isolated and clipped."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic Camera",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic Instruments",
+    "name": "other"
+   },
+   {
+    "said": "Surgical Clips",
+    "name": "clipper"
+   },
+   {
+    "said": "Bowel Clamp",
+    "name": "other"
+   },
+   {
+    "said": "Suction Device",
+    "name": "other"
+   },
+   {
+    "said": "Sterile Packing Material",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments and camera.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully isolates the gallbladder from the surrounding structures, including the liver and the cystic duct and artery.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon uses a clip applicator to occlude the cystic duct and artery.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon continues to dissect the gallbladder from the surrounding tissues, ensuring that all structures are carefully separated to avoid any damage.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon packs the gallbladder into a sterile bag, ensuring that all the tissue is contained and ready for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon cleans the area and coagulates any remaining bleeding points to ensure hemostasis.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon retracts the gallbladder to ensure that all structures are clear and that the area is ready for the final steps of the procedure.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were successfully isolated and clipped.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic Camera\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic Instruments\", \"name\": \"other\"},\n    {\"said\": \"Surgical Clips\", \"name\": \"clipper\"},\n    {\"said\": \"Bowel Clamp\", \"name\": \"other\"},\n    {\"said\": \"Suction Device\", \"name\": \"other\"},\n    {\"said\": \"Sterile Packing Material\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 984,
+   "generation_tokens": 472,
+   "seconds": 20.07,
+   "peak_memory_gb": 5.3,
+   "hit_cap": false
+  }
+ ]
+}

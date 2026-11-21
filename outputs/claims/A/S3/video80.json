@@ -1,0 +1,115 @@
+{
+ "note_file": "A/S3/video80.json",
+ "input_hash": "9c8a6570f07ca06e",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon clips and cuts the cystic artery and cystic duct to ensure a safe dissection."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses a clip applier to occlude the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon clips and cuts the remaining structures to ensure a clean separation."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon ensures that all structures are securely packed and ready for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon coagulates any remaining bleeding points."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon ensures that the gallbladder is retracted securely and safely."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The surgeon clips and cuts the cystic artery and cystic duct to ensure a safe dissection."
+  },
+  "tools": [
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "grasping forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "endoscopic camera",
+    "name": "other"
+   },
+   {
+    "said": "endoscopic light",
+    "name": "other"
+   },
+   {
+    "said": "endoscopic suction",
+    "name": "other"
+   },
+   {
+    "said": "endoscopic cautery",
+    "name": "other"
+   },
+   {
+    "said": "endoscopic stapler",
+    "name": "other"
+   },
+   {
+    "said": "endoscopic stapler remover",
+    "name": "other"
+   },
+   {
+    "said": "endoscopic stapler cartridge",
+    "name": "other"
+   },
+   {
+    "said": "endoscopic stapler cartridge remover",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 36,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon clips and cuts the cystic artery and cystic duct to ensure a safe dissection.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon uses a clip applier to occlude the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon clips and cuts the remaining structures to ensure a clean separation.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon ensures that all structures are securely packed and ready for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon coagulates any remaining bleeding points.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon ensures that the gallbladder is retracted securely and safely.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon clips and cuts the cystic artery and cystic duct to ensure a safe dissection.\"\n  },\n  \"tools\": [\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"grasping forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"endoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"endoscopic light\", \"name\": \"other\"},\n    {\"said\": \"endoscopic suction\", \"name\": \"other\"},\n    {\"said\": \"endoscopic cautery\", \"name\": \"other\"},\n    {\"said\": \"endoscopic stapler\", \"name\": \"other\"},\n    {\"said\": \"endoscopic stapler remover\", \"name\": \"other\"},\n    {\"said\": \"endoscopic stapler cartridge\", \"name\": \"other\"},\n    {\"said\": \"endoscopic stapler cartridge remover\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 1018,
+   "generation_tokens": 538,
+   "seconds": 21.53,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

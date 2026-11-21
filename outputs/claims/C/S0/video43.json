@@ -1,0 +1,107 @@
+{
+ "note_file": "C/S0/video43.json",
+ "input_hash": "6b50ec4a2ef5ae1e",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Division of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Division of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Ensuring the gallbladder is completely contained within the bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Verification of hemostasis."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Verification of the retraction and hemostasis."
+   },
+   {
+    "step": "other",
+    "quote": "Placement of retraction sutures to maintain retraction of the liver and other structures."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and cystic duct were clearly identified and divided without any complications."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "laparoscopic suturing device",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic hemostatic forceps",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic needle driver",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic cautery device",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic retractor",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic suction device",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic trocar and cannula set",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "submitted for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Division of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Division of the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Ensuring the gallbladder is completely contained within the bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Verification of hemostasis.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Verification of the retraction and hemostasis.\"},\n    {\"step\": \"other\", \"quote\": \"Placement of retraction sutures to maintain retraction of the liver and other structures.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery and cystic duct were clearly identified and divided without any complications.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic trocars and cannulas\", \"name\": \"trocar and cannula set\"},\n    {\"said\": \"laparoscopic specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"laparoscopic suturing device\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic hemostatic forceps\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic needle driver\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic cautery device\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic retractor\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic suction device\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic trocar and cannula set\", \"name\": \"trocar and cannula set\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"submitted for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1050,
+   "generation_tokens": 509,
+   "seconds": 19.65,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

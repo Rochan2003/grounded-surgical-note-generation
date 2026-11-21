@@ -1,0 +1,91 @@
+{
+ "note_file": "D/S1/video42.json",
+ "input_hash": "a6854005d989f0d6",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being removed using bipolar forceps, scissors, and a grasper (F1, F3, F4)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is dissected using a laparoscopic forceps and scissors (F5, F6, F7, F8, F9)"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Surgical scissors and forceps are used to dissect and remove the gallbladder (F10, F11)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected and removed using a grasping forceps and a specimen bag (F12, F13, F14, F15, F16)"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Sponge, forceps, and scissors are visible, and the gallbladder is being handled (F17, F18, F19, F20)"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Scissors and forceps are being used to dissect and remove the gallbladder (F21, F22, F23, F24)"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "A grasper and a hook are used to grasp and dissect the gallbladder from the liver (F25, F26, F27, F28)"
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "laparoscopic trocar",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being removed using bipolar forceps, scissors, and a grasper (F1, F3, F4)\"}, \n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is dissected using a laparoscopic forceps and scissors (F5, F6, F7, F8, F9)\"}, \n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Surgical scissors and forceps are used to dissect and remove the gallbladder (F10, F11)\"}, \n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is dissected and removed using a grasping forceps and a specimen bag (F12, F13, F14, F15, F16)\"}, \n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Sponge, forceps, and scissors are visible, and the gallbladder is being handled (F17, F18, F19, F20)\"}, \n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Scissors and forceps are being used to dissect and remove the gallbladder (F21, F22, F23, F24)\"}, \n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"A grasper and a hook are used to grasp and dissect the gallbladder from the liver (F25, F26, F27, F28)\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"}, \n    {\"said\": \"scissors\", \"name\": \"scissors\"}, \n    {\"said\": \"grasper\", \"name\": \"grasper\"}, \n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"}, \n    {\"said\": \"hook\", \"name\": \"hook\"}, \n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}, \n    {\"said\": \"laparoscopic trocar\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\", \n    \"insufflation_pressure\": \"not visible\", \n    \"patient_position\": \"missing\", \n    \"trocar_sites\": \"missing\", \n    \"anesthesia\": \"missing\", \n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 896,
+   "generation_tokens": 544,
+   "seconds": 21.22,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

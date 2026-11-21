@@ -1,0 +1,95 @@
+{
+ "note_file": "B/S3/video79.json",
+ "input_hash": "79593a0d8c7c9f12",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas. Insufflation of the abdomen. Identification of the gallbladder and its anatomical relationships."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and cystic duct. Careful dissection around the gallbladder to avoid injury to the surrounding structures. Division of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Complete dissection of the gallbladder from the liver bed. Identification and division of the gallbladder's vascular pedicle. Careful dissection to avoid injury to the liver and other surrounding structures."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Removal of any remaining tissue and debris. Coagulation of any visible bleeding points. Verification of hemostasis."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a sterile specimen bag. Ensuring the gallbladder is securely packaged and ready for removal."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Final retraction of the gallbladder to ensure all structures are clear. Verification of the absence of any residual tissue or bleeding."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was successfully dissected and removed without any major bleeding or complications."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and duct were clearly visible and were divided without complication."
+  },
+  "tools": [
+   {
+    "said": "Trocars and Cannulas",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic Camera",
+    "name": "other"
+   },
+   {
+    "said": "Bipolar Forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Specimen Bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Hemostatic Forceps",
+    "name": "other"
+   },
+   {
+    "said": "Suction Device",
+    "name": "other"
+   },
+   {
+    "said": "Light Source",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas. Insufflation of the abdomen. Identification of the gallbladder and its anatomical relationships.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct. Careful dissection around the gallbladder to avoid injury to the surrounding structures. Division of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Complete dissection of the gallbladder from the liver bed. Identification and division of the gallbladder's vascular pedicle. Careful dissection to avoid injury to the liver and other surrounding structures.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Removal of any remaining tissue and debris. Coagulation of any visible bleeding points. Verification of hemostasis.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a sterile specimen bag. Ensuring the gallbladder is securely packaged and ready for removal.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Final retraction of the gallbladder to ensure all structures are clear. Verification of the absence of any residual tissue or bleeding.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was successfully dissected and removed without any major bleeding or complications.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The cystic artery and duct were clearly visible and were divided without complication.\"},\n  \"tools\": [\n    {\"said\": \"Trocars and Cannulas\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic Camera\", \"name\": \"other\"},\n    {\"said\": \"Bipolar Forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Specimen Bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Hemostatic Forceps\", \"name\": \"other\"},\n    {\"said\": \"Suction Device\", \"name\": \"other\"},\n    {\"said\": \"Light Source\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 974,
+   "generation_tokens": 543,
+   "seconds": 21.79,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "note_file": "A/S1/video41.json",
+ "input_hash": "adebb82eaaa0c98d",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is dissected and removed using surgical scissors and forceps (F1, F3, F5)."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is dissected and ligated using bipolar forceps and scissors (F6, F7, F8, F9, F10)."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected and removed using a grasper and a specimen bag (F16, F17, F18, F19)."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is dissected and removed using bipolar forceps, scissors, and a grasper (F21, F22, F23, F24)."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is removed and placed in a specimen bag using forceps and scissors (F25, F26, F27, F28)."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted using a laparoscope and a grasping forceps (F29, F30, F31, F32)."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder was dissected and ligated, and the tissue was removed without any visible complications."
+  },
+  "tools": [
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "laparoscope",
+    "name": "other"
+   },
+   {
+    "said": "grasping forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic trocar",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "needle driver",
+    "name": "other"
+   },
+   {
+    "said": "clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "sponge",
+    "name": "other"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscope",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 9,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is dissected and removed using surgical scissors and forceps (F1, F3, F5).\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is dissected and ligated using bipolar forceps and scissors (F6, F7, F8, F9, F10).\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected and removed using a grasper and a specimen bag (F16, F17, F18, F19).\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is dissected and removed using bipolar forceps, scissors, and a grasper (F21, F22, F23, F24).\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is removed and placed in a specimen bag using forceps and scissors (F25, F26, F27, F28).\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted using a laparoscope and a grasping forceps (F29, F30, F31, F32).\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder was dissected and ligated, and the tissue was removed without any visible complications.\"},\n  \"tools\": [\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"laparoscope\", \"name\": \"other\"},\n    {\"said\": \"grasping forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic trocar\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"needle driver\", \"name\": \"other\"},\n    {\"said\": \"clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"sponge\", \"name\": \"other\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscope\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 899,
+   "generation_tokens": 613,
+   "seconds": 24.52,
+   "peak_memory_gb": 5.29,
+   "hit_cap": false
+  }
+ ]
+}

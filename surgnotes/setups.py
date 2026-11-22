@@ -68,7 +68,23 @@ def timeline_clipping_carved(sheet):
     return tl[:i + 1] + [planted] + tl[i + 1:]
 
 
-def build_setup(name, sheet, frame_log, sample="phase"):
+def with_confidence(setup, typical, low=None):
+    """Detector confidence for each timeline line (E keeps the detector's own values)"""
+    tl = [s if "conf" in s else dict(s, conf=low if (low is not None and s["planted"]) else typical)
+          for s in setup["timeline"]]
+    return dict(setup, timeline=tl)
+
+
+def detector_timeline(pred, sheet):
+    """Setup E: the detector's timeline, fitted to the video length"""
+    tl = [{"phase": s["phase"], "start": float(s["start"]), "end": float(s["end"]), "planted": False,
+           "conf": s["confidence"]} for s in pred["timeline"]]
+    tl[0]["start"] = 0.0
+    tl[-1]["end"] = sheet["duration"]
+    return tl
+
+
+def build_setup(name, sheet, frame_log, sample="phase", tool_timeline=None):
     """Frames and timeline the writer sees for one setup"""
     frames = frame_log[sample]
     if name == "A":
@@ -79,6 +95,10 @@ def build_setup(name, sheet, frame_log, sample="phase"):
         shown, timeline = keep_frames(frames), timeline_calot_stretched(sheet)
     elif name == "D":
         shown, timeline = cut_frames(frames, sheet), timeline_clipping_carved(sheet)
+    elif name == "E":
+        if tool_timeline is None:
+            raise ValueError("setup E needs the detector's timeline")
+        shown, timeline = keep_frames(frames), tool_timeline
     else:
         raise ValueError(f"unknown setup {name}")
     cut = name in ("B", "D")

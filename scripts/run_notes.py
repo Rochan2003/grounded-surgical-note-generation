@@ -2,6 +2,7 @@
 
 python scripts/run_notes.py --setups A,B,C,D --safeguards S0,S1,S3 --videos test
 python scripts/run_notes.py --setups A,C --safeguards S0 --sample uniform
+python scripts/run_notes.py --setups C,D --safeguards S2,S2L   (needs s2_numbers.json)
 """
 import argparse
 import json
@@ -16,8 +17,9 @@ from surgnotes.config import load_config
 from surgnotes.labels import video_name
 from surgnotes.runs import Log, input_hash, load_done, preflight, save
 from surgnotes.safeguards import SAFEGUARDS
-from surgnotes.setups import build_setup, check_setup
+from surgnotes.setups import build_setup, check_setup, detector_timeline
 
+S2_FAMILY = ("S2", "S2L", "S12")
 
 def video_list(arg, data):
     split = json.loads((data / "splits.json").read_text())
@@ -46,6 +48,11 @@ def main():
     log = Log(cfg, "run_notes")
     videos = video_list(args.videos, data)
     jobs = [(sg, s, v) for sg in args.safeguards.split(",") for s in args.setups.split(",") for v in videos]
+    detector_dir = cfg["paths"]["outputs"] / "detector" / cfg["detector"].get("use", "finetune")
+    if any(sg in S2_FAMILY for sg, _, _ in jobs):
+        # typical / low / threshold from s2_numbers.py
+        cfg["s2"] = json.loads((detector_dir / "s2_numbers.json").read_text())
+        log(f"S2 numbers: {cfg['s2']}")
     log(f"{len(jobs)} notes: safeguards {args.safeguards}, setups {args.setups}, sample {args.sample}, "
         f"videos {videos}, prompts {prompts.PROMPT_VERSION}")
 
@@ -55,12 +62,18 @@ def main():
     for sg, s, v in jobs:
         sheet = json.loads((data / "fact_sheets" / f"{video_name(v)}.json").read_text())
         frames = json.loads((data / "frames" / video_name(v) / "frames.json").read_text())
-        setup = build_setup(s, sheet, frames, args.sample)
+        tool_tl = None
+        if s == "E":
+            tool_tl = detector_timeline(json.loads((detector_dir / f"{video_name(v)}.json").read_text()), sheet)
+        setup = build_setup(s, sheet, frames, args.sample, tool_tl)
         check_setup(setup)
-        key = input_hash({"prompts": prompts.PROMPT_VERSION, "model": cfg["models"]["writer"],
-                          "max_tokens": cfg["models"]["max_tokens"], "safeguard": sg,
-                          "frames": [(f["file"], f["time_shown"]) for f in setup["frames"]],
-                          "timeline": setup["timeline"]})
+        inputs = {"prompts": prompts.PROMPT_VERSION, "model": cfg["models"]["writer"],
+                  "max_tokens": cfg["models"]["max_tokens"], "safeguard": sg,
+                  "frames": [(f["file"], f["time_shown"]) for f in setup["frames"]],
+                  "timeline": setup["timeline"]}
+        if sg in S2_FAMILY:
+            inputs.update(s2_prompts=prompts.S2_VERSION, s2=cfg["s2"])
+        key = input_hash(inputs)
         path = note_path(cfg, s, args.sample, sg, v)
         if load_done(path, key):
             skipped += 1

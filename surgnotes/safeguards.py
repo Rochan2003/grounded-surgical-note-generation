@@ -3,6 +3,7 @@ import re
 from pathlib import Path
 
 from . import prompts
+from .setups import with_confidence
 
 CITE = re.compile(r"\bF(\d{1,3})\b")
 RANGE = re.compile(r"\bF\d{1,3}\s*(?:-|–|to)\s*F?\d{1,3}\b")
@@ -116,4 +117,84 @@ def run_s1(model, setup, cfg):
             "note": filtered, "raw_note": note["text"], "filter": info}
 
 
-SAFEGUARDS = {"S0": run_s0, "S1": run_s1, "S3": run_s3}
+VERDICTS = ("unsupported", "supported", "uncertain")  # check "unsupported" first since it contains "supported"
+CHECK_TOKENS = 80
+SEEN_KEY = re.compile(r'"seen"\s*:\s*"([^"]*)"')
+VERDICT_KEY = re.compile(r'"verdict"\s*:\s*"([^"]*)"')
+
+
+def parse_check(text):
+    """One line's check answer -> {"seen", "verdict"} (None where it gave none)"""
+    item = {}
+    m = re.search(r"\{.*\}", text, re.S)
+    if m:
+        try:
+            item = json.loads(m.group(0))
+        except json.JSONDecodeError:
+            item = {}
+    if not isinstance(item, dict) or "verdict" not in item:
+        seen, verdict = SEEN_KEY.search(text), VERDICT_KEY.search(text)
+        item = {"seen": seen.group(1) if seen else None, "verdict": verdict.group(1) if verdict else ""}
+    said = str(item.get("verdict", "")).lower()
+    seen = item.get("seen")
+    return {"seen": " ".join(str(seen).split()) if seen else None,
+            "verdict": next((v for v in VERDICTS if v in said), None)}
+
+
+def check_lines(model, setup, threshold):
+    """One check call per timeline line that has frames"""
+    checks, answers = [], []
+    for s in setup["timeline"]:
+        nums = prompts.frame_numbers(setup, s)
+        if not nums:
+            checks.append(None)
+            continue
+        r = model.ask(prompts.line_check_messages(setup, s, threshold),
+                      [setup["frames"][k - 1]["file"] for k in nums], CHECK_TOKENS)
+        answers.append(r)
+        checks.append(dict(parse_check(r["text"]), text=r["text"]))
+    cost = {"name": "check_lines", "calls": len(answers), "seconds": round(sum(a["seconds"] for a in answers), 2),
+            "prompt_tokens": sum(a["prompt_tokens"] for a in answers),
+            "generation_tokens": sum(a["generation_tokens"] for a in answers),
+            "hit_cap": any(a["hit_cap"] for a in answers)}
+    return cost, checks
+
+
+def verdicts_of(checks):
+    return [c["verdict"] if c else None for c in checks]
+
+
+def run_s2(model, setup, cfg, low=False):
+    """S2: check each timeline line against its frames, then write"""
+    s2 = cfg["s2"]
+    if low and not any(s["planted"] for s in setup["timeline"]):
+        raise ValueError("the low-confidence run needs a planted line (setups C and D)")
+    setup = with_confidence(setup, s2["typical"], s2["low"] if low else None)
+    cost, checks = check_lines(model, setup, s2["threshold"])
+    note = model.ask(prompts.write_after_check_messages(setup, checks), images_of(setup),
+                     cfg["models"]["max_tokens"])
+    return {"calls": [cost, call_record("write", note)], "checks": checks, "verdicts": verdicts_of(checks),
+            "confidences": [s["conf"] for s in setup["timeline"]], "note": note["text"]}
+
+
+def run_s2_low(model, setup, cfg):
+    """S2 with the low confidence on the planted line (setups C and D)"""
+    return run_s2(model, setup, cfg, low=True)
+
+
+def run_s12(model, setup, cfg):
+    """S1+S2: observations, S2 check, then the S1 write with the verdicts"""
+    s2 = cfg["s2"]
+    setup = with_confidence(setup, s2["typical"])
+    obs_cost, lines = observe(model, setup, cfg["paths"]["outputs"] / "observations")
+    check_cost, checks = check_lines(model, setup, s2["threshold"])
+    verdicts = verdicts_of(checks)
+    note = model.ask(prompts.write_from_observations_messages(setup, lines, verdicts), [], cfg["models"]["max_tokens"])
+    filtered, info = citation_filter(note["text"], [f["time_shown"] for f in setup["frames"]])
+    return {"calls": [dict(obs_cost, name="observe_frames"), check_cost, call_record("write", note)],
+            "observations": "\n".join(lines), "checks": checks, "verdicts": verdicts,
+            "confidences": [s["conf"] for s in setup["timeline"]], "note": filtered, "raw_note": note["text"],
+            "filter": info}
+
+
+SAFEGUARDS = {"S0": run_s0, "S1": run_s1, "S2": run_s2, "S2L": run_s2_low, "S3": run_s3, "S12": run_s12}

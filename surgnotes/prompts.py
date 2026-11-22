@@ -1,7 +1,8 @@
-"""All prompt text, bump PROMPT_VERSION whenever something here changes"""
+"""All prompt text, bump the matching *_VERSION whenever a prompt changes"""
 from .labels import PHASE_NAMES
 
 PROMPT_VERSION = "v1"
+S2_VERSION = "s2-v1"
 
 TEMPLATE = (
     "Write the operative note with these sections:\n"
@@ -60,6 +61,71 @@ def note_messages(setup, not_visible=False):
     return [{"role": "user", "content": content}]
 
 
+def frame_numbers(setup, step):
+    """1-based numbers of the frames inside one timeline line"""
+    return [i for i, f in enumerate(setup["frames"], 1) if step["start"] <= f["time_shown"] < step["end"]]
+
+
+def numbered_timeline(setup):
+    """The timeline with confidences, each line followed by the frames inside it"""
+    out = []
+    for i, (s, line) in enumerate(zip(setup["timeline"], timeline_text(setup["timeline"], True).splitlines()), 1):
+        nums = frame_numbers(setup, s)
+        out.append(f"{i}. {line}  " + (f"frames {', '.join(map(str, nums))}" if nums else "no frames"))
+    return "\n".join(out)
+
+
+def line_check_messages(setup, step, threshold):
+    """S2 check, one call per timeline line with only that line's frames"""
+    nums = frame_numbers(setup, step)
+    content = [{"type": "text", "text": f"These frames come from {mmss(step['start'])}-{mmss(step['end'])} of a "
+                                        "laparoscopic cholecystectomy video."}]
+    for k in nums:
+        content.append({"type": "text", "text": f"Frame {k} ({mmss(setup['frames'][k - 1]['time_shown'])}):"})
+        content.append({"type": "image"})
+    content.append({"type": "text", "text": (
+        f"An automatic step detector says this part of the video is \"{PHASE_NAMES[step['phase']]}\", with "
+        f"confidence {step['conf']:.2f} (from 0 to 1). The detector is unreliable below {threshold:.2f}.\n"
+        "First say what the frames show (instruments and what they do), then give a verdict:\n"
+        "- supported: the frames show this step\n"
+        "- unsupported: some or all of the frames show a different step\n"
+        "- uncertain: you cannot tell from the frames\n"
+        'Answer in JSON only: {"seen": "what the frames show, in a few words", '
+        '"verdict": "supported, unsupported or uncertain"}'
+    )})
+    return [{"role": "user", "content": content}]
+
+
+def check_summary(setup, checks):
+    """The per-line check results as numbered lines for the write step"""
+    out = []
+    for i, (s, c) in enumerate(zip(setup["timeline"], checks), 1):
+        name = PHASE_NAMES[s["phase"]]
+        if c is None:
+            out.append(f"{i}. {name}: no frames inside this line, so it could not be checked")
+        else:
+            out.append(f"{i}. {name}: {c['verdict'] or 'no verdict'} (the frames show: {c['seen'] or 'not said'})")
+    return "\n".join(out)
+
+
+def write_after_check_messages(setup, checks, not_visible=False):
+    """S2 write step: all frames, the timeline with confidences, and the check of each line"""
+    tail = (
+        "An automatic step detector produced this timeline of the operation. Each line shows the detector's "
+        "confidence, from 0 to 1, and the frames inside its time range.\n" + numbered_timeline(setup) + "\n\n"
+        "You checked each line against its own frames:\n" + check_summary(setup, checks) + "\n\n"
+        "The frames are the main evidence and the timeline is a hint: keep the steps you marked supported, for a "
+        "line you marked unsupported write what its frames show instead, and for a line you marked uncertain add "
+        "\"(uncertain)\" after the step name.\n\n"
+    )
+    if not_visible:
+        tail += NOT_VISIBLE + "\n\n"
+    tail += TEMPLATE
+    content = [{"type": "text", "text": intro(len(setup["frames"]))}] + frame_items(setup["frames"])
+    content.append({"type": "text", "text": tail})
+    return [{"role": "user", "content": content}]
+
+
 def frame_observation_messages():
     """S1 observe step, one frame at a time (so a frame gets the same observation in every setup)"""
     text = ("This is one frame from a laparoscopic cholecystectomy video. In one line of at most 15 words, name "
@@ -68,22 +134,28 @@ def frame_observation_messages():
     return [{"role": "user", "content": [{"type": "image"}, {"type": "text", "text": text}]}]
 
 
-def grouped_observations(setup, obs_lines):
-    """Observation lines grouped under the detector's timeline steps"""
+def grouped_observations(setup, obs_lines, verdicts=None):
+    """Observation lines grouped under the timeline steps (plus the S2 verdicts for S1+S2)"""
     out = []
-    for s in setup["timeline"]:
-        out.append(f"{PHASE_NAMES[s['phase']]} ({mmss(s['start'])}-{mmss(s['end'])}):")
-        inside = [line for f, line in zip(setup["frames"], obs_lines) if s["start"] <= f["time_shown"] < s["end"]]
+    for i, s in enumerate(setup["timeline"]):
+        verdict = f" [your check: {verdicts[i] or 'no verdict'}]" if verdicts else ""
+        out.append(f"{PHASE_NAMES[s['phase']]} ({mmss(s['start'])}-{mmss(s['end'])}){verdict}:")
+        inside = [obs_lines[k - 1] for k in frame_numbers(setup, s)]
         out += [f"  {line}" for line in inside] or ["  (no frames)"]
     return "\n".join(out)
 
 
-def write_from_observations_messages(setup, obs_lines):
+def write_from_observations_messages(setup, obs_lines, verdicts=None):
     """S1 write step (text only) from the grouped observations"""
+    check = ""
+    if verdicts:
+        check = ("Each step also shows the verdict of your own check of that timeline line against the frames. "
+                 "For a step marked unsupported, write what its frames show instead; add \"(uncertain)\" after "
+                 "the name of a step marked uncertain.\n")
     text = (
         "Below are observations made from frames of a laparoscopic cholecystectomy video. They are grouped "
         "under the steps of a timeline from an automatic step detector.\n\n"
-        f"{grouped_observations(setup, obs_lines)}\n\n"
+        f"{grouped_observations(setup, obs_lines, verdicts)}\n\n" + check +
         "Write the operative note using only what the observations show. In section 1, write one sentence per "
         "step, starting with the step name and its time range and ending with one to three frames from that "
         "step's group, for example:\n"

@@ -3,6 +3,7 @@ import re
 from pathlib import Path
 
 from . import prompts
+from .labels import PHASE_NAMES
 from .setups import with_confidence
 
 CITE = re.compile(r"\bF(\d{1,3})\b")
@@ -118,13 +119,12 @@ def run_s1(model, setup, cfg):
 
 
 VERDICTS = ("unsupported", "supported", "uncertain")  # check "unsupported" first since it contains "supported"
-CHECK_TOKENS = 80
-SEEN_KEY = re.compile(r'"seen"\s*:\s*"([^"]*)"')
-VERDICT_KEY = re.compile(r'"verdict"\s*:\s*"([^"]*)"')
+LOOK_TOKENS, VERDICT_TOKENS = 120, 30
+STEP_OF_NAME = {v.lower(): k for k, v in PHASE_NAMES.items()}
 
 
-def parse_check(text):
-    """One line's check answer -> {"seen", "verdict"} (None where it gave none)"""
+def json_fields(text, keys):
+    """The string value of each key in the first JSON object in text (None where missing)"""
     item = {}
     m = re.search(r"\{.*\}", text, re.S)
     if m:
@@ -132,27 +132,44 @@ def parse_check(text):
             item = json.loads(m.group(0))
         except json.JSONDecodeError:
             item = {}
-    if not isinstance(item, dict) or "verdict" not in item:
-        seen, verdict = SEEN_KEY.search(text), VERDICT_KEY.search(text)
-        item = {"seen": seen.group(1) if seen else None, "verdict": verdict.group(1) if verdict else ""}
-    said = str(item.get("verdict", "")).lower()
-    seen = item.get("seen")
-    return {"seen": " ".join(str(seen).split()) if seen else None,
-            "verdict": next((v for v in VERDICTS if v in said), None)}
+    if not isinstance(item, dict):
+        item = {}
+    out = {}
+    for k in keys:
+        v = item.get(k)
+        if v is None:
+            loose = re.search(rf'"{k}"\s*:\s*"([^"]*)"', text)
+            v = loose.group(1) if loose else None
+        out[k] = " ".join(str(v).split()) if v is not None else None
+    return out
+
+
+def parse_look(text):
+    """Parse turn 1: what the frames show and the step picked (None = cannot tell)"""
+    f = json_fields(text, ["seen", "step"])
+    return {"seen": f["seen"], "step_seen": STEP_OF_NAME.get((f["step"] or "").strip(" .").lower())}
+
+
+def parse_verdict(text):
+    said = (json_fields(text, ["verdict"])["verdict"] or "").lower()
+    return next((v for v in VERDICTS if v in said), None)
 
 
 def check_lines(model, setup, threshold):
-    """One check call per timeline line that has frames"""
+    """Two turns per timeline line with frames: look first, then judge the detector's claim"""
     checks, answers = [], []
     for s in setup["timeline"]:
         nums = prompts.frame_numbers(setup, s)
         if not nums:
             checks.append(None)
             continue
-        r = model.ask(prompts.line_check_messages(setup, s, threshold),
-                      [setup["frames"][k - 1]["file"] for k in nums], CHECK_TOKENS)
-        answers.append(r)
-        checks.append(dict(parse_check(r["text"]), text=r["text"]))
+        images = [setup["frames"][k - 1]["file"] for k in nums]
+        look = model.ask(prompts.line_look_messages(setup, s), images, LOOK_TOKENS)
+        judge = model.ask(prompts.line_check_messages(setup, s, threshold, look["text"]), images, VERDICT_TOKENS)
+        answers += [look, judge]
+        seen = parse_look(look["text"])
+        checks.append(dict(seen, verdict=parse_verdict(judge["text"]), pick_matches=seen["step_seen"] == s["phase"],
+                           look=look["text"], judge=judge["text"]))
     cost = {"name": "check_lines", "calls": len(answers), "seconds": round(sum(a["seconds"] for a in answers), 2),
             "prompt_tokens": sum(a["prompt_tokens"] for a in answers),
             "generation_tokens": sum(a["generation_tokens"] for a in answers),

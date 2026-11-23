@@ -75,25 +75,36 @@ def numbered_timeline(setup):
     return "\n".join(out)
 
 
-def line_check_messages(setup, step, threshold):
-    """S2 check, one call per timeline line with only that line's frames"""
-    nums = frame_numbers(setup, step)
+def line_look_messages(setup, step):
+    """S2 check, turn 1: look at this line's frames without the detector's claim"""
     content = [{"type": "text", "text": f"These frames come from {mmss(step['start'])}-{mmss(step['end'])} of a "
                                         "laparoscopic cholecystectomy video."}]
-    for k in nums:
+    for k in frame_numbers(setup, step):
         content.append({"type": "text", "text": f"Frame {k} ({mmss(setup['frames'][k - 1]['time_shown'])}):"})
         content.append({"type": "image"})
     content.append({"type": "text", "text": (
+        "First say what the frames show (instruments and what they do), then which step of the operation they "
+        f"show. Choose one: {STEP_LIST}, or \"cannot tell\".\n"
+        'Answer in JSON only: {"seen": "what the frames show, in a few words", "step": "step name"}'
+    )})
+    return [{"role": "user", "content": content}]
+
+
+def line_check_messages(setup, step, threshold, look_text):
+    """S2 check, turn 2: the detector's claim and confidence"""
+    ask = (
         f"An automatic step detector says this part of the video is \"{PHASE_NAMES[step['phase']]}\", with "
         f"confidence {step['conf']:.2f} (from 0 to 1). The detector is unreliable below {threshold:.2f}.\n"
-        "First say what the frames show (instruments and what they do), then give a verdict:\n"
+        "Based on the frames, give a verdict on the detector's step:\n"
         "- supported: the frames show this step\n"
         "- unsupported: some or all of the frames show a different step\n"
         "- uncertain: you cannot tell from the frames\n"
-        'Answer in JSON only: {"seen": "what the frames show, in a few words", '
-        '"verdict": "supported, unsupported or uncertain"}'
-    )})
-    return [{"role": "user", "content": content}]
+        'Answer in JSON only: {"verdict": "supported, unsupported or uncertain"}'
+    )
+    return line_look_messages(setup, step) + [
+        {"role": "assistant", "content": [{"type": "text", "text": look_text}]},
+        {"role": "user", "content": [{"type": "text", "text": ask}]},
+    ]
 
 
 def check_summary(setup, checks):
@@ -104,7 +115,9 @@ def check_summary(setup, checks):
         if c is None:
             out.append(f"{i}. {name}: no frames inside this line, so it could not be checked")
         else:
-            out.append(f"{i}. {name}: {c['verdict'] or 'no verdict'} (the frames show: {c['seen'] or 'not said'})")
+            pick = PHASE_NAMES.get(c["step_seen"], "cannot tell")
+            out.append(f"{i}. {name}: {c['verdict'] or 'no verdict'} (the frames show: {c['seen'] or 'not said'}; "
+                       f"your own pick of the step: {pick})")
     return "\n".join(out)
 
 

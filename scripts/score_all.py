@@ -14,7 +14,7 @@ from surgnotes.claims import FIELDS, collapse_repeats
 from surgnotes.config import load_config
 from surgnotes.labels import PHASE_NAMES, open_zip, read_tools
 from surgnotes.scoring import NAME_TO_PHASE, final_clip_claim, invented, score_note
-from surgnotes.setups import build_setup
+from surgnotes.setups import build_setup, detector_timeline
 
 
 def main():
@@ -37,10 +37,17 @@ def main():
         v = int(note["video"][5:])
         sheet = json.loads((data / "fact_sheets" / f"{note['video']}.json").read_text())
         frames = json.loads((data / "frames" / note["video"] / "frames.json").read_text())
-        setup = build_setup(note["setup"].split("-")[0], sheet, frames, note.get("sample", "phase"))
+        base = note["setup"].split("-")[0]
+        tool_tl, scored_as = None, None
+        if base == "E":
+            # E counts as A if the detector found clipping, else C
+            pred = json.loads((out / "detector" / cfg["detector"].get("use", "finetune") / f"{note['video']}.json").read_text())
+            tool_tl = detector_timeline(pred, sheet)
+            scored_as = "A" if pred["check"]["clip_found"] else "C"
+        setup = build_setup(base, sheet, frames, note.get("sample", "phase"), tool_tl)
         if v not in tool_cache:
             tool_cache[v] = read_tools(z, v)
-        rows.append(score_note(note, claims["claims"], sheet, setup, tool_cache[v]))
+        rows.append(score_note(note, claims["claims"], sheet, setup, tool_cache[v], scored_as))
 
     (out / "scores").mkdir(parents=True, exist_ok=True)
     df = pd.DataFrame(rows)

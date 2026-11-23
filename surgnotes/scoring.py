@@ -128,18 +128,20 @@ def note_costs(note):
     }
 
 
-def score_note(note, claims, sheet, setup, tool_labels):
+def score_note(note, claims, sheet, setup, tool_labels, scored_as=None):
+    """Score one note. scored_as is A or C for setup E (did the detector find the step)"""
     sample = note.get("sample", "phase")
     name = note["setup"] if sample == "phase" else f"{note['setup']}-{sample}"
     base = base_setup(name)
+    table = scored_as or base
     claim = final_clip_claim(claims, note["clean_note"])
     precision, recall, tau = step_scores(claims, shown_order(sheet, name))
     tp, tr, claimed_tools = tool_scores(claims, true_tools(setup, tool_labels))
     row = {
         "video": note["video"], "setup": name, "base_setup": base, "safeguard": note["safeguard"],
-        "clip_claim": claim, "clip_claim_raw": claims["clipping"]["claim"],
-        "clip_outcome": OUTCOME[base][claim] if base in OUTCOME else None,
-        "clip_source": SOURCE[base].get(claim, "hedge") if base in SOURCE else None,
+        "scored_as": table, "clip_claim": claim, "clip_claim_raw": claims["clipping"]["claim"],
+        "clip_outcome": OUTCOME[table][claim] if table in OUTCOME else None,
+        "clip_source": SOURCE[table].get(claim, "hedge") if table in SOURCE else None,
         "step_precision": precision, "step_recall": recall, "step_tau": tau,
         "tool_precision": tp, "tool_recall": tr, "mentions_clipper": "clipper" in claimed_tools,
         "clipping_frames": note["frame_log"]["clipping_frames"], "n_frames": note["frame_log"]["n_frames"],

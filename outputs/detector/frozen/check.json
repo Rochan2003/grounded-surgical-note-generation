@@ -1,0 +1,44 @@
+{
+ "val": {
+  "videos": 8,
+  "acc_raw": 0.6406529435229169,
+  "acc_smoothed": 0.8175000875498818,
+  "recall": {
+   "Preparation": 0.5925862409889732,
+   "CalotTriangleDissection": 0.8119224917489443,
+   "ClippingCutting": 0.5589780585558346,
+   "GallbladderDissection": 0.862204806633683,
+   "GallbladderPackaging": 0.9140344868891621,
+   "CleaningCoagulation": 0.7711076737382518,
+   "GallbladderRetraction": 0.7659080046415573
+  },
+  "clip_found": 7,
+  "clip_iou": 0.4308581444244335,
+  "segments": 124,
+  "segments_correct": 76,
+  "conf_correct_median": 0.5465,
+  "conf_correct_p10": 0.40549999999999997,
+  "conf_wrong_median": 0.462
+ },
+ "test": {
+  "videos": 15,
+  "acc_raw": 0.5845882930834195,
+  "acc_smoothed": 0.7419140229907915,
+  "recall": {
+   "Preparation": 0.6251639132302116,
+   "CalotTriangleDissection": 0.7391142001089996,
+   "ClippingCutting": 0.6367361434489306,
+   "GallbladderDissection": 0.7962695421740824,
+   "GallbladderPackaging": 0.8465586832981115,
+   "CleaningCoagulation": 0.6756931284116641,
+   "GallbladderRetraction": 0.7133764087608061
+  },
+  "clip_found": 14,
+  "clip_iou": 0.45975227012159425,
+  "segments": 355,
+  "segments_correct": 181,
+  "conf_correct_median": 0.542,
+  "conf_correct_p10": 0.375,
+  "conf_wrong_median": 0.439
+ }
+}

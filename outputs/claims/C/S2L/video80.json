@@ -1,0 +1,87 @@
+{
+ "note_file": "C/S2L/video80.json",
+ "input_hash": "a7e01fcd11283a1a",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon uses forceps to retract the liver and gallbladder, exposing the gallbladder neck."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected from the liver."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is retracted and the area is cleaned."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being dissected and retracted."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area around the gallbladder is being prepared for dissection."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being retracted and the area around it is being prepared for dissection."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The forceps are also used to clip and cut the gallbladder."
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Karl Storz instrument",
+    "name": "other"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "scalpel",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "scaler",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses forceps to retract the liver and gallbladder, exposing the gallbladder neck.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being dissected from the liver.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is retracted and the area is cleaned.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The area around the gallbladder is being prepared for dissection.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is being retracted and the area around it is being prepared for dissection.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The forceps are also used to clip and cut the gallbladder.\"},\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Karl Storz instrument\", \"name\": \"other\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"scaler\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 849,
+   "generation_tokens": 406,
+   "seconds": 16.94,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

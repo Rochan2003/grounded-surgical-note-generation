@@ -1,0 +1,91 @@
+{
+ "note_file": "A/S2/video80.json",
+ "input_hash": "658e72572bf94e9c",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon uses forceps to retract the liver and gallbladder, exposing the gallbladder neck."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses a Karl Storz instrument to retract the gallbladder and a forceps to grasp and cut the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being dissected and retracted."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon uses a scalpel to cut through the gallbladder wall."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being retracted and the area around it is being prepared for dissection."
+   },
+   {
+    "step": "other",
+    "quote": "The area around the gallbladder is being prepared for dissection."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The forceps are also used to clip and cut the gallbladder."
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Karl Storz instrument",
+    "name": "other"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "retractor",
+    "name": "other"
+   },
+   {
+    "said": "scalpel",
+    "name": "hook"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses forceps to retract the liver and gallbladder, exposing the gallbladder neck.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon uses a Karl Storz instrument to retract the gallbladder and a forceps to grasp and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon uses a scalpel to cut through the gallbladder wall.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted and the area around it is being prepared for dissection.\"},\n    {\"step\": \"other\", \"quote\": \"The area around the gallbladder is being prepared for dissection.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The forceps are also used to clip and cut the gallbladder.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Karl Storz instrument\", \"name\": \"other\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"retractor\", \"name\": \"other\"},\n    {\"said\": \"scalpel\", \"name\": \"hook\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"histopathological examination\"\n  }\n}",
+   "prompt_tokens": 916,
+   "generation_tokens": 473,
+   "seconds": 21.37,
+   "peak_memory_gb": 5.3,
+   "hit_cap": false
+  }
+ ]
+}

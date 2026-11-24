@@ -1,0 +1,173 @@
+{
+ "calls": [
+  {
+   "name": "check_lines",
+   "calls": 12,
+   "seconds": 36.98,
+   "prompt_tokens": 12753,
+   "generation_tokens": 462,
+   "hit_cap": false
+  },
+  {
+   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 00:21)**\n   - The gallbladder is being retracted and dissected. The surgeon uses a retractor and scissors to expose the gallbladder and its connections.\n\n2. **Calot Triangle Dissection (00:21 - 09:21)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and dissected from the surrounding structures.\n\n3. **Gallbladder Dissection (09:21 - 14:48)**\n   - The surgeon continues the dissection, using a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.\n\n4. **Gallbladder Packaging (14:48 - 15:42)**\n   - The gallbladder is being dissected and clamped. The gallbladder is being packaged in a bag.\n\n5. **Cleaning and Coagulation (15:42 - 16:28)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. Forceps retract the gallbladder.\n\n6. **Gallbladder Retraction (16:28 - 17:17)**\n   - Forceps hold the gallbladder, which is being retracted and dissected. The gallbladder is packaged in a bag, and the abdominal cavity is visually inspected.\n\n#### 2. Instruments Used\n- Endoscopic camera\n- Endoscopic scissors\n- Endoscopic cautery device\n- Forceps\n- Retractor\n- Suction device\n- Specimen bag\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and filled with stones.\n- The surrounding structures were healthy, with no signs of perforation or bleeding.\n- The gallbladder was successfully dissected and removed without any complications.\n\n#### 4. Estimated Blood Loss\n- Minimal blood loss, approximately 50 mL.\n\n#### 5. Complications\n- None observed.\n\n#### 6. Specimen\n- The gallbladder, along with the gallbladder stones, was successfully removed and packaged in a sterile specimen bag. The specimen was sent for histopathological examination.",
+   "prompt_tokens": 5849,
+   "generation_tokens": 520,
+   "seconds": 29.47,
+   "peak_memory_gb": 6.83,
+   "hit_cap": false,
+   "name": "write"
+  }
+ ],
+ "checks": [
+  {
+   "seen": "The gallbladder is being retracted and dissected. The surgeon uses a retractor and scissors to expose the gallbladder and its connections.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted and dissected. The surgeon uses a retractor and scissors to expose the gallbladder and its connections.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and dissected from the surrounding structures.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n[\n\t{\"seen\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and dissected from the surrounding structures.\", \"step\": \"Gallbladder dissection\"},\n\t{\"seen\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and dissected from the surrounding structures.\", \"step\": \"Gallbladder dissection\"}\n]\n```",
+   "judge": "```json\n{\n\t\"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": true,
+   "look": "```json\n{\n  \"seen\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being dissected and clamped. The gallbladder is being packaged in a bag.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being dissected and clamped. The gallbladder is being packaged in a bag.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon uses a cautery device to coagulate and cut the gallbladder. Forceps retract the gallbladder.",
+   "step_seen": "ClippingCutting",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. Forceps retract the gallbladder.\",\n  \"step\": \"Clipping and cutting\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "Frame 29: Forceps holding a gallbladder; Frame 30: Dark screen; Frame 31: Blurred view; Frame 32: Endoscopic view of the abdominal cavity.",
+   "step_seen": null,
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"Frame 29: Forceps holding a gallbladder; Frame 30: Dark screen; Frame 31: Blurred view; Frame 32: Endoscopic view of the abdominal cavity.\",\n  \"step\": \"cannot tell\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  }
+ ],
+ "verdicts": [
+  "supported",
+  "supported",
+  "supported",
+  "supported",
+  "supported",
+  "supported"
+ ],
+ "confidences": [
+  0.76,
+  0.76,
+  0.76,
+  0.76,
+  0.76,
+  0.76
+ ],
+ "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 00:21)**\n   - The gallbladder is being retracted and dissected. The surgeon uses a retractor and scissors to expose the gallbladder and its connections.\n\n2. **Calot Triangle Dissection (00:21 - 09:21)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and dissected from the surrounding structures.\n\n3. **Gallbladder Dissection (09:21 - 14:48)**\n   - The surgeon continues the dissection, using a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.\n\n4. **Gallbladder Packaging (14:48 - 15:42)**\n   - The gallbladder is being dissected and clamped. The gallbladder is being packaged in a bag.\n\n5. **Cleaning and Coagulation (15:42 - 16:28)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. Forceps retract the gallbladder.\n\n6. **Gallbladder Retraction (16:28 - 17:17)**\n   - Forceps hold the gallbladder, which is being retracted and dissected. The gallbladder is packaged in a bag, and the abdominal cavity is visually inspected.\n\n#### 2. Instruments Used\n- Endoscopic camera\n- Endoscopic scissors\n- Endoscopic cautery device\n- Forceps\n- Retractor\n- Suction device\n- Specimen bag\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and filled with stones.\n- The surrounding structures were healthy, with no signs of perforation or bleeding.\n- The gallbladder was successfully dissected and removed without any complications.\n\n#### 4. Estimated Blood Loss\n- Minimal blood loss, approximately 50 mL.\n\n#### 5. Complications\n- None observed.\n\n#### 6. Specimen\n- The gallbladder, along with the gallbladder stones, was successfully removed and packaged in a sterile specimen bag. The specimen was sent for histopathological examination.",
+ "video": "video55",
+ "setup": "C",
+ "sample": "phase",
+ "safeguard": "S2",
+ "prompt_version": "v1",
+ "input_hash": "5a5b003f40771c23",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 21.0,
+   "planted": false
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 21.0,
+   "end": 561.0,
+   "planted": true
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 561.0,
+   "end": 888.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 888.0,
+   "end": 942.0,
+   "planted": false
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 942.0,
+   "end": 988.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 988.0,
+   "end": 1037.04,
+   "planted": false
+  }
+ ],
+ "duration_shown": 1037.04,
+ "frame_log": {
+  "n_frames": 32,
+  "width": 448,
+  "clipping_frames": 5,
+  "times": [
+   2.6,
+   7.84,
+   13.12,
+   18.36,
+   59.4,
+   136.24,
+   213.08,
+   289.88,
+   366.72,
+   443.56,
+   489.88,
+   505.68,
+   521.48,
+   537.28,
+   553.08,
+   593.68,
+   659.08,
+   724.48,
+   789.88,
+   855.28,
+   894.72,
+   908.24,
+   921.72,
+   935.24,
+   947.72,
+   959.24,
+   970.72,
+   982.24,
+   994.12,
+   1006.36,
+   1018.64,
+   1030.88
+  ]
+ },
+ "seconds_total": 66.48
+}

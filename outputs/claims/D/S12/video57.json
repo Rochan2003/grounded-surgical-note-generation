@@ -1,0 +1,95 @@
+{
+ "note_file": "D/S12/video57.json",
+ "input_hash": "ba1685190de44c4c",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being handled, and instruments such as a bipolar forceps, scissors, and grasper are visible."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "A grasper and a specimen bag are visible, and the gallbladder is being manipulated."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "A grasping forceps and a hook are used to dissect the gallbladder from the liver."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Surgical scissors and forceps are cutting the gallbladder from the liver."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Sponge, forceps, and specimen bag are visible, and the gallbladder is being removed."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "A grasping forceps is used to grasp the gallbladder."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "the cystic duct or artery was clipped, ligated or divided, or lists a clipping step;"
+  },
+  "tools": [
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "other"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "sponge",
+    "name": "other"
+   },
+   {
+    "said": "forceps",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being handled, and instruments such as a bipolar forceps, scissors, and grasper are visible.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"A grasper and a specimen bag are visible, and the gallbladder is being manipulated.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"A grasping forceps and a hook are used to dissect the gallbladder from the liver.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Surgical scissors and forceps are cutting the gallbladder from the liver.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Sponge, forceps, and specimen bag are visible, and the gallbladder is being removed.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"A grasping forceps is used to grasp the gallbladder.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"the cystic duct or artery was clipped, ligated or divided, or lists a clipping step;\"},\n  \"tools\": [\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"sponge\", \"name\": \"other\"},\n    {\"said\": \"forceps\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 880,
+   "generation_tokens": 478,
+   "seconds": 19.42,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

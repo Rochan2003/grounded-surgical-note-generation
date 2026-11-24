@@ -1,0 +1,83 @@
+{
+ "note_file": "C/S2L/video49.json",
+ "input_hash": "b76fe943e0616195",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Preparation of the surgical field."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and retraction of the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Identification and resection of the gallbladder."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Preparation of the gallbladder for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning of the surgical field."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Final retraction and preparation for removal."
+   },
+   {
+    "step": "other",
+    "quote": "Forceps retracting the gallbladder."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Identification and retraction of the gallbladder."
+  },
+  "tools": [
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Scalpel",
+    "name": "scissors"
+   },
+   {
+    "said": "Cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Versaseal device",
+    "name": "other"
+   },
+   {
+    "said": "Surgical retractors",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "being prepared for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Preparation of the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and retraction of the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Identification and resection of the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Preparation of the gallbladder for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Cleaning of the surgical field.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Final retraction and preparation for removal.\"},\n    {\"step\": \"other\", \"quote\": \"Forceps retracting the gallbladder.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Identification and retraction of the gallbladder.\"},\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"Cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Versaseal device\", \"name\": \"other\"},\n    {\"said\": \"Surgical retractors\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"being prepared for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 838,
+   "generation_tokens": 355,
+   "seconds": 14.15,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

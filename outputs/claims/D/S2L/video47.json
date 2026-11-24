@@ -1,0 +1,87 @@
+{
+ "note_file": "D/S2L/video47.json",
+ "input_hash": "3f52c4acdad361cc",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon uses a Karl Storz instrument to retract the gallbladder and dissect the Calot triangle."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected and the cystic duct is being clamped and cut."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is being dissected and clamped with forceps."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being packaged in a clear plastic bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being dissected and the cystic duct is being clamped and cut."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being dissected and retracted."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder is also being cut and clamped."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery were identified and clamped before dissection."
+  },
+  "tools": [
+   {
+    "said": "Karl Storz instrument",
+    "name": "grasper"
+   },
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "Clear plastic bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses a Karl Storz instrument to retract the gallbladder and dissect the Calot triangle.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The gallbladder is being dissected and clamped with forceps.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being packaged in a clear plastic bag.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder is also being cut and clamped.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were identified and clamped before dissection.\"\n  },\n  \"tools\": [\n    {\"said\": \"Karl Storz instrument\", \"name\": \"grasper\"},\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Retractor\", \"name\": \"grasper\"},\n    {\"said\": \"Clear plastic bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 879,
+   "generation_tokens": 452,
+   "seconds": 17.75,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

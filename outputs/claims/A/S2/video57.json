@@ -1,0 +1,95 @@
+{
+ "note_file": "A/S2/video57.json",
+ "input_hash": "5414a8cb65201adb",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being dissected and retracted."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon is using a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted to expose the area."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Dissection of the gallbladder from the liver bed, with the use of a cautery device."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon is working on the gallbladder bed."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon uses a scalpel to cut the gallbladder. The gallbladder is retracted and the area is cleaned."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon uses a trocar and forceps to retract the liver and gallbladder, preparing the area for dissection."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being retracted and the area is being cleaned and coagulated."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder is being dissected and retracted."
+  },
+  "tools": [
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "scalpel",
+    "name": "scissors"
+   },
+   {
+    "said": "trocar",
+    "name": "other"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "scalpel",
+    "name": "scissors"
+   },
+   {
+    "said": "trocar",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon is using a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted to expose the area.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Dissection of the gallbladder from the liver bed, with the use of a cautery device.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon is working on the gallbladder bed.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgeon uses a scalpel to cut the gallbladder. The gallbladder is retracted and the area is cleaned.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon uses a trocar and forceps to retract the liver and gallbladder, preparing the area for dissection.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is being retracted and the area is being cleaned and coagulated.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n  \"tools\": [\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"trocar\", \"name\": \"trocar\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"trocar\", \"name\": \"trocar\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 901,
+   "generation_tokens": 511,
+   "seconds": 23.0,
+   "peak_memory_gb": 5.3,
+   "hit_cap": false
+  }
+ ]
+}

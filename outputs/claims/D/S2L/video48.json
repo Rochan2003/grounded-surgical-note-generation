@@ -1,0 +1,83 @@
+{
+ "note_file": "D/S2L/video48.json",
+ "input_hash": "06c4142b1c826414",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is retracted and the area around it is prepared for dissection."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder appears to be partially dissected and is being retracted to expose the underlying structures."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon clips and cuts the cystic artery."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected and the cystic artery is being clipped."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon uses a forceps to retract the gallbladder and a needle driver to suture the gallbladder."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder wall."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being retracted and the area around it is being prepared for dissection."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery was identified and clipped."
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "needle driver",
+    "name": "bipolar"
+   },
+   {
+    "said": "",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 4,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is retracted and the area around it is prepared for dissection.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder appears to be partially dissected and is being retracted to expose the underlying structures.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon clips and cuts the cystic artery.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and the cystic artery is being clipped.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon uses a forceps to retract the gallbladder and a needle driver to suture the gallbladder.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder wall.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted and the area around it is being prepared for dissection.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The cystic artery was identified and clipped.\"},\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"needle driver\", \"name\": \"bipolar\"},\n    {\"said\": \"\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 894,
+   "generation_tokens": 422,
+   "seconds": 16.91,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

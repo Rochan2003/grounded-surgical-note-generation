@@ -1,0 +1,83 @@
+{
+ "note_file": "D/S2/video74.json",
+ "input_hash": "14b367981fb015e3",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being dissected and retracted."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected and the Calot triangle is being exposed."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses a clip to secure the gallbladder and then cuts it."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon is using a scalpel to cut the gallbladder."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the tissue."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Surgical instruments are used to manipulate and cut the gallbladder."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Forceps retracting the gallbladder."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The surgeon uses a clip to secure the gallbladder and then cuts it."
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "scalpel",
+    "name": "hook"
+   },
+   {
+    "said": "retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "clips",
+    "name": "clipper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and the Calot triangle is being exposed.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon uses a clip to secure the gallbladder and then cuts it.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon is using a scalpel to cut the gallbladder.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the tissue.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Surgical instruments are used to manipulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Forceps retracting the gallbladder.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon uses a clip to secure the gallbladder and then cuts it.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"scalpel\", \"name\": \"hook\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 924,
+   "generation_tokens": 402,
+   "seconds": 15.44,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "note_file": "C/S2L/video68.json",
+ "input_hash": "b85438d17532bde1",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon uses forceps and scissors to retract and dissect the gallbladder."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully retracts and dissects the gallbladder from the surrounding structures, including the liver and the cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder, ensuring a clean dissection."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being cut and clamped."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being dissected and retracted. The surgeon uses forceps and scissors to handle the gallbladder and its surrounding tissue, ensuring all areas are coagulated and clean."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being retracted and the area around it is being prepared for dissection. The surgeon uses a retractor to pull the gallbladder away from the liver and other surrounding structures."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder is being dissected and retracted. The surgeon uses forceps and scissors to handle the gallbladder and its surrounding tissue, ensuring all areas are coagulated and clean."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder is being retracted and the area around it is being prepared for dissection. The surgeon uses a retractor to pull the gallbladder away from the liver and other surrounding structures."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder is also being cut and clamped."
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "clamps",
+    "name": "clipper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses forceps and scissors to retract and dissect the gallbladder.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The surgeon carefully retracts and dissects the gallbladder from the surrounding structures, including the liver and the cystic duct.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder, ensuring a clean dissection.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being cut and clamped.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses forceps and scissors to handle the gallbladder and its surrounding tissue, ensuring all areas are coagulated and clean.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is being retracted and the area around it is being prepared for dissection. The surgeon uses a retractor to pull the gallbladder away from the liver and other surrounding structures.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses forceps and scissors to handle the gallbladder and its surrounding tissue, ensuring all areas are coagulated and clean.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder is being retracted and the area around it is being prepared for dissection. The surgeon uses a retractor to pull the gallbladder away from the liver and other surrounding structures.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is also being cut and clamped.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"clamps\", \"name\": \"clipper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 861,
+   "generation_tokens": 573,
+   "seconds": 22.8,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

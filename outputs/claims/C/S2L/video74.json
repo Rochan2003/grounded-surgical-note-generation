@@ -1,0 +1,79 @@
+{
+ "note_file": "C/S2L/video74.json",
+ "input_hash": "d213a4a9f0e787c3",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being dissected and retracted."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder appears to be partially dissected and the surrounding tissue is visible."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected from the liver."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being dissected from the liver."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Surgical instruments are used to manipulate and cut the gallbladder."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being retracted and the cystic duct is being clipped and cut."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was successfully removed without any major complications."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and cystic artery were identified and ligated."
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "scalpel",
+    "name": "scissors"
+   },
+   {
+    "said": "clips",
+    "name": "clipper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder appears to be partially dissected and the surrounding tissue is visible.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is being dissected from the liver.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected from the liver.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Surgical instruments are used to manipulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is being retracted and the cystic duct is being clipped and cut.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was successfully removed without any major complications.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and cystic artery were identified and ligated.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 828,
+   "generation_tokens": 377,
+   "seconds": 15.23,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

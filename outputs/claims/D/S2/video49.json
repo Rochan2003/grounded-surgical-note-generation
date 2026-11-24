@@ -1,0 +1,75 @@
+{
+ "note_file": "D/S2/video49.json",
+ "input_hash": "1e90ead5a2ed7733",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Forceps retracting the gallbladder."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon uses a Versaseal device to seal a blood vessel."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being retracted and the Calot triangle is being dissected."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon uses a laparoscopic instrument to dissect the gallbladder from the liver and other surrounding tissues."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder."
+  },
+  "tools": [
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Versaseal device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Laparoscopic instruments",
+    "name": "bipolar"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 1,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Forceps retracting the gallbladder.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon uses a Versaseal device to seal a blood vessel.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being retracted and the Calot triangle is being dissected.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon uses a laparoscopic instrument to dissect the gallbladder from the liver and other surrounding tissues.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Versaseal device\", \"name\": \"bipolar\"},\n    {\"said\": \"Laparoscopic instruments\", \"name\": \"bipolar\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 896,
+   "generation_tokens": 374,
+   "seconds": 14.32,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

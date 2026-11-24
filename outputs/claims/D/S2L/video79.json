@@ -1,0 +1,79 @@
+{
+ "note_file": "D/S2L/video79.json",
+ "input_hash": "832914dd2767ba3a",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a cautery device is used to coagulate any bleeding."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected and retracted. The surgeon uses a retractor to hold the gallbladder away from the liver. The dissection is being performed with a scalpel."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon is retracting the gallbladder with a retractor. The gallbladder is being dissected and clamped. The surgeon uses forceps and scissors to handle the tissue."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being dissected and clamped. The surgeon uses forceps and scissors to handle the tissue. The area around the gallbladder is being prepared for dissection. The surgeon uses a cautery device to coagulate any bleeding."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being retracted and the area around it is being prepared for dissection. The surgeon uses a laparoscopic instrument to carefully separate the gallbladder from the surrounding tissues. The surgeon uses a forceps to grasp and retract the gallbladder, making it easier to access the area."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The video shows the dissection of the gallbladder and its surrounding structures. The surgeon uses a laparoscopic instrument to carefully separate the gallbladder from the surrounding tissues. The surgeon uses a forceps to grasp and retract the gallbladder, making it easier to access the area."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder is being dissected and clamped."
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic instruments",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a cautery device is used to coagulate any bleeding.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a retractor to hold the gallbladder away from the liver. The dissection is being performed with a scalpel.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon is retracting the gallbladder with a retractor. The gallbladder is being dissected and clamped. The surgeon uses forceps and scissors to handle the tissue.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being dissected and clamped. The surgeon uses forceps and scissors to handle the tissue. The area around the gallbladder is being prepared for dissection. The surgeon uses a cautery device to coagulate any bleeding.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being retracted and the area around it is being prepared for dissection. The surgeon uses a laparoscopic instrument to carefully separate the gallbladder from the surrounding tissues. The surgeon uses a forceps to grasp and retract the gallbladder, making it easier to access the area.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The video shows the dissection of the gallbladder and its surrounding structures. The surgeon uses a laparoscopic instrument to carefully separate the gallbladder from the surrounding tissues. The surgeon uses a forceps to grasp and retract the gallbladder, making it easier to access the area.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder is being dissected and clamped.\"},\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic instruments\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 980,
+   "generation_tokens": 579,
+   "seconds": 22.64,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

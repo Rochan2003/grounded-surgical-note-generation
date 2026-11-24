@@ -1,0 +1,79 @@
+{
+ "note_file": "C/S2/video49.json",
+ "input_hash": "56e39c6bb12904fc",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Forceps retracting the gallbladder."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Careful dissection of the gallbladder from the surrounding structures."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Use of a Versaseal device to seal a blood vessel."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being retracted and dissected."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being dissected and retracted."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being dissected and retracted."
+   },
+   {
+    "step": "other",
+    "quote": "Forceps are used to grasp and pull the gallbladder, exposing the underlying structures."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder is also being cut and clamped."
+  },
+  "tools": [
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Scalpel",
+    "name": "scissors"
+   },
+   {
+    "said": "Cautery device (Versaseal)",
+    "name": "bipolar"
+   },
+   {
+    "said": "Laparoscopic instruments (dissection tools, retractors)",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Forceps retracting the gallbladder.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Careful dissection of the gallbladder from the surrounding structures.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Use of a Versaseal device to seal a blood vessel.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being retracted and dissected.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"other\", \"quote\": \"Forceps are used to grasp and pull the gallbladder, exposing the underlying structures.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is also being cut and clamped.\"\n  },\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"Cautery device (Versaseal)\", \"name\": \"bipolar\"},\n    {\"said\": \"Laparoscopic instruments (dissection tools, retractors)\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 908,
+   "generation_tokens": 387,
+   "seconds": 15.54,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

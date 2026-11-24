@@ -1,0 +1,83 @@
+{
+ "note_file": "B/S2/video74.json",
+ "input_hash": "c87a297507575ce8",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being dissected and retracted."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected and the Calot triangle is being exposed."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon is using a forceps to retract the gallbladder and a scalpel to cut the gallbladder from the liver."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon uses a clip to secure the gallbladder and then cuts it."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Surgical instruments are used to manipulate and cut the gallbladder."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Forceps are retracting the gallbladder."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was successfully removed and packaged for histopathological examination."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The surgeon uses a clip to secure the gallbladder and then cuts it."
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "scalpel",
+    "name": "scissors"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "clips",
+    "name": "clipper"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Minimal blood loss, approximately 50 mL.",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being dissected and the Calot triangle is being exposed.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon is using a forceps to retract the gallbladder and a scalpel to cut the gallbladder from the liver.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgeon uses a clip to secure the gallbladder and then cuts it.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Surgical instruments are used to manipulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Forceps are retracting the gallbladder.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was successfully removed and packaged for histopathological examination.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon uses a clip to secure the gallbladder and then cuts it.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal blood loss, approximately 50 mL.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 816,
+   "generation_tokens": 412,
+   "seconds": 15.73,
+   "peak_memory_gb": 5.31,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "note_file": "B/S2/video55.json",
+ "input_hash": "57e7634628738448",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being retracted and dissected."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected and the Calot triangle is being prepared."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being dissected and clamped."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Forceps retract the gallbladder."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder is being dissected and clamped."
+  },
+  "tools": [
+   {
+    "said": "retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "endoscopic camera",
+    "name": "other"
+   },
+   {
+    "said": "endoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "endoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "endoscopic cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "endoscopic retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "endoscopic stapler",
+    "name": "other"
+   },
+   {
+    "said": "endoscopic suturing device",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Minimal blood loss, approximately 50 mL.",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "The specimen was sent for histopathological examination."
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being retracted and dissected.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and the Calot triangle is being prepared.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being dissected and clamped.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Forceps retract the gallbladder.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is being dissected and clamped.\"\n  },\n  \"tools\": [\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"endoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"endoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"endoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"endoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"endoscopic retractor\", \"name\": \"grasper\"},\n    {\"said\": \"endoscopic stapler\", \"name\": \"other\"},\n    {\"said\": \"endoscopic suturing device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal blood loss, approximately 50 mL.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"The specimen was sent for histopathological examination.\"\n  }\n}",
+   "prompt_tokens": 921,
+   "generation_tokens": 482,
+   "seconds": 21.88,
+   "peak_memory_gb": 5.31,
+   "hit_cap": false
+  }
+ ]
+}

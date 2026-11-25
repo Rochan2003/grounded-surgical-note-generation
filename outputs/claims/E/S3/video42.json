@@ -1,0 +1,123 @@
+{
+ "note_file": "E/S3/video42.json",
+ "input_hash": "befe60f05c15c5fc",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the Calot triangle, which is the area surrounding the gallbladder and its connections."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon clips the cystic artery and duct to control bleeding and prepare for the next steps."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon continues to dissect the Calot triangle, ensuring all structures are adequately separated."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon clips and cuts the remaining structures in the Calot triangle to ensure a clean dissection."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon completes the dissection of the Calot triangle, ensuring all structures are fully separated."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon carefully dissects the gallbladder from the surrounding structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon packs the gallbladder into a sterile bag."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon continues to dissect the gallbladder, ensuring all structures are fully separated."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon packs the gallbladder into a sterile bag."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon continues to dissect the gallbladder, ensuring all structures are fully separated."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon packs the gallbladder into a sterile bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans the surgical field and coagulates any remaining bleeding points."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the gallbladder to ensure all structures are fully separated and the area is clean."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The surgeon clips the cystic artery and duct to control bleeding and prepare for the next steps."
+  },
+  "tools": [
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "clips",
+    "name": "clipper"
+   },
+   {
+    "said": "stapler",
+    "name": "other"
+   },
+   {
+    "said": "cautery device",
+    "name": "other"
+   },
+   {
+    "said": "hemostatic forceps",
+    "name": "other"
+   },
+   {
+    "said": "suction device",
+    "name": "other"
+   },
+   {
+    "said": "retractors",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "intact and free of any gross abnormalities"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 2,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, which is the area surrounding the gallbladder and its connections.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon clips the cystic artery and duct to control bleeding and prepare for the next steps.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon continues to dissect the Calot triangle, ensuring all structures are adequately separated.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon clips and cuts the remaining structures in the Calot triangle to ensure a clean dissection.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon completes the dissection of the Calot triangle, ensuring all structures are fully separated.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon carefully dissects the gallbladder from the surrounding structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon packs the gallbladder into a sterile bag.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon continues to dissect the gallbladder, ensuring all structures are fully separated.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon packs the gallbladder into a sterile bag.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon continues to dissect the gallbladder, ensuring all structures are fully separated.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon packs the gallbladder into a sterile bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon cleans the surgical field and coagulates any remaining bleeding points.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon retracts the gallbladder to ensure all structures are fully separated and the area is clean.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon clips the cystic artery and duct to control bleeding and prepare for the next steps.\"\n  },\n  \"tools\": [\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"stapler\", \"name\": \"other\"},\n    {\"said\": \"cautery device\", \"name\": \"other\"},\n    {\"said\": \"hemostatic forceps\", \"name\": \"other\"},\n    {\"said\": \"suction device\", \"name\": \"other\"},\n    {\"said\": \"retractors\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"intact and free of any gross abnormalities\"\n  }\n}",
+   "prompt_tokens": 1338,
+   "generation_tokens": 692,
+   "seconds": 27.69,
+   "peak_memory_gb": 5.4,
+   "hit_cap": false
+  }
+ ]
+}

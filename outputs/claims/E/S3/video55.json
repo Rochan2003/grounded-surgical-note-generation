@@ -1,0 +1,99 @@
+{
+ "note_file": "E/S3/video55.json",
+ "input_hash": "5370a6b42c3c1ed2",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon begins the dissection of the Calot triangle, which involves separating the gallbladder from the liver and the surrounding structures."
+   },
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the next steps, possibly by suturing or clamping the gallbladder."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon continues the dissection, carefully separating the gallbladder from the liver and other structures."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon clips and cuts the cystic artery and cystic duct to ensure a safe dissection."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon carefully separates the gallbladder from the surrounding structures, ensuring no damage to the liver or other organs."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans the area and coagulates any bleeding points to ensure hemostasis."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon packs the gallbladder into a sterile bag, ready for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans the area and coagulates any remaining bleeding points."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the gallbladder to ensure all structures are clear and ready for removal."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and cystic duct were clearly visible and were clipped and cut."
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "other"
+   },
+   {
+    "said": "clips",
+    "name": "clipper"
+   },
+   {
+    "said": "laparoscopic stapler",
+    "name": "other"
+   },
+   {
+    "said": "sutures",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon begins the dissection of the Calot triangle, which involves separating the gallbladder from the liver and the surrounding structures.\"},\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the next steps, possibly by suturing or clamping the gallbladder.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The surgeon continues the dissection, carefully separating the gallbladder from the liver and other structures.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon clips and cuts the cystic artery and cystic duct to ensure a safe dissection.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon carefully separates the gallbladder from the surrounding structures, ensuring no damage to the liver or other organs.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon cleans the area and coagulates any bleeding points to ensure hemostasis.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon packs the gallbladder into a sterile bag, ready for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon cleans the area and coagulates any remaining bleeding points.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon retracts the gallbladder to ensure all structures are clear and ready for removal.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The cystic artery and cystic duct were clearly visible and were clipped and cut.\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"other\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"laparoscopic stapler\", \"name\": \"other\"},\n    {\"said\": \"sutures\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 960,
+   "generation_tokens": 531,
+   "seconds": 20.66,
+   "peak_memory_gb": 5.4,
+   "hit_cap": false
+  }
+ ]
+}

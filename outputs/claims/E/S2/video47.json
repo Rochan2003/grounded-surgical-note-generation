@@ -1,0 +1,99 @@
+{
+ "note_file": "E/S2/video47.json",
+ "input_hash": "602fe60cbfae8ae9",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being retracted by a retractor, exposing the surrounding tissue."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected and clamped."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being retracted, exposing the liver bed."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected and retracted."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon uses a Karl Storz instrument to retract the gallbladder and a forceps to grasp and reposition it."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected and clamped. The surgeon uses a forceps to retract the gallbladder and a clip to secure it."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being clamped and cut."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being dissected and the area is being coagulated."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being dissected and the area is being coagulated."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder is being dissected and the area is being coagulated."
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "clip",
+    "name": "clipper"
+   },
+   {
+    "said": "Karl Storz instrument",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 26,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being retracted by a retractor, exposing the surrounding tissue.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and clamped.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted, exposing the liver bed.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon uses a Karl Storz instrument to retract the gallbladder and a forceps to grasp and reposition it.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and clamped. The surgeon uses a forceps to retract the gallbladder and a clip to secure it.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being clamped and cut.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being dissected and the area is being coagulated.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being dissected and the area is being coagulated.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder is being dissected and the area is being coagulated.\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clip\", \"name\": \"clipper\"},\n    {\"said\": \"Karl Storz instrument\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 762,
+   "generation_tokens": 586,
+   "seconds": 21.58,
+   "peak_memory_gb": 5.4,
+   "hit_cap": false
+  }
+ ]
+}

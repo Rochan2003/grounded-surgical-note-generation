@@ -1,0 +1,123 @@
+{
+ "note_file": "E/S2/video56.json",
+ "input_hash": "0c6bbb4e73052d35",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The abdominal cavity is prepared."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected and the Calot triangle is being exposed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected and the Calot triangle is being exposed."
+   },
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is retracted, exposing the liver bed."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected and the Calot triangle is being exposed."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected and retracted."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected and the Calot triangle is being exposed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected and the Calot triangle is being exposed."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is being retracted and the area around it is being cleaned and coagulated."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected and retracted."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected and the area is being cleaned."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Forceps are holding and retracting the gallbladder."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder is being retracted and the area around it is being cleaned and coagulated."
+  },
+  "tools": [
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Scalpel",
+    "name": "scissors"
+   },
+   {
+    "said": "Retractor",
+    "name": "other"
+   },
+   {
+    "said": "Surgical scissors",
+    "name": "scissors"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 11,
+ "calls": [
+  {
+   "text": "```json\n{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The abdominal cavity is prepared.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and the Calot triangle is being exposed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and the Calot triangle is being exposed.\"},\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is retracted, exposing the liver bed.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and the Calot triangle is being exposed.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and the Calot triangle is being exposed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and the Calot triangle is being exposed.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is being retracted and the area around it is being cleaned and coagulated.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and the area is being cleaned.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Forceps are holding and retracting the gallbladder.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is being retracted and the area around it is being cleaned and coagulated.\"\n  },\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"Retractor\", \"name\": \"other\"},\n    {\"said\": \"Surgical scissors\", \"name\": \"scissors\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"histopathological examination\"\n  }\n}\n```",
+   "prompt_tokens": 1091,
+   "generation_tokens": 677,
+   "seconds": 25.78,
+   "peak_memory_gb": 5.4,
+   "hit_cap": false
+  }
+ ]
+}

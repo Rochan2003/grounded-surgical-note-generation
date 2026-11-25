@@ -1,0 +1,147 @@
+{
+ "note_file": "E/S3/video56.json",
+ "input_hash": "325e418c51259679",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the Calot triangle, which includes the gallbladder, cystic duct, and cystic artery."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged and secured."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon continues to dissect the Calot triangle."
+   },
+   {
+    "step": "Preparation",
+    "quote": "The surgical field is prepared for the next steps."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon dissects the Calot triangle."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected from the surrounding structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged and secured."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon continues to dissect the Calot triangle."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged and secured."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon dissects the Calot triangle."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct and artery are clipped and cut."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected from the surrounding structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged and secured."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected from the surrounding structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged and secured."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgical field is cleaned and any remaining bleeding points are coagulated."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged and secured."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure all structures are clear and secure."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery are clipped and cut."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Laparoscopic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "Laparoscopic cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Laparoscopic suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "Laparoscopic camera and monitor",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic trocar and cannula",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic trocar and cannula",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 45,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, which includes the gallbladder, cystic duct, and cystic artery.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged and secured.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon continues to dissect the Calot triangle.\"},\n    {\"step\": \"Preparation\", \"quote\": \"The surgical field is prepared for the next steps.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon dissects the Calot triangle.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected from the surrounding structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged and secured.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon continues to dissect the Calot triangle.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged and secured.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon dissects the Calot triangle.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery are clipped and cut.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected from the surrounding structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged and secured.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected from the surrounding structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged and secured.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgical field is cleaned and any remaining bleeding points are coagulated.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged and secured.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure all structures are clear and secure.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery are clipped and cut.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Laparoscopic clips\", \"name\": \"clipper\"},\n    {\"said\": \"Laparoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Laparoscopic suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"Laparoscopic camera and monitor\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic trocar and cannula\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic trocar and cannula\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 1042,
+   "generation_tokens": 787,
+   "seconds": 30.89,
+   "peak_memory_gb": 5.31,
+   "hit_cap": false
+  }
+ ]
+}

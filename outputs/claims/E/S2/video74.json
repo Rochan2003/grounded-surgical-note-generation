@@ -1,0 +1,155 @@
+{
+ "note_file": "E/S2/video74.json",
+ "input_hash": "c74a4e8911a31829",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being dissected and retracted."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being retracted and the Calot triangle is being dissected."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is being dissected from the liver bed, with the dissection tool visible."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being retracted and the Calot triangle is being dissected."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected and the cystic duct is being clamped and cut."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being retracted and the Calot triangle is being dissected."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses a forceps to grasp and manipulate the gallbladder, likely during the dissection phase."
+   },
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being dissected and the surgeon is using a cautery device to coagulate blood vessels."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being retracted by forceps, exposing the underlying structures."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is being dissected and the cystic duct is being clamped and cut."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being retracted by a retractor, exposing the liver and other structures."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is being dissected from the liver bed, with the surgeon using a cautery device to coagulate bleeding."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being retracted and the cystic duct is being clamped and cut."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being retracted and the Calot triangle is being dissected."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being retracted and the cystic duct is being clamped and cut."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being retracted and the Calot triangle is being dissected."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected and the cystic duct is being clamped and cut."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being retracted and the Calot triangle is being dissected."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon uses a forceps to retract the gallbladder, exposing the underlying structures."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being retracted and the cystic duct is being clamped and cut."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon uses a clip to secure the gallbladder to the liver. The gallbladder is being dissected from the liver."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being retracted and dissected. Surgical instruments are used to manipulate and cut the gallbladder."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being retracted, exposing the liver bed."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Clip and forceps retraction of the gallbladder."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and cystic artery were identified and clamped and cut."
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "clips",
+    "name": "clipper"
+   },
+   {
+    "said": "retractors",
+    "name": "other"
+   },
+   {
+    "said": "dissection tools",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 6,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being retracted and the Calot triangle is being dissected.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is being dissected from the liver bed, with the dissection tool visible.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being retracted and the Calot triangle is being dissected.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being retracted and the Calot triangle is being dissected.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon uses a forceps to grasp and manipulate the gallbladder, likely during the dissection phase.\"},\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and the surgeon is using a cautery device to coagulate blood vessels.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being retracted by forceps, exposing the underlying structures.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being retracted by a retractor, exposing the liver and other structures.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is being dissected from the liver bed, with the surgeon using a cautery device to coagulate bleeding.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being retracted and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being retracted and the Calot triangle is being dissected.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being retracted and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being retracted and the Calot triangle is being dissected.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being retracted and the Calot triangle is being dissected.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon uses a forceps to retract the gallbladder, exposing the underlying structures.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being retracted and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon uses a clip to secure the gallbladder to the liver. The gallbladder is being dissected from the liver.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being retracted and dissected. Surgical instruments are used to manipulate and cut the gallbladder.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being retracted, exposing the liver bed.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Clip and forceps retraction of the gallbladder.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and cystic artery were identified and clamped and cut.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"retractors\", \"name\": \"other\"},\n    {\"said\": \"dissection tools\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 1351,
+   "generation_tokens": 1028,
+   "seconds": 43.04,
+   "peak_memory_gb": 5.31,
+   "hit_cap": false
+  }
+ ]
+}

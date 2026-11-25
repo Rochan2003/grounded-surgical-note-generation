@@ -1,0 +1,131 @@
+{
+ "note_file": "E/S3/video41.json",
+ "input_hash": "a8cf1e99e540ac28",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a retrieval bag."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully separates the structures within the Calot triangle, including the cystic duct and artery."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a retrieval bag and secured."
+   },
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the next incision site and insufflates the abdomen."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully separates the structures within the Calot triangle, including the cystic duct and artery."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct and artery are clipped and cut."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully separates the structures within the Calot triangle, including the cystic duct and artery."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct and artery are clipped and cut."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully separates the structures within the Calot triangle, including the cystic duct and artery."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon carefully separates the gallbladder from the surrounding structures."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully separates the structures within the Calot triangle, including the cystic duct and artery."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon carefully separates the gallbladder from the surrounding structures."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans the surgical field and coagulates any remaining bleeding points."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon carefully separates the gallbladder from the surrounding structures."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans the surgical field and coagulates any remaining bleeding points."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a retrieval bag and secured."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure a clear view of the surgical field."
+   },
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the next incision site and insufflates the abdomen."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a retrieval bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure a clear view of the surgical field."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery are clipped and cut."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic hook",
+    "name": "hook"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 14,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is placed into a retrieval bag.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The surgeon carefully separates the structures within the Calot triangle, including the cystic duct and artery.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is placed into a retrieval bag and secured.\"},\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the next incision site and insufflates the abdomen.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The surgeon carefully separates the structures within the Calot triangle, including the cystic duct and artery.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The cystic duct and artery are clipped and cut.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The surgeon carefully separates the structures within the Calot triangle, including the cystic duct and artery.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The cystic duct and artery are clipped and cut.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The surgeon carefully separates the structures within the Calot triangle, including the cystic duct and artery.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon carefully separates the gallbladder from the surrounding structures.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The surgeon carefully separates the structures within the Calot triangle, including the cystic duct and artery.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon carefully separates the gallbladder from the surrounding structures.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgeon cleans the surgical field and coagulates any remaining bleeding points.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon carefully separates the gallbladder from the surrounding structures.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgeon cleans the surgical field and coagulates any remaining bleeding points.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is placed into a retrieval bag and secured.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is retracted to ensure a clear view of the surgical field.\"},\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the next incision site and insufflates the abdomen.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is placed into a retrieval bag.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is retracted to ensure a clear view of the surgical field.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery are clipped and cut.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic hook\", \"name\": \"hook\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 1214,
+   "generation_tokens": 789,
+   "seconds": 32.42,
+   "peak_memory_gb": 5.31,
+   "hit_cap": false
+  }
+ ]
+}

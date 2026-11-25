@@ -1,0 +1,107 @@
+{
+ "note_file": "E/S3/video47.json",
+ "input_hash": "cf6d12242379a28a",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the surgical site and instruments."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully separates the structures within the Calot triangle, including the cystic duct and artery."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged and secured for removal."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon continues to dissect the Calot triangle, ensuring all structures are properly separated."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct and artery are clipped and cut."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is further dissected from the surrounding structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged and secured for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgical site is cleaned and any remaining bleeding points are coagulated."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged and secured for removal."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure a clear view of the surgical site."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery are clipped and cut."
+  },
+  "tools": [
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "surgical clamps",
+    "name": "clipper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "gallbladder forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "lighting device",
+    "name": "other"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Karl Storz Instruments",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 1,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the surgical site and instruments.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully separates the structures within the Calot triangle, including the cystic duct and artery.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged and secured for removal.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon continues to dissect the Calot triangle, ensuring all structures are properly separated.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery are clipped and cut.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is further dissected from the surrounding structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged and secured for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgical site is cleaned and any remaining bleeding points are coagulated.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged and secured for removal.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure a clear view of the surgical site.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The cystic duct and artery are clipped and cut.\"},\n  \"tools\": [\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"surgical clamps\", \"name\": \"clipper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"gallbladder forceps\", \"name\": \"grasper\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"lighting device\", \"name\": \"other\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Karl Storz Instruments\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 993,
+   "generation_tokens": 527,
+   "seconds": 20.7,
+   "peak_memory_gb": 5.4,
+   "hit_cap": false
+  }
+ ]
+}

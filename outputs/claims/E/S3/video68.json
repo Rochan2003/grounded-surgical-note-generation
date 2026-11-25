@@ -1,0 +1,143 @@
+{
+ "note_file": "E/S3/video68.json",
+ "input_hash": "69d90809c4fe519d",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the Calot triangle, which includes the gallbladder, cystic duct, and cystic artery."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans the area and coagulates any bleeding points to ensure hemostasis."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon continues the dissection of the Calot triangle, ensuring all structures are adequately separated."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon proceeds to dissect the gallbladder from the liver bed."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon clips the cystic duct and cystic artery to stop any bleeding."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon continues the dissection of the gallbladder, ensuring all structures are completely separated."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon packs the gallbladder into a sterile bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans the area and coagulates any remaining bleeding points."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the gallbladder to ensure all structures are completely separated and no tissue is left behind."
+   },
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the area for the final retraction and closure."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the gallbladder to ensure all structures are completely separated and no tissue is left behind."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The surgeon clips the cystic duct and cystic artery to stop any bleeding."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "laparoscopic cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic suction",
+    "name": "irrigator"
+   },
+   {
+    "said": "sterile surgical gloves",
+    "name": "other"
+   },
+   {
+    "said": "sterile surgical drapes",
+    "name": "other"
+   },
+   {
+    "said": "sterile surgical instruments",
+    "name": "other"
+   },
+   {
+    "said": "sterile surgical sutures",
+    "name": "other"
+   },
+   {
+    "said": "sterile surgical clips",
+    "name": "other"
+   },
+   {
+    "said": "sterile surgical forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "sterile surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "sterile surgical cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "sterile surgical suction",
+    "name": "irrigator"
+   },
+   {
+    "said": "sterile surgical retractors",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 54,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, which includes the gallbladder, cystic duct, and cystic artery.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon cleans the area and coagulates any bleeding points to ensure hemostasis.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon continues the dissection of the Calot triangle, ensuring all structures are adequately separated.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon proceeds to dissect the gallbladder from the liver bed.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon clips the cystic duct and cystic artery to stop any bleeding.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon continues the dissection of the gallbladder, ensuring all structures are completely separated.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon packs the gallbladder into a sterile bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon cleans the area and coagulates any remaining bleeding points.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon retracts the gallbladder to ensure all structures are completely separated and no tissue is left behind.\"},\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the area for the final retraction and closure.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon retracts the gallbladder to ensure all structures are completely separated and no tissue is left behind.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon clips the cystic duct and cystic artery to stop any bleeding.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic clips\", \"name\": \"clipper\"},\n    {\"said\": \"laparoscopic cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic suction\", \"name\": \"irrigator\"},\n    {\"said\": \"sterile surgical gloves\", \"name\": \"other\"},\n    {\"said\": \"sterile surgical drapes\", \"name\": \"other\"},\n    {\"said\": \"sterile surgical instruments\", \"name\": \"other\"},\n    {\"said\": \"sterile surgical sutures\", \"name\": \"other\"},\n    {\"said\": \"sterile surgical clips\", \"name\": \"other\"},\n    {\"said\": \"sterile surgical forceps\", \"name\": \"grasper\"},\n    {\"said\": \"sterile surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"sterile surgical cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"sterile surgical suction\", \"name\": \"irrigator\"},\n    {\"said\": \"sterile surgical retractors\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 1157,
+   "generation_tokens": 761,
+   "seconds": 30.56,
+   "peak_memory_gb": 5.31,
+   "hit_cap": false
+  }
+ ]
+}

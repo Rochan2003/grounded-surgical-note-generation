@@ -1,0 +1,91 @@
+{
+ "note_file": "E/S2/video80.json",
+ "input_hash": "45e2c7828fb2fbf0",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being retracted and the Calot triangle is being dissected."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being retracted and the Calot triangle is being dissected."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "A surgical instrument is being used to retract the gallbladder."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses a Karl Storz instrument to retract the gallbladder and a forceps to grasp and cut the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is retracted and the area is cleaned."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being dissected and retracted."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon uses a scalpel to cut the gallbladder."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being retracted, exposing the liver bed."
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "Karl Storz instrument",
+    "name": "other"
+   },
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Scalpel",
+    "name": "scissors"
+   },
+   {
+    "said": "Cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Retractor",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 1,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being retracted and the Calot triangle is being dissected.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being retracted and the Calot triangle is being dissected.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"A surgical instrument is being used to retract the gallbladder.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon uses a Karl Storz instrument to retract the gallbladder and a forceps to grasp and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is retracted and the area is cleaned.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon uses a scalpel to cut the gallbladder.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being retracted, exposing the liver bed.\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"Karl Storz instrument\", \"name\": \"retractor\"},\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"Cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Retractor\", \"name\": \"retractor\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 993,
+   "generation_tokens": 460,
+   "seconds": 17.62,
+   "peak_memory_gb": 5.4,
+   "hit_cap": false
+  }
+ ]
+}

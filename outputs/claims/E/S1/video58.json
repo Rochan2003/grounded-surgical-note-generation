@@ -1,0 +1,95 @@
+{
+ "note_file": "E/S1/video58.json",
+ "input_hash": "076545e8372272d5",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Surgical scissors and forceps are used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Preparation",
+    "quote": "The image shows a laparoscopic cholecystectomy. The instruments visible are a grasper and a hook."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "A trocar is used to access the gallbladder."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "A laparoscopic forceps is used to grasp the gallbladder."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Forceps and scissors are visible. They are being used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The image shows a surgical site with visible tissue, but specific instruments and actions cannot be identified."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "A grasping forceps is used to grasp the gallbladder."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "A grasper and a specimen bag are visible. The tissue being removed is the gallbladder."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct or artery was clipped, ligated or divided, or lists a clipping step."
+  },
+  "tools": [
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "trocar",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Surgical scissors and forceps are used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Preparation\", \"quote\": \"The image shows a laparoscopic cholecystectomy. The instruments visible are a grasper and a hook.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"A trocar is used to access the gallbladder.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"A laparoscopic forceps is used to grasp the gallbladder.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Forceps and scissors are visible. They are being used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The image shows a surgical site with visible tissue, but specific instruments and actions cannot be identified.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"A grasping forceps is used to grasp the gallbladder.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"A grasper and a specimen bag are visible. The tissue being removed is the gallbladder.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct or artery was clipped, ligated or divided, or lists a clipping step.\"\n  },\n  \"tools\": [\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"trocar\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 718,
+   "generation_tokens": 483,
+   "seconds": 17.97,
+   "peak_memory_gb": 5.4,
+   "hit_cap": false
+  }
+ ]
+}

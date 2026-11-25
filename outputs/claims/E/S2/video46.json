@@ -1,0 +1,91 @@
+{
+ "note_file": "E/S2/video46.json",
+ "input_hash": "a404fbe5861eb784",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the surgical field and positions the patient for laparoscopic cholecystectomy."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon uses a retractor to expose the area around the gallbladder and begins the dissection of the Calot triangle."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon continues the dissection, carefully separating the gallbladder from the surrounding structures."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon clips and cuts the cystic duct and artery to ensure a secure ligation."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area around the gallbladder is cleaned and coagulated to stop any remaining bleeding."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is retracted and placed into a sterile specimen bag."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The surgeon clips and cuts the cystic duct and artery to ensure a secure ligation."
+  },
+  "tools": [
+   {
+    "said": "Endoscope",
+    "name": "other"
+   },
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Surgical retractors",
+    "name": "other"
+   },
+   {
+    "said": "Cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Surgical clips",
+    "name": "clipper"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the surgical field and positions the patient for laparoscopic cholecystectomy.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a retractor to expose the area around the gallbladder and begins the dissection of the Calot triangle.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon continues the dissection, carefully separating the gallbladder from the surrounding structures.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon clips and cuts the cystic duct and artery to ensure a secure ligation.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area around the gallbladder is cleaned and coagulated to stop any remaining bleeding.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is retracted and placed into a sterile specimen bag.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The surgeon clips and cuts the cystic duct and artery to ensure a secure ligation.\"},\n  \"tools\": [\n    {\"said\": \"Endoscope\", \"name\": \"other\"},\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Surgical retractors\", \"name\": \"other\"},\n    {\"said\": \"Cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Surgical clips\", \"name\": \"clipper\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 1025,
+   "generation_tokens": 472,
+   "seconds": 17.95,
+   "peak_memory_gb": 5.4,
+   "hit_cap": false
+  }
+ ]
+}

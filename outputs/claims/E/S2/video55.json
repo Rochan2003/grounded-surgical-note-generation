@@ -1,0 +1,95 @@
+{
+ "note_file": "E/S2/video55.json",
+ "input_hash": "7c70a362f001bacd",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being retracted and the cystic artery is being dissected."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being retracted and the Calot triangle is being dissected."
+   },
+   {
+    "step": "Preparation",
+    "quote": "No frames inside this line, so it could not be checked."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected and the cystic duct is being clamped and cut."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a cautery device is used to coagulate any bleeding."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected and the surgeon uses a hook to retract the gallbladder."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The image shows a surgical instrument, likely a clip applier, being used to clip a blood vessel in the Calot triangle."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being dissected and clamped. The gallbladder is being packaged in a bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being dissected and coagulated. The surgeon uses a cautery device to stop bleeding and a forceps to retract the gallbladder."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The video shows a close-up view of the surgical field, likely during a laparoscopic cholecystectomy. The first frame appears to be a blurred view, possibly due to motion or a transition. The second frame shows a surgical instrument, possibly a retractor, in the process of retracting the gallbladder. The third frame shows a close-up of the gallbladder, which appears to be partially retracted and possibly being prepared for further dissection."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct is being clamped and cut."
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "retractor",
+    "name": "other"
+   },
+   {
+    "said": "clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "laparoscopic instruments",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "less than 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being retracted and the cystic artery is being dissected.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being retracted and the Calot triangle is being dissected.\"},\n    {\"step\": \"Preparation\", \"quote\": \"No frames inside this line, so it could not be checked.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a cautery device is used to coagulate any bleeding.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is being dissected and the surgeon uses a hook to retract the gallbladder.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The image shows a surgical instrument, likely a clip applier, being used to clip a blood vessel in the Calot triangle.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being dissected and clamped. The gallbladder is being packaged in a bag.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and coagulated. The surgeon uses a cautery device to stop bleeding and a forceps to retract the gallbladder.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The video shows a close-up view of the surgical field, likely during a laparoscopic cholecystectomy. The first frame appears to be a blurred view, possibly due to motion or a transition. The second frame shows a surgical instrument, possibly a retractor, in the process of retracting the gallbladder. The third frame shows a close-up of the gallbladder, which appears to be partially retracted and possibly being prepared for further dissection.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The cystic duct is being clamped and cut.\"},\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"retractor\", \"name\": \"retractor\"},\n    {\"said\": \"clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"laparoscopic instruments\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"less than 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 1068,
+   "generation_tokens": 645,
+   "seconds": 24.38,
+   "peak_memory_gb": 5.4,
+   "hit_cap": false
+  }
+ ]
+}

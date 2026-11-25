@@ -1,0 +1,287 @@
+{
+ "calls": [
+  {
+   "name": "check_lines",
+   "calls": 20,
+   "seconds": 48.18,
+   "prompt_tokens": 14579,
+   "generation_tokens": 779,
+   "hit_cap": true
+  },
+  {
+   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:35)**\n   - Forceps retracting the gallbladder.\n   - The gallbladder is retracted and the dissection continues.\n\n2. **Calot Triangle Dissection (01:35 - 06:23)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder.\n   - Forceps retracting the gallbladder.\n   - The gallbladder is retracted and the dissection continues.\n\n3. **Clipping and Cutting (06:42 - 07:43)**\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.",
+   "prompt_tokens": 6430,
+   "generation_tokens": 1200,
+   "seconds": 53.93,
+   "peak_memory_gb": 6.81,
+   "hit_cap": true,
+   "name": "write"
+  }
+ ],
+ "checks": [
+  {
+   "seen": "Frame 1: Forceps retracting the gallbladder. Frame 2: Forceps retracting the gallbladder. Frame 3: Forceps retracting the gallbladder. Frame 4: Forceps retracting the gallbladder.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"Frame 1: Forceps retracting the gallbladder. Frame 2: Forceps retracting the gallbladder. Frame 3: Forceps retracting the gallbladder. Frame 4: Forceps retracting the gallbladder.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  {
+   "seen": "A surgical instrument is being used to dissect the gallbladder.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"A surgical instrument is being used to dissect the gallbladder.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon uses a forceps to retract the gallbladder and a cautery device to coagulate bleeding.",
+   "step_seen": null,
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The surgeon uses a forceps to retract the gallbladder and a cautery device to coagulate bleeding.\",\n  \"step\": \"Gallbladder retraction, Cleaning and coagulation\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being retracted, exposing the liver bed.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted, exposing the liver bed.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  {
+   "seen": "The gallbladder is being retracted, exposing the liver bed.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted, exposing the liver bed.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  {
+   "seen": "Versaseal device, tissue, and surgical instrument.",
+   "step_seen": null,
+   "verdict": "uncertain",
+   "pick_matches": false,
+   "look": "```json\n[\n\t{\"seen\": \"Versaseal device, tissue, and surgical instrument.\", \"step\": \"cannot tell\"},\n\t{\"seen\": \"Surgical site with visible blood and tissue.\", \"step\": \"cannot tell\"},\n\t{\"seen\": \"Surgical instrument in the tissue.\", \"step\": \"cannot tell\"},\n\t{\"seen\": \"Surgical instrument in the tissue.\", \"step\": \"cannot tell\"}\n]\n```",
+   "judge": "```json\n{\n\t\"verdict\": \"uncertain\"\n}\n```"
+  },
+  null,
+  {
+   "seen": "The gallbladder is being retracted and the Calot triangle is being dissected.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted and the Calot triangle is being dissected.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon uses a forceps to retract the liver and gallbladder, exposing the area around the gallbladder. The surgeon then uses a scalpel to make an incision in the gallbladder. The surgeon uses a scalpel to make an incision in the gallbladder. The surgeon uses a scalpel to make an incision in the gallbladder. The surgeon uses a scalpel to make an incision in the gallbladder.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n[\n\t{\"seen\": \"The surgeon uses a forceps to retract the liver and gallbladder, exposing the area around the gallbladder. The surgeon then uses a scalpel to make an incision in the gallbladder. The surgeon uses a scalpel to make an incision in the gallbladder. The surgeon uses a scalpel to make an incision in the gallbladder. The surgeon uses a scalpel to make an incision in the gallbladder.\", \"step\": \"Gallbladder dissection\"},\n\t{\"seen\": \"The surgeon",
+   "judge": "```json\n{\n\t\"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The video shows the dissection of the gallbladder and its surrounding structures. The surgeon uses a scalpel and forceps to carefully separate the gallbladder from the surrounding tissues. The video also shows the surgeon using a cautery device to coagulate any bleeding vessels.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The video shows the dissection of the gallbladder and its surrounding structures. The surgeon uses a scalpel and forceps to carefully separate the gallbladder from the surrounding tissues. The video also shows the surgeon using a cautery device to coagulate any bleeding vessels.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  }
+ ],
+ "verdicts": [
+  "supported",
+  "supported",
+  null,
+  "supported",
+  "supported",
+  "supported",
+  null,
+  "supported",
+  null,
+  "uncertain",
+  null,
+  "supported",
+  "supported",
+  "supported"
+ ],
+ "confidences": [
+  0.893,
+  0.918,
+  0.639,
+  0.614,
+  0.767,
+  0.683,
+  0.571,
+  0.614,
+  0.473,
+  0.663,
+  0.341,
+  0.713,
+  0.905,
+  0.583
+ ],
+ "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:35)**\n   - Forceps retracting the gallbladder.\n   - The gallbladder is retracted and the dissection continues.\n\n2. **Calot Triangle Dissection (01:35 - 06:23)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder.\n   - Forceps retracting the gallbladder.\n   - The gallbladder is retracted and the dissection continues.\n\n3. **Clipping and Cutting (06:42 - 07:43)**\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.\n   - Forceps retracting the gallbladder.",
+ "video": "video49",
+ "setup": "E",
+ "sample": "phase",
+ "safeguard": "S2",
+ "prompt_version": "v1",
+ "input_hash": "75887c44beda7f3b",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 95.0,
+   "planted": false,
+   "conf": 0.893
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 95.0,
+   "end": 383.0,
+   "planted": false,
+   "conf": 0.918
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 383.0,
+   "end": 402.0,
+   "planted": false,
+   "conf": 0.639
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 402.0,
+   "end": 463.0,
+   "planted": false,
+   "conf": 0.614
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 463.0,
+   "end": 543.0,
+   "planted": false,
+   "conf": 0.767
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 543.0,
+   "end": 611.0,
+   "planted": false,
+   "conf": 0.683
+  },
+  {
+   "phase": "Preparation",
+   "start": 611.0,
+   "end": 632.0,
+   "planted": false,
+   "conf": 0.571
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 632.0,
+   "end": 756.0,
+   "planted": false,
+   "conf": 0.614
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 756.0,
+   "end": 773.0,
+   "planted": false,
+   "conf": 0.473
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 773.0,
+   "end": 1069.0,
+   "planted": false,
+   "conf": 0.663
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 1069.0,
+   "end": 1090.0,
+   "planted": false,
+   "conf": 0.341
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 1090.0,
+   "end": 1185.0,
+   "planted": false,
+   "conf": 0.713
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 1185.0,
+   "end": 1583.0,
+   "planted": false,
+   "conf": 0.905
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 1583.0,
+   "end": 1671.04,
+   "planted": false,
+   "conf": 0.583
+  }
+ ],
+ "duration_shown": 1671.04,
+ "frame_log": {
+  "n_frames": 32,
+  "width": 448,
+  "clipping_frames": 4,
+  "times": [
+   11.24,
+   33.72,
+   56.24,
+   78.72,
+   127.88,
+   203.68,
+   279.48,
+   355.28,
+   431.08,
+   476.84,
+   492.6,
+   508.36,
+   524.12,
+   580.24,
+   676.72,
+   773.24,
+   869.72,
+   966.24,
+   1062.72,
+   1121.84,
+   1143.6,
+   1165.36,
+   1187.12,
+   1236.68,
+   1314.08,
+   1391.48,
+   1468.88,
+   1546.28,
+   1595.72,
+   1617.24,
+   1638.76,
+   1660.28
+  ]
+ },
+ "seconds_total": 102.11
+}

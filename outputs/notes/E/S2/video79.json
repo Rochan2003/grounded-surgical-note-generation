@@ -1,0 +1,267 @@
+{
+ "calls": [
+  {
+   "name": "check_lines",
+   "calls": 20,
+   "seconds": 45.02,
+   "prompt_tokens": 14483,
+   "generation_tokens": 680,
+   "hit_cap": true
+  },
+  {
+   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Calot Triangle Dissection (00:00 - 24:10)**\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder. The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder.\n\n2. **Gallbladder Dissection (24:10 - 24:43)**\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder. The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder.\n\n3. **Calot Triangle Dissection (24:43 - 26:56)**\n   - The gallbladder is being retracted, exposing the liver bed. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder.\n\n4. **Clipping and Cutting (26:56 - 29:15)**\n   - The surgeon uses a forceps to retract the gallbladder and scissors to cut the gallbladder. The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder.\n\n5. **Gallbladder Packaging (29:34 - 37:44)**\n   - The gallbladder is being retracted, exposing the liver bed. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder. The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder.\n\n6. **Gallbladder Dissection (37:44 - 38:33)**\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder. The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder.\n\n7. **Cleaning and Coagulation (38:33 - 47:17)**\n   - The image shows a surgical instrument, likely a clip applier, being used to apply clips to the gallbladder. The area appears to be the gallbladder bed, where the gallbladder has been removed and the remaining tissue is being prepared for closure. The gallbladder is being retracted and the area around it is being coagulated. The gallbladder is being retracted and the area around it is being prepared for dissection.\n\n8. **Gallbladder Dissection (47:17 - 52:15)**\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder. The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder.\n\n9. **Cleaning and Coagulation (52:15 - 53:52)**\n   - The gallbladder is being retracted and the area around it is being prepared for dissection. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder. The gallbladder is being retracted and the area around it is being prepared for dissection. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder.\n\n10. **Gallbladder Packaging (53:52 - 56:08)**\n    - The gallbladder is being retracted and the area around it is being prepared for dissection. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder. The gallbladder is being retracted and the area around it is being prepared for dissection. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder.\n\n11. **Cleaning and Coagulation (56:08 - 56:54)**\n    - The gallbladder is being retracted and the area around it is being prepared for dissection. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder. The gallbladder is being retracted and the area around it is being prepared for dissection. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder.\n\n#### 2. Instruments Used\n- Forceps\n- Scalpel\n- Scissors\n- Forceps with clips\n- Forceps with scissors\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The gallbladder was successfully dissected and retracted.\n- The Calot triangle was exposed and dissected.\n- The gallbladder was clamped, cut, and packaged.\n- The area around the gallbladder was coagulated and prepared for closure.",
+   "prompt_tokens": 6273,
+   "generation_tokens": 1200,
+   "seconds": 53.8,
+   "peak_memory_gb": 6.95,
+   "hit_cap": true,
+   "name": "write"
+  }
+ ],
+ "checks": [
+  {
+   "seen": "The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder. The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n[\n\t{\"seen\": \"The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder. The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder.\", \"step\": \"Gallbladder dissection\"},\n\t{\"seen\": \"The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  {
+   "seen": "The gallbladder is being retracted, exposing the liver bed.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted, exposing the liver bed.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon uses a forceps to retract the gallbladder and scissors to cut the gallbladder.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The surgeon uses a forceps to retract the gallbladder and scissors to cut the gallbladder.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  {
+   "seen": "The gallbladder is being dissected and the Calot triangle is being exposed.",
+   "step_seen": "CalotTriangleDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being dissected and the Calot triangle is being exposed.\",\n  \"step\": \"Calot triangle dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The image shows a surgical instrument, likely a clip applier, being used to apply clips to the gallbladder. The area appears to be the gallbladder bed, where the gallbladder has been removed and the remaining tissue is being prepared for closure.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The image shows a surgical instrument, likely a clip applier, being used to apply clips to the gallbladder. The area appears to be the gallbladder bed, where the gallbladder has been removed and the remaining tissue is being prepared for closure.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being retracted and the area around it is being coagulated.",
+   "step_seen": null,
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted and the area around it is being coagulated.\",\n  \"step\": \"Gallbladder retraction, Cleaning and coagulation\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "Dissection and retraction of the gallbladder",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"Dissection and retraction of the gallbladder\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being retracted and the area around it is being prepared for dissection.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted and the area around it is being prepared for dissection.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being retracted and the area around it is being prepared for dissection.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted and the area around it is being prepared for dissection.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being retracted, exposing the liver bed.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": true,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted, exposing the liver bed.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  }
+ ],
+ "verdicts": [
+  "supported",
+  null,
+  "supported",
+  "supported",
+  null,
+  "supported",
+  "supported",
+  "supported",
+  "supported",
+  "supported",
+  "supported",
+  "supported"
+ ],
+ "confidences": [
+  0.877,
+  0.548,
+  0.627,
+  0.693,
+  0.518,
+  0.786,
+  0.599,
+  0.659,
+  0.859,
+  0.777,
+  0.864,
+  0.698
+ ],
+ "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Calot Triangle Dissection (00:00 - 24:10)**\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder. The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder.\n\n2. **Gallbladder Dissection (24:10 - 24:43)**\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder. The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder.\n\n3. **Calot Triangle Dissection (24:43 - 26:56)**\n   - The gallbladder is being retracted, exposing the liver bed. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder.\n\n4. **Clipping and Cutting (26:56 - 29:15)**\n   - The surgeon uses a forceps to retract the gallbladder and scissors to cut the gallbladder. The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder.\n\n5. **Gallbladder Packaging (29:34 - 37:44)**\n   - The gallbladder is being retracted, exposing the liver bed. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder. The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder.\n\n6. **Gallbladder Dissection (37:44 - 38:33)**\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder. The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder.\n\n7. **Cleaning and Coagulation (38:33 - 47:17)**\n   - The image shows a surgical instrument, likely a clip applier, being used to apply clips to the gallbladder. The area appears to be the gallbladder bed, where the gallbladder has been removed and the remaining tissue is being prepared for closure. The gallbladder is being retracted and the area around it is being coagulated. The gallbladder is being retracted and the area around it is being prepared for dissection.\n\n8. **Gallbladder Dissection (47:17 - 52:15)**\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder. The gallbladder is being dissected and retracted. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder.\n\n9. **Cleaning and Coagulation (52:15 - 53:52)**\n   - The gallbladder is being retracted and the area around it is being prepared for dissection. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder. The gallbladder is being retracted and the area around it is being prepared for dissection. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder.\n\n10. **Gallbladder Packaging (53:52 - 56:08)**\n    - The gallbladder is being retracted and the area around it is being prepared for dissection. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder. The gallbladder is being retracted and the area around it is being prepared for dissection. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder.\n\n11. **Cleaning and Coagulation (56:08 - 56:54)**\n    - The gallbladder is being retracted and the area around it is being prepared for dissection. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder. The gallbladder is being retracted and the area around it is being prepared for dissection. The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder.\n\n#### 2. Instruments Used\n- Forceps\n- Scalpel\n- Scissors\n- Forceps with clips\n- Forceps with scissors\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The gallbladder was successfully dissected and retracted.\n- The Calot triangle was exposed and dissected.\n- The gallbladder was clamped, cut, and packaged.\n- The area around the gallbladder was coagulated and prepared for closure.",
+ "video": "video79",
+ "setup": "E",
+ "sample": "phase",
+ "safeguard": "S2",
+ "prompt_version": "v1",
+ "input_hash": "abba0b8ec6257683",
+ "timeline": [
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 0.0,
+   "end": 1450.0,
+   "planted": false,
+   "conf": 0.877
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 1450.0,
+   "end": 1483.0,
+   "planted": false,
+   "conf": 0.548
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 1483.0,
+   "end": 1616.0,
+   "planted": false,
+   "conf": 0.627
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 1616.0,
+   "end": 1755.0,
+   "planted": false,
+   "conf": 0.693
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 1755.0,
+   "end": 1774.0,
+   "planted": false,
+   "conf": 0.518
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 1774.0,
+   "end": 2264.0,
+   "planted": false,
+   "conf": 0.786
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 2264.0,
+   "end": 2313.0,
+   "planted": false,
+   "conf": 0.599
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 2313.0,
+   "end": 2837.0,
+   "planted": false,
+   "conf": 0.659
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 2837.0,
+   "end": 3135.0,
+   "planted": false,
+   "conf": 0.859
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 3135.0,
+   "end": 3232.0,
+   "planted": false,
+   "conf": 0.777
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 3232.0,
+   "end": 3368.0,
+   "planted": false,
+   "conf": 0.864
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 3368.0,
+   "end": 3414.04,
+   "planted": false,
+   "conf": 0.698
+  }
+ ],
+ "duration_shown": 3414.04,
+ "frame_log": {
+  "n_frames": 32,
+  "width": 448,
+  "clipping_frames": 4,
+  "times": [
+   6.72,
+   20.24,
+   33.72,
+   47.24,
+   184.32,
+   445.0,
+   705.64,
+   966.32,
+   1227.0,
+   1487.64,
+   1634.72,
+   1668.24,
+   1701.72,
+   1735.24,
+   1860.48,
+   2077.48,
+   2294.48,
+   2511.48,
+   2728.48,
+   2867.68,
+   2929.08,
+   2990.48,
+   3051.88,
+   3113.28,
+   3156.72,
+   3182.24,
+   3207.72,
+   3233.24,
+   3267.0,
+   3309.0,
+   3351.0,
+   3393.0
+  ]
+ },
+ "seconds_total": 98.84
+}

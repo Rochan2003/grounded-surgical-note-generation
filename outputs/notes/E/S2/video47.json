@@ -1,0 +1,439 @@
+{
+ "calls": [
+  {
+   "name": "check_lines",
+   "calls": 32,
+   "seconds": 57.58,
+   "prompt_tokens": 17012,
+   "generation_tokens": 954,
+   "hit_cap": false
+  },
+  {
+   "text": "### Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-00:39)**\n   - The gallbladder is being retracted by a retractor, exposing the surrounding tissue.\n   - The gallbladder is being dissected and clamped.\n   - The gallbladder is being retracted, exposing the liver bed.\n   - The gallbladder is being dissected and retracted. The surgeon uses a Karl Storz instrument to retract the gallbladder and a forceps to grasp and reposition it.\n   - The gallbladder is being dissected and clamped. The surgeon uses a forceps to retract the gallbladder and a clip to secure it.\n   - The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being clamped and cut.\n   - The gallbladder is being dissected and the area is being coagulated.\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder.\n   - The gallbladder is being dissected and clamped. The surgeon uses a forceps to retract the gallbladder and a clip to secure it.\n   - The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being clamped and cut.\n   - The gallbladder is being dissected and the area is being coagulated.\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder.\n   - The gallbladder is being dissected and clamped. The surgeon uses a forceps to retract the gallbladder and a clip to secure it.\n   - The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being clamped and cut.\n   - The gallbladder is being dissected and the area is being coagulated.\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder.\n   - The gallbladder is being dissected and clamped. The surgeon uses a forceps to retract the gallbladder and a clip to secure it.\n   - The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being clamped and cut.\n   - The gallbladder is being dissected and the area is being coagulated.\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder.\n   - The gallbladder is being dissected and clamped. The surgeon uses a forceps to retract the gallbladder and a clip to secure it.\n   - The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being clamped and cut.\n   - The gallbladder is being dissected and the area is being coagulated.\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder.\n   - The gallbladder is being dissected and clamped. The surgeon uses a forceps to retract the gallbladder and a clip to secure it.\n   - The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being clamped and cut.\n   - The gallbladder is being dissected and the area is being coagulated.\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder.\n   - The gallbladder is being dissected and clamped. The surgeon uses a forceps to retract the gallbladder and a clip to secure it.\n   - The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being clamped and cut.\n   - The gallbladder is being dissected and the area is being coagulated.\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder.\n   - The gallbladder is being dissected and clamped. The surgeon uses a forceps to retract the gallbladder and a clip to secure it.\n   - The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being clamped and cut.\n   - The gallbladder is being dissected and the area is being coagulated.\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder.\n   - The gallbladder is being dissected and clamped. The surgeon uses a forceps to retract the gallbladder and a clip to secure it.\n   - The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being clamped and cut.\n   - The gallbladder is being dissected and the area is",
+   "prompt_tokens": 7081,
+   "generation_tokens": 1200,
+   "seconds": 55.81,
+   "peak_memory_gb": 6.81,
+   "hit_cap": true,
+   "name": "write"
+  }
+ ],
+ "checks": [
+  {
+   "seen": "The gallbladder is being retracted by a retractor, exposing the surrounding tissue.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted by a retractor, exposing the surrounding tissue.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  {
+   "seen": "The gallbladder is being dissected and clamped.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being dissected and clamped.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being dissected and retracted. The surgeon uses a Karl Storz instrument to retract the gallbladder and a forceps to grasp and reposition it.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being dissected and retracted. The surgeon uses a Karl Storz instrument to retract the gallbladder and a forceps to grasp and reposition it.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  {
+   "seen": "The gallbladder is being dissected and the area is being coagulated.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being dissected and the area is being coagulated.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being dissected from the liver bed, with visible bleeding and clots.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being dissected from the liver bed, with visible bleeding and clots.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  {
+   "seen": "The gallbladder is being dissected and clamped. The surgeon uses a forceps to retract the gallbladder and a clip to secure it.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being dissected and clamped. The surgeon uses a forceps to retract the gallbladder and a clip to secure it.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  {
+   "seen": "The gallbladder is being retracted by a retractor, exposing the area around it.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted by a retractor, exposing the area around it.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being retracted, exposing the liver bed.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted, exposing the liver bed.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being dissected from the liver bed, with the surgeon using a cautery device to coagulate bleeding.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": true,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being dissected from the liver bed, with the surgeon using a cautery device to coagulate bleeding.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon is using a forceps to grasp and retract the gallbladder.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The surgeon is using a forceps to grasp and retract the gallbladder.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  null,
+  {
+   "seen": "The surgeon is using a cautery device to coagulate and cut the gallbladder.",
+   "step_seen": "ClippingCutting",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The surgeon is using a cautery device to coagulate and cut the gallbladder.\",\n  \"step\": \"Clipping and cutting\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  null,
+  {
+   "seen": "The gallbladder is being retracted, exposing the liver bed.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted, exposing the liver bed.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being dissected and packaged in a clear plastic bag.",
+   "step_seen": "GallbladderPackaging",
+   "verdict": "supported",
+   "pick_matches": true,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being dissected and packaged in a clear plastic bag.\",\n  \"step\": \"Gallbladder packaging\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being retracted, exposing the liver bed.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted, exposing the liver bed.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  {
+   "seen": "The gallbladder is being dissected and the cystic duct is being clamped and cut.",
+   "step_seen": "ClippingCutting",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\",\n  \"step\": \"Clipping and cutting\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being clamped and cut.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being clamped and cut.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  }
+ ],
+ "verdicts": [
+  "supported",
+  null,
+  "supported",
+  "supported",
+  null,
+  "supported",
+  "supported",
+  null,
+  "supported",
+  null,
+  "supported",
+  "supported",
+  "supported",
+  "supported",
+  null,
+  null,
+  "supported",
+  null,
+  null,
+  "supported",
+  "supported",
+  "supported",
+  null,
+  "supported",
+  "supported"
+ ],
+ "confidences": [
+  0.703,
+  0.528,
+  0.546,
+  0.75,
+  0.523,
+  0.763,
+  0.553,
+  0.606,
+  0.796,
+  0.652,
+  0.566,
+  0.633,
+  0.59,
+  0.465,
+  0.54,
+  0.685,
+  0.645,
+  0.445,
+  0.533,
+  0.539,
+  0.624,
+  0.624,
+  0.518,
+  0.83,
+  0.615
+ ],
+ "note": "### Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-00:39)**\n   - The gallbladder is being retracted by a retractor, exposing the surrounding tissue.\n   - The gallbladder is being dissected and clamped.\n   - The gallbladder is being retracted, exposing the liver bed.\n   - The gallbladder is being dissected and retracted. The surgeon uses a Karl Storz instrument to retract the gallbladder and a forceps to grasp and reposition it.\n   - The gallbladder is being dissected and clamped. The surgeon uses a forceps to retract the gallbladder and a clip to secure it.\n   - The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being clamped and cut.\n   - The gallbladder is being dissected and the area is being coagulated.\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder.\n   - The gallbladder is being dissected and clamped. The surgeon uses a forceps to retract the gallbladder and a clip to secure it.\n   - The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being clamped and cut.\n   - The gallbladder is being dissected and the area is being coagulated.\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder.\n   - The gallbladder is being dissected and clamped. The surgeon uses a forceps to retract the gallbladder and a clip to secure it.\n   - The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being clamped and cut.\n   - The gallbladder is being dissected and the area is being coagulated.\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder.\n   - The gallbladder is being dissected and clamped. The surgeon uses a forceps to retract the gallbladder and a clip to secure it.\n   - The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being clamped and cut.\n   - The gallbladder is being dissected and the area is being coagulated.\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder.\n   - The gallbladder is being dissected and clamped. The surgeon uses a forceps to retract the gallbladder and a clip to secure it.\n   - The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being clamped and cut.\n   - The gallbladder is being dissected and the area is being coagulated.\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder.\n   - The gallbladder is being dissected and clamped. The surgeon uses a forceps to retract the gallbladder and a clip to secure it.\n   - The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being clamped and cut.\n   - The gallbladder is being dissected and the area is being coagulated.\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder.\n   - The gallbladder is being dissected and clamped. The surgeon uses a forceps to retract the gallbladder and a clip to secure it.\n   - The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being clamped and cut.\n   - The gallbladder is being dissected and the area is being coagulated.\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder.\n   - The gallbladder is being dissected and clamped. The surgeon uses a forceps to retract the gallbladder and a clip to secure it.\n   - The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being clamped and cut.\n   - The gallbladder is being dissected and the area is being coagulated.\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder.\n   - The gallbladder is being dissected and clamped. The surgeon uses a forceps to retract the gallbladder and a clip to secure it.\n   - The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being clamped and cut.\n   - The gallbladder is being dissected and the area is",
+ "video": "video47",
+ "setup": "E",
+ "sample": "phase",
+ "safeguard": "S2",
+ "prompt_version": "v1",
+ "input_hash": "686b5fe074354fcb",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 39.0,
+   "planted": false,
+   "conf": 0.703
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 39.0,
+   "end": 54.0,
+   "planted": false,
+   "conf": 0.528
+  },
+  {
+   "phase": "Preparation",
+   "start": 54.0,
+   "end": 105.0,
+   "planted": false,
+   "conf": 0.546
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 105.0,
+   "end": 265.0,
+   "planted": false,
+   "conf": 0.75
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 265.0,
+   "end": 286.0,
+   "planted": false,
+   "conf": 0.523
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 286.0,
+   "end": 555.0,
+   "planted": false,
+   "conf": 0.763
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 555.0,
+   "end": 593.0,
+   "planted": false,
+   "conf": 0.553
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 593.0,
+   "end": 661.0,
+   "planted": false,
+   "conf": 0.606
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 661.0,
+   "end": 927.0,
+   "planted": false,
+   "conf": 0.796
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 927.0,
+   "end": 952.0,
+   "planted": false,
+   "conf": 0.652
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 952.0,
+   "end": 1007.0,
+   "planted": false,
+   "conf": 0.566
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 1007.0,
+   "end": 1242.0,
+   "planted": false,
+   "conf": 0.633
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 1242.0,
+   "end": 1426.0,
+   "planted": false,
+   "conf": 0.59
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 1426.0,
+   "end": 1453.0,
+   "planted": false,
+   "conf": 0.465
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 1453.0,
+   "end": 1491.0,
+   "planted": false,
+   "conf": 0.54
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 1491.0,
+   "end": 1556.0,
+   "planted": false,
+   "conf": 0.685
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 1556.0,
+   "end": 1682.0,
+   "planted": false,
+   "conf": 0.645
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 1682.0,
+   "end": 1706.0,
+   "planted": false,
+   "conf": 0.445
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 1706.0,
+   "end": 1735.0,
+   "planted": false,
+   "conf": 0.533
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 1735.0,
+   "end": 1766.0,
+   "planted": false,
+   "conf": 0.539
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 1766.0,
+   "end": 1892.0,
+   "planted": false,
+   "conf": 0.624
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 1892.0,
+   "end": 1938.0,
+   "planted": false,
+   "conf": 0.624
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 1938.0,
+   "end": 1955.0,
+   "planted": false,
+   "conf": 0.518
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 1955.0,
+   "end": 2156.0,
+   "planted": false,
+   "conf": 0.83
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 2156.0,
+   "end": 2259.04,
+   "planted": false,
+   "conf": 0.615
+  }
+ ],
+ "duration_shown": 2259.04,
+ "frame_log": {
+  "n_frames": 32,
+  "width": 448,
+  "clipping_frames": 4,
+  "times": [
+   22.6,
+   67.84,
+   113.12,
+   158.36,
+   237.68,
+   351.08,
+   464.48,
+   577.88,
+   691.28,
+   766.84,
+   804.6,
+   842.36,
+   880.12,
+   976.64,
+   1132.0,
+   1287.32,
+   1442.64,
+   1598.0,
+   1753.32,
+   1839.24,
+   1855.72,
+   1872.24,
+   1888.72,
+   1929.0,
+   1993.0,
+   2057.0,
+   2121.0,
+   2185.0,
+   2222.24,
+   2232.76,
+   2243.24,
+   2253.76
+  ]
+ },
+ "seconds_total": 113.43
+}

@@ -1,0 +1,111 @@
+{
+ "note_file": "E/S0/video79.json",
+ "input_hash": "96d9181a48ed602b",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon begins by dissecting the Calot triangle"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon begins by dissecting the Calot triangle"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is carefully dissected from its attachments"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon continues to dissect the Calot triangle"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is clamped and cut at the base"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged and secured"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is further dissected from the surrounding structures"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area is cleaned and any remaining bleeding points are coagulated"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is further dissected, ensuring that all structures are completely separated"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area is cleaned and any remaining bleeding points are coagulated"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged and secured"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area is cleaned and any remaining bleeding points are coagulated"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure that the area is clear"
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder is clamped and cut at the base"
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "clamps",
+    "name": "clipper"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Coagulation device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Lighting and camera",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 1,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon begins by dissecting the Calot triangle\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon begins by dissecting the Calot triangle\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is carefully dissected from its attachments\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon continues to dissect the Calot triangle\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is clamped and cut at the base\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged and secured\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is further dissected from the surrounding structures\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area is cleaned and any remaining bleeding points are coagulated\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is further dissected, ensuring that all structures are completely separated\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area is cleaned and any remaining bleeding points are coagulated\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged and secured\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area is cleaned and any remaining bleeding points are coagulated\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure that the area is clear\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is clamped and cut at the base\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clamps\", \"name\": \"clipper\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Coagulation device\", \"name\": \"bipolar\"},\n    {\"said\": \"Lighting and camera\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1205,
+   "generation_tokens": 579,
+   "seconds": 22.24,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

@@ -36,8 +36,10 @@ def on_ac_power():
 
 
 def preflight(cfg, allow_battery=False, min_free_gb=5):
-    if not allow_battery and not on_ac_power():
-        raise SystemExit("The Mac is on battery. Plug it in, or pass --allow-battery for a short run.")
+    if not on_ac_power():
+        if not (allow_battery or cfg.get("runs", {}).get("battery_ok", False)):
+            raise SystemExit("The Mac is on battery. Plug it in, or pass --allow-battery for a short run.")
+        print("Note: running on battery.", flush=True)
     free = shutil.disk_usage(cfg["paths"]["outputs"].parent).free / 1e9
     if free < min_free_gb:
         raise SystemExit(f"Only {free:.1f} GB free; need at least {min_free_gb} GB.")

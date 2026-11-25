@@ -77,7 +77,7 @@ def validate(c):
     return c
 
 
-def extract(model, note, max_tokens=700):
+def extract(model, note, max_tokens=1200):
     msgs = extract_messages(note)
     calls = []
     for attempt in range(2):

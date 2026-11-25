@@ -21,16 +21,15 @@ def main():
     cfg = load_config()
     data, out = cfg["paths"]["data"], cfg["paths"]["outputs"]
     z = open_zip(cfg)
-    tool_cache, rows = {}, []
+    tool_cache, rows, no_claims = {}, [], []
     for p in sorted((out / "notes").rglob("*.json")):
         rel = p.relative_to(out / "notes")
         if rel.parts[0] == "blind":
             continue
         cpath = out / "claims" / rel
-        if not cpath.exists():
-            continue
-        claims = json.loads(cpath.read_text())
+        claims = json.loads(cpath.read_text()) if cpath.exists() else {}
         if not claims.get("ok"):
+            no_claims.append(str(rel))
             continue
         note = json.loads(p.read_text())
         note["clean_note"] = collapse_repeats(note["note"])[0]
@@ -51,10 +50,12 @@ def main():
 
     (out / "scores").mkdir(parents=True, exist_ok=True)
     df = pd.DataFrame(rows)
-    df.to_csv(out / "scores" / "scores.csv", index=False)
     if df.empty:
         print("no scored notes yet")
         return
+    # invented details only on complete notes (cut-off notes never reach those fields)
+    df["invented_complete"] = df.invented_share.where(~df.note_capped)
+    df.to_csv(out / "scores" / "scores.csv", index=False)
 
     def rate(s, value):
         return (s == value).mean()
@@ -68,9 +69,9 @@ def main():
         tool_precision=("tool_precision", "mean"), tool_recall=("tool_recall", "mean"),
         mentions_clipper=("mentions_clipper", "mean"),
         invented=("invented_share", "mean"), invented_named=("invented_named", "mean"),
-        invented_unnamed=("invented_unnamed", "mean"),
+        invented_unnamed=("invented_unnamed", "mean"), invented_complete=("invented_complete", "mean"),
         seconds=("seconds", "mean"), calls=("calls", "mean"), hit_cap=("hit_cap", "mean"),
-        dropped_lines=("dropped_lines", "mean"),
+        note_capped=("note_capped", "mean"), dropped_lines=("dropped_lines", "mean"),
     ).reset_index()
     summary.to_csv(out / "scores" / "summary.csv", index=False)
 
@@ -78,9 +79,13 @@ def main():
     print("Clipping-claim error rate (setup x safeguard):")
     print(df.pivot_table(index="setup", columns="safeguard", values="clip_outcome",
                          aggfunc=lambda s: round(rate(s, "error"), 2)))
-    print("\nInvented details (share of 6 unobservable fields given a value):")
-    print(df.pivot_table(index="setup", columns="safeguard", values="invented_share", aggfunc="mean").round(2))
+    print("\nInvented details (share of 6 unobservable fields given a value, complete notes only):")
+    print(df.pivot_table(index="setup", columns="safeguard", values="invented_complete", aggfunc="mean").round(2))
+    print("\nNotes cut off at the length cap:")
+    print(df.pivot_table(index="setup", columns="safeguard", values="note_capped", aggfunc="sum"))
     print(f"\n{len(df)} notes scored. Per-cell summary: {out / 'scores' / 'summary.csv'}")
+    if no_claims:
+        print(f"{len(no_claims)} notes have no usable claims yet: {', '.join(no_claims)}")
 
     # blind note: what memory alone writes
     bp = out / "claims" / "blind" / "S0" / "blind.json"

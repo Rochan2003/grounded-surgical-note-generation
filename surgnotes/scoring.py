@@ -35,6 +35,8 @@ def base_setup(name):
 
 CLIP_ACTION = re.compile(r"\b(clip\w*|ligat\w*|divid\w*|divis\w*|transect\w*|cut|cuts|cutting|stapl\w*|seal\w*)\b", re.I)
 CLIP_OBJECT = re.compile(r"\b(cystic|ducts?|arter(y|ies))\b", re.I)
+# the instruments heading ends the step section (only a line starting with the word)
+STEPS_END = re.compile(r"(?im)^[ \t]*(?:#+[ \t]*)?(?:\*\*)?[ \t]*(?:\d+\.[ \t]*)?(?:\*\*)?[ \t]*instruments?\b")
 
 
 def in_note(quote, note):
@@ -49,7 +51,7 @@ def final_clip_claim(claims, note=None):
     claim = claims["clipping"]["claim"]
     has_step = any(s["step"] == "Clipping and cutting" for s in claims["steps"])
     if note is not None:
-        steps_section = re.split(r"(?im)^.*\binstruments?\b", note, maxsplit=1)[0]
+        steps_section = STEPS_END.split(note, maxsplit=1)[0]
         has_step = has_step and bool(re.search(r"\bclipping\b", steps_section, re.I))
     if claim == "silent" and has_step:
         return "done"
@@ -117,8 +119,11 @@ def note_costs(note):
     calls = note["calls"]
     text = note.get("raw_note", note["note"])
     lines = [l.strip() for l in text.splitlines() if l.strip()]
+    # the last call writes the note
+    note_capped = bool(calls[-1].get("hit_cap"))
     return {
-        "looped": any(c.get("hit_cap") for c in calls) and len(lines) - len(set(lines)) >= 10,
+        "looped": note_capped and len(lines) - len(set(lines)) >= 10,
+        "note_capped": note_capped,
         "calls": sum(c.get("calls", 1) for c in calls),
         "seconds": round(sum(c["seconds"] for c in calls), 2),
         "prompt_tokens": sum(c["prompt_tokens"] for c in calls),

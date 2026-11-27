@@ -1,0 +1,689 @@
+{
+ "video": "video74",
+ "setup": "B",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "input_hash": "4c1219c2529a4345",
+ "premise": "00:00-01:27  Preparation\n01:27-08:21  Calot triangle dissection\n08:21-20:08  Gallbladder dissection\n20:08-21:38  Cleaning and coagulation\n21:38-23:20  Gallbladder packaging\n23:20-25:05  Gallbladder retraction",
+ "units": [
+  {
+   "line": 4,
+   "text": "Preparation (00:00 - 01:27)",
+   "score": 0.9736
+  },
+  {
+   "line": 5,
+   "text": "Insertion of trocars and establishment of pneumoperitoneum.",
+   "score": 0.0063
+  },
+  {
+   "line": 6,
+   "text": "Placement of the laparoscopic instruments and camera.",
+   "score": 0.0189
+  },
+  {
+   "line": 7,
+   "text": "Identification of the gallbladder and surrounding structures.",
+   "score": 0.2486
+  },
+  {
+   "line": 9,
+   "text": "Calot Triangle Dissection (01:27 - 08:21)",
+   "score": 0.9492
+  },
+  {
+   "line": 10,
+   "text": "Identification and dissection of the cystic artery and cystic duct.",
+   "score": 0.0421
+  },
+  {
+   "line": 11,
+   "text": "Careful dissection around the gallbladder to avoid injury to the surrounding structures.",
+   "score": 0.0967
+  },
+  {
+   "line": 12,
+   "text": "Identification of the gallbladder neck and the Calot triangle.",
+   "score": 0.2185
+  },
+  {
+   "line": 14,
+   "text": "Gallbladder Dissection (08:21 - 20:08)",
+   "score": 0.9055
+  },
+  {
+   "line": 15,
+   "text": "Complete dissection of the gallbladder from the liver bed.",
+   "score": 0.061
+  },
+  {
+   "line": 16,
+   "text": "Identification and ligation of the cystic artery and cystic duct.",
+   "score": 0.0305
+  },
+  {
+   "line": 17,
+   "text": "Careful dissection to avoid injury to the common bile duct and other surrounding structures.",
+   "score": 0.0101
+  },
+  {
+   "line": 18,
+   "text": "Removal of the gallbladder from the abdominal cavity.",
+   "score": 0.5541
+  },
+  {
+   "line": 20,
+   "text": "Cleaning and Coagulation (20:08 - 21:38)",
+   "score": 0.9505
+  },
+  {
+   "line": 21,
+   "text": "Removal of any remaining tissue and debris from the surgical site.",
+   "score": 0.0895
+  },
+  {
+   "line": 22,
+   "text": "Coagulation of any bleeding points using bipolar forceps and cautery.",
+   "score": 0.0543
+  },
+  {
+   "line": 23,
+   "text": "Verification of hemostasis and absence of active bleeding.",
+   "score": 0.0888
+  },
+  {
+   "line": 25,
+   "text": "Gallbladder Packaging (21:38 - 23:20)",
+   "score": 0.8584
+  },
+  {
+   "line": 26,
+   "text": "Placement of the gallbladder into a sterile specimen bag.",
+   "score": 0.1163
+  },
+  {
+   "line": 27,
+   "text": "Ensuring the gallbladder is securely packaged and ready for removal.",
+   "score": 0.4938
+  },
+  {
+   "line": 29,
+   "text": "Gallbladder Retraction (23:20 - 25:05)",
+   "score": 0.9311
+  },
+  {
+   "line": 30,
+   "text": "Removal of the gallbladder from the abdominal cavity.",
+   "score": 0.5541
+  },
+  {
+   "line": 31,
+   "text": "Verification of the absence of any residual tissue or bleeding.",
+   "score": 0.1502
+  },
+  {
+   "line": 32,
+   "text": "Closure of the abdominal wall incisions and removal of the trocars.",
+   "score": 0.0385
+  },
+  {
+   "line": 35,
+   "text": "Laparoscopic trocars (5mm and 12mm)",
+   "score": 0.0035
+  },
+  {
+   "line": 36,
+   "text": "Laparoscopic camera",
+   "score": 0.0139
+  },
+  {
+   "line": 37,
+   "text": "Bipolar forceps",
+   "score": 0.0115
+  },
+  {
+   "line": 38,
+   "text": "Scissors",
+   "score": 0.0592
+  },
+  {
+   "line": 39,
+   "text": "Hemostatic clips",
+   "score": 0.019
+  },
+  {
+   "line": 40,
+   "text": "Specimen bag",
+   "score": 0.0252
+  },
+  {
+   "line": 41,
+   "text": "Suction device",
+   "score": 0.4837
+  },
+  {
+   "line": 42,
+   "text": "Bipolar cautery",
+   "score": 0.0309
+  },
+  {
+   "line": 43,
+   "text": "Laparoscopic scissors",
+   "score": 0.0097
+  },
+  {
+   "line": 44,
+   "text": "Laparoscopic forceps",
+   "score": 0.0099
+  },
+  {
+   "line": 45,
+   "text": "Laparoscopic needle driver",
+   "score": 0.018
+  },
+  {
+   "line": 46,
+   "text": "Laparoscopic stapler",
+   "score": 0.015
+  },
+  {
+   "line": 47,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 48,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 49,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 50,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 51,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 52,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 53,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 54,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 55,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 56,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 57,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 58,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 59,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 60,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 61,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 62,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 63,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 64,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 65,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 66,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 67,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 68,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 69,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 70,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 71,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 72,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 73,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 74,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 75,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 76,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 77,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 78,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 79,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 80,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 81,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 82,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 83,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 84,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 85,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 86,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 87,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 88,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 89,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 90,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 91,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 92,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 93,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 94,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 95,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 96,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 97,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 98,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 99,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 100,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 101,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 102,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 103,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 104,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 105,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 106,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 107,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 108,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 109,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 110,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 111,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 112,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 113,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 114,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 115,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 116,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 117,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 118,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 119,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 120,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 121,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 122,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 123,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 124,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 125,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 126,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 127,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 128,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 129,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 130,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 131,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 132,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 133,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 134,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 135,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 136,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 137,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 138,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 139,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 140,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 141,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 142,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 143,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 144,
+   "text": "Laparoscopic trocar",
+   "score": 0.0127
+  },
+  {
+   "line": 145,
+   "text": "Laparoscopic",
+   "score": 0.0688
+  }
+ ],
+ "seconds": 2.15
+}

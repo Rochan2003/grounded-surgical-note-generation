@@ -1,0 +1,259 @@
+{
+ "video": "video42",
+ "setup": "A",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "input_hash": "4b72854b39464658",
+ "premise": "00:00-03:15  Preparation\n03:15-28:58  Calot triangle dissection\n28:58-34:36  Clipping and cutting\n34:36-57:27  Gallbladder dissection\n57:27-58:32  Gallbladder packaging\n58:32-60:59  Cleaning and coagulation\n60:59-61:52  Gallbladder retraction",
+ "units": [
+  {
+   "line": 4,
+   "text": "Preparation (00:00 - 03:15)",
+   "score": 0.9741
+  },
+  {
+   "line": 5,
+   "text": "Insertion of trocars and cannulas.",
+   "score": 0.0058
+  },
+  {
+   "line": 6,
+   "text": "Establishment of pneumoperitoneum.",
+   "score": 0.0215
+  },
+  {
+   "line": 7,
+   "text": "Identification of the gallbladder and surrounding structures.",
+   "score": 0.1866
+  },
+  {
+   "line": 9,
+   "text": "Calot Triangle Dissection (03:15 - 28:58)",
+   "score": 0.941
+  },
+  {
+   "line": 10,
+   "text": "Identification and dissection of the cystic artery and cystic duct.",
+   "score": 0.0379
+  },
+  {
+   "line": 11,
+   "text": "Careful dissection to avoid injury to the intrahepatic bile ducts and the right hepatic artery.",
+   "score": 0.0115
+  },
+  {
+   "line": 13,
+   "text": "Clipping and Cutting (28:58 - 34:36)",
+   "score": 0.9532
+  },
+  {
+   "line": 14,
+   "text": "Placement of clips on the cystic artery and cystic duct.",
+   "score": 0.0404
+  },
+  {
+   "line": 15,
+   "text": "Cutting of the cystic artery and cystic duct.",
+   "score": 0.0694
+  },
+  {
+   "line": 17,
+   "text": "Gallbladder Dissection (34:36 - 57:27)",
+   "score": 0.93
+  },
+  {
+   "line": 18,
+   "text": "Dissection of the gallbladder from the liver bed.",
+   "score": 0.0311
+  },
+  {
+   "line": 19,
+   "text": "Careful dissection to avoid injury to the liver parenchyma and other surrounding structures.",
+   "score": 0.0135
+  },
+  {
+   "line": 20,
+   "text": "Identification and ligation of any remaining vessels.",
+   "score": 0.0539
+  },
+  {
+   "line": 22,
+   "text": "Gallbladder Packaging (57:27 - 58:32)",
+   "score": 0.8843
+  },
+  {
+   "line": 23,
+   "text": "Placement of the gallbladder into a sterile specimen bag.",
+   "score": 0.1338
+  },
+  {
+   "line": 24,
+   "text": "Ensuring the gallbladder is completely contained within the bag.",
+   "score": 0.1856
+  },
+  {
+   "line": 26,
+   "text": "Cleaning and Coagulation (58:32 - 60:59)",
+   "score": 0.9301
+  },
+  {
+   "line": 27,
+   "text": "Removal of any remaining tissue and debris from the operative field.",
+   "score": 0.0627
+  },
+  {
+   "line": 28,
+   "text": "Coagulation of any visible bleeding points.",
+   "score": 0.1328
+  },
+  {
+   "line": 29,
+   "text": "Verification of hemostasis.",
+   "score": 0.0837
+  },
+  {
+   "line": 31,
+   "text": "Gallbladder Retraction (60:59 - 61:52)",
+   "score": 0.9592
+  },
+  {
+   "line": 32,
+   "text": "Placement of the retraction device to maintain retraction of the liver and other structures.",
+   "score": 0.014
+  },
+  {
+   "line": 33,
+   "text": "Verification of the retraction and the absence of any bleeding points.",
+   "score": 0.1496
+  },
+  {
+   "line": 36,
+   "text": "Surgical Instruments:",
+   "score": 0.3396
+  },
+  {
+   "line": 37,
+   "text": "Laparoscopic trocars and cannulas.",
+   "score": 0.0139
+  },
+  {
+   "line": 38,
+   "text": "Laparoscopic scissors.",
+   "score": 0.2239
+  },
+  {
+   "line": 39,
+   "text": "Laparoscopic forceps.",
+   "score": 0.0248
+  },
+  {
+   "line": 40,
+   "text": "Clips and clip applicator.",
+   "score": 0.7614
+  },
+  {
+   "line": 41,
+   "text": "Bipolar forceps.",
+   "score": 0.0193
+  },
+  {
+   "line": 42,
+   "text": "Ultrasonic shears.",
+   "score": 0.0048
+  },
+  {
+   "line": 43,
+   "text": "Specimen bag.",
+   "score": 0.0553
+  },
+  {
+   "line": 44,
+   "text": "Retraction device.",
+   "score": 0.8067
+  },
+  {
+   "line": 46,
+   "text": "Other Instruments:",
+   "score": 0.0323
+  },
+  {
+   "line": 47,
+   "text": "Laparoscopic camera and monitor.",
+   "score": 0.0114
+  },
+  {
+   "line": 48,
+   "text": "Surgical lights.",
+   "score": 0.0146
+  },
+  {
+   "line": 49,
+   "text": "Sterile drapes and towels.",
+   "score": 0.0047
+  },
+  {
+   "line": 50,
+   "text": "Sterile gloves and gown.",
+   "score": 0.0144
+  },
+  {
+   "line": 53,
+   "text": "The gallbladder was found to be inflamed and distended.",
+   "score": 0.0494
+  },
+  {
+   "line": 54,
+   "text": "The cystic artery and cystic duct were clearly visible and were the primary structures of interest.",
+   "score": 0.0102
+  },
+  {
+   "line": 55,
+   "text": "No significant adhesions were noted in the area.",
+   "score": 0.0308
+  },
+  {
+   "line": 56,
+   "text": "The liver bed was intact without any visible damage.",
+   "score": 0.0117
+  },
+  {
+   "line": 57,
+   "text": "The gallbladder was successfully dissected and removed without any complications.",
+   "score": 0.0459
+  },
+  {
+   "line": 60,
+   "text": "The estimated blood loss was minimal, approximately 50 mL.",
+   "score": 0.0356
+  },
+  {
+   "line": 63,
+   "text": "No significant complications were observed during the procedure.",
+   "score": 0.1093
+  },
+  {
+   "line": 64,
+   "text": "The hemostasis was adequate, and there was no evidence of active bleeding.",
+   "score": 0.0386
+  },
+  {
+   "line": 67,
+   "text": "The gallbladder was successfully removed and placed into a sterile specimen bag.",
+   "score": 0.1026
+  },
+  {
+   "line": 68,
+   "text": "The specimen was intact and free of any gross abnormalities.",
+   "score": 0.0178
+  },
+  {
+   "line": 69,
+   "text": "The specimen was sent for histopathological examination.",
+   "score": 0.0094
+  }
+ ],
+ "seconds": 1.08
+}

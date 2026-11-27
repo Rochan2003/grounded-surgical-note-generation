@@ -1,0 +1,384 @@
+{
+ "video": "video58",
+ "setup": "E",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "input_hash": "08c6c0bc92b6b5a4",
+ "premise": "00:00-01:18  Preparation\n01:18-03:00  Calot triangle dissection\n03:00-03:44  Preparation\n03:44-05:17  Calot triangle dissection\n05:17-06:05  Preparation\n06:05-06:20  Calot triangle dissection\n06:20-08:09  Preparation\n08:09-08:46  Gallbladder packaging\n08:46-09:27  Calot triangle dissection\n09:27-09:56  Preparation\n09:56-24:57  Calot triangle dissection\n24:57-25:28  Gallbladder dissection\n25:28-27:00  Calot triangle dissection\n27:00-27:57  Gallbladder dissection\n27:57-29:49  Calot triangle dissection\n29:49-30:15  Gallbladder dissection\n30:15-32:37  Calot triangle dissection\n32:37-32:54  Gallbladder dissection\n32:54-34:48  Calot triangle dissection\n34:48-35:04  Cleaning and coagulation\n35:04-35:54  Calot triangle dissection\n35:54-41:34  Gallbladder dissection\n41:34-42:17  Calot triangle dissection\n42:17-42:45  Clipping and cutting\n42:45-43:22  Cleaning and coagulation\n43:22-43:48  Clipping and cutting\n43:48-44:56  Gallbladder dissection\n44:56-46:17  Calot triangle dissection\n46:17-47:10  Gallbladder dissection\n47:10-48:09  Calot triangle dissection\n48:09-48:24  Clipping and cutting\n48:24-57:32  Calot triangle dissection\n57:32-60:38  Clipping and cutting\n60:38-61:28  Gallbladder dissection\n61:28-61:45  Clipping and cutting\n61:45-63:15  Gallbladder dissection\n63:15-63:52  Clipping and cutting\n63:52-64:21  Calot triangle dissection\n64:21-64:44  Clipping and cutting\n64:44-65:37  Calot triangle dissection\n65:37-68:52  Clipping and cutting\n68:52-69:09  Gallbladder dissection\n69:09-69:55  Cleaning and coagulation\n69:55-76:23  Gallbladder dissection\n76:23-76:50  Calot triangle dissection\n76:50-85:17  Gallbladder dissection\n85:17-85:42  Gallbladder packaging\n85:42-90:45  Gallbladder dissection\n90:45-91:00  Preparation\n91:00-91:54  Gallbladder packaging\n91:54-92:39  Preparation\n92:39-93:37  Cleaning and coagulation\n93:37-93:55  Preparation\n93:55-94:17  Cleaning and coagulation\n94:17-95:20  Gallbladder packaging\n95:20-95:42  Gallbladder dissection\n95:42-96:10  Preparation\n96:10-96:32  Gallbladder packaging\n96:32-96:49  Preparation\n96:49-97:13  Gallbladder retraction\n97:13-98:03  Gallbladder packaging\n98:03-98:21  Gallbladder retraction\n98:21-99:25  Gallbladder packaging\n99:25-99:53  Gallbladder retraction",
+ "units": [
+  {
+   "line": 4,
+   "text": "Preparation (00:00 - 01:18)",
+   "score": 0.9728
+  },
+  {
+   "line": 5,
+   "text": "Insertion of trocars and establishment of pneumoperitoneum.",
+   "score": 0.0082
+  },
+  {
+   "line": 6,
+   "text": "Identification and marking of the gallbladder.",
+   "score": 0.1241
+  },
+  {
+   "line": 7,
+   "text": "Preparation of the surgical field.",
+   "score": 0.3142
+  },
+  {
+   "line": 9,
+   "text": "Calot Triangle Dissection (01:18 - 03:00)",
+   "score": 0.8994
+  },
+  {
+   "line": 10,
+   "text": "Identification and dissection of the cystic artery and cystic duct.",
+   "score": 0.0565
+  },
+  {
+   "line": 11,
+   "text": "Careful dissection to avoid injury to the common bile duct and hepatic artery.",
+   "score": 0.007
+  },
+  {
+   "line": 13,
+   "text": "Preparation (03:00 - 03:44)",
+   "score": 0.9138
+  },
+  {
+   "line": 14,
+   "text": "Preparation of the surgical instruments.",
+   "score": 0.2869
+  },
+  {
+   "line": 15,
+   "text": "Verification of the dissection plane.",
+   "score": 0.1289
+  },
+  {
+   "line": 17,
+   "text": "Calot Triangle Dissection (03:44 - 05:17)",
+   "score": 0.8123
+  },
+  {
+   "line": 18,
+   "text": "Continued dissection of the Calot triangle.",
+   "score": 0.4459
+  },
+  {
+   "line": 19,
+   "text": "Identification and ligation of the cystic artery and cystic duct.",
+   "score": 0.0147
+  },
+  {
+   "line": 21,
+   "text": "Preparation (05:17 - 06:05)",
+   "score": 0.9095
+  },
+  {
+   "line": 22,
+   "text": "Preparation of the surgical instruments.",
+   "score": 0.2869
+  },
+  {
+   "line": 23,
+   "text": "Verification of the dissection plane.",
+   "score": 0.1289
+  },
+  {
+   "line": 25,
+   "text": "Calot Triangle Dissection (06:05 - 06:20)",
+   "score": 0.7773
+  },
+  {
+   "line": 26,
+   "text": "Continued dissection of the Calot triangle.",
+   "score": 0.4459
+  },
+  {
+   "line": 27,
+   "text": "Identification and ligation of the cystic artery and cystic duct.",
+   "score": 0.0147
+  },
+  {
+   "line": 29,
+   "text": "Preparation (06:20 - 08:09)",
+   "score": 0.95
+  },
+  {
+   "line": 30,
+   "text": "Preparation of the surgical instruments.",
+   "score": 0.2869
+  },
+  {
+   "line": 31,
+   "text": "Verification of the dissection plane.",
+   "score": 0.1289
+  },
+  {
+   "line": 33,
+   "text": "Gallbladder Packaging (08:09 - 08:46)",
+   "score": 0.6481
+  },
+  {
+   "line": 34,
+   "text": "Placement of the gallbladder into a specimen bag.",
+   "score": 0.0503
+  },
+  {
+   "line": 35,
+   "text": "Verification of the gallbladder's removal.",
+   "score": 0.578
+  },
+  {
+   "line": 37,
+   "text": "Calot Triangle Dissection (08:46 - 09:27)",
+   "score": 0.9525
+  },
+  {
+   "line": 38,
+   "text": "Continued dissection of the Calot triangle.",
+   "score": 0.4459
+  },
+  {
+   "line": 39,
+   "text": "Identification and ligation of the cystic artery and cystic duct.",
+   "score": 0.0147
+  },
+  {
+   "line": 41,
+   "text": "Preparation (09:27 - 09:56)",
+   "score": 0.7547
+  },
+  {
+   "line": 42,
+   "text": "Preparation of the surgical instruments.",
+   "score": 0.2869
+  },
+  {
+   "line": 43,
+   "text": "Verification of the dissection plane.",
+   "score": 0.1289
+  },
+  {
+   "line": 45,
+   "text": "Calot Triangle Dissection (09:56 - 24:57)",
+   "score": 0.9596
+  },
+  {
+   "line": 46,
+   "text": "Continued dissection of the Calot triangle.",
+   "score": 0.4459
+  },
+  {
+   "line": 47,
+   "text": "Identification and ligation of the cystic artery and cystic duct.",
+   "score": 0.0147
+  },
+  {
+   "line": 49,
+   "text": "Gallbladder Dissection (24:57 - 25:28)",
+   "score": 0.9583
+  },
+  {
+   "line": 50,
+   "text": "Dissection of the gallbladder from the liver bed.",
+   "score": 0.0301
+  },
+  {
+   "line": 51,
+   "text": "Verification of the gallbladder's removal.",
+   "score": 0.578
+  },
+  {
+   "line": 53,
+   "text": "Calot Triangle Dissection (25:28 - 27:00)",
+   "score": 0.938
+  },
+  {
+   "line": 54,
+   "text": "Continued dissection of the Calot triangle.",
+   "score": 0.4459
+  },
+  {
+   "line": 55,
+   "text": "Identification and ligation of the cystic artery and cystic duct.",
+   "score": 0.0147
+  },
+  {
+   "line": 57,
+   "text": "Gallbladder Dissection (27:00 - 27:57)",
+   "score": 0.9475
+  },
+  {
+   "line": 58,
+   "text": "Dissection of the gallbladder from the liver bed.",
+   "score": 0.0301
+  },
+  {
+   "line": 59,
+   "text": "Verification of the gallbladder's removal.",
+   "score": 0.578
+  },
+  {
+   "line": 61,
+   "text": "Calot Triangle Dissection (27:57 - 29:49)",
+   "score": 0.9274
+  },
+  {
+   "line": 62,
+   "text": "Continued dissection of the Calot triangle.",
+   "score": 0.4459
+  },
+  {
+   "line": 63,
+   "text": "Identification and ligation of the cystic artery and cystic duct.",
+   "score": 0.0147
+  },
+  {
+   "line": 65,
+   "text": "Gallbladder Dissection (29:49 - 30:15)",
+   "score": 0.9214
+  },
+  {
+   "line": 66,
+   "text": "Dissection of the gallbladder from the liver bed.",
+   "score": 0.0301
+  },
+  {
+   "line": 67,
+   "text": "Verification of the gallbladder's removal.",
+   "score": 0.578
+  },
+  {
+   "line": 69,
+   "text": "Calot Triangle Dissection (30:15 - 32:37)",
+   "score": 0.8612
+  },
+  {
+   "line": 70,
+   "text": "Continued dissection of the Calot triangle.",
+   "score": 0.4459
+  },
+  {
+   "line": 71,
+   "text": "Identification and ligation of the cystic artery and cystic duct.",
+   "score": 0.0147
+  },
+  {
+   "line": 73,
+   "text": "Gallbladder Dissection (32:37 - 32:54)",
+   "score": 0.8794
+  },
+  {
+   "line": 74,
+   "text": "Dissection of the gallbladder from the liver bed.",
+   "score": 0.0301
+  },
+  {
+   "line": 75,
+   "text": "Verification of the gallbladder's removal.",
+   "score": 0.578
+  },
+  {
+   "line": 77,
+   "text": "Calot Triangle Dissection (32:54 - 34:48)",
+   "score": 0.9603
+  },
+  {
+   "line": 78,
+   "text": "Continued dissection of the Calot triangle.",
+   "score": 0.4459
+  },
+  {
+   "line": 79,
+   "text": "Identification and ligation of the cystic artery and cystic duct.",
+   "score": 0.0147
+  },
+  {
+   "line": 81,
+   "text": "Cleaning and Coagulation (34:48 - 35:04)",
+   "score": 0.9736
+  },
+  {
+   "line": 82,
+   "text": "Removal of any remaining tissue and coagulation of any bleeding points.",
+   "score": 0.1212
+  },
+  {
+   "line": 83,
+   "text": "Verification of the surgical site.",
+   "score": 0.1063
+  },
+  {
+   "line": 85,
+   "text": "Calot Triangle Dissection (35:04 - 35:54)",
+   "score": 0.5092
+  },
+  {
+   "line": 86,
+   "text": "Continued dissection of the Calot triangle.",
+   "score": 0.4459
+  },
+  {
+   "line": 87,
+   "text": "Identification and ligation of the cystic artery and cystic duct.",
+   "score": 0.0147
+  },
+  {
+   "line": 89,
+   "text": "Gallbladder Dissection (35:54 - 41:34)",
+   "score": 0.9343
+  },
+  {
+   "line": 90,
+   "text": "Dissection of the gallbladder from the liver bed.",
+   "score": 0.0301
+  },
+  {
+   "line": 91,
+   "text": "Verification of the gallbladder's removal.",
+   "score": 0.578
+  },
+  {
+   "line": 93,
+   "text": "Calot Triangle Dissection (41:34 - 42:17)",
+   "score": 0.9275
+  },
+  {
+   "line": 94,
+   "text": "Continued dissection of the Calot triangle.",
+   "score": 0.4459
+  },
+  {
+   "line": 95,
+   "text": "Identification and ligation of the cystic artery and cystic duct.",
+   "score": 0.0147
+  },
+  {
+   "line": 97,
+   "text": "Clipping and Cutting (42:17 - 42:45)",
+   "score": 0.9607
+  },
+  {
+   "line": 98,
+   "text": "Placement of clips and cutting of the cystic artery and cystic duct.",
+   "score": 0.0972
+  },
+  {
+   "line": 99,
+   "text": "Verification of the ligation and cutting.",
+   "score": 0.1472
+  },
+  {
+   "line": 101,
+   "text": "Cleaning and Coagulation (42:4",
+   "score": 0.8871
+  }
+ ],
+ "seconds": 27.69
+}

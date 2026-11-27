@@ -1,0 +1,254 @@
+{
+ "video": "video48",
+ "setup": "E",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "input_hash": "5e134cb12bd31a24",
+ "premise": "00:00-02:39  Preparation\n02:39-16:00  Calot triangle dissection\n16:00-16:16  Preparation\n16:16-17:36  Calot triangle dissection\n17:36-19:46  Clipping and cutting\n19:46-21:27  Gallbladder dissection\n21:27-22:09  Calot triangle dissection\n22:09-25:56  Gallbladder dissection\n25:56-26:35  Cleaning and coagulation\n26:35-28:24  Gallbladder packaging\n28:24-29:30  Cleaning and coagulation\n29:30-30:34  Gallbladder retraction",
+ "units": [
+  {
+   "line": 4,
+   "text": "Preparation (00:00 - 02:39)",
+   "score": 0.9696
+  },
+  {
+   "line": 5,
+   "text": "Insertion of trocars and establishment of pneumoperitoneum.",
+   "score": 0.0063
+  },
+  {
+   "line": 6,
+   "text": "Identification and marking of the gallbladder.",
+   "score": 0.1488
+  },
+  {
+   "line": 7,
+   "text": "Preparation of the surgical field.",
+   "score": 0.6322
+  },
+  {
+   "line": 9,
+   "text": "Calot Triangle Dissection (02:39 - 16:00)",
+   "score": 0.9543
+  },
+  {
+   "line": 10,
+   "text": "Identification and dissection of the cystic artery and cystic duct.",
+   "score": 0.0444
+  },
+  {
+   "line": 11,
+   "text": "Careful dissection to avoid injury to the intrahepatic bile ducts and the right hepatic artery.",
+   "score": 0.0141
+  },
+  {
+   "line": 13,
+   "text": "Preparation (16:00 - 16:16)",
+   "score": 0.967
+  },
+  {
+   "line": 14,
+   "text": "Preparation of the surgical instruments for the next phase.",
+   "score": 0.073
+  },
+  {
+   "line": 16,
+   "text": "Calot Triangle Dissection (16:16 - 17:36)",
+   "score": 0.9465
+  },
+  {
+   "line": 17,
+   "text": "Continued dissection of the Calot triangle to ensure complete exposure of the cystic structures.",
+   "score": 0.0206
+  },
+  {
+   "line": 19,
+   "text": "Clipping and Cutting (17:36 - 19:46)",
+   "score": 0.9704
+  },
+  {
+   "line": 20,
+   "text": "Placement of clips on the cystic duct and artery.",
+   "score": 0.0683
+  },
+  {
+   "line": 21,
+   "text": "Cutting of the cystic duct and artery.",
+   "score": 0.0641
+  },
+  {
+   "line": 23,
+   "text": "Gallbladder Dissection (19:46 - 21:27)",
+   "score": 0.9034
+  },
+  {
+   "line": 24,
+   "text": "Dissection of the gallbladder from the liver bed.",
+   "score": 0.0417
+  },
+  {
+   "line": 25,
+   "text": "Careful dissection to avoid injury to the underlying structures.",
+   "score": 0.0254
+  },
+  {
+   "line": 27,
+   "text": "Calot Triangle Dissection (21:27 - 22:09)",
+   "score": 0.8279
+  },
+  {
+   "line": 28,
+   "text": "Final dissection of the Calot triangle to ensure complete separation of the gallbladder from the liver bed.",
+   "score": 0.0499
+  },
+  {
+   "line": 30,
+   "text": "Gallbladder Dissection (22:09 - 25:56)",
+   "score": 0.9202
+  },
+  {
+   "line": 31,
+   "text": "Complete dissection of the gallbladder from the liver bed.",
+   "score": 0.0602
+  },
+  {
+   "line": 32,
+   "text": "Careful dissection to avoid injury to the underlying structures.",
+   "score": 0.0254
+  },
+  {
+   "line": 34,
+   "text": "Cleaning and Coagulation (25:56 - 26:35)",
+   "score": 0.944
+  },
+  {
+   "line": 35,
+   "text": "Removal of any remaining tissue and coagulation of any bleeding points.",
+   "score": 0.1383
+  },
+  {
+   "line": 36,
+   "text": "Verification of hemostasis.",
+   "score": 0.0721
+  },
+  {
+   "line": 38,
+   "text": "Gallbladder Packaging (26:35 - 28:24)",
+   "score": 0.7997
+  },
+  {
+   "line": 39,
+   "text": "Placement of the gallbladder into a specimen bag.",
+   "score": 0.1117
+  },
+  {
+   "line": 40,
+   "text": "Ensuring the gallbladder is securely packaged and ready for removal.",
+   "score": 0.4841
+  },
+  {
+   "line": 42,
+   "text": "Cleaning and Coagulation (28:24 - 29:30)",
+   "score": 0.8695
+  },
+  {
+   "line": 43,
+   "text": "Final cleaning of the surgical field.",
+   "score": 0.1969
+  },
+  {
+   "line": 44,
+   "text": "Verification of hemostasis and removal of any remaining tissue.",
+   "score": 0.0357
+  },
+  {
+   "line": 46,
+   "text": "Gallbladder Retraction (29:30 - 30:34)",
+   "score": 0.9553
+  },
+  {
+   "line": 47,
+   "text": "Retraction of the gallbladder to ensure a clear view of the surgical site.",
+   "score": 0.0036
+  },
+  {
+   "line": 48,
+   "text": "Verification of hemostasis and removal of any remaining tissue.",
+   "score": 0.0357
+  },
+  {
+   "line": 51,
+   "text": "Laparoscopic trocars and cannulas",
+   "score": 0.0094
+  },
+  {
+   "line": 52,
+   "text": "Laparoscopic scissors and forceps",
+   "score": 0.067
+  },
+  {
+   "line": 53,
+   "text": "Clips and clip applier",
+   "score": 0.8526
+  },
+  {
+   "line": 54,
+   "text": "Bipolar cautery",
+   "score": 0.0321
+  },
+  {
+   "line": 55,
+   "text": "Specimen bag",
+   "score": 0.024
+  },
+  {
+   "line": 56,
+   "text": "Hemostatic forceps",
+   "score": 0.0129
+  },
+  {
+   "line": 57,
+   "text": "Suction device",
+   "score": 0.5903
+  },
+  {
+   "line": 60,
+   "text": "The gallbladder was found to be inflamed and distended.",
+   "score": 0.0427
+  },
+  {
+   "line": 61,
+   "text": "The cystic artery and duct were clearly visible and were clipped and divided without any complications.",
+   "score": 0.0206
+  },
+  {
+   "line": 62,
+   "text": "The liver bed and surrounding structures were intact without any visible damage.",
+   "score": 0.0109
+  },
+  {
+   "line": 63,
+   "text": "The gallbladder was successfully removed without any significant bleeding or other complications.",
+   "score": 0.0449
+  },
+  {
+   "line": 66,
+   "text": "Estimated blood loss: 50 mL",
+   "score": 0.0086
+  },
+  {
+   "line": 69,
+   "text": "None observed",
+   "score": 0.0421
+  },
+  {
+   "line": 72,
+   "text": "The gallbladder was successfully removed and placed in a specimen bag for histopathological examination.",
+   "score": 0.0283
+  }
+ ],
+ "seconds": 1.5
+}

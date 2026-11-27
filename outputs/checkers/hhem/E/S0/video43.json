@@ -1,0 +1,269 @@
+{
+ "video": "video43",
+ "setup": "E",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "input_hash": "f20786efe351b6f2",
+ "premise": "00:00-01:31  Preparation\n01:31-16:33  Calot triangle dissection\n16:33-17:12  Clipping and cutting\n17:12-18:49  Calot triangle dissection\n18:49-20:34  Clipping and cutting\n20:34-21:11  Cleaning and coagulation\n21:11-21:32  Calot triangle dissection\n21:32-27:55  Gallbladder dissection\n27:55-30:17  Cleaning and coagulation\n30:17-31:30  Gallbladder packaging\n31:30-33:32  Cleaning and coagulation\n33:32-39:22  Gallbladder retraction",
+ "units": [
+  {
+   "line": 4,
+   "text": "Preparation (00:00 - 01:31)",
+   "score": 0.9771
+  },
+  {
+   "line": 5,
+   "text": "Insertion of trocars and cannulas.",
+   "score": 0.006
+  },
+  {
+   "line": 6,
+   "text": "Establishment of pneumoperitoneum.",
+   "score": 0.0319
+  },
+  {
+   "line": 7,
+   "text": "Identification of the gallbladder and surrounding structures.",
+   "score": 0.1575
+  },
+  {
+   "line": 9,
+   "text": "Calot Triangle Dissection (01:31 - 16:33)",
+   "score": 0.9544
+  },
+  {
+   "line": 10,
+   "text": "Identification and dissection of the cystic artery and cystic duct.",
+   "score": 0.0587
+  },
+  {
+   "line": 11,
+   "text": "Careful dissection to avoid injury to the intrahepatic bile ducts and the right hepatic artery.",
+   "score": 0.0186
+  },
+  {
+   "line": 13,
+   "text": "Clipping and Cutting (16:33 - 17:12)",
+   "score": 0.9597
+  },
+  {
+   "line": 14,
+   "text": "Placement of clips on the cystic duct and artery.",
+   "score": 0.0975
+  },
+  {
+   "line": 15,
+   "text": "Cutting of the cystic duct and artery.",
+   "score": 0.0948
+  },
+  {
+   "line": 17,
+   "text": "Calot Triangle Dissection (17:12 - 18:49)",
+   "score": 0.9192
+  },
+  {
+   "line": 18,
+   "text": "Further dissection of the Calot triangle to ensure complete separation of the gallbladder from the liver bed.",
+   "score": 0.0569
+  },
+  {
+   "line": 20,
+   "text": "Clipping and Cutting (18:49 - 20:34)",
+   "score": 0.97
+  },
+  {
+   "line": 21,
+   "text": "Additional clips may be placed if necessary.",
+   "score": 0.2165
+  },
+  {
+   "line": 22,
+   "text": "Cutting of any remaining tissue to ensure complete separation of the gallbladder.",
+   "score": 0.0764
+  },
+  {
+   "line": 24,
+   "text": "Cleaning and Coagulation (20:34 - 21:11)",
+   "score": 0.9559
+  },
+  {
+   "line": 25,
+   "text": "Removal of any remaining tissue and debris.",
+   "score": 0.0584
+  },
+  {
+   "line": 26,
+   "text": "Coagulation of any bleeding points.",
+   "score": 0.3259
+  },
+  {
+   "line": 28,
+   "text": "Calot Triangle Dissection (21:11 - 21:32)",
+   "score": 0.8724
+  },
+  {
+   "line": 29,
+   "text": "Final dissection to ensure complete separation of the gallbladder from the liver bed.",
+   "score": 0.0896
+  },
+  {
+   "line": 31,
+   "text": "Gallbladder Dissection (21:32 - 27:55)",
+   "score": 0.9383
+  },
+  {
+   "line": 32,
+   "text": "Careful dissection of the gallbladder from the liver bed.",
+   "score": 0.0672
+  },
+  {
+   "line": 33,
+   "text": "Identification and dissection of the hepaticocholedochal ligament.",
+   "score": 0.1296
+  },
+  {
+   "line": 35,
+   "text": "Cleaning and Coagulation (27:55 - 30:17)",
+   "score": 0.9279
+  },
+  {
+   "line": 36,
+   "text": "Removal of any remaining tissue and debris.",
+   "score": 0.0584
+  },
+  {
+   "line": 37,
+   "text": "Coagulation of any bleeding points.",
+   "score": 0.3259
+  },
+  {
+   "line": 39,
+   "text": "Gallbladder Packaging (30:17 - 31:30)",
+   "score": 0.8205
+  },
+  {
+   "line": 40,
+   "text": "Placement of the gallbladder into a specimen bag.",
+   "score": 0.1432
+  },
+  {
+   "line": 41,
+   "text": "Ensuring the gallbladder is securely packaged.",
+   "score": 0.3887
+  },
+  {
+   "line": 43,
+   "text": "Cleaning and Coagulation (31:30 - 33:32)",
+   "score": 0.9215
+  },
+  {
+   "line": 44,
+   "text": "Removal of any remaining tissue and debris.",
+   "score": 0.0584
+  },
+  {
+   "line": 45,
+   "text": "Coagulation of any bleeding points.",
+   "score": 0.3259
+  },
+  {
+   "line": 47,
+   "text": "Gallbladder Retraction (33:32 - 39:22)",
+   "score": 0.9527
+  },
+  {
+   "line": 48,
+   "text": "Retraction of the gallbladder to ensure complete separation from the liver bed.",
+   "score": 0.0233
+  },
+  {
+   "line": 49,
+   "text": "Final inspection of the liver bed for any residual tissue.",
+   "score": 0.0431
+  },
+  {
+   "line": 52,
+   "text": "Trocars and Cannulas",
+   "score": 0.0142
+  },
+  {
+   "line": 53,
+   "text": "Surgical Instruments:",
+   "score": 0.4018
+  },
+  {
+   "line": 54,
+   "text": "Laparoscopic scissors",
+   "score": 0.3993
+  },
+  {
+   "line": 55,
+   "text": "Laparoscopic forceps",
+   "score": 0.0131
+  },
+  {
+   "line": 56,
+   "text": "Laparoscopic clips",
+   "score": 0.7183
+  },
+  {
+   "line": 57,
+   "text": "Bipolar forceps",
+   "score": 0.0158
+  },
+  {
+   "line": 58,
+   "text": "Specimen bag",
+   "score": 0.0349
+  },
+  {
+   "line": 59,
+   "text": "Laparoscopic suction device",
+   "score": 0.1218
+  },
+  {
+   "line": 62,
+   "text": "The gallbladder was found to be inflamed and adherent to the liver bed.",
+   "score": 0.008
+  },
+  {
+   "line": 63,
+   "text": "The cystic artery and duct were clearly identified and dissected.",
+   "score": 0.0189
+  },
+  {
+   "line": 64,
+   "text": "No significant bleeding points were encountered during the procedure.",
+   "score": 0.1276
+  },
+  {
+   "line": 65,
+   "text": "The liver bed appeared clean and free of any residual tissue.",
+   "score": 0.0238
+  },
+  {
+   "line": 68,
+   "text": "Estimated blood loss: 50 mL",
+   "score": 0.0092
+  },
+  {
+   "line": 71,
+   "text": "None observed during the procedure.",
+   "score": 0.042
+  },
+  {
+   "line": 74,
+   "text": "The gallbladder was successfully removed and placed in a specimen bag.",
+   "score": 0.0788
+  },
+  {
+   "line": 74,
+   "text": "The bag was sealed and removed from the abdomen.",
+   "score": 0.1748
+  }
+ ],
+ "seconds": 2.42
+}

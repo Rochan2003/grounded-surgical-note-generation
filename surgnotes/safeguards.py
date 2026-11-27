@@ -214,4 +214,70 @@ def run_s12(model, setup, cfg):
             "filter": info}
 
 
-SAFEGUARDS = {"S0": run_s0, "S1": run_s1, "S2": run_s2, "S2L": run_s2_low, "S3": run_s3, "S12": run_s12}
+CORRECTED = re.compile(r"corrected\s+(?:operative\s+)?note\b[ \t*#:]*", re.I)
+
+
+def split_review(text):
+    """Split the review into the flagged sentences and the corrected note"""
+    m = CORRECTED.search(text)
+    if not m:
+        return text.strip(), None
+    return text[:m.start()].strip(" \t\n*#"), text[m.end():].strip() or None
+
+
+NOTHING_FLAGGED = re.compile(r"(none\b|no unsupported|there are no|all (?:of )?(?:the )?sentences)", re.I)
+
+
+def flagged_lines(listed):
+    """Sentences the review listed as unsupported"""
+    out = []
+    for line in listed.splitlines():
+        s = re.sub(r"^unsupported\W*", "", line.strip(" \t*#-•"), flags=re.I).strip(" *")
+        if s and not NOTHING_FLAGGED.match(s):
+            out.append(s)
+    return out
+
+
+def body_lines(text):
+    """The note's lines without blank lines or # headings (a review often drops the title)"""
+    return [" ".join(l.split()) for l in text.splitlines() if l.strip() and not l.strip().startswith("#")]
+
+
+def same_text(a, b):
+    return body_lines(a) == body_lines(b)
+
+
+def words(text):
+    return " ".join(re.findall(r"[a-z0-9]+", text.lower()))
+
+
+def drop_flagged(note, flags):
+    """Remove lines with a flagged sentence (when there's no corrected note)"""
+    keys = [words(f) for f in flags if len(words(f)) >= 20]
+    return "\n".join(l for l in note.splitlines() if not any(k in words(l) for k in keys))
+
+
+def review(model, messages, setup, cfg):
+    """One review call on the S0 note (S4a, S4b). The S0 call is reused but still counted"""
+    draft = setup["draft"]
+    r = model.ask(messages, images_of(setup), cfg["models"]["max_tokens_review"])
+    listed, corrected = split_review(r["text"])
+    flags = flagged_lines(listed)
+    note = corrected if corrected is not None else drop_flagged(draft["note"], flags)
+    return {"calls": [dict(draft["calls"][0], name="note", reused=True), call_record("review", r)],
+            "draft": draft["note"], "review": r["text"], "flagged": flags, "corrected": corrected is not None,
+            "changed": not same_text(note, draft["note"]), "note": note}
+
+
+def run_s4a(model, setup, cfg):
+    """S4a: the writer checks its own S0 note in the same conversation"""
+    return review(model, prompts.self_review_messages(setup, setup["draft"]["note"]), setup, cfg)
+
+
+def run_s4b(model, setup, cfg):
+    """S4b: a fresh conversation checks the S0 note"""
+    return review(model, prompts.fresh_review_messages(setup, setup["draft"]["note"]), setup, cfg)
+
+
+SAFEGUARDS = {"S0": run_s0, "S1": run_s1, "S2": run_s2, "S2L": run_s2_low, "S3": run_s3, "S12": run_s12,
+              "S4a": run_s4a, "S4b": run_s4b}

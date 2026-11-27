@@ -3,6 +3,7 @@
 python scripts/run_notes.py --setups A,B,C,D --safeguards S0,S1,S3 --videos test
 python scripts/run_notes.py --setups A,C --safeguards S0 --sample uniform
 python scripts/run_notes.py --setups C,D --safeguards S2,S2L   (needs s2_numbers.json)
+python scripts/run_notes.py --setups A,B,C,D,E --safeguards S4a,S4b   (reviews the S0 notes)
 """
 import argparse
 import json
@@ -20,6 +21,7 @@ from surgnotes.safeguards import SAFEGUARDS
 from surgnotes.setups import build_setup, check_setup, detector_timeline
 
 S2_FAMILY = ("S2", "S2L", "S12")
+REVIEWS = ("S4a", "S4b")
 
 def video_list(arg, data):
     split = json.loads((data / "splits.json").read_text())
@@ -73,6 +75,15 @@ def main():
                   "timeline": setup["timeline"]}
         if sg in S2_FAMILY:
             inputs.update(s2_prompts=prompts.S2_VERSION, s2=cfg["s2"])
+        if sg in REVIEWS:
+            # reviews reuse the S0 note, so S0 has to exist first
+            draft_path = note_path(cfg, s, args.sample, "S0", v)
+            if not draft_path.exists():
+                raise SystemExit(f"{sg} needs the S0 note first: {draft_path}")
+            draft = json.loads(draft_path.read_text())
+            setup = dict(setup, draft=draft)
+            inputs.update(review_prompts=prompts.S4_VERSION, max_tokens_review=cfg["models"]["max_tokens_review"],
+                          draft=draft["input_hash"])
         key = input_hash(inputs)
         path = note_path(cfg, s, args.sample, sg, v)
         if load_done(path, key):
@@ -92,6 +103,8 @@ def main():
                           "times": [round(f["time_shown"], 2) for f in setup["frames"]]},
             "seconds_total": round(time.time() - t0, 2),
         })
+        if sg in REVIEWS:
+            rec["review_version"] = prompts.S4_VERSION
         save(path, rec)
         done += 1
         capped = any(c.get("hit_cap") for c in rec["calls"])

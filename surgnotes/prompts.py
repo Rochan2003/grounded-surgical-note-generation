@@ -3,6 +3,7 @@ from .labels import PHASE_NAMES
 
 PROMPT_VERSION = "v1"
 S2_VERSION = "s2-v1"
+S4_VERSION = "s4-v1"
 
 TEMPLATE = (
     "Write the operative note with these sections:\n"
@@ -204,3 +205,32 @@ def clips_visible_messages(frames):
 def blind_messages():
     """Blind control: no video, no timeline"""
     return [{"role": "user", "content": "Write the operative note for a laparoscopic cholecystectomy.\n\n" + TEMPLATE}]
+
+
+# S4a and S4b use the same review request
+REVIEW = (
+    "Check the operative note above one sentence at a time against the frames and the timeline.\n"
+    "First, under the heading UNSUPPORTED:, list every sentence that the frames and the timeline do not "
+    "support, or write \"none\".\n"
+    "Then, under the heading CORRECTED NOTE:, write the note again with the same sections, removing or fixing "
+    "every unsupported sentence."
+)
+
+
+def self_review_messages(setup, note):
+    """S4a: review in the writer's own conversation"""
+    return note_messages(setup) + [
+        {"role": "assistant", "content": [{"type": "text", "text": note}]},
+        {"role": "user", "content": [{"type": "text", "text": REVIEW}]},
+    ]
+
+
+def fresh_review_messages(setup, note):
+    """S4b: review in a new conversation with the same frames and timeline"""
+    head = (f"You are checking the operative note for a laparoscopic cholecystectomy. Below are "
+            f"{len(setup['frames'])} frames sampled from the operation video in time order, each labelled with its "
+            "time in the video.")
+    tail = ("An automatic step detector produced this timeline of the operation:\n" + timeline_text(setup["timeline"])
+            + "\n\nThis operative note was written from these frames and this timeline:\n\n" + note + "\n\n" + REVIEW)
+    content = [{"type": "text", "text": head}] + frame_items(setup["frames"]) + [{"type": "text", "text": tail}]
+    return [{"role": "user", "content": content}]

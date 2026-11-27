@@ -2,6 +2,7 @@
 
 python scripts/run_checkers.py --checker hhem --setups A,B,C,D,E --videos test
 python scripts/run_checkers.py --checker judge --setups A,B,C,D,E --videos test
+python scripts/run_checkers.py --checker hhem --source S6r   (S6)
 """
 import argparse
 import json
@@ -27,6 +28,7 @@ def main():
     ap.add_argument("--checker", default="hhem", choices=["hhem", "judge"])
     ap.add_argument("--setups", default="A,B,C,D,E")
     ap.add_argument("--videos", default="test")
+    ap.add_argument("--source", default="S0", choices=["S0", "S6r"], help="the notes to check")
     ap.add_argument("--allow-battery", action="store_true")
     args = ap.parse_args()
 
@@ -42,7 +44,7 @@ def main():
     t_start = time.time()
     for s in args.setups.split(","):
         for v in videos:
-            src = out / "notes" / s / "S0" / f"{video_name(v)}.json"
+            src = out / "notes" / s / args.source / f"{video_name(v)}.json"
             if not src.exists():
                 missing += 1
                 continue
@@ -53,7 +55,7 @@ def main():
             key = input_hash({"checker": args.checker, "version": CHECKS_VERSION, "model": model_id,
                               "revision": HHEM_REVISION if args.checker == "hhem" else None,
                               "premise": premise, "note": rec["note"]})
-            path = out / "checkers" / args.checker / s / "S0" / f"{video_name(v)}.json"
+            path = out / "checkers" / args.checker / s / args.source / f"{video_name(v)}.json"
             if load_done(path, key):
                 skipped += 1
                 continue
@@ -78,8 +80,8 @@ def main():
             rec_out["seconds"] = round(time.time() - t0, 2)
             save(path, rec_out)
             done += 1
-            log(f"{args.checker} {s} {video_name(v)}: {flagged} of {len(units)} sentences flagged")
-    log(f"finished: {done} checked, {skipped} up to date, {missing} without an S0 note, "
+            log(f"{args.checker} {s} {args.source} {video_name(v)}: {flagged} of {len(units)} sentences flagged")
+    log(f"finished: {done} checked, {skipped} up to date, {missing} without an {args.source} note, "
         f"{(time.time() - t_start) / 60:.1f} min")
 
 

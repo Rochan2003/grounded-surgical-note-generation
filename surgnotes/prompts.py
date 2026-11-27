@@ -4,6 +4,7 @@ from .labels import PHASE_NAMES
 PROMPT_VERSION = "v1"
 S2_VERSION = "s2-v1"
 S4_VERSION = "s4-v1"
+S6_VERSION = "s6-v1"
 
 TEMPLATE = (
     "Write the operative note with these sections:\n"
@@ -159,13 +160,14 @@ def grouped_observations(setup, obs_lines, verdicts=None):
     return "\n".join(out)
 
 
-def write_from_observations_messages(setup, obs_lines, verdicts=None):
+def write_from_observations_messages(setup, obs_lines, verdicts=None, not_visible=False):
     """S1 write step (text only) from the grouped observations"""
     check = ""
     if verdicts:
         check = ("Each step also shows the verdict of your own check of that timeline line against the frames. "
                  "For a step marked unsupported, write what its frames show instead; add \"(uncertain)\" after "
                  "the name of a step marked uncertain.\n")
+    rule = NOT_VISIBLE + "\n\n" if not_visible else ""
     text = (
         "Below are observations made from frames of a laparoscopic cholecystectomy video. They are grouped "
         "under the steps of a timeline from an automatic step detector.\n\n"
@@ -175,7 +177,7 @@ def write_from_observations_messages(setup, obs_lines, verdicts=None):
         "step's group, for example:\n"
         "- Calot triangle dissection (05:19-26:06): a hook dissects tissue near the gallbladder (F9, F10).\n"
         "A sentence that cites no frame, more than three frames, or a frame from another step will be deleted. "
-        "Leave out any step whose frames show nothing that supports it.\n\n" + TEMPLATE
+        "Leave out any step whose frames show nothing that supports it.\n\n" + rule + TEMPLATE
     )
     return [{"role": "user", "content": text}]
 

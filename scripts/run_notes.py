@@ -4,6 +4,7 @@ python scripts/run_notes.py --setups A,B,C,D --safeguards S0,S1,S3 --videos test
 python scripts/run_notes.py --setups A,C --safeguards S0 --sample uniform
 python scripts/run_notes.py --setups C,D --safeguards S2,S2L   (needs s2_numbers.json)
 python scripts/run_notes.py --setups A,B,C,D,E --safeguards S4a,S4b   (reviews the S0 notes)
+python scripts/run_notes.py --setups A,B,C,D,E --safeguards S6w,S6r   (S6)
 """
 import argparse
 import json
@@ -20,8 +21,10 @@ from surgnotes.runs import Log, input_hash, load_done, preflight, save
 from surgnotes.safeguards import SAFEGUARDS
 from surgnotes.setups import build_setup, check_setup, detector_timeline
 
-S2_FAMILY = ("S2", "S2L", "S12")
-REVIEWS = ("S4a", "S4b")
+S2_FAMILY = ("S2", "S2L", "S12", "S6w")
+# reviews reuse a saved note (S4a and S4b the S0 note, S6r the S6w note)
+DRAFT_OF = {"S4a": "S0", "S4b": "S0", "S6r": "S6w"}
+
 
 def video_list(arg, data):
     split = json.loads((data / "splits.json").read_text())
@@ -33,6 +36,22 @@ def video_list(arg, data):
 def note_path(cfg, setup, sample, sg, v):
     folder = setup if sample == "phase" else f"{setup}-{sample}"
     return cfg["paths"]["outputs"] / "notes" / folder / sg / f"{video_name(v)}.json"
+
+
+def note_inputs(cfg, sg, setup, draft=None):
+    """Everything a note depends on (if the hash matches, the note is skipped)"""
+    inputs = {"prompts": prompts.PROMPT_VERSION, "model": cfg["models"]["writer"],
+              "max_tokens": cfg["models"]["max_tokens"], "safeguard": sg,
+              "frames": [(f["file"], f["time_shown"]) for f in setup["frames"]],
+              "timeline": setup["timeline"]}
+    if sg in S2_FAMILY:
+        inputs.update(s2_prompts=prompts.S2_VERSION, s2=cfg["s2"])
+    if sg == "S6w":
+        inputs.update(s6_prompts=prompts.S6_VERSION)
+    if draft is not None:
+        inputs.update(review_prompts=prompts.S4_VERSION, max_tokens_review=cfg["models"]["max_tokens_review"],
+                      draft=draft["input_hash"])
+    return inputs
 
 
 def main():
@@ -69,22 +88,14 @@ def main():
             tool_tl = detector_timeline(json.loads((detector_dir / f"{video_name(v)}.json").read_text()), sheet)
         setup = build_setup(s, sheet, frames, args.sample, tool_tl)
         check_setup(setup)
-        inputs = {"prompts": prompts.PROMPT_VERSION, "model": cfg["models"]["writer"],
-                  "max_tokens": cfg["models"]["max_tokens"], "safeguard": sg,
-                  "frames": [(f["file"], f["time_shown"]) for f in setup["frames"]],
-                  "timeline": setup["timeline"]}
-        if sg in S2_FAMILY:
-            inputs.update(s2_prompts=prompts.S2_VERSION, s2=cfg["s2"])
-        if sg in REVIEWS:
-            # reviews reuse the S0 note, so S0 has to exist first
-            draft_path = note_path(cfg, s, args.sample, "S0", v)
+        draft = None
+        if sg in DRAFT_OF:
+            draft_path = note_path(cfg, s, args.sample, DRAFT_OF[sg], v)
             if not draft_path.exists():
-                raise SystemExit(f"{sg} needs the S0 note first: {draft_path}")
+                raise SystemExit(f"{sg} needs the {DRAFT_OF[sg]} note first: {draft_path}")
             draft = json.loads(draft_path.read_text())
             setup = dict(setup, draft=draft)
-            inputs.update(review_prompts=prompts.S4_VERSION, max_tokens_review=cfg["models"]["max_tokens_review"],
-                          draft=draft["input_hash"])
-        key = input_hash(inputs)
+        key = input_hash(note_inputs(cfg, sg, setup, draft))
         path = note_path(cfg, s, args.sample, sg, v)
         if load_done(path, key):
             skipped += 1
@@ -103,8 +114,10 @@ def main():
                           "times": [round(f["time_shown"], 2) for f in setup["frames"]]},
             "seconds_total": round(time.time() - t0, 2),
         })
-        if sg in REVIEWS:
+        if sg in DRAFT_OF:
             rec["review_version"] = prompts.S4_VERSION
+        if sg == "S6w":
+            rec["s6_version"] = prompts.S6_VERSION
         save(path, rec)
         done += 1
         capped = any(c.get("hit_cap") for c in rec["calls"])

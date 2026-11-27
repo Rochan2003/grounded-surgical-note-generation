@@ -199,19 +199,30 @@ def run_s2_low(model, setup, cfg):
     return run_s2(model, setup, cfg, low=True)
 
 
-def run_s12(model, setup, cfg):
-    """S1+S2: observations, S2 check, then the S1 write with the verdicts"""
+def observe_check_write(model, setup, cfg, not_visible=False):
+    """Observations, S2 check, then the S1 write with the verdicts"""
     s2 = cfg["s2"]
     setup = with_confidence(setup, s2["typical"])
     obs_cost, lines = observe(model, setup, cfg["paths"]["outputs"] / "observations")
     check_cost, checks = check_lines(model, setup, s2["threshold"])
     verdicts = verdicts_of(checks)
-    note = model.ask(prompts.write_from_observations_messages(setup, lines, verdicts), [], cfg["models"]["max_tokens"])
+    note = model.ask(prompts.write_from_observations_messages(setup, lines, verdicts, not_visible), [],
+                     cfg["models"]["max_tokens"])
     filtered, info = citation_filter(note["text"], [f["time_shown"] for f in setup["frames"]])
     return {"calls": [dict(obs_cost, name="observe_frames"), check_cost, call_record("write", note)],
             "observations": "\n".join(lines), "checks": checks, "verdicts": verdicts,
             "confidences": [s["conf"] for s in setup["timeline"]], "note": filtered, "raw_note": note["text"],
             "filter": info}
+
+
+def run_s12(model, setup, cfg):
+    """S1+S2: observations, S2 check, then the S1 write with the verdicts"""
+    return observe_check_write(model, setup, cfg)
+
+
+def run_s6w(model, setup, cfg):
+    """S6, first stage: the S1+S2 write with the S3 rule added"""
+    return observe_check_write(model, setup, cfg, not_visible=True)
 
 
 CORRECTED = re.compile(r"corrected\s+(?:operative\s+)?note\b[ \t*#:]*", re.I)
@@ -258,13 +269,13 @@ def drop_flagged(note, flags):
 
 
 def review(model, messages, setup, cfg):
-    """One review call on the S0 note (S4a, S4b). The S0 call is reused but still counted"""
+    """One review call on a saved note (S4a, S4b, S6r). The draft's calls are reused but still counted"""
     draft = setup["draft"]
     r = model.ask(messages, images_of(setup), cfg["models"]["max_tokens_review"])
     listed, corrected = split_review(r["text"])
     flags = flagged_lines(listed)
     note = corrected if corrected is not None else drop_flagged(draft["note"], flags)
-    return {"calls": [dict(draft["calls"][0], name="note", reused=True), call_record("review", r)],
+    return {"calls": [dict(c, reused=True) for c in draft["calls"]] + [call_record("review", r)],
             "draft": draft["note"], "review": r["text"], "flagged": flags, "corrected": corrected is not None,
             "changed": not same_text(note, draft["note"]), "note": note}
 
@@ -279,5 +290,10 @@ def run_s4b(model, setup, cfg):
     return review(model, prompts.fresh_review_messages(setup, setup["draft"]["note"]), setup, cfg)
 
 
+def run_s6r(model, setup, cfg):
+    """S6, second stage: fresh review of the S6w note"""
+    return review(model, prompts.fresh_review_messages(setup, setup["draft"]["note"]), setup, cfg)
+
+
 SAFEGUARDS = {"S0": run_s0, "S1": run_s1, "S2": run_s2, "S2L": run_s2_low, "S3": run_s3, "S12": run_s12,
-              "S4a": run_s4a, "S4b": run_s4b}
+              "S4a": run_s4a, "S4b": run_s4b, "S6w": run_s6w, "S6r": run_s6r}

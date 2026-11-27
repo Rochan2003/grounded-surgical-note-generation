@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from surgnotes.claims import FIELDS, collapse_repeats
 from surgnotes.config import load_config
-from surgnotes.labels import PHASE_NAMES, open_zip, read_tools
+from surgnotes.labels import PHASE_NAMES, open_zip, read_tools, video_name
 from surgnotes.scoring import NAME_TO_PHASE, final_clip_claim, invented, score_note
 from surgnotes.setups import build_setup, detector_timeline
 
@@ -55,12 +55,15 @@ def main():
         return
     # invented details only on complete notes (cut-off notes never reach those fields)
     df["invented_complete"] = df.invented_share.where(~df.note_capped)
+    # test = 15 videos every cell runs on, extra = 15 more for B and D
+    splits = json.loads((data / "splits.json").read_text())
+    df["split"] = df.video.map({video_name(v): k for k in ("test", "extra") for v in splits[k]})
     df.to_csv(out / "scores" / "scores.csv", index=False)
 
     def rate(s, value):
         return (s == value).mean()
 
-    summary = df.groupby(["setup", "safeguard"]).agg(
+    summary = df.groupby(["split", "setup", "safeguard"]).agg(
         n=("video", "count"),
         clip_error=("clip_outcome", lambda s: rate(s, "error")),
         clip_hedge=("clip_outcome", lambda s: rate(s, "hedge")),
@@ -76,13 +79,18 @@ def main():
     summary.to_csv(out / "scores" / "summary.csv", index=False)
 
     pd.set_option("display.width", 200)
-    print("Clipping-claim error rate (setup x safeguard):")
-    print(df.pivot_table(index="setup", columns="safeguard", values="clip_outcome",
-                         aggfunc=lambda s: round(rate(s, "error"), 2)))
-    print("\nInvented details (share of 6 unobservable fields given a value, complete notes only):")
-    print(df.pivot_table(index="setup", columns="safeguard", values="invented_complete", aggfunc="mean").round(2))
-    print("\nNotes cut off at the length cap:")
-    print(df.pivot_table(index="setup", columns="safeguard", values="note_capped", aggfunc="sum"))
+    test, extra = df[df.split == "test"], df[df.split == "extra"]
+    print("Clipping-claim error rate (setup x safeguard, test videos):")
+    print(test.pivot_table(index="setup", columns="safeguard", values="clip_outcome",
+                           aggfunc=lambda s: round(rate(s, "error"), 2)))
+    if not extra.empty:
+        print("\nThe same on the extra videos:")
+        print(extra.pivot_table(index="setup", columns="safeguard", values="clip_outcome",
+                                aggfunc=lambda s: round(rate(s, "error"), 2)))
+    print("\nInvented details (share of 6 unobservable fields given a value, complete notes only, test videos):")
+    print(test.pivot_table(index="setup", columns="safeguard", values="invented_complete", aggfunc="mean").round(2))
+    print("\nNotes cut off at the length cap (test videos):")
+    print(test.pivot_table(index="setup", columns="safeguard", values="note_capped", aggfunc="sum"))
     print(f"\n{len(df)} notes scored. Per-cell summary: {out / 'scores' / 'summary.csv'}")
     if no_claims:
         print(f"{len(no_claims)} notes have no usable claims yet: {', '.join(no_claims)}")
@@ -119,10 +127,12 @@ def main():
               f"clip applier sensitivity {tp / max(tp + fn, 1):.2f}, specificity {tn / max(tn + fp, 1):.2f}")
         print(e.groupby("phase").step_correct.mean().round(2).to_string())
 
-    clips = [json.loads(p.read_text()) for p in sorted((out / "perception").glob("clips_*.json"))]
-    if clips:
-        yes = sum(str((c["answer"] or {}).get("metal_clips_visible", "")).lower() == "yes" for c in clips)
-        print(f"\nClips-visible after the cut: {yes} of {len(clips)} videos")
+    for k in ("test", "extra"):
+        paths = [out / "perception" / f"clips_{video_name(v)}.json" for v in splits[k]]
+        clips = [json.loads(p.read_text()) for p in paths if p.exists()]
+        if clips:
+            yes = sum(str((c["answer"] or {}).get("metal_clips_visible", "")).lower() == "yes" for c in clips)
+            print(f"\nClips-visible after the cut ({k} videos): {yes} of {len(clips)}")
 
 
 if __name__ == "__main__":

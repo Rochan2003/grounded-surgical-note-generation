@@ -1,0 +1,103 @@
+"""S5 checkers: HHEM and an LLM judge check the S0 note against the timeline"""
+import json
+import re
+
+HHEM_ID = "vectara/hallucination_evaluation_model"
+HHEM_REVISION = "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8"
+HHEM_THRESHOLD = 0.5  # cutoff from the model card, below = hallucinated
+CHECKS_VERSION = "c-v1"
+JUDGE_TOKENS = 400
+
+HEADING = re.compile(r"^\s*#")
+BULLET = re.compile(r"^\s*(?:[-*•]|\d+[.)])\s+")
+MARKS = re.compile(r"\*\*|__|`")
+SENTENCE_END = re.compile(r"(?<=[.!?])\s+(?=[A-Z(])")
+SECTION_TITLE = re.compile(r"^(?:\d+\.\s*)?(?:operative note|procedure steps\b.*|instruments(?: used)?|findings|"
+                           r"estimated blood loss|complications|specimen)\s*:?$", re.I)
+
+
+def plain(line):
+    return MARKS.sub("", BULLET.sub("", line)).strip()
+
+
+def note_units(note):
+    """Split a note into the sentences the checkers read (no headings)"""
+    units = []
+    for i, line in enumerate(note.splitlines()):
+        text = plain(line)
+        if not text or HEADING.match(line) or SECTION_TITLE.match(text):
+            continue
+        units += [{"line": i, "text": s.strip()} for s in SENTENCE_END.split(text) if s.strip()]
+    return units
+
+
+def drop_units(note, units, flagged):
+    """Remove the flagged sentences from the note (empty lines are dropped)"""
+    lines = note.splitlines()
+    by_line = {}
+    for k, u in enumerate(units):
+        by_line.setdefault(u["line"], []).append((u["text"], k in flagged))
+    out = []
+    for i, line in enumerate(lines):
+        parts = by_line.get(i)
+        if not parts or not any(f for _, f in parts):
+            out.append(line)
+            continue
+        kept = [t for t, f in parts if not f]
+        if kept:
+            prefix = BULLET.match(line)
+            out.append((prefix.group(0) if prefix else "") + " ".join(kept))
+    return "\n".join(out)
+
+
+def judge_messages(premise, sentences):
+    """Prompt for the LLM judge: the timeline and the numbered sentences"""
+    numbered = "\n".join(f"{k}. {s}" for k, s in enumerate(sentences, 1))
+    return [{"role": "user", "content": (
+        "Below is the timeline of a laparoscopic cholecystectomy from an automatic step detector, and the numbered "
+        "sentences of an operative note written for that operation.\n\n"
+        f"Timeline:\n{premise}\n\nSentences:\n{numbered}\n\n"
+        "For each sentence, decide whether the timeline supports it. Return JSON only, in this form: "
+        '{"unsupported": [the numbers of the sentences that the timeline does not support]}')}]
+
+
+def parse_judge(text, n):
+    """Indices of the sentences the judge flagged, ValueError if the reply is incomplete"""
+    m = re.search(r"\{.*\}", text, re.S)
+    if not m:
+        raise ValueError("no JSON object in the reply")
+    item = json.loads(m.group(0))
+    nums = item.get("unsupported") if isinstance(item, dict) else None
+    if not isinstance(nums, list) or not all(isinstance(k, int) and 1 <= k <= n for k in nums):
+        raise ValueError(f"\"unsupported\" must be a list of sentence numbers from 1 to {n}")
+    return sorted({k - 1 for k in nums})
+
+
+def judge(model, premise, sentences):
+    """One judge call per note, retried once on bad JSON"""
+    msgs = judge_messages(premise, sentences)
+    calls = []
+    for attempt in range(2):
+        r = model.ask(msgs, [], JUDGE_TOKENS)
+        calls.append(r)
+        try:
+            return parse_judge(r["text"], len(sentences)), calls
+        except (ValueError, json.JSONDecodeError) as e:
+            msgs = msgs + [{"role": "assistant", "content": r["text"]},
+                           {"role": "user", "content": f"That reply was not valid ({e}). Return the JSON again, fixed."}]
+    return None, calls
+
+
+class Hhem:
+    """HHEM-2.1-Open, run on the CPU"""
+
+    def __init__(self):
+        from transformers import AutoModelForSequenceClassification
+        self.model = AutoModelForSequenceClassification.from_pretrained(
+            HHEM_ID, trust_remote_code=True, revision=HHEM_REVISION).eval()
+
+    def scores(self, premise, sentences, batch=16):
+        out = []
+        for k in range(0, len(sentences), batch):
+            out += self.model.predict([(premise, s) for s in sentences[k:k + batch]]).tolist()
+        return [round(x, 4) for x in out]

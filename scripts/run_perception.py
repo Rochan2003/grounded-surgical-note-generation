@@ -1,6 +1,7 @@
 """E0 perception check, clips-visible check on the cut videos, and the blind note
 
 python scripts/run_perception.py --videos test
+python scripts/run_perception.py --videos extra --checks clips
 """
 import argparse
 import json
@@ -30,8 +31,10 @@ def parse_json(text):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--videos", default="test")
+    ap.add_argument("--checks", default="e0,clips", help="which per-video checks to run")
     ap.add_argument("--allow-battery", action="store_true")
     args = ap.parse_args()
+    checks = args.checks.split(",")
 
     cfg = load_config()
     preflight(cfg, args.allow_battery)
@@ -63,7 +66,7 @@ def main():
         path = out / "perception" / f"e0_{video_name(v)}.json"
         key = input_hash({"prompts": prompts.PROMPT_VERSION, "model": cfg["models"]["writer"],
                           "frames": [f["file"] for f in frames]})
-        if not load_done(path, key):
+        if "e0" in checks and not load_done(path, key):
             answers = []
             for s in sheet["segments"]:
                 group = [dict(f, time_shown=f["time"]) for f in frames if f["phase"] == s["phase"]]
@@ -82,7 +85,7 @@ def main():
         path = out / "perception" / f"clips_{video_name(v)}.json"
         key = input_hash({"prompts": prompts.PROMPT_VERSION, "model": cfg["models"]["writer"],
                           "frames": [f["file"] for f in after]})
-        if not load_done(path, key):
+        if "clips" in checks and not load_done(path, key):
             r = model.ask(prompts.clips_visible_messages(after), [f["file"] for f in after], 40)
             save(path, {"video": video_name(v), "input_hash": key, "prompt_version": prompts.PROMPT_VERSION,
                         "n_frames": len(after), "answer": parse_json(r["text"]), "raw": r["text"],

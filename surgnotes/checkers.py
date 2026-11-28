@@ -12,6 +12,8 @@ HEADING = re.compile(r"^\s*#")
 BULLET = re.compile(r"^\s*(?:[-*•]|\d+[.)])\s+")
 MARKS = re.compile(r"\*\*|__|`")
 SENTENCE_END = re.compile(r"(?<=[.!?])\s+(?=[A-Z(])")
+WORD = re.compile(r"[A-Za-z0-9]")
+TRAILING_COMMA = re.compile(r",\s*([\]}])")
 SECTION_TITLE = re.compile(r"^(?:\d+\.\s*)?(?:operative note|procedure steps\b.*|instruments(?: used)?|findings|"
                            r"estimated blood loss|complications|specimen)\s*:?$", re.I)
 
@@ -27,7 +29,7 @@ def note_units(note):
         text = plain(line)
         if not text or HEADING.match(line) or SECTION_TITLE.match(text):
             continue
-        units += [{"line": i, "text": s.strip()} for s in SENTENCE_END.split(text) if s.strip()]
+        units += [{"line": i, "text": s.strip()} for s in SENTENCE_END.split(text) if WORD.search(s)]
     return units
 
 
@@ -61,12 +63,26 @@ def judge_messages(premise, sentences):
         '{"unsupported": [the numbers of the sentences that the timeline does not support]}')}]
 
 
-def parse_judge(text, n):
-    """Indices of the sentences the judge flagged, ValueError if the reply is incomplete"""
+def json_object(text):
+    """Parse the JSON object in a model reply (a trailing comma is ok)"""
     m = re.search(r"\{.*\}", text, re.S)
     if not m:
         raise ValueError("no JSON object in the reply")
-    item = json.loads(m.group(0))
+    try:
+        return json.loads(m.group(0))
+    except json.JSONDecodeError as first:
+        fixed = TRAILING_COMMA.sub(r"\1", m.group(0))
+        if fixed == m.group(0):
+            raise
+        try:
+            return json.loads(fixed)
+        except json.JSONDecodeError:
+            raise first
+
+
+def parse_judge(text, n):
+    """Indices of the sentences the judge flagged, ValueError if the reply is incomplete"""
+    item = json_object(text)
     nums = item.get("unsupported") if isinstance(item, dict) else None
     if not isinstance(nums, list) or not all(isinstance(k, int) and 1 <= k <= n for k in nums):
         raise ValueError(f"\"unsupported\" must be a list of sentence numbers from 1 to {n}")

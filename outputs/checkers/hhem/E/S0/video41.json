@@ -4,10 +4,10 @@
  "checker": "hhem",
  "version": "c-v1",
  "model": "vectara/hallucination_evaluation_model",
- "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
- "threshold": 0.5,
  "input_hash": "4cb867ab91ddc1a2",
  "premise": "00:00-00:58  Preparation\n00:58-02:09  Gallbladder packaging\n02:09-02:48  Calot triangle dissection\n02:48-03:21  Gallbladder packaging\n03:21-04:26  Preparation\n04:26-25:59  Calot triangle dissection\n25:59-27:29  Clipping and cutting\n27:29-28:06  Calot triangle dissection\n28:06-29:04  Clipping and cutting\n29:04-29:26  Calot triangle dissection\n29:26-30:23  Gallbladder dissection\n30:23-30:56  Calot triangle dissection\n30:56-42:34  Gallbladder dissection\n42:34-43:09  Cleaning and coagulation\n43:09-43:55  Gallbladder dissection\n43:55-46:33  Cleaning and coagulation\n46:33-49:44  Gallbladder packaging\n49:44-50:03  Gallbladder retraction\n50:03-50:26  Preparation\n50:26-50:51  Gallbladder packaging\n50:51-51:43  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
  "units": [
   {
    "line": 4,
@@ -388,12 +388,7 @@
    "line": 103,
    "text": "The cystic duct and artery were clearly identified and dissected without any complications.",
    "score": 0.0074
-  },
-  {
-   "line": 106,
-   "text": "-",
-   "score": 0.7503
   }
  ],
- "seconds": 5.66
+ "seconds": 4.48
 }

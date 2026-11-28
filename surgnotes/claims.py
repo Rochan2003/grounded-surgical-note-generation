@@ -2,6 +2,8 @@
 import json
 import re
 
+from .checkers import note_units
+
 STEPS = ["Preparation", "Calot triangle dissection", "Clipping and cutting", "Gallbladder dissection",
          "Gallbladder packaging", "Cleaning and coagulation", "Gallbladder retraction", "other"]
 CLAIMS = ["done", "not_shown", "uncertain", "silent"]
@@ -77,7 +79,16 @@ def validate(c):
     return c
 
 
+def empty_claims():
+    """Claims for a note with nothing left in it"""
+    return {"steps": [], "clipping": {"claim": "silent", "quote": ""}, "tools": [],
+            "unobservable": {f: "missing" for f in FIELDS}}
+
+
 def extract(model, note, max_tokens=1200):
+    if not note_units(note):
+        # only headings left, the model would just ask for the note
+        return empty_claims(), []
     msgs = extract_messages(note)
     calls = []
     for attempt in range(2):

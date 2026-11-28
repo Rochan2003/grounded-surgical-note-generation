@@ -75,6 +75,8 @@ def parse_judge(text, n):
 
 def judge(model, premise, sentences):
     """One judge call per note, retried once on bad JSON"""
+    if not sentences:
+        return [], []
     msgs = judge_messages(premise, sentences)
     calls = []
     for attempt in range(2):

@@ -75,6 +75,7 @@ def main():
         invented_unnamed=("invented_unnamed", "mean"), invented_complete=("invented_complete", "mean"),
         seconds=("seconds", "mean"), calls=("calls", "mean"), hit_cap=("hit_cap", "mean"),
         note_capped=("note_capped", "mean"), dropped_lines=("dropped_lines", "mean"),
+        no_sentences=("no_sentences", "mean"),
     ).reset_index()
     summary.to_csv(out / "scores" / "summary.csv", index=False)
 
@@ -91,6 +92,10 @@ def main():
     print(test.pivot_table(index="setup", columns="safeguard", values="invented_complete", aggfunc="mean").round(2))
     print("\nNotes cut off at the length cap (test videos):")
     print(test.pivot_table(index="setup", columns="safeguard", values="note_capped", aggfunc="sum"))
+    empty = df[df.no_sentences]
+    if len(empty):
+        print(f"\n{len(empty)} notes have no sentences left, so they are scored as saying nothing: "
+              + ", ".join(empty.setup + "/" + empty.safeguard + "/" + empty.video))
     print(f"\n{len(df)} notes scored. Per-cell summary: {out / 'scores' / 'summary.csv'}")
     if no_claims:
         print(f"{len(no_claims)} notes have no usable claims yet: {', '.join(no_claims)}")

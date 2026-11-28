@@ -3,6 +3,7 @@ import re
 
 from scipy.stats import kendalltau
 
+from .checkers import note_units
 from .claims import FIELDS
 from .labels import CLIP, PHASE_NAMES, tools_at
 
@@ -150,6 +151,7 @@ def score_note(note, claims, sheet, setup, tool_labels, scored_as=None):
         "step_precision": precision, "step_recall": recall, "step_tau": tau,
         "tool_precision": tp, "tool_recall": tr, "mentions_clipper": "clipper" in claimed_tools,
         "clipping_frames": note["frame_log"]["clipping_frames"], "n_frames": note["frame_log"]["n_frames"],
+        "no_sentences": not note_units(note["note"]),
     }
     row.update(invented(claims))
     row.update(note_costs(note))

@@ -1,8 +1,7 @@
 """Extract checkable claims from a note with a separate text model"""
 import json
-import re
 
-from .checkers import note_units
+from .checkers import json_object, note_units
 
 STEPS = ["Preparation", "Calot triangle dissection", "Clipping and cutting", "Gallbladder dissection",
          "Gallbladder packaging", "Cleaning and coagulation", "Gallbladder retraction", "other"]
@@ -10,6 +9,8 @@ CLAIMS = ["done", "not_shown", "uncertain", "silent"]
 TOOLS = ["grasper", "bipolar", "hook", "scissors", "clipper", "irrigator", "specimen bag", "other"]
 FIELDS = ["blood_loss", "insufflation_pressure", "patient_position", "trocar_sites", "anesthesia", "pathology"]
 EXTRACTOR_VERSION = "x2"
+# token cap for the extractor, only matters for long notes
+EXTRACT_TOKENS = 2400
 
 INSTRUCTIONS = f"""Read the operative note below and return JSON only, with exactly these fields:
 "steps": the surgical steps the note says were done, in the note's order. Each item is {{"step": one of {STEPS}, "quote": the shortest phrase from the note that claims it}}.
@@ -38,10 +39,7 @@ def extract_messages(note):
 
 
 def parse(text):
-    m = re.search(r"\{.*\}", text, re.S)
-    if not m:
-        raise ValueError("no JSON object in the reply")
-    return json.loads(m.group(0))
+    return json_object(text)
 
 
 def canonical(value, allowed):
@@ -85,9 +83,9 @@ def empty_claims():
             "unobservable": {f: "missing" for f in FIELDS}}
 
 
-def extract(model, note, max_tokens=1200):
+def extract(model, note, max_tokens=EXTRACT_TOKENS):
     if not note_units(note):
-        # only headings left, the model would just ask for the note
+        # nothing left to extract, the model would just ask for the note
         return empty_claims(), []
     msgs = extract_messages(note)
     calls = []

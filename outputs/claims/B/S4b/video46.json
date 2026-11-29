@@ -1,0 +1,103 @@
+{
+ "note_file": "B/S4b/video46.json",
+ "input_hash": "908ada77229a9453",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Identification of the gallbladder and surrounding structures."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the gallbladder and surrounding structures."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Complete dissection of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning of the surgical field to remove any residual tissue."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Final inspection of the surgical site."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and cystic duct were clearly identified and ligated."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic camera",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Laparoscopic needle driver",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Laparoscopic stapler",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic specimen retrieval bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Hemostatic forceps",
+    "name": "other"
+   },
+   {
+    "said": "Bipolar cautery",
+    "name": "bipolar"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Identification of the gallbladder and surrounding structures.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Identification and dissection of the gallbladder and surrounding structures.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Complete dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Placement of the gallbladder into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Cleaning of the surgical field to remove any residual tissue.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Final inspection of the surgical site.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery and cystic duct were clearly identified and ligated.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Laparoscopic needle driver\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Laparoscopic stapler\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic specimen retrieval bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Hemostatic forceps\", \"name\": \"other\"},\n    {\"said\": \"Bipolar cautery\", \"name\": \"bipolar\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 818,
+   "generation_tokens": 466,
+   "seconds": 19.74,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

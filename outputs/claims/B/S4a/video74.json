@@ -1,0 +1,95 @@
+{
+ "note_file": "B/S4a/video74.json",
+ "input_hash": "28aa0c3331df8d9c",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and establishment of pneumoperitoneum."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Identification and ligation of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Coagulation of any bleeding points using bipolar forceps and cautery."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a sterile specimen bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Verification of the absence of any residual tissue or bleeding."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Identification and ligation of the cystic artery and cystic duct."
+  },
+  "tools": [
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Hemostatic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Bipolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Laparoscopic needle driver",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic stapler",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "None",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "Gallbladder"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 1,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and establishment of pneumoperitoneum.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Identification and ligation of the cystic artery and cystic duct.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Coagulation of any bleeding points using bipolar forceps and cautery.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a sterile specimen bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Verification of the absence of any residual tissue or bleeding.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Identification and ligation of the cystic artery and cystic duct.\"\n  },\n  \"tools\": [\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Hemostatic clips\", \"name\": \"clipper\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Laparoscopic needle driver\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic stapler\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"None\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"Gallbladder\"\n  }\n}",
+   "prompt_tokens": 926,
+   "generation_tokens": 447,
+   "seconds": 18.75,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

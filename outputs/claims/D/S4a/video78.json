@@ -1,0 +1,103 @@
+{
+ "note_file": "D/S4a/video78.json",
+ "input_hash": "b509471e5926a833",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The patient is positioned in a supine position with a slight Trendelenburg tilt."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The cystic artery and cystic duct are isolated and clamped."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct and artery are clipped and divided."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is completely separated from the liver bed."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Any remaining bleeding points are coagulated using a bipolar forceps."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a sterile specimen bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure that the area is clean and free of any residual tissue."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery are clipped and divided."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Clips and clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "Suture and needle",
+    "name": "other"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Hemostatic forceps",
+    "name": "other"
+   },
+   {
+    "said": "Suction device",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "supine position with a slight Trendelenburg tilt",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "prepared for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The patient is positioned in a supine position with a slight Trendelenburg tilt.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The cystic artery and cystic duct are isolated and clamped.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery are clipped and divided.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is completely separated from the liver bed.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Any remaining bleeding points are coagulated using a bipolar forceps.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure that the area is clean and free of any residual tissue.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery are clipped and divided.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Clips and clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"Suture and needle\", \"name\": \"other\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Hemostatic forceps\", \"name\": \"other\"},\n    {\"said\": \"Suction device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"supine position with a slight Trendelenburg tilt\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"prepared for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1103,
+   "generation_tokens": 503,
+   "seconds": 20.76,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

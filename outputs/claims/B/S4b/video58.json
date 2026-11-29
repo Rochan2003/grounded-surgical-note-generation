@@ -1,0 +1,87 @@
+{
+ "note_file": "B/S4b/video58.json",
+ "input_hash": "ded01bb9acc60c82",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and establishment of pneumoperitoneum."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Complete dissection of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Coagulation of any visible bleeding points using bipolar forceps and cautery."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Final inspection of the surgical field for any remaining tissue."
+   },
+   {
+    "step": "other",
+    "quote": "No significant bleeding or other complications were observed during the dissection."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and cystic duct were clearly identified and ligated."
+  },
+  "tools": [
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "hemostatic forceps",
+    "name": "other"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "bipolar cautery",
+    "name": "other"
+   },
+   {
+    "said": "suction device",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Minimal blood loss, approximately 50 mL.",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and establishment of pneumoperitoneum.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Complete dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Coagulation of any visible bleeding points using bipolar forceps and cautery.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Final inspection of the surgical field for any remaining tissue.\"},\n    {\"step\": \"other\", \"quote\": \"No significant bleeding or other complications were observed during the dissection.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery and cystic duct were clearly identified and ligated.\"\n  },\n  \"tools\": [\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"hemostatic forceps\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"bipolar cautery\", \"name\": \"other\"},\n    {\"said\": \"suction device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal blood loss, approximately 50 mL.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 948,
+   "generation_tokens": 416,
+   "seconds": 17.77,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

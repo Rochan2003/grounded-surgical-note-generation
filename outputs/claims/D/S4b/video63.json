@@ -1,0 +1,95 @@
+{
+ "note_file": "D/S4b/video63.json",
+ "input_hash": "c09cbd3409fc2b27",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is visible, indicating the start of the preparation phase."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is visible, indicating the start of the dissection phase."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is visible, indicating the start of the clipping and cutting phase."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is visible, indicating the start of the dissection phase."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is visible, indicating the start of the packaging phase."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is visible, indicating the start of the cleaning and coagulation phase."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is visible, indicating the start of the retraction phase."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and cystic duct were clearly identified and ligated."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic camera",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Clips and clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "Bipolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Hemostatic forceps",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is visible, indicating the start of the preparation phase.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is visible, indicating the start of the dissection phase.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is visible, indicating the start of the clipping and cutting phase.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is visible, indicating the start of the dissection phase.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is visible, indicating the start of the packaging phase.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is visible, indicating the start of the cleaning and coagulation phase.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is visible, indicating the start of the retraction phase.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery and cystic duct were clearly identified and ligated.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Clips and clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"Bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Hemostatic forceps\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1272,
+   "generation_tokens": 487,
+   "seconds": 20.19,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

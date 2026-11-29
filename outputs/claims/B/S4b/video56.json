@@ -1,0 +1,103 @@
+{
+ "note_file": "B/S4b/video56.json",
+ "input_hash": "099c6f88032d2f74",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "None of these steps are supported by the frames and timeline."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "None of these steps are supported by the frames and timeline."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": ""
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": ""
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": ""
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and cystic duct were clearly visible and were divided without any complications."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Laparoscopic cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Laparoscopic retractor",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Laparoscopic hemostatic agent",
+    "name": "other"
+   },
+   {
+    "said": "Surgical gloves",
+    "name": "other"
+   },
+   {
+    "said": "Surgical drapes",
+    "name": "other"
+   },
+   {
+    "said": "Surgical lights",
+    "name": "other"
+   },
+   {
+    "said": "Surgical suction",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 4,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"None of these steps are supported by the frames and timeline.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"None of these steps are supported by the frames and timeline.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery and cystic duct were clearly visible and were divided without any complications.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Laparoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Laparoscopic retractor\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Laparoscopic hemostatic agent\", \"name\": \"other\"},\n    {\"said\": \"Surgical gloves\", \"name\": \"other\"},\n    {\"said\": \"Surgical drapes\", \"name\": \"other\"},\n    {\"said\": \"Surgical lights\", \"name\": \"other\"},\n    {\"said\": \"Surgical suction\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 818,
+   "generation_tokens": 431,
+   "seconds": 18.74,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

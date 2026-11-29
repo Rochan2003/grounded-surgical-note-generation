@@ -1,0 +1,95 @@
+{
+ "note_file": "D/S4b/video55.json",
+ "input_hash": "f5e9d4a878b71328",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Procedure Steps in Order (with approximate times)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification of the cystic duct"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Identification of the cystic duct"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Identification of the cystic duct"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Identification of the cystic duct"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Identification of the cystic duct"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Identification of the cystic duct"
+   },
+   {
+    "step": "other",
+    "quote": "Identification of the cystic duct"
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar",
+    "name": "bipolar"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "clipper",
+    "name": "clipper"
+   },
+   {
+    "said": "irrigator",
+    "name": "irrigator"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Procedure Steps in Order (with approximate times)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification of the cystic duct\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Identification of the cystic duct\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Identification of the cystic duct\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Identification of the cystic duct\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Identification of the cystic duct\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Identification of the cystic duct\"},\n    {\"step\": \"other\", \"quote\": \"Identification of the cystic duct\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar\", \"name\": \"bipolar\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clipper\", \"name\": \"clipper\"},\n    {\"said\": \"irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 420,
+   "generation_tokens": 378,
+   "seconds": 15.63,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

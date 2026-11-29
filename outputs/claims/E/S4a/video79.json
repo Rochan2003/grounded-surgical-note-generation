@@ -1,0 +1,115 @@
+{
+ "note_file": "E/S4a/video79.json",
+ "input_hash": "cc7bbf85ab01471c",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": ""
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon begins by dissecting the Calot triangle, which involves separating the gallbladder from the liver and the surrounding structures."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is carefully dissected from its attachments, ensuring that all ligaments and structures are divided safely."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon continues to dissect the Calot triangle, ensuring that all structures are adequately separated and that the gallbladder can be safely removed."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is clamped and cut at the base, ensuring that the blood supply is completely severed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged and secured, typically using a specimen bag, to ensure that it can be safely removed from the body."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is further dissected from the surrounding structures, ensuring that all ligaments and attachments are completely divided."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area is cleaned and any remaining bleeding points are coagulated to ensure hemostasis and prevent any post-operative complications."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is further dissected, ensuring that all structures are completely separated and that the base is fully exposed."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area is cleaned and any remaining bleeding points are coagulated to ensure hemostasis and prevent any post-operative complications."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged and secured, typically using a specimen bag, to ensure that it can be safely removed from the body."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": ""
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure that the area is clear and that the incisions can be closed without any obstruction."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder is clamped and cut at the base, ensuring that the blood supply is completely severed."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "clamps",
+    "name": "clipper"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Coagulation device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Lighting and camera",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "sent for histopathological examination to confirm the absence of any stones or other abnormalities"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 1,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon begins by dissecting the Calot triangle, which involves separating the gallbladder from the liver and the surrounding structures.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is carefully dissected from its attachments, ensuring that all ligaments and structures are divided safely.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon continues to dissect the Calot triangle, ensuring that all structures are adequately separated and that the gallbladder can be safely removed.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is clamped and cut at the base, ensuring that the blood supply is completely severed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged and secured, typically using a specimen bag, to ensure that it can be safely removed from the body.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is further dissected from the surrounding structures, ensuring that all ligaments and attachments are completely divided.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area is cleaned and any remaining bleeding points are coagulated to ensure hemostasis and prevent any post-operative complications.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is further dissected, ensuring that all structures are completely separated and that the base is fully exposed.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area is cleaned and any remaining bleeding points are coagulated to ensure hemostasis and prevent any post-operative complications.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged and secured, typically using a specimen bag, to ensure that it can be safely removed from the body.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure that the area is clear and that the incisions can be closed without any obstruction.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is clamped and cut at the base, ensuring that the blood supply is completely severed.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clamps\", \"name\": \"clipper\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Coagulation device\", \"name\": \"bipolar\"},\n    {\"said\": \"Lighting and camera\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"sent for histopathological examination to confirm the absence of any stones or other abnormalities\"\n  }\n}",
+   "prompt_tokens": 1192,
+   "generation_tokens": 724,
+   "seconds": 30.9,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

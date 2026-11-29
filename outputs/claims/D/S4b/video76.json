@@ -1,0 +1,99 @@
+{
+ "note_file": "D/S4b/video76.json",
+ "input_hash": "9ee1b5d725e46f52",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The patient is positioned in a supine position with a slight Trendelenburg tilt."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon makes an incision in the abdominal wall and places trocars for the laparoscopic instruments."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic artery and cystic duct are clamped and divided."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area is coagulated to ensure hemostasis."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgical site is closed with sutures."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and cystic duct were clearly visible and were ligated and divided without any complications."
+  },
+  "tools": [
+   {
+    "said": "trocars",
+    "name": "other"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "clips",
+    "name": "clipper"
+   },
+   {
+    "said": "sutures",
+    "name": "other"
+   },
+   {
+    "said": "suction device",
+    "name": "other"
+   },
+   {
+    "said": "irrigation device",
+    "name": "other"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "supine position with a slight Trendelenburg tilt",
+   "trocar_sites": "multiple",
+   "anesthesia": "not visible",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The patient is positioned in a supine position with a slight Trendelenburg tilt.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon makes an incision in the abdominal wall and places trocars for the laparoscopic instruments.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic artery and cystic duct are clamped and divided.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area is coagulated to ensure hemostasis.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgical site is closed with sutures.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery and cystic duct were clearly visible and were ligated and divided without any complications.\"\n  },\n  \"tools\": [\n    {\"said\": \"trocars\", \"name\": \"trocar_sites\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"sutures\", \"name\": \"other\"},\n    {\"said\": \"suction device\", \"name\": \"other\"},\n    {\"said\": \"irrigation device\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"supine position with a slight Trendelenburg tilt\",\n    \"trocar_sites\": \"multiple\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1110,
+   "generation_tokens": 472,
+   "seconds": 19.56,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

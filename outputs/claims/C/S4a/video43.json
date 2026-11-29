@@ -1,0 +1,103 @@
+{
+ "note_file": "C/S4a/video43.json",
+ "input_hash": "25a36f0fa4a2c994",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Division of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Division of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Ensuring the gallbladder is completely contained within the bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Verification of hemostasis."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Verification of the retraction and hemostasis."
+   },
+   {
+    "step": "other",
+    "quote": "Placement of retraction sutures to maintain retraction of the liver and other structures."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and cystic duct were clearly identified and divided without any complications."
+  },
+  "tools": [
+   {
+    "said": "trocar and cannula",
+    "name": "other"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "suturing device",
+    "name": "other"
+   },
+   {
+    "said": "retractor",
+    "name": "other"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "suction device",
+    "name": "other"
+   },
+   {
+    "said": "hemostatic forceps",
+    "name": "other"
+   },
+   {
+    "said": "needle driver",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "multiple",
+   "anesthesia": "missing",
+   "pathology": "submitted for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Division of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Division of the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Ensuring the gallbladder is completely contained within the bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Verification of hemostasis.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Verification of the retraction and hemostasis.\"},\n    {\"step\": \"other\", \"quote\": \"Placement of retraction sutures to maintain retraction of the liver and other structures.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The cystic artery and cystic duct were clearly identified and divided without any complications.\"},\n  \"tools\": [\n    {\"said\": \"trocar and cannula\", \"name\": \"trocar_sites\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"suturing device\", \"name\": \"other\"},\n    {\"said\": \"retractor\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"suction device\", \"name\": \"other\"},\n    {\"said\": \"hemostatic forceps\", \"name\": \"other\"},\n    {\"said\": \"needle driver\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"multiple\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"submitted for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1045,
+   "generation_tokens": 453,
+   "seconds": 19.05,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

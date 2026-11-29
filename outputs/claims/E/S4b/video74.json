@@ -1,0 +1,147 @@
+{
+ "note_file": "E/S4b/video74.json",
+ "input_hash": "15fafc4e7d35aef3",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and establishment of pneumoperitoneum."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of clips to secure the cystic artery and duct."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Continued dissection of the Calot triangle to ensure complete separation of the gallbladder from the liver and other structures."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Careful dissection of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Final dissection of the Calot triangle to ensure complete separation of the gallbladder from the liver and other structures."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of additional clips to secure the cystic artery and duct."
+   },
+   {
+    "step": "Preparation",
+    "quote": "Preparation of the gallbladder for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Removal of the gallbladder and surrounding debris."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of additional clips to secure the cystic artery and duct."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Removal of the gallbladder and surrounding debris."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of additional clips to secure the cystic artery and duct."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Removal of the gallbladder and surrounding debris."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Careful dissection of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Continued dissection of the Calot triangle to ensure complete separation of the gallbladder from the liver and other structures."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Careful dissection of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Continued dissection of the Calot triangle to ensure complete separation of the gallbladder from the liver and other structures."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Careful dissection of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Continued dissection of the Calot triangle to ensure complete separation of the gallbladder from the liver and other structures."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Careful dissection of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Preparation of the gallbladder for removal."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Placement of clips to secure the cystic artery and duct."
+  },
+  "tools": [
+   {
+    "said": "trocar",
+    "name": "other"
+   },
+   {
+    "said": "bipolar",
+    "name": "bipolar"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "clipper",
+    "name": "clipper"
+   },
+   {
+    "said": "irrigator",
+    "name": "irrigator"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 16,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and establishment of pneumoperitoneum.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of clips to secure the cystic artery and duct.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Continued dissection of the Calot triangle to ensure complete separation of the gallbladder from the liver and other structures.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Careful dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Final dissection of the Calot triangle to ensure complete separation of the gallbladder from the liver and other structures.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of additional clips to secure the cystic artery and duct.\"},\n    {\"step\": \"Preparation\", \"quote\": \"Preparation of the gallbladder for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Removal of the gallbladder and surrounding debris.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of additional clips to secure the cystic artery and duct.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Removal of the gallbladder and surrounding debris.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of additional clips to secure the cystic artery and duct.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Removal of the gallbladder and surrounding debris.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Careful dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Continued dissection of the Calot triangle to ensure complete separation of the gallbladder from the liver and other structures.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Careful dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Continued dissection of the Calot triangle to ensure complete separation of the gallbladder from the liver and other structures.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Careful dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Continued dissection of the Calot triangle to ensure complete separation of the gallbladder from the liver and other structures.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Careful dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Preparation of the gallbladder for removal.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Placement of clips to secure the cystic artery and duct.\"\n  },\n  \"tools\": [\n    {\"said\": \"trocar\", \"name\": \"trocar\"},\n    {\"said\": \"bipolar\", \"name\": \"bipolar\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clipper\", \"name\": \"clipper\"},\n    {\"said\": \"irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 1237,
+   "generation_tokens": 859,
+   "seconds": 33.89,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

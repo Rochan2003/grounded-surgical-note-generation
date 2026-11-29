@@ -1,0 +1,107 @@
+{
+ "note_file": "B/S4a/video56.json",
+ "input_hash": "356e49a4664ef6be",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Division of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Division of the gallbladder's vascular pedicle."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Sealing the bag to prevent spillage."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Coagulation of any visible bleeding points."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Ensuring the retraction device does not interfere with the surgical field."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was found to be inflamed and distended."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and cystic duct were clearly visible and were divided without any complications."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic retractor",
+    "name": "hook"
+   },
+   {
+    "said": "laparoscopic specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "laparoscopic hemostatic agent",
+    "name": "other"
+   },
+   {
+    "said": "surgical gloves",
+    "name": "other"
+   },
+   {
+    "said": "surgical drapes",
+    "name": "other"
+   },
+   {
+    "said": "surgical lights",
+    "name": "other"
+   },
+   {
+    "said": "surgical suction",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Division of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Division of the gallbladder's vascular pedicle.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Sealing the bag to prevent spillage.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Coagulation of any visible bleeding points.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Ensuring the retraction device does not interfere with the surgical field.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was found to be inflamed and distended.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery and cystic duct were clearly visible and were divided without any complications.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic retractor\", \"name\": \"hook\"},\n    {\"said\": \"laparoscopic specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"laparoscopic hemostatic agent\", \"name\": \"other\"},\n    {\"said\": \"surgical gloves\", \"name\": \"other\"},\n    {\"said\": \"surgical drapes\", \"name\": \"other\"},\n    {\"said\": \"surgical lights\", \"name\": \"other\"},\n    {\"said\": \"surgical suction\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1085,
+   "generation_tokens": 497,
+   "seconds": 21.68,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

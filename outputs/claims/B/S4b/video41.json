@@ -1,0 +1,87 @@
+{
+ "note_file": "B/S4b/video41.json",
+ "input_hash": "6134617ce06951c2",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and establishment of pneumoperitoneum."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the Calot triangle, which includes the cystic duct and artery."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Identification and division of the cystic artery and duct."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Coagulation of any bleeding points to ensure hemostasis."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Ensuring the gallbladder is completely contained within the bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Closure of the abdominal wall incisions."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery were clearly identified and dissected without any complications."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic needle driver",
+    "name": "hook"
+   },
+   {
+    "said": "laparoscopic specimen retrieval bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "laparoscopic suture",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic hemostatic clips",
+    "name": "clipper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and establishment of pneumoperitoneum.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the Calot triangle, which includes the cystic duct and artery.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Identification and division of the cystic artery and duct.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Coagulation of any bleeding points to ensure hemostasis.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Ensuring the gallbladder is completely contained within the bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Closure of the abdominal wall incisions.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were clearly identified and dissected without any complications.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic needle driver\", \"name\": \"hook\"},\n    {\"said\": \"laparoscopic specimen retrieval bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"laparoscopic suture\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic hemostatic clips\", \"name\": \"clipper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 958,
+   "generation_tokens": 415,
+   "seconds": 18.21,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

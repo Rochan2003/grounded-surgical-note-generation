@@ -1,0 +1,107 @@
+{
+ "note_file": "D/S4b/video59.json",
+ "input_hash": "065598ed1951ced3",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder and surrounding structures are identified and prepared for the procedure."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The cystic duct and artery are identified and dissected carefully to avoid injury to the intrahepatic bile ducts and the right hepatic artery."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Clips are placed on the cystic duct and artery, and the cystic duct and artery are divided."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected from the liver bed, ensuring careful dissection to avoid injury to the underlying structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a specimen bag, ensuring it is completely contained within the bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Any remaining tissue and debris are removed from the operative field, and visible bleeding points are coagulated."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure all structures are clear, and the absence of any residual tissue or bleeding is verified."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Clips are placed on the cystic duct and artery, and the cystic duct and artery are divided."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Clips and clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "Bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Hemostatic forceps",
+    "name": "other"
+   },
+   {
+    "said": "Ultrasonic shears",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic camera and monitor",
+    "name": "other"
+   },
+   {
+    "said": "Surgical lights",
+    "name": "other"
+   },
+   {
+    "said": "Specimen retrieval device",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder and surrounding structures are identified and prepared for the procedure.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The cystic duct and artery are identified and dissected carefully to avoid injury to the intrahepatic bile ducts and the right hepatic artery.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Clips are placed on the cystic duct and artery, and the cystic duct and artery are divided.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is dissected from the liver bed, ensuring careful dissection to avoid injury to the underlying structures.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is placed into a specimen bag, ensuring it is completely contained within the bag.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Any remaining tissue and debris are removed from the operative field, and visible bleeding points are coagulated.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is retracted to ensure all structures are clear, and the absence of any residual tissue or bleeding is verified.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Clips are placed on the cystic duct and artery, and the cystic duct and artery are divided.\"},\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Clips and clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Hemostatic forceps\", \"name\": \"other\"},\n    {\"said\": \"Ultrasonic shears\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic camera and monitor\", \"name\": \"other\"},\n    {\"said\": \"Surgical lights\", \"name\": \"other\"},\n    {\"said\": \"Specimen retrieval device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 944,
+   "generation_tokens": 576,
+   "seconds": 23.21,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

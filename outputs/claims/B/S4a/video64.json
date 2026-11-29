@@ -1,0 +1,91 @@
+{
+ "note_file": "B/S4a/video64.json",
+ "input_hash": "4b4cc952d5583fd2",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and establishment of pneumoperitoneum."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Division of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Division of the gallbladder's vascular pedicle."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Coagulation of any bleeding points."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a specimen bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Removal of the specimen and closure of the incisions."
+   },
+   {
+    "step": "other",
+    "quote": "Final inspection of the surgical site."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Division of the cystic artery and cystic duct."
+  },
+  "tools": [
+   {
+    "said": "Hemostatic Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Bipolar Scissors",
+    "name": "bipolar"
+   },
+   {
+    "said": "Monopolar Scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Bipolar Forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Specimen Bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Hemostatic Clips",
+    "name": "clipper"
+   },
+   {
+    "said": "Suction Device",
+    "name": "irrigator"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and establishment of pneumoperitoneum.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Division of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Division of the gallbladder's vascular pedicle.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Coagulation of any bleeding points.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a specimen bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Removal of the specimen and closure of the incisions.\"},\n    {\"step\": \"other\", \"quote\": \"Final inspection of the surgical site.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Division of the cystic artery and cystic duct.\"\n  },\n  \"tools\": [\n    {\"said\": \"Hemostatic Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Bipolar Scissors\", \"name\": \"bipolar\"},\n    {\"said\": \"Monopolar Scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Bipolar Forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Specimen Bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Hemostatic Clips\", \"name\": \"clipper\"},\n    {\"said\": \"Suction Device\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"histopathological examination\"\n  }\n}",
+   "prompt_tokens": 880,
+   "generation_tokens": 413,
+   "seconds": 16.7,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

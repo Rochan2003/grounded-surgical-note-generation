@@ -1,0 +1,95 @@
+{
+ "note_file": "D/S4b/video54.json",
+ "input_hash": "4c0251b38c4c82b3",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Procedure Steps in Order (with approximate times)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Division of the cyst"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Division of the cyst"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Division of the cyst"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Division of the cyst"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Division of the cyst"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Division of the cyst"
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "bipolar",
+    "name": "bipolar"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "clipper",
+    "name": "clipper"
+   },
+   {
+    "said": "irrigator",
+    "name": "irrigator"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Procedure Steps in Order (with approximate times)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Division of the cyst\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Division of the cyst\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Division of the cyst\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Division of the cyst\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Division of the cyst\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Division of the cyst\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"bipolar\", \"name\": \"bipolar\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clipper\", \"name\": \"clipper\"},\n    {\"said\": \"irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 418,
+   "generation_tokens": 359,
+   "seconds": 13.88,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

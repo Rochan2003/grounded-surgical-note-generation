@@ -1,0 +1,95 @@
+{
+ "note_file": "A/S4a/video55.json",
+ "input_hash": "ac0b8c5e323f93a3",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Division of the cystic artery and duct using a combination of clips and cautery."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Cutting of the cystic artery and duct to ensure complete isolation of the cystic structures."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Division of the gallbladder from the liver bed using cautery."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Ensuring the gallbladder is securely contained within the bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Coagulation of any remaining bleeding points using cautery."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Ensuring all structures are retracted and the area is clear of any remaining tissue."
+   },
+   {
+    "step": "other",
+    "quote": "Documentation of the final appearance of the surgical site."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Division of the cystic artery and duct using a combination of clips and cautery."
+  },
+  "tools": [
+   {
+    "said": "trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "bipolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "clips and clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Division of the cystic artery and duct using a combination of clips and cautery.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Cutting of the cystic artery and duct to ensure complete isolation of the cystic structures.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Division of the gallbladder from the liver bed using cautery.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Ensuring the gallbladder is securely contained within the bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Coagulation of any remaining bleeding points using cautery.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Ensuring all structures are retracted and the area is clear of any remaining tissue.\"},\n    {\"step\": \"other\", \"quote\": \"Documentation of the final appearance of the surgical site.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Division of the cystic artery and duct using a combination of clips and cautery.\"\n  },\n  \"tools\": [\n    {\"said\": \"trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"clips and clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 1045,
+   "generation_tokens": 460,
+   "seconds": 19.84,
+   "peak_memory_gb": 5.24,
+   "hit_cap": false
+  }
+ ]
+}

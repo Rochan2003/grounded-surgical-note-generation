@@ -1,0 +1,91 @@
+{
+ "note_file": "C/S4b/video49.json",
+ "input_hash": "4bf57a328f1842a4",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Identification of"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification of"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Identification of"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Identification of"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Identification of"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Identification of"
+   },
+   {
+    "step": "other",
+    "quote": "Identification of"
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar",
+    "name": "bipolar"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "clipper",
+    "name": "clipper"
+   },
+   {
+    "said": "irrigator",
+    "name": "irrigator"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Identification of\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification of\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Identification of\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Identification of\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Identification of\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Identification of\"},\n    {\"step\": \"other\", \"quote\": \"Identification of\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar\", \"name\": \"bipolar\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clipper\", \"name\": \"clipper\"},\n    {\"said\": \"irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 408,
+   "generation_tokens": 327,
+   "seconds": 12.78,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

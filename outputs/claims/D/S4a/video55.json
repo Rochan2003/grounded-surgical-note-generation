@@ -1,0 +1,83 @@
+{
+ "note_file": "D/S4a/video55.json",
+ "input_hash": "0b3ab30c450582ef",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Division of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Division of the cystic duct stump and the cystic artery stump."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Identification of the cystic duct stump and the cystic artery stump."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Identification of the cystic duct stump and the cystic artery stump."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Identification of the cystic duct stump and the cystic artery stump."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Identification of the cystic duct stump and the cystic artery stump."
+   },
+   {
+    "step": "other",
+    "quote": "Identification of the cystic duct stump and the cystic artery stump."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Division of the cystic artery and cystic duct."
+  },
+  "tools": [
+   {
+    "said": "trocar",
+    "name": "other"
+   },
+   {
+    "said": "cannula",
+    "name": "other"
+   },
+   {
+    "said": "bipolar",
+    "name": "bipolar"
+   },
+   {
+    "said": "other",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 106,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Division of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Division of the cystic duct stump and the cystic artery stump.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Identification of the cystic duct stump and the cystic artery stump.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Identification of the cystic duct stump and the cystic artery stump.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Identification of the cystic duct stump and the cystic artery stump.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Identification of the cystic duct stump and the cystic artery stump.\"},\n    {\"step\": \"other\", \"quote\": \"Identification of the cystic duct stump and the cystic artery stump.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Division of the cystic artery and cystic duct.\"\n  },\n  \"tools\": [\n    {\"said\": \"trocar\", \"name\": \"trocar\"},\n    {\"said\": \"cannula\", \"name\": \"cannula\"},\n    {\"said\": \"bipolar\", \"name\": \"bipolar\"},\n    {\"said\": \"other\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 604,
+   "generation_tokens": 394,
+   "seconds": 16.97,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

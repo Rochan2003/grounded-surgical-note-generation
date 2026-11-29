@@ -1,0 +1,131 @@
+{
+ "note_file": "E/S4b/video56.json",
+ "input_hash": "ff47ac6f93c1c946",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a retrieval bag."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and ligation of any remaining structures in the triangle."
+   },
+   {
+    "step": "Preparation",
+    "quote": "Preparation of the surgical field."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Completion of the dissection of the Calot triangle."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Careful dissection of the gallbladder from the surrounding structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a retrieval bag."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Completion of the dissection of the Calot triangle."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of clips on the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Careful dissection of the gallbladder from the surrounding structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a retrieval bag."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Continued dissection of the gallbladder from the surrounding structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a retrieval bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Removal of the gallbladder and retrieval bag."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a retrieval bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Retraction of the gallbladder to ensure a clear view of the surgical field."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Identification and ligation of the cystic artery and cystic duct."
+  },
+  "tools": [
+   {
+    "said": "trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "clips",
+    "name": "clipper"
+   },
+   {
+    "said": "cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "retrieval bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "Gallbladder with gallstones"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 9,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a retrieval bag.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and ligation of any remaining structures in the triangle.\"},\n    {\"step\": \"Preparation\", \"quote\": \"Preparation of the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Completion of the dissection of the Calot triangle.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Careful dissection of the gallbladder from the surrounding structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a retrieval bag.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Completion of the dissection of the Calot triangle.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of clips on the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Careful dissection of the gallbladder from the surrounding structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a retrieval bag.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Continued dissection of the gallbladder from the surrounding structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a retrieval bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Removal of the gallbladder and retrieval bag.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a retrieval bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Retraction of the gallbladder to ensure a clear view of the surgical field.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Identification and ligation of the cystic artery and cystic duct.\"\n  },\n  \"tools\": [\n    {\"said\": \"trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"retrieval bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"Gallbladder with gallstones\"\n  }\n}",
+   "prompt_tokens": 1351,
+   "generation_tokens": 690,
+   "seconds": 27.54,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

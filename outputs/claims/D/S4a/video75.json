@@ -1,0 +1,95 @@
+{
+ "note_file": "D/S4a/video75.json",
+ "input_hash": "51f4507fd86c7e72",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The patient is positioned in a supine position with slight right lateral tilt."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The cystic artery and duct are ligated and divided."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic artery and duct are clipped and divided."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is completely detached from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a sterile specimen bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure all structures are clear and no tissue is left behind."
+   },
+   {
+    "step": "other",
+    "quote": "The abdomen is checked for any bleeding or injury."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and duct are clipped and divided."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors and forceps",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic clips and clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "Laparoscopic stapler",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Laparoscopic camera and monitor",
+    "name": "other"
+   },
+   {
+    "said": "Surgical lights and magnification devices",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "supine position with slight right lateral tilt",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The patient is positioned in a supine position with slight right lateral tilt.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The cystic artery and duct are ligated and divided.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic artery and duct are clipped and divided.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is completely detached from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure all structures are clear and no tissue is left behind.\"},\n    {\"step\": \"other\", \"quote\": \"The abdomen is checked for any bleeding or injury.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The cystic artery and duct are clipped and divided.\"},\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors and forceps\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic clips and clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"Laparoscopic stapler\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Laparoscopic camera and monitor\", \"name\": \"other\"},\n    {\"said\": \"Surgical lights and magnification devices\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"supine position with slight right lateral tilt\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 999,
+   "generation_tokens": 471,
+   "seconds": 19.44,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "note_file": "B/S4a/video55.json",
+ "input_hash": "50d66a4915348814",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The patient is positioned and prepared for laparoscopic surgery."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The cystic artery and duct are carefully dissected and isolated."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is carefully detached from the liver bed, ensuring that all ligaments and attachments are divided."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is removed from the abdominal cavity."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Any bleeding points are coagulated using a bipolar cautery device."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure that the surgical site is clear and free of any remaining tissue."
+   },
+   {
+    "step": "other",
+    "quote": "The surgical site is thoroughly cleaned to remove any residual tissue or debris."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery were clearly identified and isolated without any significant adhesions."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Bipolar cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "Specimen retrieval bag",
+    "name": "other"
+   },
+   {
+    "said": "Hemostatic clips",
+    "name": "clipper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The patient is positioned and prepared for laparoscopic surgery.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The cystic artery and duct are carefully dissected and isolated.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is carefully detached from the liver bed, ensuring that all ligaments and attachments are divided.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is removed from the abdominal cavity.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Any bleeding points are coagulated using a bipolar cautery device.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure that the surgical site is clear and free of any remaining tissue.\"},\n    {\"step\": \"other\", \"quote\": \"The surgical site is thoroughly cleaned to remove any residual tissue or debris.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were clearly identified and isolated without any significant adhesions.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Bipolar cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"Specimen retrieval bag\", \"name\": \"other\"},\n    {\"said\": \"Hemostatic clips\", \"name\": \"clipper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 1072,
+   "generation_tokens": 474,
+   "seconds": 20.65,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

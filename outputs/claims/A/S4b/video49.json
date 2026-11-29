@@ -1,0 +1,103 @@
+{
+ "note_file": "A/S4b/video49.json",
+ "input_hash": "a960a1e34826e088",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "None of these steps are supported by the frames and timeline."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "None of these steps are supported by the frames and timeline."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "None of these steps are supported by the frames and timeline."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "None of these steps are supported by the frames and timeline."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "None of these steps are supported by the frames and timeline."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "None of these steps are supported by the frames and timeline."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "None of these steps are supported by the frames and timeline."
+   },
+   {
+    "step": "other",
+    "quote": "The laparoscopic cholecystectomy was performed successfully with no complications."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and cystic duct were clearly visible and were the primary structures dissected."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Clips and clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "Bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Ultrasonic shears",
+    "name": "other"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Hemostatic forceps",
+    "name": "other"
+   },
+   {
+    "said": "Hemostatic clips",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 5,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"None of these steps are supported by the frames and timeline.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"None of these steps are supported by the frames and timeline.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"None of these steps are supported by the frames and timeline.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"None of these steps are supported by the frames and timeline.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"None of these steps are supported by the frames and timeline.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"None of these steps are supported by the frames and timeline.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"None of these steps are supported by the frames and timeline.\"},\n    {\"step\": \"other\", \"quote\": \"The laparoscopic cholecystectomy was performed successfully with no complications.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery and cystic duct were clearly visible and were the primary structures dissected.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Clips and clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Ultrasonic shears\", \"name\": \"other\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Hemostatic forceps\", \"name\": \"other\"},\n    {\"said\": \"Hemostatic clips\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 807,
+   "generation_tokens": 496,
+   "seconds": 20.59,
+   "peak_memory_gb": 5.29,
+   "hit_cap": false
+  }
+ ]
+}

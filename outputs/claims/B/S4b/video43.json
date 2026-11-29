@@ -1,0 +1,87 @@
+{
+ "note_file": "B/S4b/video43.json",
+ "input_hash": "fbe5acccb2260531",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Initial view of the gallbladder and surrounding structures."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The frames and timeline do not mention the identification and dissection of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The frames and timeline do not mention the complete dissection of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The frames and timeline do not mention the placement of the gallbladder into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The frames and timeline do not mention the removal of the gallbladder and cleaning of the surgical field."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The frames and timeline do not mention the insertion of retraction devices to maintain exposure of the surgical site."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was successfully removed and packaged in a sterile specimen bag."
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic needle holders",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic stapler",
+    "name": "clipper"
+   },
+   {
+    "said": "laparoscopic suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "laparoscopic retraction devices",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "not visible",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 7,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Initial view of the gallbladder and surrounding structures.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The frames and timeline do not mention the identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The frames and timeline do not mention the complete dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The frames and timeline do not mention the placement of the gallbladder into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The frames and timeline do not mention the removal of the gallbladder and cleaning of the surgical field.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The frames and timeline do not mention the insertion of retraction devices to maintain exposure of the surgical site.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was successfully removed and packaged in a sterile specimen bag.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"silent\",\n    \"quote\": \"\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic needle holders\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic stapler\", \"name\": \"clipper\"},\n    {\"said\": \"laparoscopic suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"laparoscopic retraction devices\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 1451,
+   "generation_tokens": 440,
+   "seconds": 20.52,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

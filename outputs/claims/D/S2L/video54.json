@@ -1,0 +1,87 @@
+{
+ "note_file": "D/S2L/video54.json",
+ "input_hash": "b21261303736e885",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being dissected and retracted."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is retracted and the surgeon is working on the gallbladder bed."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being retracted with a retractor, exposing the area for further dissection."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being dissected and retracted."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area around the gallbladder is being prepared for dissection."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being retracted and the area around it is being prepared for dissection."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder is being dissected and retracted."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder is being dissected and retracted."
+  },
+  "tools": [
+   {
+    "said": "scalpel",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is retracted and the surgeon is working on the gallbladder bed.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is being retracted with a retractor, exposing the area for further dissection.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The area around the gallbladder is being prepared for dissection.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is being retracted and the area around it is being prepared for dissection.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder is being dissected and retracted.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n  \"tools\": [\n    {\"said\": \"scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"histopathological examination\"\n  }\n}",
+   "prompt_tokens": 869,
+   "generation_tokens": 421,
+   "seconds": 16.99,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

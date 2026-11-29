@@ -1,0 +1,99 @@
+{
+ "note_file": "D/S12/video76.json",
+ "input_hash": "cd01bda92b28ddb3",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Surgical scissors and forceps are used to dissect and remove the gallbladder"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Surgical scissors and forceps are visible. They are being used to dissect and remove the gallbladder"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Bipolar forceps, scissors, and specimen bag. Tissue being dissected and removed"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The image shows a laparoscopic cholecystectomy. The instruments visible are a grasping forceps and a specimen bag"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The image shows a laparoscopic cholecystectomy in progress, with a specimen bag visible, indicating the removal of the gallbladder"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Bipolar forceps, scissors, and specimen bag. Tissue being dissected and removed"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Suction device, forceps, and specimen bag. Removing gallbladder"
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder was removed without significant bleeding"
+  },
+  "tools": [
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "grasping forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Surgical scissors and forceps are used to dissect and remove the gallbladder\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Surgical scissors and forceps are visible. They are being used to dissect and remove the gallbladder\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Bipolar forceps, scissors, and specimen bag. Tissue being dissected and removed\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The image shows a laparoscopic cholecystectomy. The instruments visible are a grasping forceps and a specimen bag\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The image shows a laparoscopic cholecystectomy in progress, with a specimen bag visible, indicating the removal of the gallbladder\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Bipolar forceps, scissors, and specimen bag. Tissue being dissected and removed\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Suction device, forceps, and specimen bag. Removing gallbladder\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder was removed without significant bleeding\"},\n  \"tools\": [\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"grasping forceps\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 964,
+   "generation_tokens": 492,
+   "seconds": 20.18,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

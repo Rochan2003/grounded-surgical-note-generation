@@ -1,0 +1,95 @@
+{
+ "note_file": "D/S3/video70.json",
+ "input_hash": "432038502d3b0d6d",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the Calot triangle, which is the area surrounding the cystic duct and artery."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic artery and duct are clipped and cut."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon carefully dissects the gallbladder from the surrounding structures."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans the area and coagulates any remaining bleeding points."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon packs the gallbladder into a specimen bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the abdominal wall and the specimen bag."
+   },
+   {
+    "step": "other",
+    "quote": "The surgeon inspects the area for any remaining tissue or bleeding."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and duct are clipped and cut."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "insufflation device",
+    "name": "irrigator"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "supine position with slight rightward tilt",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "intact and free of any gross pathologies"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, which is the area surrounding the cystic duct and artery.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic artery and duct are clipped and cut.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon carefully dissects the gallbladder from the surrounding structures.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon cleans the area and coagulates any remaining bleeding points.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon packs the gallbladder into a specimen bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon retracts the abdominal wall and the specimen bag.\"},\n    {\"step\": \"other\", \"quote\": \"The surgeon inspects the area for any remaining tissue or bleeding.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery and duct are clipped and cut.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"insufflation device\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"supine position with slight rightward tilt\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"intact and free of any gross pathologies\"\n  }\n}",
+   "prompt_tokens": 1069,
+   "generation_tokens": 478,
+   "seconds": 19.55,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "note_file": "B/S1/video78.json",
+ "input_hash": "ddb1e08a574d6b10",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is identified and the initial dissection begins."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is dissected from the surrounding structures."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is further dissected and removed."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area is cleaned and coagulated to stop bleeding."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a specimen bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The area is retracted to ensure all tissue is removed."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct or artery was clipped, ligated or divided, or lists a clipping step."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocar",
+    "name": "other"
+   },
+   {
+    "said": "Forceps",
+    "name": "other"
+   },
+   {
+    "said": "Bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Needle driver",
+    "name": "other"
+   },
+   {
+    "said": "Cautery",
+    "name": "other"
+   },
+   {
+    "said": "Surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Suction device",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is identified and the initial dissection begins.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is dissected from the surrounding structures.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is further dissected and removed.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The area is cleaned and coagulated to stop bleeding.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is placed into a specimen bag.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The area is retracted to ensure all tissue is removed.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct or artery was clipped, ligated or divided, or lists a clipping step.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocar\", \"name\": \"other\"},\n    {\"said\": \"Forceps\", \"name\": \"other\"},\n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Needle driver\", \"name\": \"other\"},\n    {\"said\": \"Cautery\", \"name\": \"other\"},\n    {\"said\": \"Surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Grasper\", \"name\": \"grasper\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Suction device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 832,
+   "generation_tokens": 432,
+   "seconds": 17.7,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "note_file": "B/S2/video59.json",
+ "input_hash": "d3653554bb8da496",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon is retracting the gallbladder with a retractor and using a cautery device to coagulate the tissue. The gallbladder is being dissected from the liver bed."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon is using a forceps to grasp and retract the gallbladder. The gallbladder is being dissected from the surrounding tissue."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being dissected and clamped. The gallbladder is then placed in a specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a suction device removes excess fluid."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Forceps holding gallbladder; Forceps retracting gallbladder; Forceps retracting gallbladder; Forceps retracting gallbladder."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder is being dissected and clamped."
+  },
+  "tools": [
+   {
+    "said": "retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Minimal blood loss, estimated at less than 50 mL.",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "The specimen was grossly inflamed and distended, consistent with cholecystitis."
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The surgeon is retracting the gallbladder with a retractor and using a cautery device to coagulate the tissue. The gallbladder is being dissected from the liver bed.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon is using a forceps to grasp and retract the gallbladder. The gallbladder is being dissected from the surrounding tissue.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being dissected and clamped. The gallbladder is then placed in a specimen bag.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a suction device removes excess fluid.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Forceps holding gallbladder; Forceps retracting gallbladder; Forceps retracting gallbladder; Forceps retracting gallbladder.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder is being dissected and clamped.\"},\n  \"tools\": [\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal blood loss, estimated at less than 50 mL.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"The specimen was grossly inflamed and distended, consistent with cholecystitis.\"\n  }\n}",
+   "prompt_tokens": 874,
+   "generation_tokens": 492,
+   "seconds": 19.89,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

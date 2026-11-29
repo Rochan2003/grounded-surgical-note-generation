@@ -1,0 +1,87 @@
+{
+ "note_file": "B/S1/video76.json",
+ "input_hash": "616ec7a1e1f70b3e",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Surgical scissors and forceps are used to dissect and remove the gallbladder (F1, F4)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Surgical instruments, including a grasper and a hook, are used to dissect and remove the gallbladder (F11, F13, F15)"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is removed and packaged in a specimen bag (F16, F17, F18)"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Bipolar forceps, scissors, and specimen bag are used to clean and coagulate the surgical site (F20, F21, F22)"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Forceps and a suction device are used to retract the gallbladder (F24, F25, F26)"
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed and packaged in a specimen bag (F16, F17, F18)"
+  },
+  "tools": [
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "irrigator",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Surgical scissors and forceps are used to dissect and remove the gallbladder (F1, F4)\"}, \n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Surgical instruments, including a grasper and a hook, are used to dissect and remove the gallbladder (F11, F13, F15)\"}, \n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is removed and packaged in a specimen bag (F16, F17, F18)\"}, \n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Bipolar forceps, scissors, and specimen bag are used to clean and coagulate the surgical site (F20, F21, F22)\"}, \n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Forceps and a suction device are used to retract the gallbladder (F24, F25, F26)\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder was successfully removed and packaged in a specimen bag (F16, F17, F18)\"},\n  \"tools\": [\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"}, \n    {\"said\": \"forceps\", \"name\": \"grasper\"}, \n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"}, \n    {\"said\": \"grasper\", \"name\": \"grasper\"}, \n    {\"said\": \"hook\", \"name\": \"hook\"}, \n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}, \n    {\"said\": \"suction device\", \"name\": \"irrigator\"}, \n    {\"said\": \"irrigator\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 805,
+   "generation_tokens": 465,
+   "seconds": 18.77,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

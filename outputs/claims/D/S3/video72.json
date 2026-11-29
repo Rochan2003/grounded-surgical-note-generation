@@ -1,0 +1,87 @@
+{
+ "note_file": "D/S3/video72.json",
+ "input_hash": "87fa2c08d5cbbbb4",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully separates the structures to avoid injury to the bile duct and the artery."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct and artery are then cut, and the clips are checked to ensure they are secure."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is completely separated from the liver and the surrounding structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The bag is secured to prevent any spillage during the removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Any small bleeding points are coagulated using a bipolar forceps."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon inspects the area to ensure there are no residual structures or bleeding points."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery are then cut, and the clips are checked to ensure they are secure."
+  },
+  "tools": [
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "hemostatic forceps",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "supine position with slight rightward tilt",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully separates the structures to avoid injury to the bile duct and the artery.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery are then cut, and the clips are checked to ensure they are secure.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is completely separated from the liver and the surrounding structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The bag is secured to prevent any spillage during the removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Any small bleeding points are coagulated using a bipolar forceps.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon inspects the area to ensure there are no residual structures or bleeding points.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery are then cut, and the clips are checked to ensure they are secure.\"\n  },\n  \"tools\": [\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"hemostatic forceps\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"supine position with slight rightward tilt\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 1066,
+   "generation_tokens": 432,
+   "seconds": 17.71,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "note_file": "B/S0/video61.json",
+ "input_hash": "68ab907347cc0676",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and establishment of pneumoperitoneum."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Identification and ligation of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Verification of hemostasis and absence of active bleeding."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Verification of the surgical site for any remaining structures or debris."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Identification and ligation of the cystic artery and cystic duct."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors and forceps",
+    "name": "scissors"
+   },
+   {
+    "said": "Bipolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "Hemostatic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Laparoscopic camera and monitor",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic light source",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic suction device",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Minimal blood loss, estimated at less than 50 mL.",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "The specimen was submitted for histopathological examination."
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and establishment of pneumoperitoneum.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Identification and ligation of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Verification of hemostasis and absence of active bleeding.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Verification of the surgical site for any remaining structures or debris.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Identification and ligation of the cystic artery and cystic duct.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors and forceps\", \"name\": \"scissors\"},\n    {\"said\": \"Bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"Hemostatic clips\", \"name\": \"clipper\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Laparoscopic camera and monitor\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic light source\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic suction device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal blood loss, estimated at less than 50 mL.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"The specimen was submitted for histopathological examination.\"\n  }\n}",
+   "prompt_tokens": 1020,
+   "generation_tokens": 449,
+   "seconds": 17.89,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

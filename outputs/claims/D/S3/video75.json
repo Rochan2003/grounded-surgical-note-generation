@@ -1,0 +1,99 @@
+{
+ "note_file": "D/S3/video75.json",
+ "input_hash": "1ae82ecad9715cc8",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and sets up the laparoscopic instruments and camera."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the Calot triangle, which is the area surrounding the gallbladder and its connections to the liver and other structures."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses clips to secure the blood vessels and then cuts them to detach the gallbladder from the liver."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon continues to dissect the gallbladder, ensuring all connections are severed and the gallbladder is completely free from the liver."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon packs the gallbladder into a sterile bag, ready for removal."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the gallbladder to ensure all connections are fully detached and to prepare for its removal."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The surgeon uses clips to secure the blood vessels and then cuts them to detach the gallbladder from the liver."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic camera",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Clips and clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "Suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "Sterile gloves and gown",
+    "name": "other"
+   },
+   {
+    "said": "Sterile surgical drapes",
+    "name": "other"
+   },
+   {
+    "said": "Sterile surgical instruments",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 126,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments and camera.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, which is the area surrounding the gallbladder and its connections to the liver and other structures.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon uses clips to secure the blood vessels and then cuts them to detach the gallbladder from the liver.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon continues to dissect the gallbladder, ensuring all connections are severed and the gallbladder is completely free from the liver.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon packs the gallbladder into a sterile bag, ready for removal.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon retracts the gallbladder to ensure all connections are fully detached and to prepare for its removal.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon uses clips to secure the blood vessels and then cuts them to detach the gallbladder from the liver.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Clips and clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"Suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"Sterile gloves and gown\", \"name\": \"other\"},\n    {\"said\": \"Sterile surgical drapes\", \"name\": \"other\"},\n    {\"said\": \"Sterile surgical instruments\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 722,
+   "generation_tokens": 515,
+   "seconds": 20.36,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

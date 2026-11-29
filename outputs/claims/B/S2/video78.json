@@ -1,0 +1,83 @@
+{
+ "note_file": "B/S2/video78.json",
+ "input_hash": "e30ef155826dad8e",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being retracted and the Calot triangle is being dissected."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being retracted and dissected."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the area is cleaned."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being retracted and the area is being cleaned and coagulated."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being retracted and a surgical bag is placed around it."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was found to be inflamed and contained stones."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder is being retracted and the Calot triangle is being dissected."
+  },
+  "tools": [
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "surgical forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "surgical bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "laparoscopic instruments",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "The gallbladder was found to be inflamed and contained stones."
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being retracted and the Calot triangle is being dissected.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being retracted and dissected.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the area is cleaned.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being retracted and the area is being cleaned and coagulated.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted and a surgical bag is placed around it.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was found to be inflamed and contained stones.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder is being retracted and the Calot triangle is being dissected.\"},\n  \"tools\": [\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"surgical forceps\", \"name\": \"grasper\"},\n    {\"said\": \"surgical bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"laparoscopic instruments\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"The gallbladder was found to be inflamed and contained stones.\"\n  }\n}",
+   "prompt_tokens": 825,
+   "generation_tokens": 450,
+   "seconds": 18.12,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

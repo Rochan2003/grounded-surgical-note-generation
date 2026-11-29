@@ -1,0 +1,99 @@
+{
+ "note_file": "D/S3/video60.json",
+ "input_hash": "97a077d57a1af9b8",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The initial steps involved preparing the patient and setting up the laparoscopic instruments."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissected the Calot triangle, which is the area surrounding the gallbladder and its connections."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic artery and duct were clipped and cut to detach the gallbladder from the liver."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder was dissected from the surrounding tissues, ensuring that all ligaments and attachments were carefully divided."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area was cleaned and any remaining bleeding points were coagulated to ensure hemostasis."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder was carefully packaged and prepared for removal."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder was retracted to ensure a clear view and to facilitate its removal."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and duct were clipped and cut to detach the gallbladder from the liver."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "bipolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic suction",
+    "name": "irrigator"
+   },
+   {
+    "said": "laparoscopic camera and monitor",
+    "name": "other"
+   },
+   {
+    "said": "specimen retrieval bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The initial steps involved preparing the patient and setting up the laparoscopic instruments.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The surgeon carefully dissected the Calot triangle, which is the area surrounding the gallbladder and its connections.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The cystic artery and duct were clipped and cut to detach the gallbladder from the liver.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder was dissected from the surrounding tissues, ensuring that all ligaments and attachments were carefully divided.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The area was cleaned and any remaining bleeding points were coagulated to ensure hemostasis.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder was carefully packaged and prepared for removal.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder was retracted to ensure a clear view and to facilitate its removal.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery and duct were clipped and cut to detach the gallbladder from the liver.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic clips\", \"name\": \"clipper\"},\n    {\"said\": \"bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic suction\", \"name\": \"irrigator\"},\n    {\"said\": \"laparoscopic camera and monitor\", \"name\": \"other\"},\n    {\"said\": \"specimen retrieval bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 849,
+   "generation_tokens": 507,
+   "seconds": 20.42,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

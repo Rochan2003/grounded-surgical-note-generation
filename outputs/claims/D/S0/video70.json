@@ -1,0 +1,75 @@
+{
+ "note_file": "D/S0/video70.json",
+ "input_hash": "3632e9e9d96e2f28",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas. Establishment of pneumoperitoneum. Identification of the gallbladder and surrounding structures."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and cystic duct. Careful dissection to avoid injury to the intrahepatic bile ducts and the right hepatic artery. Identification of the cystic artery and cystic duct. Division of the cystic artery and cystic duct. Identification of the cystic duct stump and the cystic artery stump. Division of the cystic duct stump and the cystic artery stump. Identification of the cystic duct stump and the cystic artery stump. Division of the cystic duct stump and the cystic artery stump."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Division of the cystic duct stump and the cystic artery stump."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Identification of the cystic duct stump and the cystic artery stump."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": ""
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": ""
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": ""
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Division of the cystic artery and cystic duct. Division of the cystic duct stump and the cystic artery stump. Division of the cystic duct stump and the cystic artery stump. Division of the cystic duct stump and the cystic artery stump."
+  },
+  "tools": [
+   {
+    "said": "trocar",
+    "name": "other"
+   },
+   {
+    "said": "cannula",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 60,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas. Establishment of pneumoperitoneum. Identification of the gallbladder and surrounding structures.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct. Careful dissection to avoid injury to the intrahepatic bile ducts and the right hepatic artery. Identification of the cystic artery and cystic duct. Division of the cystic artery and cystic duct. Identification of the cystic duct stump and the cystic artery stump. Division of the cystic duct stump and the cystic artery stump. Identification of the cystic duct stump and the cystic artery stump. Division of the cystic duct stump and the cystic artery stump.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Division of the cystic duct stump and the cystic artery stump.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Identification of the cystic duct stump and the cystic artery stump.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Division of the cystic artery and cystic duct. Division of the cystic duct stump and the cystic artery stump. Division of the cystic duct stump and the cystic artery stump. Division of the cystic duct stump and the cystic artery stump.\"},\n  \"tools\": [\n    {\"said\": \"trocar\", \"name\": \"trocar\"},\n    {\"said\": \"cannula\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 618,
+   "generation_tokens": 463,
+   "seconds": 18.37,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

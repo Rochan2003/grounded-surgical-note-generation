@@ -1,0 +1,87 @@
+{
+ "note_file": "D/S1/video67.json",
+ "input_hash": "3ac52f33737e98ab",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being grasped and dissected from the liver (F1, F3, F4)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected and removed using scissors and forceps (F5, F6, F7, F10)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected and removed using scissors and forceps (F11, F12, F14, F15)"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being dissected and removed using scissors, forceps, and a specimen bag (F17, F18, F19, F20)"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being dissected and removed using scissors and forceps (F21, F22, F23, F24)"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being irrigated and visualized (F25, F26, F27, F28)"
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed laparoscopically. The gallbladder was dissected and removed from the liver and surrounding tissues."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Hook",
+    "name": "hook"
+   },
+   {
+    "said": "Grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Irrigator",
+    "name": "irrigator"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being grasped and dissected from the liver (F1, F3, F4)\"}, \n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being dissected and removed using scissors and forceps (F5, F6, F7, F10)\"}, \n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is being dissected and removed using scissors and forceps (F11, F12, F14, F15)\"}, \n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being dissected and removed using scissors, forceps, and a specimen bag (F17, F18, F19, F20)\"}, \n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and removed using scissors and forceps (F21, F22, F23, F24)\"}, \n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is being irrigated and visualized (F25, F26, F27, F28)\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder was successfully removed laparoscopically. The gallbladder was dissected and removed from the liver and surrounding tissues.\"},\n  \"tools\": [\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"}, \n    {\"said\": \"Surgical scissors\", \"name\": \"scissors\"}, \n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"}, \n    {\"said\": \"Hook\", \"name\": \"hook\"}, \n    {\"said\": \"Grasper\", \"name\": \"grasper\"}, \n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"}, \n    {\"said\": \"Irrigator\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 872,
+   "generation_tokens": 508,
+   "seconds": 20.5,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "note_file": "B/S1/video54.json",
+ "input_hash": "1609ddece14b107f",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Surgical scissors and forceps are visible, dissecting and removing the gallbladder (F1, F2, F3, F4)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Bipolar forceps and scissors are used to dissect and ligate the cystic artery (F7, F8, F9, F10)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Bipolar forceps and scissors are used to dissect the gallbladder from the liver (F11, F12, F13, F14, F15)"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Laparoscope and specimen bag are visible, removing the gallbladder (F16, F17, F18, F19)"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Grasper and scissors are used to dissect and remove the gallbladder (F20, F21, F22, F23, F24)"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Suction device aspirates blood, forceps and scissors handle the gallbladder (F25, F26, F27, F28)"
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder was dissected from the liver and the cystic artery was ligated."
+  },
+  "tools": [
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Surgical scissors and forceps are visible, dissecting and removing the gallbladder (F1, F2, F3, F4)\"}, \n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Bipolar forceps and scissors are used to dissect and ligate the cystic artery (F7, F8, F9, F10)\"}, \n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Bipolar forceps and scissors are used to dissect the gallbladder from the liver (F11, F12, F13, F14, F15)\"}, \n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Laparoscope and specimen bag are visible, removing the gallbladder (F16, F17, F18, F19)\"}, \n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Grasper and scissors are used to dissect and remove the gallbladder (F20, F21, F22, F23, F24)\"}, \n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Suction device aspirates blood, forceps and scissors handle the gallbladder (F25, F26, F27, F28)\"}, \n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder was dissected from the liver and the cystic artery was ligated.\"},\n  \"tools\": [\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"}, \n    {\"said\": \"forceps\", \"name\": \"grasper\"}, \n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"}, \n    {\"said\": \"grasper\", \"name\": \"grasper\"}, \n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}, \n    {\"said\": \"suction device\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 847,
+   "generation_tokens": 509,
+   "seconds": 20.55,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

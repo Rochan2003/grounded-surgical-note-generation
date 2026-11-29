@@ -1,0 +1,87 @@
+{
+ "note_file": "D/S2L/video63.json",
+ "input_hash": "5006e956dad30c32",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being retracted and the Calot triangle is being dissected."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon uses a cautery device to coagulate blood vessels and tissue in the gallbladder area."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon is retracting the gallbladder with a retractor."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected and retracted. Instruments are used to separate and secure the gallbladder."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being dissected and retracted. The surgeon uses a retractor to hold the gallbladder away from the liver. The gallbladder is also being cut and clamped."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being dissected and retracted. Instruments are used to separate and secure the gallbladder."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted and the cystic duct is being clipped and cut."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery were identified and ligated."
+  },
+  "tools": [
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "clips",
+    "name": "clipper"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Approximately 50 mL of blood loss was observed during the procedure.",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "The gallbladder was successfully removed and packaged for histopathological examination."
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being retracted and the Calot triangle is being dissected.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate blood vessels and tissue in the gallbladder area.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon is retracting the gallbladder with a retractor.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and retracted. Instruments are used to separate and secure the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a retractor to hold the gallbladder away from the liver. The gallbladder is also being cut and clamped.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being dissected and retracted. Instruments are used to separate and secure the gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted and the cystic duct is being clipped and cut.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The cystic duct and artery were identified and ligated.\"},\n  \"tools\": [\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Approximately 50 mL of blood loss was observed during the procedure.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"The gallbladder was successfully removed and packaged for histopathological examination.\"\n  }\n}",
+   "prompt_tokens": 834,
+   "generation_tokens": 486,
+   "seconds": 19.71,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

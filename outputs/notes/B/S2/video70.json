@@ -1,0 +1,168 @@
+{
+ "calls": [
+  {
+   "name": "check_lines",
+   "calls": 12,
+   "seconds": 36.18,
+   "prompt_tokens": 11233,
+   "generation_tokens": 510,
+   "hit_cap": true
+  },
+  {
+   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 00:35)**\n   - The surgeon uses a forceps to grasp and retract the gallbladder, exposing the underlying structures.\n   \n2. **Calot Triangle Dissection (00:35 - 08:56)**\n   - The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder from the liver. The gallbladder is being dissected from the liver.\n   \n3. **Gallbladder Dissection (08:56 - 15:01)**\n   - The gallbladder is being dissected and the area is being cleaned.\n   \n4. **Cleaning and Coagulation (15:01 - 16:21)**\n   - The gallbladder is being dissected and the area is being cleaned and coagulated.\n   \n5. **Gallbladder Packaging (16:21 - 17:52)**\n   - The gallbladder is being retracted and the area is being cleaned and coagulated.\n   \n6. **Gallbladder Retraction (17:52 - 18:14)**\n   - Surgical instruments are used to manipulate the gallbladder. The video shows the retraction of the gallbladder.\n\n#### 2. Instruments Used\n- Forceps\n- Scalpel\n- Surgical retractors\n- Bipolar forceps\n- Ultrasonic scalpel\n- Laparoscopic instruments\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The gallbladder was adherent to the liver and surrounding structures.\n- The gallbladder was successfully dissected from the liver and surrounding structures.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: 50 mL\n\n#### 5. Complications\n- No significant complications were observed during the procedure.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and packaged for histopathological examination.",
+   "prompt_tokens": 4975,
+   "generation_tokens": 456,
+   "seconds": 25.61,
+   "peak_memory_gb": 6.83,
+   "hit_cap": false,
+   "name": "write"
+  }
+ ],
+ "checks": [
+  {
+   "seen": "The surgeon uses a forceps to grasp and retract the gallbladder, exposing the underlying structures.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The surgeon uses a forceps to grasp and retract the gallbladder, exposing the underlying structures.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon is using a forceps to retract the gallbladder and a scalpel to cut the gallbladder from the liver. The gallbladder is being dissected from the liver.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n[\n\t{\"seen\": \"The surgeon is using a forceps to retract the gallbladder and a scalpel to cut the gallbladder from the liver. The gallbladder is being dissected from the liver.\", \"step\": \"Gallbladder dissection\"},\n\t{\"seen\": \"The surgeon is using a forceps to retract the gallbladder and a scalpel to cut the gallbladder from the liver. The gallbladder is being dissected from the liver.\", \"step\": \"Gallbladder dissection\"},\n\t{\"seen\": \"The",
+   "judge": "```json\n{\n\t\"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": null,
+   "step_seen": null,
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n[\n\t{\"seen\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon uses scissors to cut the gallbladder. The surgeon uses a cautery device to coagulate the area. The surgeon uses scissors to cut the gallbladder. The surgeon uses a cautery device to coagulate the area. The surgeon uses scissors to cut the gallbladder. The surgeon uses a cautery device to coagulate the area. The surgeon uses scissors to cut the gallbladder",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being dissected and the area is being cleaned.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being dissected and the area is being cleaned.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being retracted and the area is being cleaned and coagulated.",
+   "step_seen": null,
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted and the area is being cleaned and coagulated.\",\n  \"step\": \"Gallbladder retraction, Cleaning and coagulation\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "Surgical instruments are used to manipulate the gallbladder. The video shows the retraction of the gallbladder.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": true,
+   "look": "```json\n{\n  \"seen\": \"Surgical instruments are used to manipulate the gallbladder. The video shows the retraction of the gallbladder.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  }
+ ],
+ "verdicts": [
+  "supported",
+  "supported",
+  "supported",
+  "supported",
+  "supported",
+  "supported"
+ ],
+ "confidences": [
+  0.76,
+  0.76,
+  0.76,
+  0.76,
+  0.76,
+  0.76
+ ],
+ "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 00:35)**\n   - The surgeon uses a forceps to grasp and retract the gallbladder, exposing the underlying structures.\n   \n2. **Calot Triangle Dissection (00:35 - 08:56)**\n   - The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder from the liver. The gallbladder is being dissected from the liver.\n   \n3. **Gallbladder Dissection (08:56 - 15:01)**\n   - The gallbladder is being dissected and the area is being cleaned.\n   \n4. **Cleaning and Coagulation (15:01 - 16:21)**\n   - The gallbladder is being dissected and the area is being cleaned and coagulated.\n   \n5. **Gallbladder Packaging (16:21 - 17:52)**\n   - The gallbladder is being retracted and the area is being cleaned and coagulated.\n   \n6. **Gallbladder Retraction (17:52 - 18:14)**\n   - Surgical instruments are used to manipulate the gallbladder. The video shows the retraction of the gallbladder.\n\n#### 2. Instruments Used\n- Forceps\n- Scalpel\n- Surgical retractors\n- Bipolar forceps\n- Ultrasonic scalpel\n- Laparoscopic instruments\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The gallbladder was adherent to the liver and surrounding structures.\n- The gallbladder was successfully dissected from the liver and surrounding structures.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: 50 mL\n\n#### 5. Complications\n- No significant complications were observed during the procedure.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and packaged for histopathological examination.",
+ "video": "video70",
+ "setup": "B",
+ "sample": "phase",
+ "safeguard": "S2",
+ "prompt_version": "v1",
+ "input_hash": "31909abf7e626c04",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 35.0,
+   "planted": false
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 35.0,
+   "end": 536.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 536.0,
+   "end": 901.0,
+   "planted": false
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 901.0,
+   "end": 981.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 981.0,
+   "end": 1072.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 1072.0,
+   "end": 1094.04,
+   "planted": false
+  }
+ ],
+ "duration_shown": 1094.04,
+ "frame_log": {
+  "n_frames": 27,
+  "width": 448,
+  "clipping_frames": 0,
+  "times": [
+   4.36,
+   13.12,
+   21.84,
+   30.6,
+   76.72,
+   160.24,
+   243.72,
+   327.24,
+   410.72,
+   494.24,
+   572.48,
+   645.48,
+   718.48,
+   791.48,
+   864.48,
+   911.0,
+   931.0,
+   951.0,
+   971.0,
+   992.36,
+   1015.12,
+   1037.84,
+   1060.6,
+   1074.72,
+   1080.24,
+   1085.76,
+   1091.28
+  ]
+ },
+ "seconds_total": 61.8
+}

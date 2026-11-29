@@ -1,0 +1,95 @@
+{
+ "note_file": "B/S1/video61.json",
+ "input_hash": "83a5ac0981c5b6d9",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being removed, and the procedure appears to involve the use of a grasper and a specimen bag"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected and removed, with the use of surgical scissors and forceps"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected from the liver, using a hook and forceps"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being removed into a specimen bag, using forceps and scissors"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being handled and coagulated, using a grasper, scissors, and hook"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being retracted, with the use of a grasper and a specimen bag"
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was successfully removed and placed into a specimen bag"
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed"
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "bipolar",
+    "name": "bipolar"
+   },
+   {
+    "said": "trocar",
+    "name": "other"
+   },
+   {
+    "said": "laparoscope",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "not visible",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being removed, and the procedure appears to involve the use of a grasper and a specimen bag\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being dissected and removed, with the use of surgical scissors and forceps\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is being dissected from the liver, using a hook and forceps\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being removed into a specimen bag, using forceps and scissors\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being handled and coagulated, using a grasper, scissors, and hook\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is being retracted, with the use of a grasper and a specimen bag\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was successfully removed and placed into a specimen bag\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder was successfully removed\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"bipolar\", \"name\": \"bipolar\"},\n    {\"said\": \"trocar\", \"name\": \"other\"},\n    {\"said\": \"laparoscope\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 843,
+   "generation_tokens": 463,
+   "seconds": 18.72,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

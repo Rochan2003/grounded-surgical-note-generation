@@ -1,0 +1,91 @@
+{
+ "note_file": "B/S3/video76.json",
+ "input_hash": "f8e04f29533bc889",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the structures, ensuring the cystic artery and duct are isolated and ligated."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is mobilized and the cystic artery and duct are ligated and divided."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packed into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon uses a combination of suction and cautery to clean the area and coagulate any visible bleeding points."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon inspects the area one last time to ensure that all structures have been properly dissected and ligated."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and duct were clearly visible and ligated without any complications."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "bipolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "retraction device",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "supine position with slight rightward tilt",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the structures, ensuring the cystic artery and duct are isolated and ligated.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is mobilized and the cystic artery and duct are ligated and divided.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packed into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon uses a combination of suction and cautery to clean the area and coagulate any visible bleeding points.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon inspects the area one last time to ensure that all structures have been properly dissected and ligated.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The cystic artery and duct were clearly visible and ligated without any complications.\"},\n  \"tools\": [\n    {\"said\": \"laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic clips\", \"name\": \"clipper\"},\n    {\"said\": \"bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"retraction device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"supine position with slight rightward tilt\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 1075,
+   "generation_tokens": 454,
+   "seconds": 18.33,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

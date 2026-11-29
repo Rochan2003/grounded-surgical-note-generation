@@ -1,0 +1,169 @@
+{
+ "calls": [
+  {
+   "name": "check_lines",
+   "calls": 12,
+   "seconds": 35.12,
+   "prompt_tokens": 11488,
+   "generation_tokens": 452,
+   "hit_cap": true
+  },
+  {
+   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 00:44)**\n   - The gallbladder is being retracted and the Calot triangle is being dissected.\n\n2. **Calot Triangle Dissection (00:44 - 05:32)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.\n\n3. **Gallbladder Dissection (05:32 - 08:14)**\n   - The gallbladder is being retracted and dissected.\n\n4. **Cleaning and Coagulation (08:14 - 09:27)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the area is cleaned.\n\n5. **Gallbladder Packaging (09:27 - 10:30)**\n   - The gallbladder is being retracted and the area is being cleaned and coagulated.\n\n6. **Gallbladder Retraction (10:30 - 11:15)**\n   - The gallbladder is being retracted and a surgical bag is placed around it.\n\n#### 2. Instruments Used\n- Laparoscopic instruments\n- Cautery device\n- Surgical scissors\n- Surgical forceps\n- Surgical bag\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and contained stones.\n- The surrounding tissues were healthy, with no signs of infection or other pathologies.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: 50 mL\n\n#### 5. Complications\n- None observed\n\n#### 6. Specimen\n- Gallbladder with stones\n- Surgical bag containing the gallbladder specimen\n\n### Conclusion\nThe laparoscopic cholecystectomy was successfully completed without any complications. The gallbladder was removed intact, and the surgical site was closed. The patient is stable and will be monitored postoperatively.",
+   "prompt_tokens": 5148,
+   "generation_tokens": 465,
+   "seconds": 26.62,
+   "peak_memory_gb": 6.83,
+   "hit_cap": false,
+   "name": "write"
+  }
+ ],
+ "checks": [
+  {
+   "seen": "The gallbladder is being retracted and the Calot triangle is being dissected.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted and the Calot triangle is being dissected.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being retracted and dissected.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n[\n\t{\"seen\": \"The gallbladder is being retracted and dissected.\", \"step\": \"Gallbladder retraction\"},\n\t{\"seen\": \"The gallbladder is being dissected and the cystic duct is being clipped and cut.\", \"step\": \"Clipping and cutting\"},\n\t{\"seen\": \"The gallbladder is being dissected and the cystic duct is being clipped and cut.\", \"step\": \"Clipping and cutting\"},\n\t{\"seen\": \"The gallbladder is being dissected and the cystic duct is being clipped and",
+   "judge": "```json\n{\n\t\"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the area is cleaned.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the area is cleaned.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being retracted and the area is being cleaned and coagulated.",
+   "step_seen": null,
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted and the area is being cleaned and coagulated.\",\n  \"step\": \"Gallbladder retraction, Cleaning and coagulation\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being retracted and a surgical bag is placed around it.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": true,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted and a surgical bag is placed around it.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  }
+ ],
+ "verdicts": [
+  "supported",
+  "supported",
+  "supported",
+  "supported",
+  "supported",
+  "supported"
+ ],
+ "confidences": [
+  0.76,
+  0.76,
+  0.76,
+  0.76,
+  0.76,
+  0.76
+ ],
+ "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 00:44)**\n   - The gallbladder is being retracted and the Calot triangle is being dissected.\n\n2. **Calot Triangle Dissection (00:44 - 05:32)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.\n\n3. **Gallbladder Dissection (05:32 - 08:14)**\n   - The gallbladder is being retracted and dissected.\n\n4. **Cleaning and Coagulation (08:14 - 09:27)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the area is cleaned.\n\n5. **Gallbladder Packaging (09:27 - 10:30)**\n   - The gallbladder is being retracted and the area is being cleaned and coagulated.\n\n6. **Gallbladder Retraction (10:30 - 11:15)**\n   - The gallbladder is being retracted and a surgical bag is placed around it.\n\n#### 2. Instruments Used\n- Laparoscopic instruments\n- Cautery device\n- Surgical scissors\n- Surgical forceps\n- Surgical bag\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and contained stones.\n- The surrounding tissues were healthy, with no signs of infection or other pathologies.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: 50 mL\n\n#### 5. Complications\n- None observed\n\n#### 6. Specimen\n- Gallbladder with stones\n- Surgical bag containing the gallbladder specimen\n\n### Conclusion\nThe laparoscopic cholecystectomy was successfully completed without any complications. The gallbladder was removed intact, and the surgical site was closed. The patient is stable and will be monitored postoperatively.",
+ "video": "video78",
+ "setup": "B",
+ "sample": "phase",
+ "safeguard": "S2",
+ "prompt_version": "v1",
+ "input_hash": "ab07c9d77ba292e5",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 44.0,
+   "planted": false
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 44.0,
+   "end": 332.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 332.0,
+   "end": 494.0,
+   "planted": false
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 494.0,
+   "end": 567.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 567.0,
+   "end": 630.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 630.0,
+   "end": 675.04,
+   "planted": false
+  }
+ ],
+ "duration_shown": 675.04,
+ "frame_log": {
+  "n_frames": 28,
+  "width": 448,
+  "clipping_frames": 0,
+  "times": [
+   5.48,
+   16.48,
+   27.48,
+   38.48,
+   68.0,
+   116.0,
+   164.0,
+   212.0,
+   260.0,
+   308.0,
+   348.2,
+   380.6,
+   413.0,
+   445.4,
+   477.8,
+   501.28,
+   515.88,
+   530.48,
+   545.08,
+   559.68,
+   574.84,
+   590.6,
+   606.36,
+   622.12,
+   635.6,
+   646.88,
+   658.12,
+   669.4
+  ]
+ },
+ "seconds_total": 61.75
+}

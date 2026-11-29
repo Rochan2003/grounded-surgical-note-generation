@@ -1,0 +1,99 @@
+{
+ "note_file": "D/S3/video78.json",
+ "input_hash": "938b141ef5b6b33a",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The initial setup and preparation of the patient and surgical area."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The dissection of the Calot triangle, which involves separating the gallbladder from the liver and the surrounding structures."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The use of clips to secure the gallbladder and then cutting it free from the liver."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The complete separation of the gallbladder from the surrounding structures, including the liver and the surrounding tissue."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The removal of any remaining tissue and the coagulation of any bleeding points."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packed into a sterile bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure all structures are clear and no tissue is left behind."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The use of clips to secure the gallbladder and then cutting it free from the liver."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Clips and clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "Bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Suction device",
+    "name": "other"
+   },
+   {
+    "said": "Sterile gloves and surgical drapes",
+    "name": "other"
+   },
+   {
+    "said": "Sterile surgical instruments",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 111,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The initial setup and preparation of the patient and surgical area.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The dissection of the Calot triangle, which involves separating the gallbladder from the liver and the surrounding structures.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The use of clips to secure the gallbladder and then cutting it free from the liver.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The complete separation of the gallbladder from the surrounding structures, including the liver and the surrounding tissue.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The removal of any remaining tissue and the coagulation of any bleeding points.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packed into a sterile bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure all structures are clear and no tissue is left behind.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The use of clips to secure the gallbladder and then cutting it free from the liver.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Clips and clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Suction device\", \"name\": \"other\"},\n    {\"said\": \"Sterile gloves and surgical drapes\", \"name\": \"other\"},\n    {\"said\": \"Sterile surgical instruments\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 724,
+   "generation_tokens": 501,
+   "seconds": 20.11,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

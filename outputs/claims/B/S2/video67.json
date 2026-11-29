@@ -1,0 +1,87 @@
+{
+ "note_file": "B/S2/video67.json",
+ "input_hash": "3862d0763ee1cb29",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is retracted and the cystic duct is being dissected."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder from the liver."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder wall."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon uses a forceps to grasp and manipulate a tissue sample, possibly for examination or removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon uses a forceps to retract the gallbladder and a cautery device to coagulate blood vessels."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon uses a trocar to retract the gallbladder and a laparoscope to visualize the area."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery were clearly visualized and dissected."
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "scalpel",
+    "name": "hook"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "trocar",
+    "name": "other"
+   },
+   {
+    "said": "laparoscope",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "5",
+   "anesthesia": "missing",
+   "pathology": "histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is retracted and the cystic duct is being dissected.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder from the liver.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder wall.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The surgeon uses a forceps to grasp and manipulate a tissue sample, possibly for examination or removal.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgeon uses a forceps to retract the gallbladder and a cautery device to coagulate blood vessels.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The surgeon uses a trocar to retract the gallbladder and a laparoscope to visualize the area.\"},\n    {\"step\": \"other\", \"quote\": \"\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were clearly visualized and dissected.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scalpel\", \"name\": \"hook\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"trocar\", \"name\": \"trocar_sites\"},\n    {\"said\": \"laparoscope\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"5\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"histopathological examination\"\n  }\n}",
+   "prompt_tokens": 808,
+   "generation_tokens": 435,
+   "seconds": 17.71,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

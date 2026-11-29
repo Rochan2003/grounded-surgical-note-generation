@@ -1,0 +1,103 @@
+{
+ "note_file": "D/S12/video70.json",
+ "input_hash": "4896de6b459dc465",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "dissecting and removing the gallbladder"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "dissecting and ligating the gallbladder"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "dissect and remove the gallbladder"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "dissect and remove the gallbladder"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "remove the gallbladder"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "manipulate and remove the gallbladder"
+   },
+   {
+    "step": "other",
+    "quote": "no visible complications noted"
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "the gallbladder was dissected and ligated"
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "laparoscope",
+    "name": "other"
+   },
+   {
+    "said": "surgical clips",
+    "name": "clipper"
+   },
+   {
+    "said": "sponge",
+    "name": "other"
+   },
+   {
+    "said": "suction device",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"dissecting and removing the gallbladder\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"dissecting and ligating the gallbladder\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"dissect and remove the gallbladder\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"dissect and remove the gallbladder\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"remove the gallbladder\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"manipulate and remove the gallbladder\"},\n    {\"step\": \"other\", \"quote\": \"no visible complications noted\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"the gallbladder was dissected and ligated\"},\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"laparoscope\", \"name\": \"other\"},\n    {\"said\": \"surgical clips\", \"name\": \"clipper\"},\n    {\"said\": \"sponge\", \"name\": \"other\"},\n    {\"said\": \"suction device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 853,
+   "generation_tokens": 417,
+   "seconds": 16.97,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

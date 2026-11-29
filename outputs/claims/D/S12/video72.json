@@ -1,0 +1,91 @@
+{
+ "note_file": "D/S12/video72.json",
+ "input_hash": "825bc0dfa5b6880e",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being removed using a grasper and a hook"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is dissected and removed using scissors and forceps"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected and removed using scissors and forceps"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is removed using forceps and scissors"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder tissue is manipulated and coagulated using forceps and scissors"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted using a grasping forceps"
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The tissue manipulation and dissection were performed using the listed instruments"
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "specimen applier",
+    "name": "other"
+   },
+   {
+    "said": "needle driver",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being removed using a grasper and a hook\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is dissected and removed using scissors and forceps\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is dissected and removed using scissors and forceps\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is removed using forceps and scissors\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder tissue is manipulated and coagulated using forceps and scissors\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is retracted using a grasping forceps\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The tissue manipulation and dissection were performed using the listed instruments\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"specimen applier\", \"name\": \"other\"},\n    {\"said\": \"needle driver\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 808,
+   "generation_tokens": 406,
+   "seconds": 16.65,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

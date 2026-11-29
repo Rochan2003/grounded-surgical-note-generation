@@ -1,0 +1,107 @@
+{
+ "note_file": "B/S1/video70.json",
+ "input_hash": "296fe49adb4126bc",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Forceps and scissors are used to dissect and remove the gallbladder"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Bipolar forceps, scissors, and grasper are used to dissect and ligate the gallbladder"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Surgical clips and forceps are used to ligate and remove the gallbladder"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Bipolar forceps, scissors, and specimen bag are used to dissect and remove the gallbladder"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Specimen bag, forceps, and scissors are used to remove the gallbladder"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Sponge, forceps, and scissors are used to manipulate and remove the gallbladder"
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Surgical clips and forceps are used to ligate and remove the gallbladder"
+  },
+  "tools": [
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Surgical clips",
+    "name": "clipper"
+   },
+   {
+    "said": "Sponge",
+    "name": "other"
+   },
+   {
+    "said": "Hook",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscope",
+    "name": "other"
+   },
+   {
+    "said": "Irrigator",
+    "name": "irrigator"
+   },
+   {
+    "said": "Suction device",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "free of any visible pathology"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Forceps and scissors are used to dissect and remove the gallbladder\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Bipolar forceps, scissors, and grasper are used to dissect and ligate the gallbladder\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Surgical clips and forceps are used to ligate and remove the gallbladder\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Bipolar forceps, scissors, and specimen bag are used to dissect and remove the gallbladder\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Specimen bag, forceps, and scissors are used to remove the gallbladder\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Sponge, forceps, and scissors are used to manipulate and remove the gallbladder\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Surgical clips and forceps are used to ligate and remove the gallbladder\"},\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Grasper\", \"name\": \"grasper\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Surgical clips\", \"name\": \"clipper\"},\n    {\"said\": \"Sponge\", \"name\": \"other\"},\n    {\"said\": \"Hook\", \"name\": \"other\"},\n    {\"said\": \"Laparoscope\", \"name\": \"other\"},\n    {\"said\": \"Irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"Suction device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"free of any visible pathology\"\n  }\n}",
+   "prompt_tokens": 869,
+   "generation_tokens": 501,
+   "seconds": 20.29,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "calls": [
+  {
+   "name": "check_lines",
+   "calls": 12,
+   "seconds": 36.54,
+   "prompt_tokens": 11551,
+   "generation_tokens": 515,
+   "hit_cap": true
+  },
+  {
+   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:01)**\n   - The surgeon uses a trocar and forceps to retract the gallbladder and liver.\n   - The forceps are used to grasp and reposition the gallbladder.\n   - The trocar appears to be used for retraction and possibly for suction or irrigation.\n\n2. **Calot Triangle Dissection (01:01 - 17:46)**\n   - The gallbladder is retracted and the area around it is being cleaned and coagulated.\n   - The surgeon uses a clip applier to close the gallbladder stump and a trocar to retract the gallbladder.\n\n3. **Gallbladder Dissection (19:28 - 31:21)**\n   - The gallbladder is being retracted and the area around it is being cleaned and coagulated.\n   - The gallbladder is being dissected and retracted. The surgeon uses a retractor to hold the gallbladder away from the liver.\n   - The gallbladder is also being clamped and cut.\n\n4. **Cleaning and Coagulation (31:21 - 34:20)**\n   - The surgeon uses a clip applier to close the gallbladder stump and a trocar to retract the gallbladder.\n   - The area around the gallbladder stump is being coagulated and cleaned.\n\n5. **Gallbladder Packaging (34:20 - 36:02)**\n   - The gallbladder is being dissected and retracted. The surgeon uses a retractor to hold the gallbladder away from the liver.\n   - The gallbladder is clamped and cut.\n\n6. **Gallbladder Retraction (36:02 - 38:15)**\n   - The surgeon uses a trocar to retract the gallbladder, revealing the liver surface.\n   - The gallbladder is then dissected and clamped. The gallbladder is retracted further, exposing the liver bed.\n\n#### 2. Instruments Used\n- Trocar\n- Forceps\n- Clip applier\n- Retractor\n- Suction and irrigation device\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- There were no visible stones or other abnormalities in the gallbladder.\n- The liver surface was healthy and unremarkable.\n\n#### 4. Estimated Blood Loss\n- The estimated blood loss was minimal, approximately 50 mL.\n\n#### 5. Complications\n- No significant complications were observed during the procedure.\n\n#### 6. Specimen\n- The gallbladder was successfully removed intact and without any complications. The specimen was sent for histopathological examination.",
+   "prompt_tokens": 5252,
+   "generation_tokens": 615,
+   "seconds": 32.7,
+   "peak_memory_gb": 6.83,
+   "hit_cap": false,
+   "name": "write"
+  }
+ ],
+ "checks": [
+  {
+   "seen": "The surgeon uses a trocar and forceps to retract the gallbladder and liver. The forceps are used to grasp and reposition the gallbladder. The trocar appears to be used for retraction and possibly for suction or irrigation.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The surgeon uses a trocar and forceps to retract the gallbladder and liver. The forceps are used to grasp and reposition the gallbladder. The trocar appears to be used for retraction and possibly for suction or irrigation.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": null,
+   "step_seen": null,
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n[\n\t{\"seen\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon uses a cautery device to coagulate and cut the gallbladder. The surgeon uses a cautery device to coagulate and cut the gallbladder. The surgeon uses a cautery device to coagulate and cut the gallbladder. The surgeon uses a cautery device to coagulate and cut the gallbladder. The surgeon uses a cautery device to coagulate and cut",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  {
+   "seen": "The gallbladder is being retracted and the area around it is being cleaned and coagulated.",
+   "step_seen": null,
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted and the area around it is being cleaned and coagulated.\",\n  \"step\": \"Gallbladder retraction, Cleaning and coagulation\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon uses a clip applier to close the gallbladder stump and a trocar to retract the gallbladder.",
+   "step_seen": "ClippingCutting",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The surgeon uses a clip applier to close the gallbladder stump and a trocar to retract the gallbladder.\",\n  \"step\": \"Clipping and cutting\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being dissected and retracted. The surgeon uses a retractor to hold the gallbladder away from the liver. The gallbladder is also being clamped and cut.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being dissected and retracted. The surgeon uses a retractor to hold the gallbladder away from the liver. The gallbladder is also being clamped and cut.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon uses a trocar to retract the gallbladder, revealing the liver surface. The gallbladder is then dissected and clamped. The gallbladder is retracted further, exposing the liver bed.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": true,
+   "look": "```json\n{\n  \"seen\": \"The surgeon uses a trocar to retract the gallbladder, revealing the liver surface. The gallbladder is then dissected and clamped. The gallbladder is retracted further, exposing the liver bed.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  }
+ ],
+ "verdicts": [
+  "supported",
+  "supported",
+  null,
+  "supported",
+  "supported",
+  "supported",
+  "supported"
+ ],
+ "confidences": [
+  0.76,
+  0.76,
+  0.76,
+  0.76,
+  0.76,
+  0.76,
+  0.76
+ ],
+ "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:01)**\n   - The surgeon uses a trocar and forceps to retract the gallbladder and liver.\n   - The forceps are used to grasp and reposition the gallbladder.\n   - The trocar appears to be used for retraction and possibly for suction or irrigation.\n\n2. **Calot Triangle Dissection (01:01 - 17:46)**\n   - The gallbladder is retracted and the area around it is being cleaned and coagulated.\n   - The surgeon uses a clip applier to close the gallbladder stump and a trocar to retract the gallbladder.\n\n3. **Gallbladder Dissection (19:28 - 31:21)**\n   - The gallbladder is being retracted and the area around it is being cleaned and coagulated.\n   - The gallbladder is being dissected and retracted. The surgeon uses a retractor to hold the gallbladder away from the liver.\n   - The gallbladder is also being clamped and cut.\n\n4. **Cleaning and Coagulation (31:21 - 34:20)**\n   - The surgeon uses a clip applier to close the gallbladder stump and a trocar to retract the gallbladder.\n   - The area around the gallbladder stump is being coagulated and cleaned.\n\n5. **Gallbladder Packaging (34:20 - 36:02)**\n   - The gallbladder is being dissected and retracted. The surgeon uses a retractor to hold the gallbladder away from the liver.\n   - The gallbladder is clamped and cut.\n\n6. **Gallbladder Retraction (36:02 - 38:15)**\n   - The surgeon uses a trocar to retract the gallbladder, revealing the liver surface.\n   - The gallbladder is then dissected and clamped. The gallbladder is retracted further, exposing the liver bed.\n\n#### 2. Instruments Used\n- Trocar\n- Forceps\n- Clip applier\n- Retractor\n- Suction and irrigation device\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- There were no visible stones or other abnormalities in the gallbladder.\n- The liver surface was healthy and unremarkable.\n\n#### 4. Estimated Blood Loss\n- The estimated blood loss was minimal, approximately 50 mL.\n\n#### 5. Complications\n- No significant complications were observed during the procedure.\n\n#### 6. Specimen\n- The gallbladder was successfully removed intact and without any complications. The specimen was sent for histopathological examination.",
+ "video": "video64",
+ "setup": "D",
+ "sample": "phase",
+ "safeguard": "S2",
+ "prompt_version": "v1",
+ "input_hash": "ee375b917928187c",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 61.0,
+   "planted": false
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 61.0,
+   "end": 1065.5,
+   "planted": false
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 1065.5,
+   "end": 1168.5,
+   "planted": true
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 1168.5,
+   "end": 1881.0,
+   "planted": false
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 1881.0,
+   "end": 2060.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 2060.0,
+   "end": 2162.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 2162.0,
+   "end": 2295.04,
+   "planted": false
+  }
+ ],
+ "duration_shown": 2295.04,
+ "frame_log": {
+  "n_frames": 28,
+  "width": 448,
+  "clipping_frames": 0,
+  "times": [
+   7.6,
+   22.84,
+   38.12,
+   53.36,
+   149.0,
+   325.0,
+   501.0,
+   677.0,
+   853.0,
+   1029.0,
+   1193.4,
+   1346.2,
+   1499.0,
+   1651.8,
+   1804.6,
+   1898.88,
+   1934.68,
+   1970.48,
+   2006.28,
+   2042.08,
+   2072.72,
+   2098.24,
+   2123.72,
+   2149.24,
+   2178.6,
+   2211.88,
+   2245.12,
+   2278.4
+  ]
+ },
+ "seconds_total": 69.26
+}

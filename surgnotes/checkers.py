@@ -6,7 +6,7 @@ HHEM_ID = "vectara/hallucination_evaluation_model"
 HHEM_REVISION = "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8"
 HHEM_THRESHOLD = 0.5  # cutoff from the model card, below = hallucinated
 CHECKS_VERSION = "c-v1"
-JUDGE_TOKENS = 400
+JUDGE_TOKENS = 2400  # one verdict per sentence, looping notes can have ~200
 
 HEADING = re.compile(r"^\s*#")
 BULLET = re.compile(r"^\s*(?:[-*•]|\d+[.)])\s+")
@@ -59,8 +59,8 @@ def judge_messages(premise, sentences):
         "Below is the timeline of a laparoscopic cholecystectomy from an automatic step detector, and the numbered "
         "sentences of an operative note written for that operation.\n\n"
         f"Timeline:\n{premise}\n\nSentences:\n{numbered}\n\n"
-        "For each sentence, decide whether the timeline supports it. Return JSON only, in this form: "
-        '{"unsupported": [the numbers of the sentences that the timeline does not support]}')}]
+        "For each sentence, decide whether the timeline supports it. Return JSON only, with one entry for every "
+        'sentence number, in this form: {"1": "supported", "2": "unsupported", ...}')}]
 
 
 def json_object(text):
@@ -83,10 +83,14 @@ def json_object(text):
 def parse_judge(text, n):
     """Indices of the sentences the judge flagged, ValueError if the reply is incomplete"""
     item = json_object(text)
-    nums = item.get("unsupported") if isinstance(item, dict) else None
-    if not isinstance(nums, list) or not all(isinstance(k, int) and 1 <= k <= n for k in nums):
-        raise ValueError(f"\"unsupported\" must be a list of sentence numbers from 1 to {n}")
-    return sorted({k - 1 for k in nums})
+    if not isinstance(item, dict):
+        raise ValueError("the reply must be one JSON object")
+    verdicts = {str(k).strip(): str(v).strip().lower() for k, v in item.items()}
+    wanted = {str(k) for k in range(1, n + 1)}
+    if set(verdicts) != wanted or any(v not in ("supported", "unsupported") for v in verdicts.values()):
+        raise ValueError(f"it needs exactly one entry for each sentence number from 1 to {n}, "
+                         "each \"supported\" or \"unsupported\"")
+    return [k - 1 for k in range(1, n + 1) if verdicts[str(k)] == "unsupported"]
 
 
 def judge(model, premise, sentences):

@@ -1,6 +1,7 @@
 """Build the S5 notes: the saved notes minus the sentences the checkers flagged (no model calls)
 
 python scripts/build_s5.py --setups A,B,C,D,E --videos test
+python scripts/build_s5.py --setups A,B,C,D,E --videos test --checkers hhem
 python scripts/build_s5.py --source S6r
 """
 import argparse
@@ -31,8 +32,10 @@ def main():
     ap.add_argument("--setups", default="A,B,C,D,E")
     ap.add_argument("--videos", default="test")
     ap.add_argument("--source", default="S0", choices=list(BUILT_FROM))
+    ap.add_argument("--checkers", default="both", choices=["both", "hhem"])
     args = ap.parse_args()
-    sg = BUILT_FROM[args.source]
+    both = args.checkers == "both"
+    sg = BUILT_FROM[args.source] + ("" if both else "h")
 
     cfg = load_config()
     out, data = cfg["paths"]["outputs"], cfg["paths"]["data"]
@@ -45,10 +48,12 @@ def main():
             name = video_name(v)
             paths = [out / "notes" / s / args.source / f"{name}.json"] + \
                     [out / "checkers" / c / s / args.source / f"{name}.json" for c in ("hhem", "judge")]
-            if not all(p.exists() for p in paths):
+            if not all(p.exists() for p in paths[:3 if both else 2]):
                 missing += 1
                 continue
-            rec, hh, jj = (json.loads(p.read_text()) for p in paths)
+            rec, hh = (json.loads(p.read_text()) for p in paths[:2])
+            jj = json.loads(paths[2].read_text()) if both else {"ok": True, "units": hh["units"], "flagged": [],
+                                                                 "calls": []}
             if not jj.get("ok"):
                 log(f"{s} {name}: the judge gave no valid answer, skipped")
                 missing += 1
@@ -57,8 +62,8 @@ def main():
             assert [u["text"] for u in units] == [u["text"] for u in hh["units"]] == [u["text"] for u in jj["units"]]
             by_hhem = {k for k, u in enumerate(hh["units"]) if u["score"] < hh["threshold"]}
             by_judge = set(jj["flagged"])
-            key = input_hash({"version": CHECKS_VERSION, "source": rec["input_hash"], "hhem": hh["input_hash"],
-                              "judge": jj["input_hash"]})
+            key = {"version": CHECKS_VERSION, "source": rec["input_hash"], "hhem": hh["input_hash"]}
+            key = input_hash(dict(key, judge=jj["input_hash"]) if both else dict(key, checkers="hhem"))
             path = out / "notes" / s / sg / f"{name}.json"
             if load_done(path, key):
                 skipped += 1
@@ -69,14 +74,15 @@ def main():
             hhem_cost = {"name": "hhem", "calls": 1, "sentences": len(units), "seconds": hh["seconds"],
                          "prompt_tokens": 0, "generation_tokens": 0, "hit_cap": False}
             # source note's calls go last so the cutoff matches
-            new.update(safeguard=sg, source=args.source, checks_version=CHECKS_VERSION, input_hash=key,
-                       calls=[hhem_cost, cost("judge", jj["calls"])] + [dict(c, reused=True) for c in rec["calls"]],
+            checks = [hhem_cost, cost("judge", jj["calls"])] if both else [hhem_cost]
+            new.update(safeguard=sg, source=args.source, checks_version=CHECKS_VERSION, checkers=args.checkers,
+                       input_hash=key, calls=checks + [dict(c, reused=True) for c in rec["calls"]],
                        draft=rec["note"], units=units, flagged_hhem=sorted(by_hhem), flagged_judge=sorted(by_judge),
                        note=drop_units(rec["note"], units, by_hhem | by_judge))
             save(path, new)
             done += 1
             log(f"{sg} {s} {name}: {len(by_hhem | by_judge)} of {len(units)} sentences dropped "
-                f"(HHEM {len(by_hhem)}, judge {len(by_judge)}, both {len(by_hhem & by_judge)})")
+                + (f"(HHEM {len(by_hhem)}, judge {len(by_judge)}, both {len(by_hhem & by_judge)})" if both else "by HHEM"))
     log(f"finished: {done} built, {skipped} up to date, {missing} missing a note or a checker")
 
 

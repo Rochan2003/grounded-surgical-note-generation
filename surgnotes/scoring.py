@@ -3,11 +3,13 @@ import re
 
 from scipy.stats import kendalltau
 
-from .checkers import note_units
+from .checkers import SECTION_TITLE, note_units, plain
 from .claims import FIELDS
 from .labels import CLIP, PHASE_NAMES, tools_at
 
 NAME_TO_PHASE = {v: k for k, v in PHASE_NAMES.items()}
+FIELD_NAMES = {f.replace("_", " ") for f in FIELDS}
+STEP_HEADING = re.compile(r"^[A-Za-z ]+\(\s*\d+:\d\d\s*-\s*\d+:\d\d\s*\)$")
 TOOL_NAMES = {"Grasper": "grasper", "Bipolar": "bipolar", "Hook": "hook", "Scissors": "scissors",
               "Clipper": "clipper", "Irrigator": "irrigator", "SpecimenBag": "specimen bag"}
 NAMED_FIELDS = ["blood_loss", "insufflation_pressure", "patient_position"]  # the examples in the S3 prompt
@@ -98,9 +100,15 @@ def tool_scores(claims, truth):
     return precision, recall, claimed
 
 
+def is_heading(value):
+    """True if the value is just a heading (the extractor sometimes copies one)"""
+    text = plain(str(value)).strip(" :-")
+    return bool(SECTION_TITLE.match(text) or STEP_HEADING.match(text)) or text.lower() in FIELD_NAMES
+
+
 def is_specific(value):
     v = str(value).strip().lower()
-    return bool(v) and not any(w in v for w in UNKNOWN_WORDS)
+    return bool(v) and not any(w in v for w in UNKNOWN_WORDS) and not is_heading(value)
 
 
 def invented(claims):

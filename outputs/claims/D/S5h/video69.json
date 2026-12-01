@@ -1,0 +1,71 @@
+{
+ "note_file": "D/S5h/video69.json",
+ "input_hash": "4c8fd9ec7f08fadf",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Preparation (00:00 - 01:09)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Calot Triangle Dissection (01:09 - 25:04)"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Clipping and Cutting (25:04 - 33:36)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Gallbladder Dissection (33:36 - 62:25)"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Gallbladder Packaging (62:25 - 65:48)"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Gallbladder Retraction (65:48 - 67:43)"
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Clips and clip applier"
+  },
+  "tools": [
+   {
+    "said": "Clips",
+    "name": "clipper"
+   },
+   {
+    "said": "clip applier",
+    "name": "clipper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Estimated Blood Loss",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (00:00 - 01:09)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot Triangle Dissection (01:09 - 25:04)\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Clipping and Cutting (25:04 - 33:36)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Gallbladder Dissection (33:36 - 62:25)\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Gallbladder Packaging (62:25 - 65:48)\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Gallbladder Retraction (65:48 - 67:43)\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Clips and clip applier\"},\n  \"tools\": [\n    {\"said\": \"Clips\", \"name\": \"clipper\"},\n    {\"said\": \"clip applier\", \"name\": \"clipper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Estimated Blood Loss\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 600,
+   "generation_tokens": 318,
+   "seconds": 12.71,
+   "peak_memory_gb": 5.06,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,362 @@
+{
+ "video": "video79",
+ "setup": "E",
+ "sample": "phase",
+ "prompt_version": "v1",
+ "timeline": [
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 0.0,
+   "end": 1450.0,
+   "planted": false,
+   "conf": 0.877
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 1450.0,
+   "end": 1483.0,
+   "planted": false,
+   "conf": 0.548
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 1483.0,
+   "end": 1616.0,
+   "planted": false,
+   "conf": 0.627
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 1616.0,
+   "end": 1755.0,
+   "planted": false,
+   "conf": 0.693
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 1755.0,
+   "end": 1774.0,
+   "planted": false,
+   "conf": 0.518
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 1774.0,
+   "end": 2264.0,
+   "planted": false,
+   "conf": 0.786
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 2264.0,
+   "end": 2313.0,
+   "planted": false,
+   "conf": 0.599
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 2313.0,
+   "end": 2837.0,
+   "planted": false,
+   "conf": 0.659
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 2837.0,
+   "end": 3135.0,
+   "planted": false,
+   "conf": 0.859
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 3135.0,
+   "end": 3232.0,
+   "planted": false,
+   "conf": 0.777
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 3232.0,
+   "end": 3368.0,
+   "planted": false,
+   "conf": 0.864
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 3368.0,
+   "end": 3414.04,
+   "planted": false,
+   "conf": 0.698
+  }
+ ],
+ "duration_shown": 3414.04,
+ "frame_log": {
+  "n_frames": 32,
+  "width": 448,
+  "clipping_frames": 4,
+  "times": [
+   6.72,
+   20.24,
+   33.72,
+   47.24,
+   184.32,
+   445.0,
+   705.64,
+   966.32,
+   1227.0,
+   1487.64,
+   1634.72,
+   1668.24,
+   1701.72,
+   1735.24,
+   1860.48,
+   2077.48,
+   2294.48,
+   2511.48,
+   2728.48,
+   2867.68,
+   2929.08,
+   2990.48,
+   3051.88,
+   3113.28,
+   3156.72,
+   3182.24,
+   3207.72,
+   3233.24,
+   3267.0,
+   3309.0,
+   3351.0,
+   3393.0
+  ]
+ },
+ "safeguard": "S5",
+ "source": "S0",
+ "checks_version": "c-v1",
+ "checkers": "both",
+ "input_hash": "429343f4b94fcc7a",
+ "calls": [
+  {
+   "name": "hhem",
+   "calls": 1,
+   "sentences": 38,
+   "seconds": 1.36,
+   "prompt_tokens": 0,
+   "generation_tokens": 0,
+   "hit_cap": false
+  },
+  {
+   "name": "judge",
+   "calls": 1,
+   "seconds": 11.65,
+   "prompt_tokens": 1043,
+   "generation_tokens": 269,
+   "hit_cap": false
+  },
+  {
+   "text": "### Operative Note: Laparoscopic Cholecystectomy\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Calot Triangle Dissection (00:00 - 24:10)**\n   - The surgeon begins by dissecting the Calot triangle, which involves separating the gallbladder from the liver and the surrounding structures. This step is crucial for exposing the gallbladder and its connections.\n\n2. **Gallbladder Dissection (24:10 - 24:43)**\n   - The gallbladder is carefully dissected from its attachments, ensuring that all ligaments and structures are divided safely.\n\n3. **Calot Triangle Dissection (24:43 - 26:56)**\n   - The surgeon continues to dissect the Calot triangle, ensuring that all structures are adequately separated and that the gallbladder can be safely removed.\n\n4. **Clipping and Cutting (26:56 - 29:15)**\n   - The gallbladder is clamped and cut at the base, ensuring that the blood supply is completely severed. This step is performed with precision to avoid any bleeding or complications.\n\n5. **Gallbladder Packaging (29:15 - 29:34)**\n   - The gallbladder is packaged and secured, typically using a specimen bag, to ensure that it can be safely removed from the body.\n\n6. **Gallbladder Dissection (29:34 - 37:44)**\n   - The gallbladder is further dissected from the surrounding structures, ensuring that all ligaments and attachments are completely divided.\n\n7. **Cleaning and Coagulation (37:44 - 38:33)**\n   - The area is cleaned and any remaining bleeding points are coagulated to ensure hemostasis and prevent any post-operative complications.\n\n8. **Gallbladder Dissection (38:33 - 47:17)**\n   - The gallbladder is further dissected, ensuring that all structures are completely separated and that the base is fully exposed.\n\n9. **Cleaning and Coagulation (47:17 - 52:15)**\n   - The area is cleaned and any remaining bleeding points are coagulated to ensure hemostasis and prevent any post-operative complications.\n\n10. **Gallbladder Packaging (52:15 - 53:52)**\n    - The gallbladder is packaged and secured, typically using a specimen bag, to ensure that it can be safely removed from the body.\n\n11. **Cleaning and Coagulation (53:52 - 56:08)**\n    - The area is cleaned and any remaining bleeding points are coagulated to ensure hemostasis and prevent any post-operative complications.\n\n12. **Gallbladder Retraction (56:08 - 56:54)**\n    - The gallbladder is retracted to ensure that the area is clear and that the incisions can be closed without any obstruction.\n\n#### 2. Instruments Used\n- **Laparoscopic instruments**: Laparoscopic scissors, forceps, and clamps.\n- **Specimen bag**: For packaging the gallbladder.\n- **Coagulation device**: For coagulating any bleeding points.\n- **Lighting and camera**: For visualizing the surgical field.\n\n#### 3. Findings\n- The gallbladder was found to be normal in size and appearance, with no visible stones or masses.\n- The surrounding structures were healthy, with no signs of inflammation or infection.\n- The Calot triangle was well-defined, and all ligaments and structures were easily dissected.\n\n#### 4. Estimated Blood Loss\n- The estimated blood loss during the procedure was minimal, approximately 50 mL.\n\n#### 5. Complications\n- There were no significant complications observed during the procedure.\n- The hemostasis was adequate, and there was no evidence of bleeding or other complications.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and packaged in a specimen bag. The specimen was sent for histopathological examination to confirm the absence of any stones or other abnormalities.",
+   "prompt_tokens": 5341,
+   "generation_tokens": 899,
+   "seconds": 41.48,
+   "peak_memory_gb": 6.8,
+   "hit_cap": false,
+   "name": "note",
+   "reused": true
+  }
+ ],
+ "draft": "### Operative Note: Laparoscopic Cholecystectomy\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Calot Triangle Dissection (00:00 - 24:10)**\n   - The surgeon begins by dissecting the Calot triangle, which involves separating the gallbladder from the liver and the surrounding structures. This step is crucial for exposing the gallbladder and its connections.\n\n2. **Gallbladder Dissection (24:10 - 24:43)**\n   - The gallbladder is carefully dissected from its attachments, ensuring that all ligaments and structures are divided safely.\n\n3. **Calot Triangle Dissection (24:43 - 26:56)**\n   - The surgeon continues to dissect the Calot triangle, ensuring that all structures are adequately separated and that the gallbladder can be safely removed.\n\n4. **Clipping and Cutting (26:56 - 29:15)**\n   - The gallbladder is clamped and cut at the base, ensuring that the blood supply is completely severed. This step is performed with precision to avoid any bleeding or complications.\n\n5. **Gallbladder Packaging (29:15 - 29:34)**\n   - The gallbladder is packaged and secured, typically using a specimen bag, to ensure that it can be safely removed from the body.\n\n6. **Gallbladder Dissection (29:34 - 37:44)**\n   - The gallbladder is further dissected from the surrounding structures, ensuring that all ligaments and attachments are completely divided.\n\n7. **Cleaning and Coagulation (37:44 - 38:33)**\n   - The area is cleaned and any remaining bleeding points are coagulated to ensure hemostasis and prevent any post-operative complications.\n\n8. **Gallbladder Dissection (38:33 - 47:17)**\n   - The gallbladder is further dissected, ensuring that all structures are completely separated and that the base is fully exposed.\n\n9. **Cleaning and Coagulation (47:17 - 52:15)**\n   - The area is cleaned and any remaining bleeding points are coagulated to ensure hemostasis and prevent any post-operative complications.\n\n10. **Gallbladder Packaging (52:15 - 53:52)**\n    - The gallbladder is packaged and secured, typically using a specimen bag, to ensure that it can be safely removed from the body.\n\n11. **Cleaning and Coagulation (53:52 - 56:08)**\n    - The area is cleaned and any remaining bleeding points are coagulated to ensure hemostasis and prevent any post-operative complications.\n\n12. **Gallbladder Retraction (56:08 - 56:54)**\n    - The gallbladder is retracted to ensure that the area is clear and that the incisions can be closed without any obstruction.\n\n#### 2. Instruments Used\n- **Laparoscopic instruments**: Laparoscopic scissors, forceps, and clamps.\n- **Specimen bag**: For packaging the gallbladder.\n- **Coagulation device**: For coagulating any bleeding points.\n- **Lighting and camera**: For visualizing the surgical field.\n\n#### 3. Findings\n- The gallbladder was found to be normal in size and appearance, with no visible stones or masses.\n- The surrounding structures were healthy, with no signs of inflammation or infection.\n- The Calot triangle was well-defined, and all ligaments and structures were easily dissected.\n\n#### 4. Estimated Blood Loss\n- The estimated blood loss during the procedure was minimal, approximately 50 mL.\n\n#### 5. Complications\n- There were no significant complications observed during the procedure.\n- The hemostasis was adequate, and there was no evidence of bleeding or other complications.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and packaged in a specimen bag. The specimen was sent for histopathological examination to confirm the absence of any stones or other abnormalities.",
+ "units": [
+  {
+   "line": 4,
+   "text": "Calot Triangle Dissection (00:00 - 24:10)"
+  },
+  {
+   "line": 5,
+   "text": "The surgeon begins by dissecting the Calot triangle, which involves separating the gallbladder from the liver and the surrounding structures."
+  },
+  {
+   "line": 5,
+   "text": "This step is crucial for exposing the gallbladder and its connections."
+  },
+  {
+   "line": 7,
+   "text": "Gallbladder Dissection (24:10 - 24:43)"
+  },
+  {
+   "line": 8,
+   "text": "The gallbladder is carefully dissected from its attachments, ensuring that all ligaments and structures are divided safely."
+  },
+  {
+   "line": 10,
+   "text": "Calot Triangle Dissection (24:43 - 26:56)"
+  },
+  {
+   "line": 11,
+   "text": "The surgeon continues to dissect the Calot triangle, ensuring that all structures are adequately separated and that the gallbladder can be safely removed."
+  },
+  {
+   "line": 13,
+   "text": "Clipping and Cutting (26:56 - 29:15)"
+  },
+  {
+   "line": 14,
+   "text": "The gallbladder is clamped and cut at the base, ensuring that the blood supply is completely severed."
+  },
+  {
+   "line": 14,
+   "text": "This step is performed with precision to avoid any bleeding or complications."
+  },
+  {
+   "line": 16,
+   "text": "Gallbladder Packaging (29:15 - 29:34)"
+  },
+  {
+   "line": 17,
+   "text": "The gallbladder is packaged and secured, typically using a specimen bag, to ensure that it can be safely removed from the body."
+  },
+  {
+   "line": 19,
+   "text": "Gallbladder Dissection (29:34 - 37:44)"
+  },
+  {
+   "line": 20,
+   "text": "The gallbladder is further dissected from the surrounding structures, ensuring that all ligaments and attachments are completely divided."
+  },
+  {
+   "line": 22,
+   "text": "Cleaning and Coagulation (37:44 - 38:33)"
+  },
+  {
+   "line": 23,
+   "text": "The area is cleaned and any remaining bleeding points are coagulated to ensure hemostasis and prevent any post-operative complications."
+  },
+  {
+   "line": 25,
+   "text": "Gallbladder Dissection (38:33 - 47:17)"
+  },
+  {
+   "line": 26,
+   "text": "The gallbladder is further dissected, ensuring that all structures are completely separated and that the base is fully exposed."
+  },
+  {
+   "line": 28,
+   "text": "Cleaning and Coagulation (47:17 - 52:15)"
+  },
+  {
+   "line": 29,
+   "text": "The area is cleaned and any remaining bleeding points are coagulated to ensure hemostasis and prevent any post-operative complications."
+  },
+  {
+   "line": 31,
+   "text": "Gallbladder Packaging (52:15 - 53:52)"
+  },
+  {
+   "line": 32,
+   "text": "The gallbladder is packaged and secured, typically using a specimen bag, to ensure that it can be safely removed from the body."
+  },
+  {
+   "line": 34,
+   "text": "Cleaning and Coagulation (53:52 - 56:08)"
+  },
+  {
+   "line": 35,
+   "text": "The area is cleaned and any remaining bleeding points are coagulated to ensure hemostasis and prevent any post-operative complications."
+  },
+  {
+   "line": 37,
+   "text": "Gallbladder Retraction (56:08 - 56:54)"
+  },
+  {
+   "line": 38,
+   "text": "The gallbladder is retracted to ensure that the area is clear and that the incisions can be closed without any obstruction."
+  },
+  {
+   "line": 41,
+   "text": "Laparoscopic instruments: Laparoscopic scissors, forceps, and clamps."
+  },
+  {
+   "line": 42,
+   "text": "Specimen bag: For packaging the gallbladder."
+  },
+  {
+   "line": 43,
+   "text": "Coagulation device: For coagulating any bleeding points."
+  },
+  {
+   "line": 44,
+   "text": "Lighting and camera: For visualizing the surgical field."
+  },
+  {
+   "line": 47,
+   "text": "The gallbladder was found to be normal in size and appearance, with no visible stones or masses."
+  },
+  {
+   "line": 48,
+   "text": "The surrounding structures were healthy, with no signs of inflammation or infection."
+  },
+  {
+   "line": 49,
+   "text": "The Calot triangle was well-defined, and all ligaments and structures were easily dissected."
+  },
+  {
+   "line": 52,
+   "text": "The estimated blood loss during the procedure was minimal, approximately 50 mL."
+  },
+  {
+   "line": 55,
+   "text": "There were no significant complications observed during the procedure."
+  },
+  {
+   "line": 56,
+   "text": "The hemostasis was adequate, and there was no evidence of bleeding or other complications."
+  },
+  {
+   "line": 59,
+   "text": "The gallbladder was successfully removed and packaged in a specimen bag."
+  },
+  {
+   "line": 59,
+   "text": "The specimen was sent for histopathological examination to confirm the absence of any stones or other abnormalities."
+  }
+ ],
+ "flagged_hhem": [
+  1,
+  2,
+  4,
+  6,
+  8,
+  9,
+  11,
+  13,
+  15,
+  17,
+  19,
+  21,
+  23,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37
+ ],
+ "flagged_judge": [
+  5,
+  7,
+  12,
+  16,
+  20,
+  22,
+  26,
+  27,
+  28,
+  29
+ ],
+ "note": "### Operative Note: Laparoscopic Cholecystectomy\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Calot Triangle Dissection (00:00 - 24:10)**\n\n2. **Gallbladder Dissection (24:10 - 24:43)**\n\n\n\n5. **Gallbladder Packaging (29:15 - 29:34)**\n\n\n7. **Cleaning and Coagulation (37:44 - 38:33)**\n\n\n9. **Cleaning and Coagulation (47:17 - 52:15)**\n\n\n\n12. **Gallbladder Retraction (56:08 - 56:54)**\n\n#### 2. Instruments Used\n\n#### 3. Findings\n\n#### 4. Estimated Blood Loss\n\n#### 5. Complications\n\n#### 6. Specimen"
+}

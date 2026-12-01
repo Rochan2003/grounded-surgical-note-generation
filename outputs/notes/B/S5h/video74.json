@@ -1,0 +1,779 @@
+{
+ "video": "video74",
+ "setup": "B",
+ "sample": "phase",
+ "prompt_version": "v1",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 87.0,
+   "planted": false
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 87.0,
+   "end": 501.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 501.0,
+   "end": 1208.0,
+   "planted": false
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 1208.0,
+   "end": 1298.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 1298.0,
+   "end": 1400.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 1400.0,
+   "end": 1505.04,
+   "planted": false
+  }
+ ],
+ "duration_shown": 1505.04,
+ "frame_log": {
+  "n_frames": 27,
+  "width": 448,
+  "clipping_frames": 0,
+  "times": [
+   10.84,
+   32.6,
+   54.36,
+   76.12,
+   128.4,
+   211.2,
+   294.0,
+   376.76,
+   459.6,
+   559.88,
+   677.72,
+   795.56,
+   913.4,
+   1031.24,
+   1149.08,
+   1219.24,
+   1241.72,
+   1264.24,
+   1286.72,
+   1310.72,
+   1336.24,
+   1361.72,
+   1387.24,
+   1413.12,
+   1439.36,
+   1465.64,
+   1491.88
+  ]
+ },
+ "safeguard": "S5h",
+ "source": "S0",
+ "checks_version": "c-v1",
+ "checkers": "hhem",
+ "input_hash": "9251593bc548c488",
+ "calls": [
+  {
+   "name": "hhem",
+   "calls": 1,
+   "sentences": 135,
+   "seconds": 2.15,
+   "prompt_tokens": 0,
+   "generation_tokens": 0,
+   "hit_cap": false
+  },
+  {
+   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:27)**\n   - Insertion of trocars and establishment of pneumoperitoneum.\n   - Placement of the laparoscopic instruments and camera.\n   - Identification of the gallbladder and surrounding structures.\n\n2. **Calot Triangle Dissection (01:27 - 08:21)**\n   - Identification and dissection of the cystic artery and cystic duct.\n   - Careful dissection around the gallbladder to avoid injury to the surrounding structures.\n   - Identification of the gallbladder neck and the Calot triangle.\n\n3. **Gallbladder Dissection (08:21 - 20:08)**\n   - Complete dissection of the gallbladder from the liver bed.\n   - Identification and ligation of the cystic artery and cystic duct.\n   - Careful dissection to avoid injury to the common bile duct and other surrounding structures.\n   - Removal of the gallbladder from the abdominal cavity.\n\n4. **Cleaning and Coagulation (20:08 - 21:38)**\n   - Removal of any remaining tissue and debris from the surgical site.\n   - Coagulation of any bleeding points using bipolar forceps and cautery.\n   - Verification of hemostasis and absence of active bleeding.\n\n5. **Gallbladder Packaging (21:38 - 23:20)**\n   - Placement of the gallbladder into a sterile specimen bag.\n   - Ensuring the gallbladder is securely packaged and ready for removal.\n\n6. **Gallbladder Retraction (23:20 - 25:05)**\n   - Removal of the gallbladder from the abdominal cavity.\n   - Verification of the absence of any residual tissue or bleeding.\n   - Closure of the abdominal wall incisions and removal of the trocars.\n\n#### 2. Instruments Used\n- Laparoscopic trocars (5mm and 12mm)\n- Laparoscopic camera\n- Bipolar forceps\n- Scissors\n- Hemostatic clips\n- Specimen bag\n- Suction device\n- Bipolar cautery\n- Laparoscopic scissors\n- Laparoscopic forceps\n- Laparoscopic needle driver\n- Laparoscopic stapler\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic",
+   "prompt_tokens": 4446,
+   "generation_tokens": 1200,
+   "seconds": 52.52,
+   "peak_memory_gb": 6.83,
+   "hit_cap": true,
+   "name": "note",
+   "reused": true
+  }
+ ],
+ "draft": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:27)**\n   - Insertion of trocars and establishment of pneumoperitoneum.\n   - Placement of the laparoscopic instruments and camera.\n   - Identification of the gallbladder and surrounding structures.\n\n2. **Calot Triangle Dissection (01:27 - 08:21)**\n   - Identification and dissection of the cystic artery and cystic duct.\n   - Careful dissection around the gallbladder to avoid injury to the surrounding structures.\n   - Identification of the gallbladder neck and the Calot triangle.\n\n3. **Gallbladder Dissection (08:21 - 20:08)**\n   - Complete dissection of the gallbladder from the liver bed.\n   - Identification and ligation of the cystic artery and cystic duct.\n   - Careful dissection to avoid injury to the common bile duct and other surrounding structures.\n   - Removal of the gallbladder from the abdominal cavity.\n\n4. **Cleaning and Coagulation (20:08 - 21:38)**\n   - Removal of any remaining tissue and debris from the surgical site.\n   - Coagulation of any bleeding points using bipolar forceps and cautery.\n   - Verification of hemostasis and absence of active bleeding.\n\n5. **Gallbladder Packaging (21:38 - 23:20)**\n   - Placement of the gallbladder into a sterile specimen bag.\n   - Ensuring the gallbladder is securely packaged and ready for removal.\n\n6. **Gallbladder Retraction (23:20 - 25:05)**\n   - Removal of the gallbladder from the abdominal cavity.\n   - Verification of the absence of any residual tissue or bleeding.\n   - Closure of the abdominal wall incisions and removal of the trocars.\n\n#### 2. Instruments Used\n- Laparoscopic trocars (5mm and 12mm)\n- Laparoscopic camera\n- Bipolar forceps\n- Scissors\n- Hemostatic clips\n- Specimen bag\n- Suction device\n- Bipolar cautery\n- Laparoscopic scissors\n- Laparoscopic forceps\n- Laparoscopic needle driver\n- Laparoscopic stapler\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic trocar\n- Laparoscopic",
+ "units": [
+  {
+   "line": 4,
+   "text": "Preparation (00:00 - 01:27)"
+  },
+  {
+   "line": 5,
+   "text": "Insertion of trocars and establishment of pneumoperitoneum."
+  },
+  {
+   "line": 6,
+   "text": "Placement of the laparoscopic instruments and camera."
+  },
+  {
+   "line": 7,
+   "text": "Identification of the gallbladder and surrounding structures."
+  },
+  {
+   "line": 9,
+   "text": "Calot Triangle Dissection (01:27 - 08:21)"
+  },
+  {
+   "line": 10,
+   "text": "Identification and dissection of the cystic artery and cystic duct."
+  },
+  {
+   "line": 11,
+   "text": "Careful dissection around the gallbladder to avoid injury to the surrounding structures."
+  },
+  {
+   "line": 12,
+   "text": "Identification of the gallbladder neck and the Calot triangle."
+  },
+  {
+   "line": 14,
+   "text": "Gallbladder Dissection (08:21 - 20:08)"
+  },
+  {
+   "line": 15,
+   "text": "Complete dissection of the gallbladder from the liver bed."
+  },
+  {
+   "line": 16,
+   "text": "Identification and ligation of the cystic artery and cystic duct."
+  },
+  {
+   "line": 17,
+   "text": "Careful dissection to avoid injury to the common bile duct and other surrounding structures."
+  },
+  {
+   "line": 18,
+   "text": "Removal of the gallbladder from the abdominal cavity."
+  },
+  {
+   "line": 20,
+   "text": "Cleaning and Coagulation (20:08 - 21:38)"
+  },
+  {
+   "line": 21,
+   "text": "Removal of any remaining tissue and debris from the surgical site."
+  },
+  {
+   "line": 22,
+   "text": "Coagulation of any bleeding points using bipolar forceps and cautery."
+  },
+  {
+   "line": 23,
+   "text": "Verification of hemostasis and absence of active bleeding."
+  },
+  {
+   "line": 25,
+   "text": "Gallbladder Packaging (21:38 - 23:20)"
+  },
+  {
+   "line": 26,
+   "text": "Placement of the gallbladder into a sterile specimen bag."
+  },
+  {
+   "line": 27,
+   "text": "Ensuring the gallbladder is securely packaged and ready for removal."
+  },
+  {
+   "line": 29,
+   "text": "Gallbladder Retraction (23:20 - 25:05)"
+  },
+  {
+   "line": 30,
+   "text": "Removal of the gallbladder from the abdominal cavity."
+  },
+  {
+   "line": 31,
+   "text": "Verification of the absence of any residual tissue or bleeding."
+  },
+  {
+   "line": 32,
+   "text": "Closure of the abdominal wall incisions and removal of the trocars."
+  },
+  {
+   "line": 35,
+   "text": "Laparoscopic trocars (5mm and 12mm)"
+  },
+  {
+   "line": 36,
+   "text": "Laparoscopic camera"
+  },
+  {
+   "line": 37,
+   "text": "Bipolar forceps"
+  },
+  {
+   "line": 38,
+   "text": "Scissors"
+  },
+  {
+   "line": 39,
+   "text": "Hemostatic clips"
+  },
+  {
+   "line": 40,
+   "text": "Specimen bag"
+  },
+  {
+   "line": 41,
+   "text": "Suction device"
+  },
+  {
+   "line": 42,
+   "text": "Bipolar cautery"
+  },
+  {
+   "line": 43,
+   "text": "Laparoscopic scissors"
+  },
+  {
+   "line": 44,
+   "text": "Laparoscopic forceps"
+  },
+  {
+   "line": 45,
+   "text": "Laparoscopic needle driver"
+  },
+  {
+   "line": 46,
+   "text": "Laparoscopic stapler"
+  },
+  {
+   "line": 47,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 48,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 49,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 50,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 51,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 52,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 53,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 54,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 55,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 56,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 57,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 58,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 59,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 60,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 61,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 62,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 63,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 64,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 65,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 66,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 67,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 68,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 69,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 70,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 71,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 72,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 73,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 74,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 75,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 76,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 77,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 78,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 79,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 80,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 81,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 82,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 83,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 84,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 85,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 86,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 87,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 88,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 89,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 90,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 91,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 92,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 93,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 94,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 95,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 96,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 97,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 98,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 99,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 100,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 101,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 102,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 103,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 104,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 105,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 106,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 107,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 108,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 109,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 110,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 111,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 112,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 113,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 114,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 115,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 116,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 117,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 118,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 119,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 120,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 121,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 122,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 123,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 124,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 125,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 126,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 127,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 128,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 129,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 130,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 131,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 132,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 133,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 134,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 135,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 136,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 137,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 138,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 139,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 140,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 141,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 142,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 143,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 144,
+   "text": "Laparoscopic trocar"
+  },
+  {
+   "line": 145,
+   "text": "Laparoscopic"
+  }
+ ],
+ "flagged_hhem": [
+  1,
+  2,
+  3,
+  5,
+  6,
+  7,
+  9,
+  10,
+  11,
+  14,
+  15,
+  16,
+  18,
+  19,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120,
+  121,
+  122,
+  123,
+  124,
+  125,
+  126,
+  127,
+  128,
+  129,
+  130,
+  131,
+  132,
+  133,
+  134
+ ],
+ "flagged_judge": [],
+ "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:27)**\n\n2. **Calot Triangle Dissection (01:27 - 08:21)**\n\n3. **Gallbladder Dissection (08:21 - 20:08)**\n   - Removal of the gallbladder from the abdominal cavity.\n\n4. **Cleaning and Coagulation (20:08 - 21:38)**\n\n5. **Gallbladder Packaging (21:38 - 23:20)**\n\n6. **Gallbladder Retraction (23:20 - 25:05)**\n   - Removal of the gallbladder from the abdominal cavity.\n\n#### 2. Instruments Used"
+}

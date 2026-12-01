@@ -1,0 +1,99 @@
+{
+ "note_file": "E/S5h/video49.json",
+ "input_hash": "37c7e566bf8f9733",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Preparation (00:00 - 01:35)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Calot Triangle Dissection (01:35 - 06:23)"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Clipping and Cutting (06:23 - 06:42)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Calot Triangle Dissection (06:42 - 07:43)"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Clipping and Cutting (07:43 - 09:03)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Gallbladder Dissection (09:03 - 10:11)"
+   },
+   {
+    "step": "Preparation",
+    "quote": "Preparation (10:11 - 10:32)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Gallbladder Dissection (10:32 - 12:36)"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Gallbladder Packaging (12:36 - 12:53)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Gallbladder Dissection (12:53 - 17:49)"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning and Coagulation (17:49 - 18:10)"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Gallbladder Packaging (18:10 - 19:45)"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning and Coagulation (19:45 - 26:23)"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Gallbladder Retraction (26:23 - 27:51)"
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Clips and clip applier"
+  },
+  "tools": [
+   {
+    "said": "Clips",
+    "name": "clipper"
+   },
+   {
+    "said": "clip applier",
+    "name": "clipper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Estimated Blood Loss",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (00:00 - 01:35)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot Triangle Dissection (01:35 - 06:23)\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Clipping and Cutting (06:23 - 06:42)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot Triangle Dissection (06:42 - 07:43)\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Clipping and Cutting (07:43 - 09:03)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Gallbladder Dissection (09:03 - 10:11)\"},\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (10:11 - 10:32)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Gallbladder Dissection (10:32 - 12:36)\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Gallbladder Packaging (12:36 - 12:53)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Gallbladder Dissection (12:53 - 17:49)\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Cleaning and Coagulation (17:49 - 18:10)\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Gallbladder Packaging (18:10 - 19:45)\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Cleaning and Coagulation (19:45 - 26:23)\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Gallbladder Retraction (26:23 - 27:51)\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Clips and clip applier\"},\n  \"tools\": [\n    {\"said\": \"Clips\", \"name\": \"clipper\"},\n    {\"said\": \"clip applier\", \"name\": \"clipper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Estimated Blood Loss\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 719,
+   "generation_tokens": 544,
+   "seconds": 21.64,
+   "peak_memory_gb": 5.24,
+   "hit_cap": false
+  }
+ ]
+}

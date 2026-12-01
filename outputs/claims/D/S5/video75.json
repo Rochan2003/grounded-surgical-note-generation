@@ -1,0 +1,47 @@
+{
+ "note_file": "D/S5/video75.json",
+ "input_hash": "0b8b65965045baf4",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The bag is secured and the gallbladder is retracted."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The bag is secured and the gallbladder is retracted."
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The bag is secured and the gallbladder is retracted.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The bag is secured and the gallbladder is retracted.\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 490,
+   "generation_tokens": 162,
+   "seconds": 6.6,
+   "peak_memory_gb": 5.06,
+   "hit_cap": false
+  }
+ ]
+}

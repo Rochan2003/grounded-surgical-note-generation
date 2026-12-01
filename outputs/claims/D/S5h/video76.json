@@ -1,0 +1,91 @@
+{
+ "note_file": "D/S5h/video76.json",
+ "input_hash": "58c50da9e6691771",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "00:00 - 00:30"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "00:30 - 12:04"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "12:04 - 19:44"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "19:44 - 32:45"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "32:45 - 33:54"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "33:54 - 35:30"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "35:30 - 36:30"
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar",
+    "name": "bipolar"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "clipper",
+    "name": "clipper"
+   },
+   {
+    "said": "irrigator",
+    "name": "irrigator"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Estimated Blood Loss",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"00:00 - 00:30\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"00:30 - 12:04\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"12:04 - 19:44\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"19:44 - 32:45\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"32:45 - 33:54\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"33:54 - 35:30\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"35:30 - 36:30\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar\", \"name\": \"bipolar\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clipper\", \"name\": \"clipper\"},\n    {\"said\": \"irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Estimated Blood Loss\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 570,
+   "generation_tokens": 368,
+   "seconds": 14.44,
+   "peak_memory_gb": 5.06,
+   "hit_cap": false
+  }
+ ]
+}

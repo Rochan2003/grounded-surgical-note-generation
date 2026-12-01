@@ -1,0 +1,198 @@
+{
+ "video": "video56",
+ "setup": "C",
+ "checker": "judge",
+ "version": "c-v1",
+ "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+ "input_hash": "4d316c50514c3f0c",
+ "premise": "00:00-01:45  Preparation\n01:45-17:23  Calot triangle dissection\n17:23-26:03  Gallbladder dissection\n26:03-27:59  Gallbladder packaging\n27:59-29:43  Cleaning and coagulation\n29:43-30:34  Gallbladder retraction",
+ "units": [
+  {
+   "line": 4,
+   "text": "Preparation (00:00 - 01:45)"
+  },
+  {
+   "line": 5,
+   "text": "The patient is positioned in a supine position with a slight Trendelenburg tilt."
+  },
+  {
+   "line": 6,
+   "text": "The abdomen is prepared and draped in a sterile manner."
+  },
+  {
+   "line": 7,
+   "text": "The surgeon makes the incisions and places the trocars for the laparoscopic instruments."
+  },
+  {
+   "line": 9,
+   "text": "Calot Triangle Dissection (01:45 - 17:23)"
+  },
+  {
+   "line": 10,
+   "text": "The surgeon identifies the gallbladder and the cystic duct."
+  },
+  {
+   "line": 11,
+   "text": "The cystic artery and cystic duct are carefully dissected and ligated."
+  },
+  {
+   "line": 12,
+   "text": "The Calot triangle is dissected free from the liver bed."
+  },
+  {
+   "line": 14,
+   "text": "Gallbladder Dissection (17:23 - 26:03)"
+  },
+  {
+   "line": 15,
+   "text": "The gallbladder is dissected from the surrounding structures."
+  },
+  {
+   "line": 16,
+   "text": "The gallbladder is mobilized and the infundibulum is clamped and divided."
+  },
+  {
+   "line": 17,
+   "text": "The gallbladder is then dissected from the liver bed and the cystic duct is divided."
+  },
+  {
+   "line": 18,
+   "text": "The gallbladder is removed from the abdominal cavity."
+  },
+  {
+   "line": 20,
+   "text": "Gallbladder Packaging (26:03 - 27:59)"
+  },
+  {
+   "line": 21,
+   "text": "The gallbladder is placed into a sterile specimen bag."
+  },
+  {
+   "line": 22,
+   "text": "The bag is secured and the specimen is removed from the abdominal cavity."
+  },
+  {
+   "line": 24,
+   "text": "Cleaning and Coagulation (27:59 - 29:43)"
+  },
+  {
+   "line": 25,
+   "text": "The area is inspected for any remaining tissue or bleeding."
+  },
+  {
+   "line": 26,
+   "text": "Any small bleeding points are coagulated using the bipolar forceps."
+  },
+  {
+   "line": 27,
+   "text": "The area is cleaned with saline to remove any debris."
+  },
+  {
+   "line": 29,
+   "text": "Gallbladder Retraction (29:43 - 30:34)"
+  },
+  {
+   "line": 30,
+   "text": "The gallbladder is retracted to ensure all tissue is removed."
+  },
+  {
+   "line": 31,
+   "text": "The area is inspected one last time for any missed tissue."
+  },
+  {
+   "line": 32,
+   "text": "The specimen bag is secured and the specimen is removed from the abdominal cavity."
+  },
+  {
+   "line": 35,
+   "text": "Laparoscopic trocars and cannulas"
+  },
+  {
+   "line": 36,
+   "text": "Laparoscopic scissors and forceps"
+  },
+  {
+   "line": 37,
+   "text": "Bipolar forceps"
+  },
+  {
+   "line": 38,
+   "text": "Specimen bag"
+  },
+  {
+   "line": 39,
+   "text": "Hemostatic clips"
+  },
+  {
+   "line": 40,
+   "text": "Laparoscopic camera and monitor"
+  },
+  {
+   "line": 43,
+   "text": "The gallbladder was found to be inflamed and distended."
+  },
+  {
+   "line": 44,
+   "text": "There were no visible stones in the gallbladder."
+  },
+  {
+   "line": 45,
+   "text": "The cystic duct and artery were clearly identified and ligated."
+  },
+  {
+   "line": 46,
+   "text": "The gallbladder was completely removed without any major complications."
+  },
+  {
+   "line": 49,
+   "text": "The estimated blood loss was minimal, approximately 50 mL."
+  },
+  {
+   "line": 52,
+   "text": "No significant complications were observed during the procedure."
+  },
+  {
+   "line": 53,
+   "text": "There were no instances of bleeding or organ injury."
+  },
+  {
+   "line": 56,
+   "text": "The gallbladder specimen was removed and placed in a sterile specimen bag."
+  },
+  {
+   "line": 57,
+   "text": "The specimen was sent for histopathological examination."
+  }
+ ],
+ "flagged": [
+  1,
+  4,
+  8,
+  13,
+  15,
+  20,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  34,
+  35,
+  36,
+  38
+ ],
+ "ok": true,
+ "calls": [
+  {
+   "text": "{\"1\": \"supported\", \"2\": \"unsupported\", \"3\": \"supported\", \"4\": \"supported\", \"5\": \"unsupported\", \"6\": \"supported\", \"7\": \"supported\", \"8\": \"supported\", \"9\": \"unsupported\", \"10\": \"supported\", \"11\": \"supported\", \"12\": \"supported\", \"13\": \"supported\", \"14\": \"unsupported\", \"15\": \"supported\", \"16\": \"unsupported\", \"17\": \"supported\", \"18\": \"supported\", \"19\": \"supported\", \"20\": \"supported\", \"21\": \"unsupported\", \"22\": \"supported\", \"23\": \"supported\", \"24\": \"unsupported\", \"25\": \"unsupported\", \"26\": \"unsupported\", \"27\": \"unsupported\", \"28\": \"unsupported\", \"29\": \"unsupported\", \"30\": \"unsupported\", \"31\": \"supported\", \"32\": \"supported\", \"33\": \"supported\", \"34\": \"supported\", \"35\": \"unsupported\", \"36\": \"unsupported\", \"37\": \"unsupported\", \"38\": \"supported\", \"39\": \"unsupported\"}",
+   "prompt_tokens": 752,
+   "generation_tokens": 235,
+   "seconds": 9.75,
+   "peak_memory_gb": 5.69,
+   "hit_cap": false
+  }
+ ],
+ "seconds": 9.75
+}

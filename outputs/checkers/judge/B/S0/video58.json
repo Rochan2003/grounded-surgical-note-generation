@@ -1,0 +1,195 @@
+{
+ "video": "video58",
+ "setup": "B",
+ "checker": "judge",
+ "version": "c-v1",
+ "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+ "input_hash": "0f02b025f8513822",
+ "premise": "00:00-01:20  Preparation\n01:20-57:47  Calot triangle dissection\n57:47-79:53  Gallbladder dissection\n79:53-80:52  Gallbladder packaging\n80:52-85:23  Cleaning and coagulation\n85:23-88:39  Gallbladder retraction",
+ "units": [
+  {
+   "line": 4,
+   "text": "Preparation (00:00 - 01:20)"
+  },
+  {
+   "line": 5,
+   "text": "Insertion of trocars and establishment of pneumoperitoneum."
+  },
+  {
+   "line": 6,
+   "text": "Placement of the laparoscopic instruments and camera."
+  },
+  {
+   "line": 7,
+   "text": "Identification of the gallbladder and surrounding structures."
+  },
+  {
+   "line": 9,
+   "text": "Calot Triangle Dissection (01:20 - 57:47)"
+  },
+  {
+   "line": 10,
+   "text": "Identification and dissection of the cystic artery and cystic duct."
+  },
+  {
+   "line": 11,
+   "text": "Careful dissection around the gallbladder to avoid injury to the surrounding structures."
+  },
+  {
+   "line": 12,
+   "text": "Identification of the gallbladder neck and dissection of the Calot triangle."
+  },
+  {
+   "line": 14,
+   "text": "Gallbladder Dissection (57:47 - 79:53)"
+  },
+  {
+   "line": 15,
+   "text": "Complete dissection of the gallbladder from the liver bed."
+  },
+  {
+   "line": 16,
+   "text": "Identification of the gallbladder fundus and dissection of the gallbladder from the liver."
+  },
+  {
+   "line": 17,
+   "text": "Careful dissection to avoid injury to the liver and other surrounding structures."
+  },
+  {
+   "line": 19,
+   "text": "Gallbladder Packaging (79:53 - 80:52)"
+  },
+  {
+   "line": 20,
+   "text": "Placement of the gallbladder into a sterile specimen bag."
+  },
+  {
+   "line": 21,
+   "text": "Ensuring the gallbladder is completely contained within the bag."
+  },
+  {
+   "line": 23,
+   "text": "Cleaning and Coagulation (80:52 - 85:23)"
+  },
+  {
+   "line": 24,
+   "text": "Removal of any remaining tissue and debris from the surgical field."
+  },
+  {
+   "line": 25,
+   "text": "Coagulation of any visible bleeding points using bipolar forceps and cautery."
+  },
+  {
+   "line": 27,
+   "text": "Gallbladder Retraction (85:23 - 88:39)"
+  },
+  {
+   "line": 28,
+   "text": "Final inspection of the surgical field for any remaining tissue."
+  },
+  {
+   "line": 29,
+   "text": "Retraction of the gallbladder to ensure all structures are clear and no tissue is left behind."
+  },
+  {
+   "line": 32,
+   "text": "Laparoscopic trocars and cannulas"
+  },
+  {
+   "line": 33,
+   "text": "Laparoscopic camera"
+  },
+  {
+   "line": 34,
+   "text": "Bipolar forceps"
+  },
+  {
+   "line": 35,
+   "text": "Scissors"
+  },
+  {
+   "line": 36,
+   "text": "Hemostatic forceps"
+  },
+  {
+   "line": 37,
+   "text": "Specimen bag"
+  },
+  {
+   "line": 38,
+   "text": "Bipolar cautery"
+  },
+  {
+   "line": 39,
+   "text": "Suction device"
+  },
+  {
+   "line": 42,
+   "text": "The gallbladder was found to be inflamed and adherent to the liver bed."
+  },
+  {
+   "line": 43,
+   "text": "The cystic artery and cystic duct were clearly identified and ligated."
+  },
+  {
+   "line": 44,
+   "text": "No significant bleeding or other complications were observed during the dissection."
+  },
+  {
+   "line": 45,
+   "text": "The gallbladder was completely removed without any damage to the liver or other surrounding structures."
+  },
+  {
+   "line": 48,
+   "text": "Minimal blood loss, approximately 50 mL."
+  },
+  {
+   "line": 51,
+   "text": "None observed."
+  },
+  {
+   "line": 54,
+   "text": "The gallbladder was successfully removed and placed in a sterile specimen bag."
+  },
+  {
+   "line": 54,
+   "text": "The specimen was intact and free of any gross abnormalities."
+  }
+ ],
+ "flagged": [
+  1,
+  2,
+  3,
+  5,
+  6,
+  7,
+  9,
+  10,
+  11,
+  13,
+  14,
+  19,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  33,
+  34
+ ],
+ "ok": true,
+ "calls": [
+  {
+   "text": "{\"1\": \"supported\", \"2\": \"unsupported\", \"3\": \"unsupported\", \"4\": \"unsupported\", \"5\": \"supported\", \"6\": \"unsupported\", \"7\": \"unsupported\", \"8\": \"unsupported\", \"9\": \"supported\", \"10\": \"unsupported\", \"11\": \"unsupported\", \"12\": \"unsupported\", \"13\": \"supported\", \"14\": \"unsupported\", \"15\": \"unsupported\", \"16\": \"supported\", \"17\": \"supported\", \"18\": \"supported\", \"19\": \"supported\", \"20\": \"unsupported\", \"21\": \"supported\", \"22\": \"unsupported\", \"23\": \"unsupported\", \"24\": \"unsupported\", \"25\": \"unsupported\", \"26\": \"unsupported\", \"27\": \"unsupported\", \"28\": \"unsupported\", \"29\": \"unsupported\", \"30\": \"supported\", \"31\": \"supported\", \"32\": \"supported\", \"33\": \"supported\", \"34\": \"unsupported\", \"35\": \"unsupported\", \"36\": \"supported\", \"37\": \"supported\"}",
+   "prompt_tokens": 706,
+   "generation_tokens": 223,
+   "seconds": 9.37,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ],
+ "seconds": 9.37
+}

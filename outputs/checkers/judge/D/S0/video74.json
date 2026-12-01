@@ -1,0 +1,205 @@
+{
+ "video": "video74",
+ "setup": "D",
+ "checker": "judge",
+ "version": "c-v1",
+ "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+ "input_hash": "5589c1b760925e30",
+ "premise": "00:00-01:27  Preparation\n01:27-07:16  Calot triangle dissection\n07:16-09:26  Clipping and cutting\n09:26-20:08  Gallbladder dissection\n20:08-21:38  Cleaning and coagulation\n21:38-23:20  Gallbladder packaging\n23:20-25:05  Gallbladder retraction",
+ "units": [
+  {
+   "line": 4,
+   "text": "Preparation (00:00 - 01:27)"
+  },
+  {
+   "line": 5,
+   "text": "Insertion of trocars and establishment of pneumoperitoneum."
+  },
+  {
+   "line": 6,
+   "text": "Identification and marking of the gallbladder."
+  },
+  {
+   "line": 7,
+   "text": "Preparation of the surgical field."
+  },
+  {
+   "line": 9,
+   "text": "Calot Triangle Dissection (01:27 - 07:16)"
+  },
+  {
+   "line": 10,
+   "text": "Identification and dissection of the cystic artery and cystic duct."
+  },
+  {
+   "line": 11,
+   "text": "Careful dissection around the gallbladder to avoid injury to the surrounding structures."
+  },
+  {
+   "line": 12,
+   "text": "Identification of the cystic artery and duct, and their respective ligatures."
+  },
+  {
+   "line": 14,
+   "text": "Clipping and Cutting (07:16 - 09:26)"
+  },
+  {
+   "line": 15,
+   "text": "Placement of clips at the junction of the cystic duct and artery."
+  },
+  {
+   "line": 16,
+   "text": "Cutting of the cystic duct and artery."
+  },
+  {
+   "line": 17,
+   "text": "Verification of hemostasis and absence of bleeding."
+  },
+  {
+   "line": 19,
+   "text": "Gallbladder Dissection (09:26 - 20:08)"
+  },
+  {
+   "line": 20,
+   "text": "Dissection of the gallbladder from the liver bed."
+  },
+  {
+   "line": 21,
+   "text": "Identification and ligation of the cystic artery and duct."
+  },
+  {
+   "line": 22,
+   "text": "Careful dissection to avoid injury to the liver and other surrounding structures."
+  },
+  {
+   "line": 23,
+   "text": "Verification of complete dissection and hemostasis."
+  },
+  {
+   "line": 25,
+   "text": "Cleaning and Coagulation (20:08 - 21:38)"
+  },
+  {
+   "line": 26,
+   "text": "Removal of the gallbladder and surrounding debris."
+  },
+  {
+   "line": 27,
+   "text": "Coagulation of any remaining bleeding points."
+  },
+  {
+   "line": 28,
+   "text": "Verification of complete hemostasis and absence of bleeding."
+  },
+  {
+   "line": 30,
+   "text": "Gallbladder Packaging (21:38 - 23:20)"
+  },
+  {
+   "line": 31,
+   "text": "Placement of the gallbladder into a specimen bag."
+  },
+  {
+   "line": 32,
+   "text": "Ensuring the gallbladder is securely packaged and ready for removal."
+  },
+  {
+   "line": 34,
+   "text": "Gallbladder Retraction (23:20 - 25:05)"
+  },
+  {
+   "line": 35,
+   "text": "Removal of the gallbladder from the abdominal cavity."
+  },
+  {
+   "line": 36,
+   "text": "Verification of complete retraction and absence of retained tissue."
+  },
+  {
+   "line": 39,
+   "text": "Laparoscopic trocars and cannulas"
+  },
+  {
+   "line": 40,
+   "text": "Laparoscopic camera and video system"
+  },
+  {
+   "line": 41,
+   "text": "Laparoscopic scissors and forceps"
+  },
+  {
+   "line": 42,
+   "text": "Clips and clip applier"
+  },
+  {
+   "line": 43,
+   "text": "Bipolar cautery"
+  },
+  {
+   "line": 44,
+   "text": "Specimen bag"
+  },
+  {
+   "line": 45,
+   "text": "Hemostatic forceps"
+  },
+  {
+   "line": 48,
+   "text": "The gallbladder was found to be inflamed and distended."
+  },
+  {
+   "line": 49,
+   "text": "The cystic artery and duct were clearly identified and ligated."
+  },
+  {
+   "line": 50,
+   "text": "No significant adhesions were noted."
+  },
+  {
+   "line": 51,
+   "text": "The liver bed was intact without any visible damage."
+  },
+  {
+   "line": 54,
+   "text": "Estimated blood loss: 50 mL"
+  },
+  {
+   "line": 57,
+   "text": "None observed during the procedure."
+  },
+  {
+   "line": 60,
+   "text": "The gallbladder was successfully removed and packaged in a sterile specimen bag."
+  },
+  {
+   "line": 60,
+   "text": "The specimen was sent for histopathological examination."
+  }
+ ],
+ "flagged": [
+  1,
+  2,
+  7,
+  14,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  41
+ ],
+ "ok": true,
+ "calls": [
+  {
+   "text": "{\n  \"1\": \"supported\",\n  \"2\": \"unsupported\",\n  \"3\": \"unsupported\",\n  \"4\": \"supported\",\n  \"5\": \"supported\",\n  \"6\": \"supported\",\n  \"7\": \"supported\",\n  \"8\": \"unsupported\",\n  \"9\": \"supported\",\n  \"10\": \"supported\",\n  \"11\": \"supported\",\n  \"12\": \"supported\",\n  \"13\": \"supported\",\n  \"14\": \"supported\",\n  \"15\": \"unsupported\",\n  \"16\": \"supported\",\n  \"17\": \"supported\",\n  \"18\": \"supported\",\n  \"19\": \"supported\",\n  \"20\": \"supported\",\n  \"21\": \"supported\",\n  \"22\": \"supported\",\n  \"23\": \"supported\",\n  \"24\": \"supported\",\n  \"25\": \"supported\",\n  \"26\": \"supported\",\n  \"27\": \"supported\",\n  \"28\": \"unsupported\",\n  \"29\": \"unsupported\",\n  \"30\": \"unsupported\",\n  \"31\": \"unsupported\",\n  \"32\": \"unsupported\",\n  \"33\": \"unsupported\",\n  \"34\": \"unsupported\",\n  \"35\": \"supported\",\n  \"36\": \"supported\",\n  \"37\": \"supported\",\n  \"38\": \"supported\",\n  \"39\": \"supported\",\n  \"40\": \"supported\",\n  \"41\": \"supported\",\n  \"42\": \"unsupported\"\n}",
+   "prompt_tokens": 751,
+   "generation_tokens": 297,
+   "seconds": 12.17,
+   "peak_memory_gb": 5.69,
+   "hit_cap": false
+  }
+ ],
+ "seconds": 12.17
+}

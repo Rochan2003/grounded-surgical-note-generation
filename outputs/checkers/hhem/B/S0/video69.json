@@ -1,0 +1,494 @@
+{
+ "video": "video69",
+ "setup": "B",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "b189b6a3b7eb02d9",
+ "premise": "00:00-01:09  Preparation\n01:09-29:20  Calot triangle dissection\n29:20-62:25  Gallbladder dissection\n62:25-65:48  Gallbladder packaging\n65:48-67:43  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 4,
+   "text": "Preparation (00:00 - 01:09)",
+   "score": 0.9652
+  },
+  {
+   "line": 5,
+   "text": "Insertion of trocars and establishment of pneumoperitoneum.",
+   "score": 0.0057
+  },
+  {
+   "line": 6,
+   "text": "Identification and marking of the gallbladder and surrounding structures.",
+   "score": 0.1381
+  },
+  {
+   "line": 8,
+   "text": "Calot Triangle Dissection (01:09 - 29:20)",
+   "score": 0.9499
+  },
+  {
+   "line": 9,
+   "text": "Identification and dissection of the cystic artery and cystic duct.",
+   "score": 0.0346
+  },
+  {
+   "line": 10,
+   "text": "Careful dissection around the gallbladder to avoid injury to the surrounding structures.",
+   "score": 0.0934
+  },
+  {
+   "line": 11,
+   "text": "Identification and division of the cystic artery and cystic duct.",
+   "score": 0.0296
+  },
+  {
+   "line": 12,
+   "text": "Identification and division of the cystic duct.",
+   "score": 0.047
+  },
+  {
+   "line": 13,
+   "text": "Identification and division of the cystic artery.",
+   "score": 0.0634
+  },
+  {
+   "line": 14,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 15,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 16,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 17,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 18,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 19,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 20,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 21,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 22,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 23,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 24,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 25,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 26,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 27,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 28,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 29,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 30,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 31,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 32,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 33,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 34,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 35,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 36,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 37,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 38,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 39,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 40,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 41,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 42,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 43,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 44,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 45,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 46,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 47,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 48,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 49,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 50,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 51,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 52,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 53,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 54,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 55,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 56,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 57,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 58,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 59,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 60,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 61,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 62,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 63,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 64,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 65,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 66,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 67,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 68,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 69,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 70,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 71,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 72,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 73,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 74,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 75,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 76,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 77,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 78,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 79,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 80,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 81,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 82,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 83,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 84,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 85,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 86,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 87,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 88,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 89,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 90,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 91,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 92,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 93,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 94,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 95,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 96,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 97,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 98,
+   "text": "Identification and division of the cystic duct stump.",
+   "score": 0.0291
+  },
+  {
+   "line": 99,
+   "text": "Identification and division of the cystic artery stump.",
+   "score": 0.037
+  },
+  {
+   "line": 100,
+   "text": "Identification and division of",
+   "score": 0.2769
+  }
+ ],
+ "seconds": 1.22
+}

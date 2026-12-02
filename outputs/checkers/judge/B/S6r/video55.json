@@ -1,0 +1,111 @@
+{
+ "video": "video55",
+ "setup": "B",
+ "checker": "judge",
+ "version": "c-v1",
+ "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+ "input_hash": "2ff90d5aec361d7b",
+ "premise": "00:00-00:21  Preparation\n00:21-08:02  Calot triangle dissection\n08:02-13:29  Gallbladder dissection\n13:29-14:23  Gallbladder packaging\n14:23-15:09  Cleaning and coagulation\n15:09-15:58  Gallbladder retraction",
+ "units": [
+  {
+   "line": 0,
+   "text": "F1 (00:03): The image shows a close-up of a tissue, but it does not specify that it is the gallbladder."
+  },
+  {
+   "line": 1,
+   "text": "F2 (00:08): The image shows a close-up of a tissue, but it does not specify that it is the gallbladder."
+  },
+  {
+   "line": 2,
+   "text": "F3 (00:13): Surgical scissors are visible, cutting the tissue."
+  },
+  {
+   "line": 3,
+   "text": "F4 (00:18): Sponge and forceps are visible."
+  },
+  {
+   "line": 3,
+   "text": "They are being used to manipulate the tissue."
+  },
+  {
+   "line": 4,
+   "text": "F5 (00:59): Surgical instruments: Forceps, scissors."
+  },
+  {
+   "line": 4,
+   "text": "Tissue: Unknown."
+  },
+  {
+   "line": 5,
+   "text": "F6 (02:16): Grasper and scissors are visible."
+  },
+  {
+   "line": 5,
+   "text": "They are being used to dissect and remove the tissue."
+  },
+  {
+   "line": 6,
+   "text": "F7 (03:33): Bipolar forceps, scissors, and specimen bag."
+  },
+  {
+   "line": 6,
+   "text": "Removing tissue."
+  },
+  {
+   "line": 7,
+   "text": "F8 (04:50): Surgical scissors and forceps are used to dissect and remove the tissue."
+  },
+  {
+   "line": 8,
+   "text": "F9 (06:07): Grasper and forceps are used to grasp and dissect the tissue."
+  },
+  {
+   "line": 9,
+   "text": "F10 (07:24): Grasper and scissors are visible."
+  },
+  {
+   "line": 9,
+   "text": "They are being used to dissect and remove the tissue."
+  },
+  {
+   "line": 10,
+   "text": "F11 (08:35): The image shows a close-up of a tissue, but it does not specify that it is the gallbladder."
+  },
+  {
+   "line": 11,
+   "text": "F12 (09:40): Bipolar forceps, tissue being coagulated and dissected."
+  },
+  {
+   "line": 12,
+   "text": "F13 (10:45): The image shows a close-up of a tissue, but it does not specify that it is the gallbladder."
+  },
+  {
+   "line": 13,
+   "text": "F14 (11:51): Hook and"
+  }
+ ],
+ "flagged": [
+  0,
+  1,
+  3,
+  5,
+  6,
+  7,
+  15,
+  16,
+  17,
+  18
+ ],
+ "ok": true,
+ "calls": [
+  {
+   "text": "{\"1\": \"unsupported\", \"2\": \"unsupported\", \"3\": \"supported\", \"4\": \"unsupported\", \"5\": \"supported\", \"6\": \"unsupported\", \"7\": \"unsupported\", \"8\": \"unsupported\", \"9\": \"supported\", \"10\": \"supported\", \"11\": \"supported\", \"12\": \"supported\", \"13\": \"supported\", \"14\": \"supported\", \"15\": \"supported\", \"16\": \"unsupported\", \"17\": \"unsupported\", \"18\": \"unsupported\", \"19\": \"unsupported\"}\n\nExplanation:\n- Sentence 1: The image is taken at 00:03, which is during the preparation phase (00:00-00:21). The timeline does not support the dissection of the gallbladder at this time.\n- Sentence 2: The image is taken at 00:08, which is during the preparation phase (00:00-00:21). The timeline does not support the dissection of the gallbladder at this time.\n- Sentence 3: The image is taken at 00:13, which is during the preparation phase (00:00-00:21). However, the sentence mentions surgical scissors cutting the tissue, which is supported by the timeline as it starts the Calot triangle dissection at 00:21.\n- Sentence 4: The image is taken at 00:18, which is during the preparation phase (00:00-00:21). The timeline does not support the manipulation of the tissue at this time.\n- Sentence 5: The image is taken at 00:59, which is during the Calot triangle dissection (00:21-08:02). The sentence mentions sponge and forceps being used to manipulate the tissue, which is supported by the timeline.\n- Sentence 6: The image is taken at 00:59, which is during the Calot triangle dissection (00:21-08:02). The sentence mentions surgical instruments and tissue, but it does not specify that it is the gallbladder. The timeline supports the use of surgical instruments.\n- Sentence 7: The image is taken at 00:59, which is during the Calot triangle dissection (00:21-08:02). The sentence mentions tissue, but it does not specify that it is the gallbladder. The timeline does not support the dissection of the gallbladder at this time.\n- Sentence 8: The image is taken at 02:16, which is during the Calot triangle dissection (00:21-08:02). The sentence mentions surgical scissors and forceps being used to dissect and remove the tissue, which is supported by the timeline.\n- Sentence 9: The image is taken at 02:16, which is during the Calot triangle dissection (00:21-08:02). The sentence mentions grasper and scissors being used to dissect and remove the tissue, which is supported by the timeline.\n- Sentence 10: The image is taken at 03:33, which is during the Calot triangle dissection (00:21-08:02). The sentence mentions bipolar forceps, scissors, and specimen bag, which is supported by the timeline.\n- Sentence 11: The image is taken at 03:33, which is during the Calot triangle dissection (00:21-08:02). The sentence mentions removing tissue, which is supported by the timeline.\n- Sentence 12: The image is taken at 04:50, which is during the Calot triangle dissection (00:21-08:02). The sentence mentions surgical scissors and forceps being used to dissect and remove the tissue, which is supported by the timeline.\n- Sentence 13: The image is taken at 06:07, which is during the Calot triangle dissection (00:21-08:02). The sentence mentions grasper and forceps being used to grasp and dissect the tissue, which is supported by the timeline.\n- Sentence 14: The image is taken at 07:24, which is during the Calot triangle dissection (00:21-08:02). The sentence mentions grasper and scissors being used to dissect and remove the tissue, which is supported by the timeline.\n- Sentence 15: The image is taken at 07:24, which is during the Calot triangle dissection (00:21-08:02). The sentence mentions grasper and scissors being used to dissect and remove the tissue, which is supported by the timeline.\n- Sentence 16: The image is taken at 08:35, which is during the Gallbladder dissection (08:02-13:29). The sentence mentions a close-up of a tissue, but it does not specify that it is the gallbladder. The timeline supports the dissection of the gallbladder.\n- Sentence 17: The image is taken at 09:40, which is during the Gallbladder dissection (08:02-13:29). The sentence mentions bipolar forceps, tissue being coagulated and dissected, which is supported by the timeline.\n- Sentence 18: The image is taken at 10:45, which is during the Gallbladder dissection (08:02-13:29). The sentence mentions a close-up of a tissue, but it does not specify that it is the gallbladder. The timeline supports the dissection of the gallbladder.\n- Sentence 19: The image is taken at 11:51, which is during the Gallbladder dissection (08:02-13:29). The sentence mentions a hook and, but it does not specify what is being used to grasp and dissect the tissue. The timeline supports the dissection of the gallbladder.",
+   "prompt_tokens": 553,
+   "generation_tokens": 1200,
+   "seconds": 46.98,
+   "peak_memory_gb": 5.74,
+   "hit_cap": false
+  }
+ ],
+ "seconds": 46.98
+}

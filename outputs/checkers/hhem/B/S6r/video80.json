@@ -1,0 +1,114 @@
+{
+ "video": "video80",
+ "setup": "B",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "ac84de2e2f859599",
+ "premise": "00:00-00:57  Preparation\n00:57-18:56  Calot triangle dissection\n18:56-23:19  Gallbladder dissection\n23:19-24:05  Gallbladder packaging\n24:05-24:27  Cleaning and coagulation\n24:27-26:32  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 0,
+   "text": "Preparation (00:00-00:57)",
+   "score": 0.9679
+  },
+  {
+   "line": 0,
+   "text": "The grasper and forceps are used to manipulate the gallbladder.",
+   "score": 0.0382
+  },
+  {
+   "line": 1,
+   "text": "Calot Triangle Dissection (00:57-18:56)",
+   "score": 0.9501
+  },
+  {
+   "line": 1,
+   "text": "The grasper and cautery device are used to dissect and coagulate tissue in the liver.",
+   "score": 0.043
+  },
+  {
+   "line": 1,
+   "text": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder.",
+   "score": 0.0256
+  },
+  {
+   "line": 1,
+   "text": "The instrument appears to be a grasping forceps, and it is being used to grasp the gallbladder.",
+   "score": 0.1437
+  },
+  {
+   "line": 1,
+   "text": "A suction device is used to aspirate bile from the gallbladder.",
+   "score": 0.0203
+  },
+  {
+   "line": 2,
+   "text": "Gallbladder Dissection (18:56-23:19)",
+   "score": 0.9406
+  },
+  {
+   "line": 2,
+   "text": "A hook is used to dissect and remove the gallbladder.",
+   "score": 0.0282
+  },
+  {
+   "line": 2,
+   "text": "Grasper, hook, and scissors are visible, used to dissect and remove the gallbladder.",
+   "score": 0.0242
+  },
+  {
+   "line": 3,
+   "text": "Gallbladder Packaging (23:19-24:05)",
+   "score": 0.8693
+  },
+  {
+   "line": 3,
+   "text": "Sponge and forceps are visible, handling the gallbladder.",
+   "score": 0.055
+  },
+  {
+   "line": 4,
+   "text": "Cleaning and Coagulation (24:05-24:27)",
+   "score": 0.9375
+  },
+  {
+   "line": 4,
+   "text": "A surgical instrument, possibly a hook or clip applier, is used on the gallbladder tissue.",
+   "score": 0.0471
+  },
+  {
+   "line": 4,
+   "text": "Sponge and forceps are used to clean the surgical field.",
+   "score": 0.0172
+  },
+  {
+   "line": 4,
+   "text": "Forceps and scissors are visible, used to dissect and remove the gallbladder.",
+   "score": 0.0455
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Retraction (24:27-26:32)",
+   "score": 0.9696
+  },
+  {
+   "line": 5,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder.",
+   "score": 0.0163
+  },
+  {
+   "line": 5,
+   "text": "The instrument appears to be a trocar, used to access the abdominal cavity.",
+   "score": 0.019
+  },
+  {
+   "line": 5,
+   "text": "The image is too blurry to identify specific instruments or the tissue being manipulated.",
+   "score": 0.0062
+  }
+ ],
+ "seconds": 0.36
+}

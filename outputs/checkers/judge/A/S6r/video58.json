@@ -1,0 +1,91 @@
+{
+ "video": "video58",
+ "setup": "A",
+ "checker": "judge",
+ "version": "c-v1",
+ "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+ "input_hash": "f562c755c2dc7e71",
+ "premise": "00:00-01:20  Preparation\n01:20-57:47  Calot triangle dissection\n57:47-69:01  Clipping and cutting\n69:01-91:07  Gallbladder dissection\n91:07-92:06  Gallbladder packaging\n92:06-96:37  Cleaning and coagulation\n96:37-99:53  Gallbladder retraction",
+ "units": [
+  {
+   "line": 0,
+   "text": "Preparation (00:00-01:20)"
+  },
+  {
+   "line": 0,
+   "text": "Surgical scissors and forceps are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 1,
+   "text": "Calot Triangle Dissection (01:20-57:47)"
+  },
+  {
+   "line": 1,
+   "text": "The gallbladder is being dissected and removed."
+  },
+  {
+   "line": 2,
+   "text": "Clipping and Cutting (57:47-69:01)"
+  },
+  {
+   "line": 2,
+   "text": "Forceps and scissors are visible, dissecting and removing the gallbladder."
+  },
+  {
+   "line": 3,
+   "text": "Gallbladder Dissection (69:01-91:07)"
+  },
+  {
+   "line": 3,
+   "text": "The gallbladder is being dissected and removed."
+  },
+  {
+   "line": 4,
+   "text": "Gallbladder Packaging (91:07-92:06)"
+  },
+  {
+   "line": 4,
+   "text": "The gallbladder is being removed."
+  },
+  {
+   "line": 5,
+   "text": "Cleaning and Coagulation (92:06-96:37)"
+  },
+  {
+   "line": 5,
+   "text": "Sponge and forceps handle the gallbladder tissue."
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder Retraction (96:37-99:53)"
+  },
+  {
+   "line": 6,
+   "text": "Surgical scissors and forceps are used to dissect and remove the gallbladder."
+  }
+ ],
+ "flagged": [
+  1,
+  3,
+  4,
+  5,
+  7,
+  8,
+  9,
+  10,
+  12,
+  13
+ ],
+ "ok": true,
+ "calls": [
+  {
+   "text": "{\"1\": \"supported\", \"2\": \"unsupported\", \"3\": \"supported\", \"4\": \"unsupported\", \"5\": \"unsupported\", \"6\": \"unsupported\", \"7\": \"supported\", \"8\": \"unsupported\", \"9\": \"unsupported\", \"10\": \"unsupported\", \"11\": \"unsupported\", \"12\": \"supported\", \"13\": \"unsupported\", \"14\": \"unsupported\"}",
+   "prompt_tokens": 414,
+   "generation_tokens": 85,
+   "seconds": 3.72,
+   "peak_memory_gb": 5.21,
+   "hit_cap": false
+  }
+ ],
+ "seconds": 3.72
+}

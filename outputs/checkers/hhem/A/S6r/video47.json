@@ -1,0 +1,169 @@
+{
+ "video": "video47",
+ "setup": "A",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "8c4212aac333aa5f",
+ "premise": "00:00-03:01  Preparation\n03:01-12:28  Calot triangle dissection\n12:28-14:59  Clipping and cutting\n14:59-30:31  Gallbladder dissection\n30:31-31:37  Gallbladder packaging\n31:37-36:57  Cleaning and coagulation\n36:57-37:39  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-03:01)",
+   "score": 0.9651
+  },
+  {
+   "line": 2,
+   "text": "Surgical scissors and forceps are used to dissect and remove the gallbladder.",
+   "score": 0.0638
+  },
+  {
+   "line": 3,
+   "text": "Calot Triangle Dissection (03:01-12:28)",
+   "score": 0.9247
+  },
+  {
+   "line": 3,
+   "text": "Sponge and forceps are seen, likely used to clean and manipulate the gallbladder tissue.",
+   "score": 0.104
+  },
+  {
+   "line": 4,
+   "text": "Clipping and Cutting (12:28-14:59)",
+   "score": 0.9649
+  },
+  {
+   "line": 4,
+   "text": "Suction device, forceps, and scissors are visible.",
+   "score": 0.2294
+  },
+  {
+   "line": 4,
+   "text": "The forceps and scissors are being used to manipulate the gallbladder.",
+   "score": 0.2306
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Dissection (14:59-30:31)",
+   "score": 0.9423
+  },
+  {
+   "line": 5,
+   "text": "Bipolar forceps, scissors, and specimen bag.",
+   "score": 0.0482
+  },
+  {
+   "line": 5,
+   "text": "Tissue being dissected and removed.",
+   "score": 0.7915
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder Packaging (30:31-31:37)",
+   "score": 0.8693
+  },
+  {
+   "line": 6,
+   "text": "The image shows a view of the gallbladder during a laparoscopic cholecystectomy.",
+   "score": 0.0113
+  },
+  {
+   "line": 6,
+   "text": "The tissue being removed is the gallbladder.",
+   "score": 0.5901
+  },
+  {
+   "line": 7,
+   "text": "Cleaning and Coagulation (31:37-36:57)",
+   "score": 0.9511
+  },
+  {
+   "line": 7,
+   "text": "Bipolar, scissors, grasper.",
+   "score": 0.0307
+  },
+  {
+   "line": 7,
+   "text": "Removing gallbladder from liver.",
+   "score": 0.1006
+  },
+  {
+   "line": 8,
+   "text": "Gallbladder Retraction (36:57-37:39)",
+   "score": 0.9762
+  },
+  {
+   "line": 8,
+   "text": "The image shows a laparoscopic cholecystectomy.",
+   "score": 0.0087
+  },
+  {
+   "line": 8,
+   "text": "The instruments visible are a grasping forceps and a specimen bag.",
+   "score": 0.0201
+  },
+  {
+   "line": 8,
+   "text": "The tissue being handled is the gallbladder.",
+   "score": 0.7158
+  },
+  {
+   "line": 12,
+   "text": "Surgical scissors",
+   "score": 0.4966
+  },
+  {
+   "line": 13,
+   "text": "Forceps",
+   "score": 0.0243
+  },
+  {
+   "line": 14,
+   "text": "Bipolar forceps",
+   "score": 0.0109
+  },
+  {
+   "line": 15,
+   "text": "Grasper",
+   "score": 0.0552
+  },
+  {
+   "line": 16,
+   "text": "Specimen bag",
+   "score": 0.0262
+  },
+  {
+   "line": 17,
+   "text": "Suction device",
+   "score": 0.3737
+  },
+  {
+   "line": 18,
+   "text": "Hook",
+   "score": 0.1178
+  },
+  {
+   "line": 22,
+   "text": "Not visible.",
+   "score": 0.0285
+  },
+  {
+   "line": 26,
+   "text": "Not visible.",
+   "score": 0.0285
+  },
+  {
+   "line": 30,
+   "text": "Not visible.",
+   "score": 0.0285
+  },
+  {
+   "line": 34,
+   "text": "Gallbladder.",
+   "score": 0.7683
+  }
+ ],
+ "seconds": 0.54
+}

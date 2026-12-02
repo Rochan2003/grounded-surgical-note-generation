@@ -1,0 +1,149 @@
+{
+ "video": "video49",
+ "setup": "A",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "6c261fb96fb04af7",
+ "premise": "00:00-01:30  Preparation\n01:30-07:49  Calot triangle dissection\n07:49-08:52  Clipping and cutting\n08:52-18:31  Gallbladder dissection\n18:31-19:58  Gallbladder packaging\n19:58-26:25  Cleaning and coagulation\n26:25-27:51  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-01:30)",
+   "score": 0.7161
+  },
+  {
+   "line": 2,
+   "text": "The gallbladder is identified and dissected from the surrounding tissues.",
+   "score": 0.0542
+  },
+  {
+   "line": 2,
+   "text": "Forceps and scissors are used to remove the gallbladder.",
+   "score": 0.0626
+  },
+  {
+   "line": 3,
+   "text": "Calot Triangle Dissection (01:30-07:49)",
+   "score": 0.9327
+  },
+  {
+   "line": 3,
+   "text": "The gallbladder is dissected from the Calot triangle, and the gallbladder is removed using forceps and scissors.",
+   "score": 0.0607
+  },
+  {
+   "line": 4,
+   "text": "Clipping and Cutting (07:49-08:52)",
+   "score": 0.9466
+  },
+  {
+   "line": 4,
+   "text": "The gallbladder is clamped and cut, with the use of forceps and scissors.",
+   "score": 0.0767
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Dissection (08:52-18:31)",
+   "score": 0.9547
+  },
+  {
+   "line": 5,
+   "text": "The gallbladder is further dissected and removed, with the use of forceps, scissors, and a grasper.",
+   "score": 0.0149
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder Packaging (18:31-19:58)",
+   "score": 0.8179
+  },
+  {
+   "line": 6,
+   "text": "The gallbladder is placed into a specimen bag, with the use of forceps and scissors.",
+   "score": 0.0263
+  },
+  {
+   "line": 7,
+   "text": "Cleaning and Coagulation (19:58-26:25)",
+   "score": 0.93
+  },
+  {
+   "line": 7,
+   "text": "The surgical site is cleaned and coagulated, with the use of forceps, scissors, and bipolar forceps.",
+   "score": 0.0134
+  },
+  {
+   "line": 8,
+   "text": "Gallbladder Retraction (26:25-27:51)",
+   "score": 0.9738
+  },
+  {
+   "line": 8,
+   "text": "The gallbladder is retracted, with the use of a trocar.",
+   "score": 0.0112
+  },
+  {
+   "line": 12,
+   "text": "Forceps",
+   "score": 0.0235
+  },
+  {
+   "line": 13,
+   "text": "Scissors",
+   "score": 0.3169
+  },
+  {
+   "line": 14,
+   "text": "Bipolar forceps",
+   "score": 0.0097
+  },
+  {
+   "line": 15,
+   "text": "Grasper",
+   "score": 0.0819
+  },
+  {
+   "line": 16,
+   "text": "Specimen bag",
+   "score": 0.0244
+  },
+  {
+   "line": 17,
+   "text": "Trocar",
+   "score": 0.0703
+  },
+  {
+   "line": 21,
+   "text": "The gallbladder was successfully removed.",
+   "score": 0.1851
+  },
+  {
+   "line": 22,
+   "text": "The surgical site was cleaned and coagulated.",
+   "score": 0.79
+  },
+  {
+   "line": 23,
+   "text": "The gallbladder was retracted using a trocar.",
+   "score": 0.0037
+  },
+  {
+   "line": 27,
+   "text": "Not visible",
+   "score": 0.0192
+  },
+  {
+   "line": 31,
+   "text": "Not visible",
+   "score": 0.0192
+  },
+  {
+   "line": 35,
+   "text": "The gallbladder was removed and placed into a specimen bag.",
+   "score": 0.0632
+  }
+ ],
+ "seconds": 0.49
+}

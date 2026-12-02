@@ -1,0 +1,74 @@
+{
+ "video": "video57",
+ "setup": "B",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "1bbf690d0ce9525e",
+ "premise": "00:00-02:25  Preparation\n02:25-18:45  Calot triangle dissection\n18:45-34:10  Gallbladder dissection\n34:10-36:33  Cleaning and coagulation\n36:33-37:54  Gallbladder packaging\n37:54-40:35  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 0,
+   "text": "Preparation (00:00-02:25)",
+   "score": 0.9553
+  },
+  {
+   "line": 0,
+   "text": "The gallbladder is being handled, and instruments such as a bipolar forceps, scissors, and grasper are visible.",
+   "score": 0.0517
+  },
+  {
+   "line": 1,
+   "text": "Calot Triangle Dissection (02:25-18:45)",
+   "score": 0.9534
+  },
+  {
+   "line": 1,
+   "text": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder.",
+   "score": 0.0324
+  },
+  {
+   "line": 2,
+   "text": "Gallbladder Dissection (18:45-34:10)",
+   "score": 0.9423
+  },
+  {
+   "line": 2,
+   "text": "A grasping forceps and a hook are used to manipulate and dissect the gallbladder.",
+   "score": 0.0325
+  },
+  {
+   "line": 3,
+   "text": "Cleaning and Coagulation (34:10-36:33)",
+   "score": 0.9615
+  },
+  {
+   "line": 3,
+   "text": "Surgical scissors and bipolar forceps are used to dissect and ligate the gallbladder.",
+   "score": 0.0133
+  },
+  {
+   "line": 4,
+   "text": "Gallbladder Packaging (36:33-37:54)",
+   "score": 0.8364
+  },
+  {
+   "line": 4,
+   "text": "Sponge, forceps, and specimen bag are visible, indicating the gallbladder is being removed.",
+   "score": 0.1051
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Retraction (37:54-40:35)",
+   "score": 0.9476
+  },
+  {
+   "line": 5,
+   "text": "A grasping forceps is used to grasp the gallbladder.",
+   "score": 0.028
+  }
+ ],
+ "seconds": 0.24
+}

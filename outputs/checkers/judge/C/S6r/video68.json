@@ -1,0 +1,124 @@
+{
+ "video": "video68",
+ "setup": "C",
+ "checker": "judge",
+ "version": "c-v1",
+ "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+ "input_hash": "584f2bd4b8f135b6",
+ "premise": "00:00-01:42  Preparation\n01:42-18:11  Calot triangle dissection\n18:11-27:04  Gallbladder dissection\n27:04-28:13  Gallbladder packaging\n28:13-31:28  Cleaning and coagulation\n31:28-32:52  Gallbladder retraction",
+ "units": [
+  {
+   "line": 0,
+   "text": "Preparation (00:00-01:42)"
+  },
+  {
+   "line": 0,
+   "text": "Surgical scissors and forceps are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 1,
+   "text": "The frames show the initial steps of the procedure, but there is no clear evidence of surgical scissors and forceps being used at this stage."
+  },
+  {
+   "line": 1,
+   "text": "The frames show the initial dissection and removal of the gallbladder, but the instruments used are not specified."
+  },
+  {
+   "line": 3,
+   "text": "Calot Triangle Dissection (01:42-18:11)"
+  },
+  {
+   "line": 3,
+   "text": "Bipolar forceps and scissors are being used to dissect and ligate the gallbladder."
+  },
+  {
+   "line": 4,
+   "text": "The frames show the use of a grasping forceps and a suction device, but there is no clear evidence of bipolar forceps and scissors being used at this stage."
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder Dissection (18:11-27:04)"
+  },
+  {
+   "line": 6,
+   "text": "The image shows a laparoscopic cholecystectomy."
+  },
+  {
+   "line": 6,
+   "text": "The instrument appears to be a grasping forceps, and it is being used to grasp the gallbladder."
+  },
+  {
+   "line": 7,
+   "text": "The frames show the use of a grasping forceps and a suction device, but there is no clear evidence of a laparoscopic cholecystectomy being performed at this stage."
+  },
+  {
+   "line": 9,
+   "text": "Gallbladder Packaging (27:04-28:13)"
+  },
+  {
+   "line": 9,
+   "text": "Specimen bag, forceps, and tissue being removed."
+  },
+  {
+   "line": 10,
+   "text": "The frames show the use of a grasping forceps and a suction device, but there is no clear evidence of a specimen bag being used at this stage."
+  },
+  {
+   "line": 12,
+   "text": "Cleaning and Coagulation (28:13-31:28)"
+  },
+  {
+   "line": 12,
+   "text": "Bipolar forceps, scissors, and specimen bag."
+  },
+  {
+   "line": 12,
+   "text": "Tissue being dissected and removed."
+  },
+  {
+   "line": 13,
+   "text": "The frames show the use of a grasping forceps and a suction device, but there is no clear evidence of bipolar forceps and scissors being used at this stage."
+  },
+  {
+   "line": 15,
+   "text": "Gallbladder Retraction (31:28-32:52)"
+  },
+  {
+   "line": 15,
+   "text": "The image shows a view of the gallbladder during a laparoscopic cholecystectomy."
+  },
+  {
+   "line": 15,
+   "text": "The tissue being removed is the gallbladder."
+  },
+  {
+   "line": 16,
+   "text": "The frames show the use of a grasping forceps and a suction device, but there is no clear evidence of a laparoscopic cholecystectomy being performed at this stage."
+  }
+ ],
+ "flagged": [
+  1,
+  3,
+  5,
+  7,
+  9,
+  13,
+  15,
+  17,
+  19,
+  20,
+  21
+ ],
+ "ok": true,
+ "calls": [
+  {
+   "text": "{\"1\": \"supported\", \"2\": \"unsupported\", \"3\": \"supported\", \"4\": \"unsupported\", \"5\": \"supported\", \"6\": \"unsupported\", \"7\": \"supported\", \"8\": \"unsupported\", \"9\": \"supported\", \"10\": \"unsupported\", \"11\": \"supported\", \"12\": \"supported\", \"13\": \"supported\", \"14\": \"unsupported\", \"15\": \"supported\", \"16\": \"unsupported\", \"17\": \"supported\", \"18\": \"unsupported\", \"19\": \"supported\", \"20\": \"unsupported\", \"21\": \"unsupported\", \"22\": \"unsupported\"}\n\nExplanation:\n- Sentence 1 is supported because it is the preparation stage, which is the first stage in the timeline.\n- Sentence 2 is unsupported because the timeline does not show the use of surgical scissors and forceps at this stage.\n- Sentence 3 is supported because it is the preparation stage, which is the first stage in the timeline.\n- Sentence 4 is unsupported because the timeline does not show the use of surgical scissors and forceps at this stage.\n- Sentence 5 is supported because it is the Calot Triangle Dissection stage, which is the first stage in the timeline.\n- Sentence 6 is unsupported because the timeline does not show the use of bipolar forceps and scissors at this stage.\n- Sentence 7 is supported because it is the Calot Triangle Dissection stage, which is the first stage in the timeline.\n- Sentence 8 is unsupported because the timeline does not show the use of bipolar forceps and scissors at this stage.\n- Sentence 9 is supported because it is the Gallbladder Dissection stage, which is the third stage in the timeline.\n- Sentence 10 is unsupported because the timeline does not show the use of a laparoscopic cholecystectomy at this stage.\n- Sentence 11 is supported because it is the Gallbladder Dissection stage, which is the third stage in the timeline.\n- Sentence 12 is supported because it is the Gallbladder Packaging stage, which is the fourth stage in the timeline.\n- Sentence 13 is supported because it is the Gallbladder Packaging stage, which is the fourth stage in the timeline.\n- Sentence 14 is unsupported because the timeline does not show the use of a specimen bag at this stage.\n- Sentence 15 is supported because it is the Cleaning and Coagulation stage, which is the fifth stage in the timeline.\n- Sentence 16 is unsupported because the timeline does not show the use of bipolar forceps and scissors at this stage.\n- Sentence 17 is supported because it is the Cleaning and Coagulation stage, which is the fifth stage in the timeline.\n- Sentence 18 is unsupported because the timeline does not show the use of bipolar forceps and scissors at this stage.\n- Sentence 19 is supported because it is the Gallbladder Retraction stage, which is the sixth stage in the timeline.\n- Sentence 20 is unsupported because the timeline does not show the use of a laparoscopic cholecystectomy at this stage.\n- Sentence 21 is unsupported because the timeline does not show the use of a gallbladder at this stage.\n- Sentence 22 is unsupported because the timeline does not show the use of a laparoscopic cholecystectomy at this stage.",
+   "prompt_tokens": 671,
+   "generation_tokens": 681,
+   "seconds": 27.24,
+   "peak_memory_gb": 5.74,
+   "hit_cap": false
+  }
+ ],
+ "seconds": 27.24
+}

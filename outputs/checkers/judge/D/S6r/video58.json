@@ -1,0 +1,92 @@
+{
+ "video": "video58",
+ "setup": "D",
+ "checker": "judge",
+ "version": "c-v1",
+ "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+ "input_hash": "c8ca7069676e59b0",
+ "premise": "00:00-01:20  Preparation\n01:20-52:10  Calot triangle dissection\n52:10-63:24  Clipping and cutting\n63:24-79:53  Gallbladder dissection\n79:53-80:52  Gallbladder packaging\n80:52-85:23  Cleaning and coagulation\n85:23-88:39  Gallbladder retraction",
+ "units": [
+  {
+   "line": 0,
+   "text": "Preparation (00:00-01:20)"
+  },
+  {
+   "line": 0,
+   "text": "Surgical scissors and forceps are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 1,
+   "text": "Calot Triangle Dissection (01:20-52:10)"
+  },
+  {
+   "line": 1,
+   "text": "The gallbladder is being dissected and removed."
+  },
+  {
+   "line": 2,
+   "text": "Clipping and Cutting (52:10-63:24)"
+  },
+  {
+   "line": 2,
+   "text": "The gallbladder is being removed."
+  },
+  {
+   "line": 3,
+   "text": "Gallbladder Dissection (63:24-79:53)"
+  },
+  {
+   "line": 3,
+   "text": "The gallbladder is being dissected and removed."
+  },
+  {
+   "line": 4,
+   "text": "Gallbladder Packaging (79:53-80:52)"
+  },
+  {
+   "line": 4,
+   "text": "The gallbladder is being removed."
+  },
+  {
+   "line": 5,
+   "text": "Cleaning and Coagulation (80:52-85:23)"
+  },
+  {
+   "line": 5,
+   "text": "The gallbladder tissue is being handled and coagulated."
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder Retraction (85:23-88:39)"
+  },
+  {
+   "line": 6,
+   "text": "The gallbladder is being dissected and removed."
+  }
+ ],
+ "flagged": [
+  1,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  12,
+  13
+ ],
+ "ok": true,
+ "calls": [
+  {
+   "text": "{\"1\": \"supported\", \"2\": \"unsupported\", \"3\": \"supported\", \"4\": \"unsupported\", \"5\": \"unsupported\", \"6\": \"unsupported\", \"7\": \"unsupported\", \"8\": \"unsupported\", \"9\": \"unsupported\", \"10\": \"unsupported\", \"11\": \"unsupported\", \"12\": \"supported\", \"13\": \"unsupported\", \"14\": \"unsupported\"}",
+   "prompt_tokens": 403,
+   "generation_tokens": 85,
+   "seconds": 3.78,
+   "peak_memory_gb": 5.74,
+   "hit_cap": false
+  }
+ ],
+ "seconds": 3.78
+}

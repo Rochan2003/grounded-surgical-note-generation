@@ -1,0 +1,134 @@
+{
+ "video": "video79",
+ "setup": "C",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "83b65a391af5ff2b",
+ "premise": "00:00-00:54  Preparation\n00:54-29:12  Calot triangle dissection\n29:12-47:17  Gallbladder dissection\n47:17-52:24  Cleaning and coagulation\n52:24-54:06  Gallbladder packaging\n54:06-56:54  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-00:54)",
+   "score": 0.9632
+  },
+  {
+   "line": 2,
+   "text": "Forceps, scissors, and grasper are used to dissect and remove the gallbladder.",
+   "score": 0.0223
+  },
+  {
+   "line": 3,
+   "text": "Calot triangle dissection (00:54-29:12)",
+   "score": 0.9121
+  },
+  {
+   "line": 3,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder.",
+   "score": 0.0146
+  },
+  {
+   "line": 4,
+   "text": "Gallbladder dissection (29:12-47:17)",
+   "score": 0.8729
+  },
+  {
+   "line": 4,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder.",
+   "score": 0.0146
+  },
+  {
+   "line": 5,
+   "text": "Cleaning and coagulation (47:17-52:24)",
+   "score": 0.9271
+  },
+  {
+   "line": 5,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder.",
+   "score": 0.0146
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder packaging (52:24-54:06)",
+   "score": 0.9072
+  },
+  {
+   "line": 6,
+   "text": "Forceps and specimen bag are used to remove the gallbladder.",
+   "score": 0.0465
+  },
+  {
+   "line": 7,
+   "text": "Gallbladder retraction (54:06-56:54)",
+   "score": 0.9675
+  },
+  {
+   "line": 7,
+   "text": "Forceps and trocar are used to access and retract the gallbladder.",
+   "score": 0.0446
+  },
+  {
+   "line": 11,
+   "text": "Forceps",
+   "score": 0.0197
+  },
+  {
+   "line": 12,
+   "text": "Scissors",
+   "score": 0.0372
+  },
+  {
+   "line": 13,
+   "text": "Grasper",
+   "score": 0.066
+  },
+  {
+   "line": 14,
+   "text": "Bipolar forceps",
+   "score": 0.0089
+  },
+  {
+   "line": 15,
+   "text": "Specimen bag",
+   "score": 0.0263
+  },
+  {
+   "line": 16,
+   "text": "Trocar",
+   "score": 0.0223
+  },
+  {
+   "line": 17,
+   "text": "Suction device",
+   "score": 0.3475
+  },
+  {
+   "line": 18,
+   "text": "Irrigator",
+   "score": 0.007
+  },
+  {
+   "line": 22,
+   "text": "Not visible.",
+   "score": 0.0251
+  },
+  {
+   "line": 26,
+   "text": "Not visible.",
+   "score": 0.0251
+  },
+  {
+   "line": 30,
+   "text": "Not visible.",
+   "score": 0.0251
+  },
+  {
+   "line": 34,
+   "text": "Gallbladder.",
+   "score": 0.7709
+  }
+ ],
+ "seconds": 0.47
+}

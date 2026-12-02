@@ -1,0 +1,89 @@
+{
+ "video": "video43",
+ "setup": "B",
+ "checker": "judge",
+ "version": "c-v1",
+ "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+ "input_hash": "9822daacdfd63187",
+ "premise": "00:00-01:18  Preparation\n01:18-16:41  Calot triangle dissection\n16:41-27:13  Gallbladder dissection\n27:13-28:26  Gallbladder packaging\n28:26-33:46  Cleaning and coagulation\n33:46-36:04  Gallbladder retraction",
+ "units": [
+  {
+   "line": 0,
+   "text": "Preparation (00:00-01:18)"
+  },
+  {
+   "line": 0,
+   "text": "The gallbladder is being prepared for removal."
+  },
+  {
+   "line": 0,
+   "text": "Instruments such as a grasper and hook are visible, manipulating the gallbladder tissue."
+  },
+  {
+   "line": 1,
+   "text": "Calot Triangle Dissection (01:18-16:41)"
+  },
+  {
+   "line": 1,
+   "text": "The gallbladder is dissected from the liver using various instruments including bipolar forceps, scissors, and a grasper."
+  },
+  {
+   "line": 2,
+   "text": "Gallbladder Dissection (16:41-27:13)"
+  },
+  {
+   "line": 2,
+   "text": "The gallbladder is further dissected and removed."
+  },
+  {
+   "line": 2,
+   "text": "Instruments like a grasper, clip applier, and laparoscopic forceps are used."
+  },
+  {
+   "line": 3,
+   "text": "Gallbladder Packaging (27:13-28:26)"
+  },
+  {
+   "line": 3,
+   "text": "The gallbladder is placed into a specimen bag using forceps and scissors."
+  },
+  {
+   "line": 4,
+   "text": "Cleaning and Coagulation (28:26-33:46)"
+  },
+  {
+   "line": 4,
+   "text": "The surgical site is cleaned and coagulated using scissors and forceps."
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Retraction (33:46-36:04)"
+  },
+  {
+   "line": 5,
+   "text": "The gallbladder is retracted using a grasping forceps."
+  }
+ ],
+ "flagged": [
+  1,
+  2,
+  4,
+  5,
+  7,
+  8,
+  10,
+  12
+ ],
+ "ok": true,
+ "calls": [
+  {
+   "text": "{\"1\": \"supported\", \"2\": \"unsupported\", \"3\": \"unsupported\", \"4\": \"supported\", \"5\": \"unsupported\", \"6\": \"unsupported\", \"7\": \"supported\", \"8\": \"unsupported\", \"9\": \"unsupported\", \"10\": \"supported\", \"11\": \"unsupported\", \"12\": \"supported\", \"13\": \"unsupported\", \"14\": \"supported\"}",
+   "prompt_tokens": 427,
+   "generation_tokens": 85,
+   "seconds": 3.61,
+   "peak_memory_gb": 5.74,
+   "hit_cap": false
+  }
+ ],
+ "seconds": 3.61
+}

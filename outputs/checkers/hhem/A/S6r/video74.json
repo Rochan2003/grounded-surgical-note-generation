@@ -1,0 +1,2129 @@
+{
+ "video": "video74",
+ "setup": "A",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "9b9b4302492cdc55",
+ "premise": "00:00-01:27  Preparation\n01:27-08:21  Calot triangle dissection\n08:21-10:30  Clipping and cutting\n10:30-22:17  Gallbladder dissection\n22:17-23:47  Cleaning and coagulation\n23:47-25:29  Gallbladder packaging\n25:29-27:14  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-01:27)",
+   "score": 0.9693
+  },
+  {
+   "line": 2,
+   "text": "The gallbladder is being removed using a grasper and a hook.",
+   "score": 0.0051
+  },
+  {
+   "line": 3,
+   "text": "Calot triangle dissection (01:27-08:21)",
+   "score": 0.9404
+  },
+  {
+   "line": 3,
+   "text": "The gallbladder is being dissected using a grasper and scissors.",
+   "score": 0.2229
+  },
+  {
+   "line": 4,
+   "text": "Clipping and cutting (08:21-10:30)",
+   "score": 0.9672
+  },
+  {
+   "line": 4,
+   "text": "The gallbladder is being dissected and removed using scissors and forceps.",
+   "score": 0.0573
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder dissection (10:30-22:17)",
+   "score": 0.9032
+  },
+  {
+   "line": 5,
+   "text": "The gallbladder is being dissected and removed using scissors and forceps.",
+   "score": 0.0573
+  },
+  {
+   "line": 6,
+   "text": "Cleaning and coagulation (22:17-23:47)",
+   "score": 0.9218
+  },
+  {
+   "line": 6,
+   "text": "The gallbladder is being dissected and ligated using bipolar forceps and scissors.",
+   "score": 0.0274
+  },
+  {
+   "line": 7,
+   "text": "Gallbladder packaging (23:47-25:29)",
+   "score": 0.8657
+  },
+  {
+   "line": 7,
+   "text": "The gallbladder is being removed and placed in a specimen bag.",
+   "score": 0.0815
+  },
+  {
+   "line": 8,
+   "text": "Gallbladder retraction (25:29-27:14)",
+   "score": 0.957
+  },
+  {
+   "line": 8,
+   "text": "The gallbladder is being irrigated and retracted using an irrigator.",
+   "score": 0.1914
+  },
+  {
+   "line": 12,
+   "text": "Bipolar forceps",
+   "score": 0.0102
+  },
+  {
+   "line": 13,
+   "text": "Scissors",
+   "score": 0.4681
+  },
+  {
+   "line": 14,
+   "text": "Grasper",
+   "score": 0.0787
+  },
+  {
+   "line": 15,
+   "text": "Specimen bag",
+   "score": 0.0205
+  },
+  {
+   "line": 16,
+   "text": "Laparoscopic forceps",
+   "score": 0.0109
+  },
+  {
+   "line": 17,
+   "text": "Trocar",
+   "score": 0.1215
+  },
+  {
+   "line": 18,
+   "text": "Specimen bag",
+   "score": 0.0205
+  },
+  {
+   "line": 19,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 20,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 21,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 22,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 23,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 24,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 25,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 26,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 27,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 28,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 29,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 30,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 31,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 32,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 33,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 34,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 35,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 36,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 37,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 38,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 39,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 40,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 41,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 42,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 43,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 44,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 45,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 46,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 47,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 48,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 49,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 50,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 51,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 52,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 53,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 54,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 55,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 56,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 57,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 58,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 59,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 60,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 61,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 62,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 63,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 64,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 65,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 66,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 67,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 68,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 69,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 70,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 71,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 72,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 73,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 74,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 75,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 76,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 77,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 78,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 79,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 80,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 81,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 82,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 83,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 84,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 85,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 86,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 87,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 88,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 89,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 90,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 91,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 92,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 93,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 94,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 95,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 96,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 97,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 98,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 99,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 100,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 101,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 102,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 103,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 104,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 105,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 106,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 107,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 108,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 109,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 110,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 111,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 112,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 113,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 114,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 115,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 116,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 117,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 118,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 119,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 120,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 121,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 122,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 123,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 124,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 125,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 126,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 127,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 128,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 129,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 130,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 131,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 132,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 133,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 134,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 135,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 136,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 137,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 138,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 139,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 140,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 141,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 142,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 143,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 144,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 145,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 146,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 147,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 148,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 149,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 150,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 151,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 152,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 153,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 154,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 155,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 156,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 157,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 158,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 159,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 160,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 161,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 162,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 163,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 164,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 165,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 166,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 167,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 168,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 169,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 170,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 171,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 172,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 173,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 174,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 175,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 176,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 177,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 178,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 179,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 180,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 181,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 182,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 183,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 184,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 185,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 186,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 187,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 188,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 189,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 190,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 191,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 192,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 193,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 194,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 195,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 196,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 197,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 198,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 199,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 200,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 201,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 202,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 203,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 204,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 205,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 206,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 207,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 208,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 209,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 210,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 211,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 212,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 213,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 214,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 215,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 216,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 217,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 218,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 219,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 220,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 221,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 222,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 223,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 224,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 225,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 226,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 227,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 228,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 229,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 230,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 231,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 232,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 233,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 234,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 235,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 236,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 237,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 238,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 239,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 240,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 241,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 242,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 243,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 244,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 245,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 246,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 247,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 248,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 249,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 250,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 251,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 252,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 253,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 254,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 255,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 256,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 257,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 258,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 259,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 260,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 261,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 262,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 263,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 264,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 265,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 266,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 267,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 268,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 269,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 270,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 271,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 272,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 273,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 274,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 275,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 276,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 277,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 278,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 279,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 280,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 281,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 282,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 283,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 284,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 285,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 286,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 287,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 288,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 289,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 290,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 291,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 292,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 293,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 294,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 295,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 296,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 297,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 298,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 299,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 300,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 301,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 302,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 303,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 304,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 305,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 306,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 307,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 308,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 309,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 310,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 311,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 312,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 313,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 314,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 315,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 316,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 317,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 318,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 319,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 320,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 321,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 322,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 323,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 324,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 325,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 326,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 327,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 328,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 329,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 330,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 331,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 332,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 333,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 334,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 335,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 336,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 337,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 338,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 339,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 340,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 341,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 342,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 343,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 344,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 345,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 346,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 347,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 348,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 349,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 350,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 351,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 352,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 353,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 354,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 355,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 356,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 357,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 358,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 359,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 360,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 361,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 362,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 363,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 364,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 365,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 366,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 367,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 368,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 369,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 370,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 371,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 372,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 373,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 374,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 375,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 376,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 377,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 378,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 379,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 380,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 381,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 382,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 383,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 384,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 385,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 386,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 387,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 388,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 389,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 390,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 391,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 392,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 393,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 394,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 395,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 396,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 397,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 398,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 399,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 400,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 401,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 402,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 403,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 404,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 405,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 406,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 407,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 408,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 409,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 410,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 411,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 412,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 413,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 414,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 415,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 416,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 417,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 418,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 419,
+   "text": "Forceps",
+   "score": 0.0252
+  },
+  {
+   "line": 420,
+   "text": "Force",
+   "score": 0.2204
+  }
+ ],
+ "seconds": 6.18
+}

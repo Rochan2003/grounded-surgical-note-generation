@@ -1,0 +1,147 @@
+{
+ "video": "video79",
+ "setup": "D",
+ "checker": "judge",
+ "version": "c-v1",
+ "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+ "input_hash": "b59572106b0d458d",
+ "premise": "00:00-00:54  Preparation\n00:54-25:51  Calot triangle dissection\n25:51-28:05  Clipping and cutting\n28:05-45:03  Gallbladder dissection\n45:03-50:10  Cleaning and coagulation\n50:10-51:52  Gallbladder packaging\n51:52-54:40  Gallbladder retraction",
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-00:54)"
+  },
+  {
+   "line": 2,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 3,
+   "text": "Calot triangle dissection (00:54-25:51)"
+  },
+  {
+   "line": 3,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 4,
+   "text": "Gallbladder dissection (28:05-45:03)"
+  },
+  {
+   "line": 4,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 5,
+   "text": "Cleaning and coagulation (45:03-50:10)"
+  },
+  {
+   "line": 5,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder packaging (50:10-51:52)"
+  },
+  {
+   "line": 6,
+   "text": "Forceps and specimen bag are used to remove the gallbladder."
+  },
+  {
+   "line": 7,
+   "text": "Gallbladder retraction (51:52-54:40)"
+  },
+  {
+   "line": 7,
+   "text": "Forceps and trocar are used to access and retract the gallbladder."
+  },
+  {
+   "line": 11,
+   "text": "Forceps"
+  },
+  {
+   "line": 12,
+   "text": "Scissors"
+  },
+  {
+   "line": 13,
+   "text": "Bipolar forceps"
+  },
+  {
+   "line": 14,
+   "text": "Grasper"
+  },
+  {
+   "line": 15,
+   "text": "Specimen bag"
+  },
+  {
+   "line": 16,
+   "text": "Trocar"
+  },
+  {
+   "line": 17,
+   "text": "Suction device"
+  },
+  {
+   "line": 18,
+   "text": "Endoscopic camera"
+  },
+  {
+   "line": 22,
+   "text": "The gallbladder was successfully removed."
+  },
+  {
+   "line": 23,
+   "text": "The gallbladder was dissected from the liver and other surrounding tissues."
+  },
+  {
+   "line": 24,
+   "text": "The gallbladder was retracted and packed into a specimen bag."
+  },
+  {
+   "line": 25,
+   "text": "The gallbladder was removed without visible complications."
+  },
+  {
+   "line": 29,
+   "text": "Not visible"
+  },
+  {
+   "line": 33,
+   "text": "Not visible"
+  },
+  {
+   "line": 37,
+   "text": "The gallbladder was removed and packed into a specimen bag."
+  }
+ ],
+ "flagged": [
+  1,
+  3,
+  5,
+  7,
+  11,
+  12,
+  13,
+  14,
+  15,
+  17,
+  18,
+  19,
+  24,
+  25
+ ],
+ "ok": true,
+ "calls": [
+  {
+   "text": "{\"1\": \"supported\", \"2\": \"unsupported\", \"3\": \"supported\", \"4\": \"unsupported\", \"5\": \"supported\", \"6\": \"unsupported\", \"7\": \"supported\", \"8\": \"unsupported\", \"9\": \"supported\", \"10\": \"supported\", \"11\": \"supported\", \"12\": \"unsupported\", \"13\": \"unsupported\", \"14\": \"unsupported\", \"15\": \"unsupported\", \"16\": \"unsupported\", \"17\": \"supported\", \"18\": \"unsupported\", \"19\": \"unsupported\", \"20\": \"unsupported\", \"21\": \"supported\", \"22\": \"supported\", \"23\": \"supported\", \"24\": \"supported\", \"25\": \"unsupported\", \"26\": \"unsupported\", \"27\": \"supported\"}",
+   "prompt_tokens": 523,
+   "generation_tokens": 163,
+   "seconds": 6.92,
+   "peak_memory_gb": 5.74,
+   "hit_cap": false
+  }
+ ],
+ "seconds": 6.92
+}

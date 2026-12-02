@@ -1,0 +1,154 @@
+{
+ "video": "video43",
+ "setup": "D",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "01483b317d45178f",
+ "premise": "00:00-01:18  Preparation\n01:18-15:02  Calot triangle dissection\n15:02-18:20  Clipping and cutting\n18:20-27:13  Gallbladder dissection\n27:13-28:26  Gallbladder packaging\n28:26-33:46  Cleaning and coagulation\n33:46-36:04  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-01:18)",
+   "score": 0.9702
+  },
+  {
+   "line": 2,
+   "text": "The gallbladder is being prepared for removal.",
+   "score": 0.6869
+  },
+  {
+   "line": 2,
+   "text": "Instruments such as a grasper and hook are visible, manipulating the gallbladder tissue.",
+   "score": 0.0526
+  },
+  {
+   "line": 3,
+   "text": "Calot Triangle Dissection (01:18-15:02)",
+   "score": 0.9487
+  },
+  {
+   "line": 3,
+   "text": "The gallbladder is dissected from the liver using various instruments including bipolar forceps, scissors, and a grasper.",
+   "score": 0.0136
+  },
+  {
+   "line": 4,
+   "text": "Clipping and Cutting (15:02-18:20)",
+   "score": 0.9643
+  },
+  {
+   "line": 4,
+   "text": "The gallbladder is clipped and dissected from the liver using a hook and a grasper.",
+   "score": 0.0096
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Dissection (18:20-27:13)",
+   "score": 0.945
+  },
+  {
+   "line": 5,
+   "text": "The gallbladder is dissected from the liver using a laparoscopic forceps and a needle driver.",
+   "score": 0.0037
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder Packaging (27:13-28:26)",
+   "score": 0.8692
+  },
+  {
+   "line": 6,
+   "text": "The gallbladder is removed and placed into a specimen bag using forceps and scissors.",
+   "score": 0.0581
+  },
+  {
+   "line": 7,
+   "text": "Cleaning and Coagulation (28:26-33:46)",
+   "score": 0.9464
+  },
+  {
+   "line": 7,
+   "text": "The surgical site is cleaned and coagulated using scissors and forceps.",
+   "score": 0.0505
+  },
+  {
+   "line": 8,
+   "text": "Gallbladder Retraction (33:46-36:04)",
+   "score": 0.9761
+  },
+  {
+   "line": 8,
+   "text": "The gallbladder is retracted using a grasping forceps.",
+   "score": 0.0239
+  },
+  {
+   "line": 12,
+   "text": "Grasper",
+   "score": 0.1111
+  },
+  {
+   "line": 13,
+   "text": "Hook",
+   "score": 0.1668
+  },
+  {
+   "line": 14,
+   "text": "Forceps",
+   "score": 0.0273
+  },
+  {
+   "line": 15,
+   "text": "Scissors",
+   "score": 0.4473
+  },
+  {
+   "line": 16,
+   "text": "Bipolar forceps",
+   "score": 0.0109
+  },
+  {
+   "line": 17,
+   "text": "Laparoscopic forceps",
+   "score": 0.0108
+  },
+  {
+   "line": 18,
+   "text": "Needle driver",
+   "score": 0.0222
+  },
+  {
+   "line": 19,
+   "text": "Specimen bag",
+   "score": 0.0261
+  },
+  {
+   "line": 20,
+   "text": "Suction device",
+   "score": 0.3817
+  },
+  {
+   "line": 24,
+   "text": "Not visible.",
+   "score": 0.0302
+  },
+  {
+   "line": 28,
+   "text": "Not visible.",
+   "score": 0.0302
+  },
+  {
+   "line": 32,
+   "text": "Not visible.",
+   "score": 0.0302
+  },
+  {
+   "line": 36,
+   "text": "The gallbladder is removed and placed into a specimen bag.",
+   "score": 0.0616
+  }
+ ],
+ "seconds": 0.64
+}

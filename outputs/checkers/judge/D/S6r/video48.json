@@ -1,0 +1,149 @@
+{
+ "video": "video48",
+ "setup": "D",
+ "checker": "judge",
+ "version": "c-v1",
+ "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+ "input_hash": "a48f2538049b4fee",
+ "premise": "00:00-02:20  Preparation\n02:20-16:56  Calot triangle dissection\n16:56-18:36  Clipping and cutting\n18:36-24:11  Gallbladder dissection\n24:11-26:50  Gallbladder packaging\n26:50-27:35  Cleaning and coagulation\n27:35-28:54  Gallbladder retraction",
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-02:20)"
+  },
+  {
+   "line": 2,
+   "text": "Forceps and scissors are visible, dissecting and removing the gallbladder."
+  },
+  {
+   "line": 3,
+   "text": "Calot triangle dissection (02:20-16:56)"
+  },
+  {
+   "line": 3,
+   "text": "Bipolar forceps, scissors, and grasper dissect and remove the gallbladder."
+  },
+  {
+   "line": 4,
+   "text": "Clipping and cutting (16:56-18:36)"
+  },
+  {
+   "line": 4,
+   "text": "Grasper grasps the gallbladder."
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder dissection (18:36-24:11)"
+  },
+  {
+   "line": 5,
+   "text": "Forceps and clip applier on gallbladder tissue."
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder packaging (24:11-26:50)"
+  },
+  {
+   "line": 6,
+   "text": "Forceps and grasper dissect and remove the gallbladder."
+  },
+  {
+   "line": 7,
+   "text": "Cleaning and coagulation (26:50-27:35)"
+  },
+  {
+   "line": 7,
+   "text": "Surgical scissors and forceps dissect and ligate the gallbladder."
+  },
+  {
+   "line": 8,
+   "text": "Gallbladder retraction (27:35-28:54)"
+  },
+  {
+   "line": 8,
+   "text": "Sponge, forceps, and scissors handle the gallbladder."
+  },
+  {
+   "line": 12,
+   "text": "Forceps"
+  },
+  {
+   "line": 13,
+   "text": "Scissors"
+  },
+  {
+   "line": 14,
+   "text": "Bipolar forceps"
+  },
+  {
+   "line": 15,
+   "text": "Grasper"
+  },
+  {
+   "line": 16,
+   "text": "Hook"
+  },
+  {
+   "line": 17,
+   "text": "Specimen bag"
+  },
+  {
+   "line": 18,
+   "text": "Clip applier"
+  },
+  {
+   "line": 22,
+   "text": "The gallbladder is being removed laparoscopically."
+  },
+  {
+   "line": 23,
+   "text": "The gallbladder is dissected and coagulated."
+  },
+  {
+   "line": 24,
+   "text": "The gallbladder is packaged and retracted."
+  },
+  {
+   "line": 28,
+   "text": "Not visible"
+  },
+  {
+   "line": 32,
+   "text": "Not visible"
+  },
+  {
+   "line": 36,
+   "text": "Gallbladder"
+  }
+ ],
+ "flagged": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  18,
+  19,
+  20,
+  24,
+  25
+ ],
+ "ok": true,
+ "calls": [
+  {
+   "text": "{\"1\": \"supported\", \"2\": \"supported\", \"3\": \"unsupported\", \"4\": \"unsupported\", \"5\": \"unsupported\", \"6\": \"unsupported\", \"7\": \"unsupported\", \"8\": \"supported\", \"9\": \"unsupported\", \"10\": \"unsupported\", \"11\": \"unsupported\", \"12\": \"unsupported\", \"13\": \"unsupported\", \"14\": \"unsupported\", \"15\": \"supported\", \"16\": \"supported\", \"17\": \"supported\", \"18\": \"supported\", \"19\": \"unsupported\", \"20\": \"unsupported\", \"21\": \"unsupported\", \"22\": \"supported\", \"23\": \"supported\", \"24\": \"supported\", \"25\": \"unsupported\", \"26\": \"unsupported\", \"27\": \"supported\"}",
+   "prompt_tokens": 515,
+   "generation_tokens": 163,
+   "seconds": 6.92,
+   "peak_memory_gb": 5.74,
+   "hit_cap": false
+  }
+ ],
+ "seconds": 6.93
+}

@@ -1,0 +1,115 @@
+{
+ "video": "video42",
+ "setup": "E",
+ "checker": "judge",
+ "version": "c-v1",
+ "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+ "input_hash": "7b0ff803fe5bd4c7",
+ "premise": "00:00-03:18  Preparation\n03:18-28:54  Calot triangle dissection\n28:54-31:22  Clipping and cutting\n31:22-32:46  Calot triangle dissection\n32:46-34:45  Clipping and cutting\n34:45-35:21  Calot triangle dissection\n35:21-52:11  Gallbladder dissection\n52:11-52:30  Gallbladder packaging\n52:30-54:40  Gallbladder dissection\n54:40-54:58  Gallbladder packaging\n54:58-57:22  Gallbladder dissection\n57:22-59:37  Gallbladder packaging\n59:37-61:01  Cleaning and coagulation\n61:01-61:52  Gallbladder retraction",
+ "units": [
+  {
+   "line": 0,
+   "text": "Preparation (00:00-03:18)"
+  },
+  {
+   "line": 0,
+   "text": "The gallbladder is being removed, with the use of bipolar forceps, scissors, and a grasper."
+  },
+  {
+   "line": 1,
+   "text": "Calot Triangle Dissection (03:18-28:54)"
+  },
+  {
+   "line": 1,
+   "text": "The gallbladder is being dissected using a laparoscopic forceps and scissors."
+  },
+  {
+   "line": 2,
+   "text": "Clipping and Cutting (28:54-31:22)"
+  },
+  {
+   "line": 2,
+   "text": "The gallbladder is being dissected and removed using bipolar forceps, scissors, and a grasper."
+  },
+  {
+   "line": 3,
+   "text": "Calot Triangle Dissection (31:22-32:46)"
+  },
+  {
+   "line": 3,
+   "text": "The gallbladder is being dissected using a grasper and an irrigator."
+  },
+  {
+   "line": 4,
+   "text": "Clipping and Cutting (32:46-34:45)"
+  },
+  {
+   "line": 4,
+   "text": "The gallbladder is being dissected and removed using surgical scissors and forceps."
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Dissection (35:21-52:11)"
+  },
+  {
+   "line": 5,
+   "text": "The gallbladder is being dissected from the liver using a hook."
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder Dissection (54:58-57:22)"
+  },
+  {
+   "line": 6,
+   "text": "A surgical instrument, possibly a hook or clip applier, is being used on the gallbladder tissue."
+  },
+  {
+   "line": 7,
+   "text": "Gallbladder Packaging (57:22-59:37)"
+  },
+  {
+   "line": 7,
+   "text": "Sponge, forceps, scissors, a specimen bag, and a grasper are being used to remove the gallbladder."
+  },
+  {
+   "line": 8,
+   "text": "Cleaning and Coagulation (59:37-61:01)"
+  },
+  {
+   "line": 8,
+   "text": "Grasper and forceps are being used to manipulate the gallbladder tissue."
+  },
+  {
+   "line": 9,
+   "text": "Gallbladder Retraction (61:01-61:52)"
+  },
+  {
+   "line": 9,
+   "text": "A grasper and a hook are being used to grasp and dissect the gallbladder from the liver."
+  }
+ ],
+ "flagged": [
+  1,
+  3,
+  5,
+  7,
+  9,
+  10,
+  12,
+  14,
+  16,
+  19
+ ],
+ "ok": true,
+ "calls": [
+  {
+   "text": "{\"1\": \"supported\", \"2\": \"unsupported\", \"3\": \"supported\", \"4\": \"unsupported\", \"5\": \"supported\", \"6\": \"unsupported\", \"7\": \"supported\", \"8\": \"unsupported\", \"9\": \"supported\", \"10\": \"unsupported\", \"11\": \"unsupported\", \"12\": \"supported\", \"13\": \"unsupported\", \"14\": \"supported\", \"15\": \"unsupported\", \"16\": \"supported\", \"17\": \"unsupported\", \"18\": \"supported\", \"19\": \"supported\", \"20\": \"unsupported\"}",
+   "prompt_tokens": 669,
+   "generation_tokens": 121,
+   "seconds": 5.42,
+   "peak_memory_gb": 5.74,
+   "hit_cap": false
+  }
+ ],
+ "seconds": 5.42
+}

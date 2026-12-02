@@ -1,0 +1,149 @@
+{
+ "video": "video80",
+ "setup": "D",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "68435253d70510ca",
+ "premise": "00:00-00:57  Preparation\n00:57-17:50  Calot triangle dissection\n17:50-20:02  Clipping and cutting\n20:02-23:19  Gallbladder dissection\n23:19-24:05  Gallbladder packaging\n24:05-24:27  Cleaning and coagulation\n24:27-26:32  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-00:57)",
+   "score": 0.9611
+  },
+  {
+   "line": 2,
+   "text": "Graspers and forceps are used to manipulate the gallbladder.",
+   "score": 0.0349
+  },
+  {
+   "line": 3,
+   "text": "Calot triangle dissection (00:57-17:50)",
+   "score": 0.9209
+  },
+  {
+   "line": 3,
+   "text": "Bipolar forceps, scissors, and grasper are used to dissect and coagulate tissue in the liver and remove the gallbladder.",
+   "score": 0.0515
+  },
+  {
+   "line": 4,
+   "text": "Clipping and cutting (17:50-20:02)",
+   "score": 0.9578
+  },
+  {
+   "line": 4,
+   "text": "A hook is used to dissect and remove the gallbladder.",
+   "score": 0.0404
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder dissection (20:02-23:19)",
+   "score": 0.9164
+  },
+  {
+   "line": 5,
+   "text": "A hook is used to dissect the gallbladder from the liver.",
+   "score": 0.0103
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder packaging (23:19-24:05)",
+   "score": 0.8795
+  },
+  {
+   "line": 6,
+   "text": "Sponge and forceps are used to handle the gallbladder.",
+   "score": 0.0079
+  },
+  {
+   "line": 7,
+   "text": "Cleaning and coagulation (24:05-24:27)",
+   "score": 0.8955
+  },
+  {
+   "line": 7,
+   "text": "Sponge and forceps are used to clean the surgical field.",
+   "score": 0.0182
+  },
+  {
+   "line": 8,
+   "text": "Gallbladder retraction (24:27-26:32)",
+   "score": 0.9568
+  },
+  {
+   "line": 8,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder.",
+   "score": 0.1809
+  },
+  {
+   "line": 12,
+   "text": "Graspers",
+   "score": 0.0137
+  },
+  {
+   "line": 13,
+   "text": "Forceps",
+   "score": 0.023
+  },
+  {
+   "line": 14,
+   "text": "Scissors",
+   "score": 0.3857
+  },
+  {
+   "line": 15,
+   "text": "Bipolar forceps",
+   "score": 0.0094
+  },
+  {
+   "line": 16,
+   "text": "Hook",
+   "score": 0.1262
+  },
+  {
+   "line": 17,
+   "text": "Specimen bag",
+   "score": 0.023
+  },
+  {
+   "line": 18,
+   "text": "Suction device",
+   "score": 0.3323
+  },
+  {
+   "line": 19,
+   "text": "Laparoscopic forceps",
+   "score": 0.0096
+  },
+  {
+   "line": 20,
+   "text": "Trocar",
+   "score": 0.0756
+  },
+  {
+   "line": 24,
+   "text": "Not visible.",
+   "score": 0.0262
+  },
+  {
+   "line": 28,
+   "text": "Not visible.",
+   "score": 0.0262
+  },
+  {
+   "line": 32,
+   "text": "Not visible.",
+   "score": 0.0262
+  },
+  {
+   "line": 36,
+   "text": "Gallbladder.",
+   "score": 0.7039
+  }
+ ],
+ "seconds": 0.56
+}

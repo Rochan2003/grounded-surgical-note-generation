@@ -1,0 +1,126 @@
+{
+ "video": "video46",
+ "setup": "B",
+ "checker": "judge",
+ "version": "c-v1",
+ "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+ "input_hash": "7be2c83869a1ad9f",
+ "premise": "00:00-01:39  Preparation\n01:39-09:44  Calot triangle dissection\n09:44-19:29  Gallbladder dissection\n19:29-21:04  Gallbladder packaging\n21:04-24:16  Cleaning and coagulation\n24:16-25:40  Gallbladder retraction",
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-01:39)"
+  },
+  {
+   "line": 2,
+   "text": "The gallbladder is being dissected and removed, with the use of forceps and sponges."
+  },
+  {
+   "line": 3,
+   "text": "Calot Triangle Dissection (01:39-09:44)"
+  },
+  {
+   "line": 3,
+   "text": "Forceps, scissors, and bipolar are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 4,
+   "text": "Gallbladder Dissection (09:44-19:29)"
+  },
+  {
+   "line": 4,
+   "text": "Graspers, scissors, and hooks are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Packaging (19:29-21:04)"
+  },
+  {
+   "line": 5,
+   "text": "The gallbladder is being dissected and removed, with the use of a grasper and hook."
+  },
+  {
+   "line": 6,
+   "text": "Cleaning and Coagulation (21:04-24:16)"
+  },
+  {
+   "line": 6,
+   "text": "Bipolar forceps, scissors, and graspers are used to manipulate the gallbladder tissue."
+  },
+  {
+   "line": 7,
+   "text": "Gallbladder Retraction (24:16-25:40)"
+  },
+  {
+   "line": 7,
+   "text": "A grasper and hook are used to grasp and dissect the gallbladder from the liver."
+  },
+  {
+   "line": 11,
+   "text": "Graspers"
+  },
+  {
+   "line": 12,
+   "text": "Forceps"
+  },
+  {
+   "line": 13,
+   "text": "Scissors"
+  },
+  {
+   "line": 14,
+   "text": "Bipolar forceps"
+  },
+  {
+   "line": 15,
+   "text": "Hook"
+  },
+  {
+   "line": 16,
+   "text": "Specimen bag"
+  },
+  {
+   "line": 20,
+   "text": "Not visible."
+  },
+  {
+   "line": 24,
+   "text": "Not visible."
+  },
+  {
+   "line": 28,
+   "text": "Not visible."
+  },
+  {
+   "line": 32,
+   "text": "The gallbladder is removed and packaged in a specimen bag."
+  }
+ ],
+ "flagged": [
+  1,
+  3,
+  4,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  15,
+  18,
+  19,
+  20
+ ],
+ "ok": true,
+ "calls": [
+  {
+   "text": "{\"1\": \"supported\", \"2\": \"unsupported\", \"3\": \"supported\", \"4\": \"unsupported\", \"5\": \"unsupported\", \"6\": \"supported\", \"7\": \"unsupported\", \"8\": \"unsupported\", \"9\": \"unsupported\", \"10\": \"unsupported\", \"11\": \"unsupported\", \"12\": \"unsupported\", \"13\": \"supported\", \"14\": \"supported\", \"15\": \"supported\", \"16\": \"unsupported\", \"17\": \"supported\", \"18\": \"supported\", \"19\": \"unsupported\", \"20\": \"unsupported\", \"21\": \"unsupported\", \"22\": \"supported\"}",
+   "prompt_tokens": 475,
+   "generation_tokens": 133,
+   "seconds": 5.54,
+   "peak_memory_gb": 5.74,
+   "hit_cap": false
+  }
+ ],
+ "seconds": 5.54
+}

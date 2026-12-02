@@ -1,0 +1,138 @@
+{
+ "video": "video48",
+ "setup": "A",
+ "checker": "judge",
+ "version": "c-v1",
+ "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+ "input_hash": "68d32e5ac8670b14",
+ "premise": "00:00-02:20  Preparation\n02:20-17:46  Calot triangle dissection\n17:46-19:26  Clipping and cutting\n19:26-25:51  Gallbladder dissection\n25:51-28:30  Gallbladder packaging\n28:30-29:15  Cleaning and coagulation\n29:15-30:34  Gallbladder retraction",
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-02:20)"
+  },
+  {
+   "line": 2,
+   "text": "Forceps and scissors are visible, dissecting and removing the gallbladder."
+  },
+  {
+   "line": 3,
+   "text": "Calot triangle dissection (02:20-17:46)"
+  },
+  {
+   "line": 3,
+   "text": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 4,
+   "text": "Clipping and cutting (17:46-19:26)"
+  },
+  {
+   "line": 4,
+   "text": "Bipolar forceps, scissors, and grasper are visible, dissecting and removing the gallbladder."
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder dissection (19:26-25:51)"
+  },
+  {
+   "line": 5,
+   "text": "Forceps and a clip applier are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder packaging (25:51-28:30)"
+  },
+  {
+   "line": 6,
+   "text": "Bipolar forceps, scissors, and grasper are visible, dissecting and removing the gallbladder."
+  },
+  {
+   "line": 7,
+   "text": "Cleaning and coagulation (28:30-29:15)"
+  },
+  {
+   "line": 7,
+   "text": "Surgical scissors and forceps are visible, dissecting and removing the gallbladder."
+  },
+  {
+   "line": 8,
+   "text": "Gallbladder retraction (29:15-30:34)"
+  },
+  {
+   "line": 8,
+   "text": "Sponge, forceps, and scissors are visible, handling the gallbladder."
+  },
+  {
+   "line": 12,
+   "text": "Forceps"
+  },
+  {
+   "line": 13,
+   "text": "Scissors"
+  },
+  {
+   "line": 14,
+   "text": "Bipolar forceps"
+  },
+  {
+   "line": 15,
+   "text": "Grasper"
+  },
+  {
+   "line": 16,
+   "text": "Hook"
+  },
+  {
+   "line": 17,
+   "text": "Specimen bag"
+  },
+  {
+   "line": 18,
+   "text": "Clip applier"
+  },
+  {
+   "line": 22,
+   "text": "Not visible."
+  },
+  {
+   "line": 26,
+   "text": "Not visible."
+  },
+  {
+   "line": 30,
+   "text": "Not visible."
+  },
+  {
+   "line": 34,
+   "text": "Gallbladder."
+  }
+ ],
+ "flagged": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  8,
+  9,
+  10,
+  11,
+  12,
+  17,
+  18,
+  19
+ ],
+ "ok": true,
+ "calls": [
+  {
+   "text": "{\"1\": \"supported\", \"2\": \"supported\", \"3\": \"unsupported\", \"4\": \"unsupported\", \"5\": \"unsupported\", \"6\": \"unsupported\", \"7\": \"unsupported\", \"8\": \"supported\", \"9\": \"unsupported\", \"10\": \"unsupported\", \"11\": \"unsupported\", \"12\": \"unsupported\", \"13\": \"unsupported\", \"14\": \"supported\", \"15\": \"supported\", \"16\": \"supported\", \"17\": \"supported\", \"18\": \"unsupported\", \"19\": \"unsupported\", \"20\": \"unsupported\", \"21\": \"supported\", \"22\": \"supported\", \"23\": \"supported\", \"24\": \"supported\", \"25\": \"supported\"}",
+   "prompt_tokens": 516,
+   "generation_tokens": 151,
+   "seconds": 7.22,
+   "peak_memory_gb": 5.08,
+   "hit_cap": false
+  }
+ ],
+ "seconds": 7.23
+}

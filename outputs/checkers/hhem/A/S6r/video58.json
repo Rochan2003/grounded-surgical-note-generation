@@ -1,0 +1,84 @@
+{
+ "video": "video58",
+ "setup": "A",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "eccd12efda9b63f1",
+ "premise": "00:00-01:20  Preparation\n01:20-57:47  Calot triangle dissection\n57:47-69:01  Clipping and cutting\n69:01-91:07  Gallbladder dissection\n91:07-92:06  Gallbladder packaging\n92:06-96:37  Cleaning and coagulation\n96:37-99:53  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 0,
+   "text": "Preparation (00:00-01:20)",
+   "score": 0.9739
+  },
+  {
+   "line": 0,
+   "text": "Surgical scissors and forceps are used to dissect and remove the gallbladder.",
+   "score": 0.0813
+  },
+  {
+   "line": 1,
+   "text": "Calot Triangle Dissection (01:20-57:47)",
+   "score": 0.9397
+  },
+  {
+   "line": 1,
+   "text": "The gallbladder is being dissected and removed.",
+   "score": 0.8479
+  },
+  {
+   "line": 2,
+   "text": "Clipping and Cutting (57:47-69:01)",
+   "score": 0.9621
+  },
+  {
+   "line": 2,
+   "text": "Forceps and scissors are visible, dissecting and removing the gallbladder.",
+   "score": 0.4324
+  },
+  {
+   "line": 3,
+   "text": "Gallbladder Dissection (69:01-91:07)",
+   "score": 0.95
+  },
+  {
+   "line": 3,
+   "text": "The gallbladder is being dissected and removed.",
+   "score": 0.8479
+  },
+  {
+   "line": 4,
+   "text": "Gallbladder Packaging (91:07-92:06)",
+   "score": 0.9139
+  },
+  {
+   "line": 4,
+   "text": "The gallbladder is being removed.",
+   "score": 0.7061
+  },
+  {
+   "line": 5,
+   "text": "Cleaning and Coagulation (92:06-96:37)",
+   "score": 0.9542
+  },
+  {
+   "line": 5,
+   "text": "Sponge and forceps handle the gallbladder tissue.",
+   "score": 0.0059
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder Retraction (96:37-99:53)",
+   "score": 0.9705
+  },
+  {
+   "line": 6,
+   "text": "Surgical scissors and forceps are used to dissect and remove the gallbladder.",
+   "score": 0.0813
+  }
+ ],
+ "seconds": 0.25
+}

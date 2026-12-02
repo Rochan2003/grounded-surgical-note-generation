@@ -1,0 +1,74 @@
+{
+ "video": "video68",
+ "setup": "B",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "fcc11c5416c851ba",
+ "premise": "00:00-01:42  Preparation\n01:42-15:29  Calot triangle dissection\n15:29-24:22  Gallbladder dissection\n24:22-25:31  Gallbladder packaging\n25:31-28:46  Cleaning and coagulation\n28:46-30:10  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 0,
+   "text": "Preparation (00:00-01:42)",
+   "score": 0.9724
+  },
+  {
+   "line": 0,
+   "text": "The gallbladder is dissected and removed using surgical scissors and forceps.",
+   "score": 0.0034
+  },
+  {
+   "line": 1,
+   "text": "Calot Triangle Dissection (01:42-15:29)",
+   "score": 0.9536
+  },
+  {
+   "line": 1,
+   "text": "The gallbladder is dissected and ligated using bipolar forceps and scissors.",
+   "score": 0.0027
+  },
+  {
+   "line": 2,
+   "text": "Gallbladder Dissection (15:29-24:22)",
+   "score": 0.9497
+  },
+  {
+   "line": 2,
+   "text": "The gallbladder is irrigated and dissected using a grasper and a specimen bag.",
+   "score": 0.0267
+  },
+  {
+   "line": 3,
+   "text": "Gallbladder Packaging (24:22-25:31)",
+   "score": 0.9017
+  },
+  {
+   "line": 3,
+   "text": "The gallbladder tissue is handled using forceps and a specimen bag.",
+   "score": 0.0222
+  },
+  {
+   "line": 4,
+   "text": "Cleaning and Coagulation (25:31-28:46)",
+   "score": 0.9478
+  },
+  {
+   "line": 4,
+   "text": "The gallbladder is dissected and removed using bipolar forceps, scissors, and a grasper.",
+   "score": 0.0033
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Retraction (28:46-30:10)",
+   "score": 0.9756
+  },
+  {
+   "line": 5,
+   "text": "The gallbladder is retracted during the procedure.",
+   "score": 0.9422
+  }
+ ],
+ "seconds": 0.23
+}

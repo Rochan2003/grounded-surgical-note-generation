@@ -1,0 +1,144 @@
+{
+ "video": "video79",
+ "setup": "A",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "33badce67d243432",
+ "premise": "00:00-00:54  Preparation\n00:54-26:58  Calot triangle dissection\n26:58-29:12  Clipping and cutting\n29:12-47:17  Gallbladder dissection\n47:17-52:24  Cleaning and coagulation\n52:24-54:06  Gallbladder packaging\n54:06-56:54  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-00:54)",
+   "score": 0.9681
+  },
+  {
+   "line": 2,
+   "text": "Forceps, scissors, and grasper are used to dissect and remove the gallbladder.",
+   "score": 0.0462
+  },
+  {
+   "line": 3,
+   "text": "Calot triangle dissection (00:54-26:58)",
+   "score": 0.9321
+  },
+  {
+   "line": 3,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder.",
+   "score": 0.1654
+  },
+  {
+   "line": 4,
+   "text": "Clipping and cutting (26:58-29:12)",
+   "score": 0.9478
+  },
+  {
+   "line": 4,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder.",
+   "score": 0.1654
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder dissection (29:12-47:17)",
+   "score": 0.8534
+  },
+  {
+   "line": 5,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder.",
+   "score": 0.1654
+  },
+  {
+   "line": 6,
+   "text": "Cleaning and coagulation (47:17-52:24)",
+   "score": 0.9349
+  },
+  {
+   "line": 6,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder.",
+   "score": 0.1654
+  },
+  {
+   "line": 7,
+   "text": "Gallbladder packaging (52:24-54:06)",
+   "score": 0.9205
+  },
+  {
+   "line": 7,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder.",
+   "score": 0.1654
+  },
+  {
+   "line": 8,
+   "text": "Gallbladder retraction (54:06-56:54)",
+   "score": 0.9628
+  },
+  {
+   "line": 8,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder.",
+   "score": 0.1654
+  },
+  {
+   "line": 12,
+   "text": "Forceps",
+   "score": 0.0216
+  },
+  {
+   "line": 13,
+   "text": "Scissors",
+   "score": 0.3573
+  },
+  {
+   "line": 14,
+   "text": "Bipolar forceps",
+   "score": 0.0091
+  },
+  {
+   "line": 15,
+   "text": "Grasper",
+   "score": 0.086
+  },
+  {
+   "line": 16,
+   "text": "Specimen bag",
+   "score": 0.0225
+  },
+  {
+   "line": 17,
+   "text": "Trocar",
+   "score": 0.0842
+  },
+  {
+   "line": 18,
+   "text": "Suction device",
+   "score": 0.3377
+  },
+  {
+   "line": 19,
+   "text": "Irrigator",
+   "score": 0.0074
+  },
+  {
+   "line": 23,
+   "text": "Not visible.",
+   "score": 0.0261
+  },
+  {
+   "line": 27,
+   "text": "Not visible.",
+   "score": 0.0261
+  },
+  {
+   "line": 31,
+   "text": "Not visible.",
+   "score": 0.0261
+  },
+  {
+   "line": 35,
+   "text": "Gallbladder.",
+   "score": 0.7396
+  }
+ ],
+ "seconds": 0.53
+}

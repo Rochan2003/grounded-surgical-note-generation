@@ -1,0 +1,104 @@
+{
+ "video": "video43",
+ "setup": "C",
+ "checker": "judge",
+ "version": "c-v1",
+ "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+ "input_hash": "5c4d21478fd56da1",
+ "premise": "00:00-01:18  Preparation\n01:18-19:59  Calot triangle dissection\n19:59-30:31  Gallbladder dissection\n30:31-31:44  Gallbladder packaging\n31:44-37:04  Cleaning and coagulation\n37:04-39:22  Gallbladder retraction",
+ "units": [
+  {
+   "line": 0,
+   "text": "Preparation (00:00-01:18)"
+  },
+  {
+   "line": 0,
+   "text": "The gallbladder is being prepared for removal."
+  },
+  {
+   "line": 0,
+   "text": "Instruments such as a grasper and hook are visible, manipulating the gallbladder tissue."
+  },
+  {
+   "line": 1,
+   "text": "Calot Triangle Dissection (01:18-19:59)"
+  },
+  {
+   "line": 1,
+   "text": "The gallbladder is dissected from the liver using various instruments including bipolar forceps, scissors, and a grasper."
+  },
+  {
+   "line": 2,
+   "text": "Gallbladder Dissection (19:59-30:31)"
+  },
+  {
+   "line": 2,
+   "text": "The gallbladder is further dissected and removed."
+  },
+  {
+   "line": 2,
+   "text": "Instruments like a grasper and a clip applier are used."
+  },
+  {
+   "line": 3,
+   "text": "Gallbladder Packaging (30:31-31:44)"
+  },
+  {
+   "line": 3,
+   "text": "The gallbladder is placed into a specimen bag."
+  },
+  {
+   "line": 3,
+   "text": "Forceps and scissors are used to remove the gallbladder."
+  },
+  {
+   "line": 4,
+   "text": "Cleaning and Coagulation (31:44-37:04)"
+  },
+  {
+   "line": 4,
+   "text": "The surgical site is cleaned and coagulated."
+  },
+  {
+   "line": 4,
+   "text": "Instruments like scissors and forceps are used."
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Retraction (37:04-39:22)"
+  },
+  {
+   "line": 5,
+   "text": "The gallbladder is retracted and irrigated."
+  },
+  {
+   "line": 5,
+   "text": "Forceps and a hook are used to grasp and dissect the gallbladder."
+  }
+ ],
+ "flagged": [
+  1,
+  2,
+  4,
+  5,
+  7,
+  9,
+  10,
+  11,
+  13,
+  15,
+  16
+ ],
+ "ok": true,
+ "calls": [
+  {
+   "text": "{\"1\": \"supported\", \"2\": \"unsupported\", \"3\": \"unsupported\", \"4\": \"supported\", \"5\": \"unsupported\", \"6\": \"unsupported\", \"7\": \"supported\", \"8\": \"unsupported\", \"9\": \"supported\", \"10\": \"unsupported\", \"11\": \"unsupported\", \"12\": \"unsupported\", \"13\": \"supported\", \"14\": \"unsupported\", \"15\": \"supported\", \"16\": \"unsupported\", \"17\": \"unsupported\"}",
+   "prompt_tokens": 452,
+   "generation_tokens": 103,
+   "seconds": 4.58,
+   "peak_memory_gb": 5.74,
+   "hit_cap": false
+  }
+ ],
+ "seconds": 4.58
+}

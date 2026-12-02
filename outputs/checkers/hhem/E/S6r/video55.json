@@ -1,0 +1,104 @@
+{
+ "video": "video55",
+ "setup": "E",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "0bd9fbfdcbda4083",
+ "premise": "00:00-00:16  Preparation\n00:16-01:41  Calot triangle dissection\n01:41-02:05  Preparation\n02:05-08:06  Calot triangle dissection\n08:06-09:30  Clipping and cutting\n09:30-14:01  Gallbladder dissection\n14:01-14:41  Cleaning and coagulation\n14:41-15:43  Gallbladder packaging\n15:43-16:41  Cleaning and coagulation\n16:41-17:17  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 0,
+   "text": "Preparation (00:00-00:16)",
+   "score": 0.9627
+  },
+  {
+   "line": 0,
+   "text": "The gallbladder is being prepared for removal.",
+   "score": 0.741
+  },
+  {
+   "line": 2,
+   "text": "Calot triangle dissection (00:16-01:41)",
+   "score": 0.9191
+  },
+  {
+   "line": 2,
+   "text": "The preparation phase continues, with the gallbladder being manipulated.",
+   "score": 0.5268
+  },
+  {
+   "line": 4,
+   "text": "Calot triangle dissection (02:05-08:06)",
+   "score": 0.8784
+  },
+  {
+   "line": 4,
+   "text": "The preparation phase continues, with the gallbladder being manipulated.",
+   "score": 0.5268
+  },
+  {
+   "line": 6,
+   "text": "Clipping and cutting (08:06-09:30)",
+   "score": 0.9612
+  },
+  {
+   "line": 6,
+   "text": "The preparation phase continues, with the gallbladder being dissected and removed.",
+   "score": 0.6526
+  },
+  {
+   "line": 8,
+   "text": "Gallbladder dissection (09:30-14:01)",
+   "score": 0.9334
+  },
+  {
+   "line": 8,
+   "text": "The preparation phase continues, with the gallbladder being dissected and removed.",
+   "score": 0.6526
+  },
+  {
+   "line": 10,
+   "text": "Cleaning and coagulation (14:01-14:41)",
+   "score": 0.9311
+  },
+  {
+   "line": 10,
+   "text": "The preparation phase continues, with the gallbladder being dissected and removed.",
+   "score": 0.6526
+  },
+  {
+   "line": 12,
+   "text": "Gallbladder packaging (14:41-15:43)",
+   "score": 0.8627
+  },
+  {
+   "line": 12,
+   "text": "The preparation phase continues, with the gallbladder being dissected and removed.",
+   "score": 0.6526
+  },
+  {
+   "line": 14,
+   "text": "Cleaning and coagulation (15:43-16:41)",
+   "score": 0.9204
+  },
+  {
+   "line": 14,
+   "text": "The preparation phase continues, with the gallbladder being dissected and removed.",
+   "score": 0.6526
+  },
+  {
+   "line": 16,
+   "text": "Gallbladder retraction (16:41-17:17)",
+   "score": 0.9365
+  },
+  {
+   "line": 16,
+   "text": "The preparation phase continues, with the gallbladder being retracted.",
+   "score": 0.7777
+  }
+ ],
+ "seconds": 0.43
+}

@@ -1,0 +1,144 @@
+{
+ "video": "video74",
+ "setup": "C",
+ "checker": "judge",
+ "version": "c-v1",
+ "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+ "input_hash": "0ffabc3236ff99b1",
+ "premise": "00:00-01:27  Preparation\n01:27-10:30  Calot triangle dissection\n10:30-22:17  Gallbladder dissection\n22:17-23:47  Cleaning and coagulation\n23:47-25:29  Gallbladder packaging\n25:29-27:14  Gallbladder retraction",
+ "units": [
+  {
+   "line": 2,
+   "text": "Calot Triangle Dissection (01:27-10:30)"
+  },
+  {
+   "line": 2,
+   "text": "Dissection and removal of the gallbladder."
+  },
+  {
+   "line": 3,
+   "text": "Gallbladder Dissection (10:30-22:17)"
+  },
+  {
+   "line": 3,
+   "text": "Continued dissection and removal of the gallbladder."
+  },
+  {
+   "line": 4,
+   "text": "Cleaning and Coagulation (22:17-23:47)"
+  },
+  {
+   "line": 4,
+   "text": "Coagulation and cleaning of the gallbladder tissue."
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Packaging (23:47-25:29)"
+  },
+  {
+   "line": 5,
+   "text": "Packaging the gallbladder into a specimen bag."
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder Retraction (25:29-27:14)"
+  },
+  {
+   "line": 6,
+   "text": "Retraction and final steps to ensure all tissue is removed."
+  },
+  {
+   "line": 10,
+   "text": "Bipolar forceps"
+  },
+  {
+   "line": 11,
+   "text": "Scissors"
+  },
+  {
+   "line": 12,
+   "text": "Grasper"
+  },
+  {
+   "line": 13,
+   "text": "Specimen bag"
+  },
+  {
+   "line": 14,
+   "text": "Sponge"
+  },
+  {
+   "line": 15,
+   "text": "Laparoscopic forceps"
+  },
+  {
+   "line": 16,
+   "text": "Trocar"
+  },
+  {
+   "line": 17,
+   "text": "Clip applier"
+  },
+  {
+   "line": 21,
+   "text": "The gallbladder was successfully removed."
+  },
+  {
+   "line": 22,
+   "text": "The gallbladder was dissected from the liver and surrounding tissues."
+  },
+  {
+   "line": 23,
+   "text": "The gallbladder was coagulated and cleaned."
+  },
+  {
+   "line": 24,
+   "text": "The gallbladder was packaged into a specimen bag."
+  },
+  {
+   "line": 25,
+   "text": "The gallbladder was retracted to ensure all tissue was removed."
+  },
+  {
+   "line": 29,
+   "text": "Not visible"
+  },
+  {
+   "line": 33,
+   "text": "Not visible"
+  },
+  {
+   "line": 37,
+   "text": "Gallbladder removed and packaged in a specimen bag."
+  }
+ ],
+ "flagged": [
+  1,
+  3,
+  5,
+  7,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  19,
+  23,
+  24
+ ],
+ "ok": true,
+ "calls": [
+  {
+   "text": "{\"1\": \"supported\", \"2\": \"unsupported\", \"3\": \"supported\", \"4\": \"unsupported\", \"5\": \"supported\", \"6\": \"unsupported\", \"7\": \"supported\", \"8\": \"unsupported\", \"9\": \"supported\", \"10\": \"supported\", \"11\": \"unsupported\", \"12\": \"unsupported\", \"13\": \"unsupported\", \"14\": \"unsupported\", \"15\": \"unsupported\", \"16\": \"unsupported\", \"17\": \"unsupported\", \"18\": \"unsupported\", \"19\": \"supported\", \"20\": \"unsupported\", \"21\": \"supported\", \"22\": \"supported\", \"23\": \"supported\", \"24\": \"unsupported\", \"25\": \"unsupported\", \"26\": \"supported\"}",
+   "prompt_tokens": 473,
+   "generation_tokens": 157,
+   "seconds": 6.49,
+   "peak_memory_gb": 5.74,
+   "hit_cap": false
+  }
+ ],
+ "seconds": 6.49
+}

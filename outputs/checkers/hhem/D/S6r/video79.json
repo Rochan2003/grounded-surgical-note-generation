@@ -1,0 +1,149 @@
+{
+ "video": "video79",
+ "setup": "D",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "df3b2d177afe4c21",
+ "premise": "00:00-00:54  Preparation\n00:54-25:51  Calot triangle dissection\n25:51-28:05  Clipping and cutting\n28:05-45:03  Gallbladder dissection\n45:03-50:10  Cleaning and coagulation\n50:10-51:52  Gallbladder packaging\n51:52-54:40  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-00:54)",
+   "score": 0.9688
+  },
+  {
+   "line": 2,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder.",
+   "score": 0.1867
+  },
+  {
+   "line": 3,
+   "text": "Calot triangle dissection (00:54-25:51)",
+   "score": 0.9437
+  },
+  {
+   "line": 3,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder.",
+   "score": 0.1867
+  },
+  {
+   "line": 4,
+   "text": "Gallbladder dissection (28:05-45:03)",
+   "score": 0.9163
+  },
+  {
+   "line": 4,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder.",
+   "score": 0.1867
+  },
+  {
+   "line": 5,
+   "text": "Cleaning and coagulation (45:03-50:10)",
+   "score": 0.9184
+  },
+  {
+   "line": 5,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder.",
+   "score": 0.1867
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder packaging (50:10-51:52)",
+   "score": 0.8512
+  },
+  {
+   "line": 6,
+   "text": "Forceps and specimen bag are used to remove the gallbladder.",
+   "score": 0.0405
+  },
+  {
+   "line": 7,
+   "text": "Gallbladder retraction (51:52-54:40)",
+   "score": 0.9579
+  },
+  {
+   "line": 7,
+   "text": "Forceps and trocar are used to access and retract the gallbladder.",
+   "score": 0.0374
+  },
+  {
+   "line": 11,
+   "text": "Forceps",
+   "score": 0.0224
+  },
+  {
+   "line": 12,
+   "text": "Scissors",
+   "score": 0.4273
+  },
+  {
+   "line": 13,
+   "text": "Bipolar forceps",
+   "score": 0.0093
+  },
+  {
+   "line": 14,
+   "text": "Grasper",
+   "score": 0.0568
+  },
+  {
+   "line": 15,
+   "text": "Specimen bag",
+   "score": 0.0215
+  },
+  {
+   "line": 16,
+   "text": "Trocar",
+   "score": 0.0781
+  },
+  {
+   "line": 17,
+   "text": "Suction device",
+   "score": 0.307
+  },
+  {
+   "line": 18,
+   "text": "Endoscopic camera",
+   "score": 0.0147
+  },
+  {
+   "line": 22,
+   "text": "The gallbladder was successfully removed.",
+   "score": 0.2133
+  },
+  {
+   "line": 23,
+   "text": "The gallbladder was dissected from the liver and other surrounding tissues.",
+   "score": 0.0045
+  },
+  {
+   "line": 24,
+   "text": "The gallbladder was retracted and packed into a specimen bag.",
+   "score": 0.1435
+  },
+  {
+   "line": 25,
+   "text": "The gallbladder was removed without visible complications.",
+   "score": 0.0613
+  },
+  {
+   "line": 29,
+   "text": "Not visible",
+   "score": 0.0183
+  },
+  {
+   "line": 33,
+   "text": "Not visible",
+   "score": 0.0183
+  },
+  {
+   "line": 37,
+   "text": "The gallbladder was removed and packed into a specimen bag.",
+   "score": 0.0655
+  }
+ ],
+ "seconds": 0.49
+}

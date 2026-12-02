@@ -1,0 +1,249 @@
+{
+ "video": "video55",
+ "setup": "A",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "53fc41a9506c1d54",
+ "premise": "00:00-00:21  Preparation\n00:21-08:02  Calot triangle dissection\n08:02-09:21  Clipping and cutting\n09:21-14:48  Gallbladder dissection\n14:48-15:42  Gallbladder packaging\n15:42-16:28  Cleaning and coagulation\n16:28-17:17  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 2,
+   "text": "F1 (00:03): The image shows a laparoscopic cholecystectomy, where the gallbladder is being removed.",
+   "score": 0.0149
+  },
+  {
+   "line": 3,
+   "text": "F2 (00:08): The image shows a laparoscopic cholecystectomy.",
+   "score": 0.01
+  },
+  {
+   "line": 3,
+   "text": "The tissue being removed is the gallbladder.",
+   "score": 0.5218
+  },
+  {
+   "line": 4,
+   "text": "F3 (00:13): Surgical scissors are visible, cutting the gallbladder from the liver.",
+   "score": 0.0361
+  },
+  {
+   "line": 5,
+   "text": "F4 (00:18): Sponge and forceps are visible.",
+   "score": 0.0211
+  },
+  {
+   "line": 5,
+   "text": "They are being used to manipulate the gallbladder.",
+   "score": 0.3734
+  },
+  {
+   "line": 7,
+   "text": "F5 (00:59): Surgical instruments: Forceps, scissors.",
+   "score": 0.0118
+  },
+  {
+   "line": 7,
+   "text": "Tissue: Gallbladder.",
+   "score": 0.698
+  },
+  {
+   "line": 8,
+   "text": "F6 (02:16): Grasper and scissors are visible.",
+   "score": 0.1901
+  },
+  {
+   "line": 8,
+   "text": "They are being used to dissect and remove the gallbladder.",
+   "score": 0.6049
+  },
+  {
+   "line": 9,
+   "text": "F7 (03:33): Bipolar forceps, scissors, and specimen bag.",
+   "score": 0.0223
+  },
+  {
+   "line": 9,
+   "text": "Removing gallbladder.",
+   "score": 0.7445
+  },
+  {
+   "line": 10,
+   "text": "F8 (04:50): Surgical scissors and forceps are used to dissect and remove the gallbladder.",
+   "score": 0.0199
+  },
+  {
+   "line": 11,
+   "text": "F9 (06:07): Grasper and forceps are used to grasp and dissect the gallbladder from the liver.",
+   "score": 0.0116
+  },
+  {
+   "line": 12,
+   "text": "F10 (07:24): Grasper and scissors are visible.",
+   "score": 0.1776
+  },
+  {
+   "line": 12,
+   "text": "They are being used to dissect and remove the gallbladder.",
+   "score": 0.6049
+  },
+  {
+   "line": 14,
+   "text": "F11 (08:10): Bipolar, hook, and grasper are used to dissect and remove the gallbladder.",
+   "score": 0.0157
+  },
+  {
+   "line": 15,
+   "text": "F12 (08:26): Grasper and forceps are used to grasp and dissect the gallbladder from the liver.",
+   "score": 0.0144
+  },
+  {
+   "line": 16,
+   "text": "F13 (08:41): Grasper and forceps are used to remove gallbladder tissue.",
+   "score": 0.0214
+  },
+  {
+   "line": 17,
+   "text": "F14 (08:57): The image shows a laparoscopic cholecystectomy.",
+   "score": 0.0106
+  },
+  {
+   "line": 17,
+   "text": "The instruments visible are a grasper and a hook.",
+   "score": 0.0104
+  },
+  {
+   "line": 17,
+   "text": "The tissue being manipulated is the gallbladder.",
+   "score": 0.6449
+  },
+  {
+   "line": 18,
+   "text": "F15 (09:13): Sponge, forceps, and scissors are visible.",
+   "score": 0.043
+  },
+  {
+   "line": 18,
+   "text": "The tissue being dissected is the gallbladder.",
+   "score": 0.7443
+  },
+  {
+   "line": 20,
+   "text": "F16 (09:54): The image shows a laparoscopic cholecystectomy.",
+   "score": 0.0089
+  },
+  {
+   "line": 20,
+   "text": "The instrument appears to be a grasper, and it is being used to grasp the gallbladder.",
+   "score": 0.2906
+  },
+  {
+   "line": 21,
+   "text": "F17 (10:59): Bipolar forceps, tissue being coagulated and dissected.",
+   "score": 0.0257
+  },
+  {
+   "line": 22,
+   "text": "F18 (12:04): The image shows a laparoscopic cholecystectomy.",
+   "score": 0.0086
+  },
+  {
+   "line": 22,
+   "text": "The instrument appears to be a laparoscopic forceps, and it is being used to grasp and possibly dissect the gallbladder from the liver.",
+   "score": 0.0409
+  },
+  {
+   "line": 23,
+   "text": "F19 (13:10): Hook and scissors are visible.",
+   "score": 0.094
+  },
+  {
+   "line": 23,
+   "text": "The hook is being used to grasp tissue, and the scissors are cutting it.",
+   "score": 0.2034
+  },
+  {
+   "line": 24,
+   "text": "F20 (14:15): Bipolar forceps, scissors, and specimen bag.",
+   "score": 0.0329
+  },
+  {
+   "line": 24,
+   "text": "Tissue being dissected and removed.",
+   "score": 0.7309
+  },
+  {
+   "line": 26,
+   "text": "F21 (14:55): The image shows a laparoscopic cholecystectomy, where a specimen bag is being used to remove the gallbladder.",
+   "score": 0.0241
+  },
+  {
+   "line": 27,
+   "text": "F22 (15:08): Surgical scissors and forceps are visible.",
+   "score": 0.0771
+  },
+  {
+   "line": 27,
+   "text": "They are being used to dissect and remove the gallbladder.",
+   "score": 0.6049
+  },
+  {
+   "line": 28,
+   "text": "F23 (15:22): Specimen bag, forceps, and scissors.",
+   "score": 0.0167
+  },
+  {
+   "line": 28,
+   "text": "Removing gallbladder.",
+   "score": 0.7445
+  },
+  {
+   "line": 29,
+   "text": "F24 (15:35): Grasper, clip applier, and specimen bag.",
+   "score": 0.02
+  },
+  {
+   "line": 29,
+   "text": "Removing gallbladder.",
+   "score": 0.7445
+  },
+  {
+   "line": 31,
+   "text": "F25 (15:48): Bipolar forceps, grasper, specimen bag.",
+   "score": 0.014
+  },
+  {
+   "line": 31,
+   "text": "Removing gallbladder.",
+   "score": 0.7445
+  },
+  {
+   "line": 32,
+   "text": "F26 (15:59): Bipolar, hook, and grasper are visible.",
+   "score": 0.0154
+  },
+  {
+   "line": 32,
+   "text": "They are being used to dissect and remove the gallbladder.",
+   "score": 0.6049
+  },
+  {
+   "line": 33,
+   "text": "F27 (16:11): Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder.",
+   "score": 0.0157
+  },
+  {
+   "line": 34,
+   "text": "F28 (16:22): Forceps and scissors are visible.",
+   "score": 0.1476
+  },
+  {
+   "line": 34,
+   "text": "They are being used to dissect and remove the",
+   "score": 0.2562
+  }
+ ],
+ "seconds": 1.07
+}

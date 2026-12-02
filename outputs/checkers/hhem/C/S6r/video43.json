@@ -1,0 +1,99 @@
+{
+ "video": "video43",
+ "setup": "C",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "0166c1b381852f09",
+ "premise": "00:00-01:18  Preparation\n01:18-19:59  Calot triangle dissection\n19:59-30:31  Gallbladder dissection\n30:31-31:44  Gallbladder packaging\n31:44-37:04  Cleaning and coagulation\n37:04-39:22  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 0,
+   "text": "Preparation (00:00-01:18)",
+   "score": 0.9741
+  },
+  {
+   "line": 0,
+   "text": "The gallbladder is being prepared for removal.",
+   "score": 0.7137
+  },
+  {
+   "line": 0,
+   "text": "Instruments such as a grasper and hook are visible, manipulating the gallbladder tissue.",
+   "score": 0.0606
+  },
+  {
+   "line": 1,
+   "text": "Calot Triangle Dissection (01:18-19:59)",
+   "score": 0.9544
+  },
+  {
+   "line": 1,
+   "text": "The gallbladder is dissected from the liver using various instruments including bipolar forceps, scissors, and a grasper.",
+   "score": 0.0062
+  },
+  {
+   "line": 2,
+   "text": "Gallbladder Dissection (19:59-30:31)",
+   "score": 0.9481
+  },
+  {
+   "line": 2,
+   "text": "The gallbladder is further dissected and removed.",
+   "score": 0.4529
+  },
+  {
+   "line": 2,
+   "text": "Instruments like a grasper and a clip applier are used.",
+   "score": 0.0211
+  },
+  {
+   "line": 3,
+   "text": "Gallbladder Packaging (30:31-31:44)",
+   "score": 0.8806
+  },
+  {
+   "line": 3,
+   "text": "The gallbladder is placed into a specimen bag.",
+   "score": 0.1498
+  },
+  {
+   "line": 3,
+   "text": "Forceps and scissors are used to remove the gallbladder.",
+   "score": 0.0073
+  },
+  {
+   "line": 4,
+   "text": "Cleaning and Coagulation (31:44-37:04)",
+   "score": 0.9524
+  },
+  {
+   "line": 4,
+   "text": "The surgical site is cleaned and coagulated.",
+   "score": 0.8315
+  },
+  {
+   "line": 4,
+   "text": "Instruments like scissors and forceps are used.",
+   "score": 0.0139
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Retraction (37:04-39:22)",
+   "score": 0.9744
+  },
+  {
+   "line": 5,
+   "text": "The gallbladder is retracted and irrigated.",
+   "score": 0.2977
+  },
+  {
+   "line": 5,
+   "text": "Forceps and a hook are used to grasp and dissect the gallbladder.",
+   "score": 0.0286
+  }
+ ],
+ "seconds": 0.32
+}

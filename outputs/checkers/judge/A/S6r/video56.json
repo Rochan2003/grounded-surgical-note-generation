@@ -1,0 +1,117 @@
+{
+ "video": "video56",
+ "setup": "A",
+ "checker": "judge",
+ "version": "c-v1",
+ "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+ "input_hash": "2117da77bc7fa99c",
+ "premise": "00:00-01:45  Preparation\n01:45-16:35  Calot triangle dissection\n16:35-17:23  Clipping and cutting\n17:23-26:03  Gallbladder dissection\n26:03-27:59  Gallbladder packaging\n27:59-29:43  Cleaning and coagulation\n29:43-30:34  Gallbladder retraction",
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-01:45)"
+  },
+  {
+   "line": 2,
+   "text": "The gallbladder is visible, and instruments such as a grasper and hook are used to dissect it from the liver."
+  },
+  {
+   "line": 3,
+   "text": "Calot Triangle Dissection (01:45-16:35)"
+  },
+  {
+   "line": 3,
+   "text": "Surgical scissors and forceps are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 4,
+   "text": "Gallbladder Dissection (17:23-26:03)"
+  },
+  {
+   "line": 4,
+   "text": "Grasper and scissors are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Packaging (26:03-27:59)"
+  },
+  {
+   "line": 5,
+   "text": "Sponge, forceps, and scissors are visible, and the gallbladder is being dissected and removed."
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder Retraction (29:43-30:34)"
+  },
+  {
+   "line": 6,
+   "text": "Sponge and forceps are visible, and the gallbladder is being retracted."
+  },
+  {
+   "line": 10,
+   "text": "Grasper"
+  },
+  {
+   "line": 11,
+   "text": "Hook"
+  },
+  {
+   "line": 12,
+   "text": "Surgical scissors"
+  },
+  {
+   "line": 13,
+   "text": "Forceps"
+  },
+  {
+   "line": 14,
+   "text": "Bipolar forceps"
+  },
+  {
+   "line": 15,
+   "text": "Specimen bag"
+  },
+  {
+   "line": 16,
+   "text": "Suction device"
+  },
+  {
+   "line": 20,
+   "text": "Not visible."
+  },
+  {
+   "line": 24,
+   "text": "Not visible."
+  },
+  {
+   "line": 28,
+   "text": "Not visible."
+  },
+  {
+   "line": 32,
+   "text": "The gallbladder is removed and placed in a specimen bag."
+  }
+ ],
+ "flagged": [
+  1,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "ok": true,
+ "calls": [
+  {
+   "text": "{\"1\": \"supported\", \"2\": \"unsupported\", \"3\": \"supported\", \"4\": \"unsupported\", \"5\": \"unsupported\", \"6\": \"unsupported\", \"7\": \"unsupported\", \"8\": \"unsupported\", \"9\": \"unsupported\", \"10\": \"unsupported\", \"11\": \"supported\", \"12\": \"supported\", \"13\": \"supported\", \"14\": \"supported\", \"15\": \"supported\", \"16\": \"supported\", \"17\": \"supported\", \"18\": \"supported\", \"19\": \"supported\", \"20\": \"supported\", \"21\": \"supported\"}\n\nExplanation:\n- Sentence 1 is supported because it occurs during the Preparation time (00:00-01:45).\n- Sentence 2 is unsupported because it describes the use of a grasper and hook during the Calot triangle dissection, which starts after the Preparation time.\n- Sentence 3 is supported because it occurs during the Calot triangle dissection time (01:45-16:35).\n- Sentence 4 is unsupported because it describes the use of surgical scissors and forceps during the Calot triangle dissection.\n- Sentence 5 is unsupported because it describes the use of a grasper and scissors during the Gallbladder dissection, which starts after the Calot triangle dissection.\n- Sentence 6 is unsupported because it describes the use of a grasper and scissors during the Gallbladder dissection.\n- Sentence 7 is unsupported because it describes the use of a sponge, forceps, and scissors during the Gallbladder packaging.\n- Sentence 8 is unsupported because it describes the use of a sponge, forceps, and scissors during the Gallbladder packaging.\n- Sentence 9 is unsupported because it describes the use of a sponge and forceps during the Gallbladder retraction.\n- Sentence 10 is unsupported because it describes the use of a sponge and forceps during the Gallbladder retraction.\n- Sentence 11 is supported because it is a tool name and does not have a specific time.\n- Sentence 12 is supported because it is a tool name and does not have a specific time.\n- Sentence 13 is supported because it is a tool name and does not have a specific time.\n- Sentence 14 is supported because it is a tool name and does not have a specific time.\n- Sentence 15 is supported because it is a tool name and does not have a specific time.\n- Sentence 16 is supported because it is a tool name and does not have a specific time.\n- Sentence 17 is supported because it is a tool name and does not have a specific time.\n- Sentence 18 is supported because it is a statement that the tool is not visible and does not have a specific time.\n- Sentence 19 is supported because it is a statement that the tool is not visible and does not have a specific time.\n- Sentence 20 is supported because it is a statement that the tool is not visible and does not have a specific time.\n- Sentence 21 is supported because it describes the gallbladder being removed and placed in a specimen bag, which occurs during the Gallbladder retraction time (29:43-30:34).",
+   "prompt_tokens": 453,
+   "generation_tokens": 654,
+   "seconds": 26.03,
+   "peak_memory_gb": 5.21,
+   "hit_cap": false
+  }
+ ],
+ "seconds": 26.04
+}

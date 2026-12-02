@@ -1,0 +1,144 @@
+{
+ "video": "video41",
+ "setup": "B",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "3f8073e4482e6894",
+ "premise": "00:00-05:19  Preparation\n05:19-26:06  Calot triangle dissection\n26:06-41:24  Gallbladder dissection\n41:24-43:41  Cleaning and coagulation\n43:41-46:42  Gallbladder packaging\n46:42-48:51  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-05:19)",
+   "score": 0.9672
+  },
+  {
+   "line": 2,
+   "text": "The gallbladder is dissected and removed using surgical scissors and forceps.",
+   "score": 0.003
+  },
+  {
+   "line": 3,
+   "text": "Calot triangle dissection (05:19-26:06)",
+   "score": 0.9379
+  },
+  {
+   "line": 3,
+   "text": "The gallbladder is dissected and ligated using bipolar forceps and scissors.",
+   "score": 0.0025
+  },
+  {
+   "line": 4,
+   "text": "Gallbladder dissection (26:06-41:24)",
+   "score": 0.9217
+  },
+  {
+   "line": 4,
+   "text": "The gallbladder is dissected and removed using a grasper and a specimen bag.",
+   "score": 0.0254
+  },
+  {
+   "line": 5,
+   "text": "Cleaning and coagulation (41:24-43:41)",
+   "score": 0.9238
+  },
+  {
+   "line": 5,
+   "text": "The gallbladder is dissected and removed using bipolar forceps, scissors, and a grasper.",
+   "score": 0.0033
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder packaging (43:41-46:42)",
+   "score": 0.879
+  },
+  {
+   "line": 6,
+   "text": "The gallbladder is removed and placed in a specimen bag using forceps and scissors.",
+   "score": 0.0066
+  },
+  {
+   "line": 7,
+   "text": "Gallbladder retraction (46:42-48:51)",
+   "score": 0.963
+  },
+  {
+   "line": 7,
+   "text": "The gallbladder is retracted using a laparoscope and a grasping forceps.",
+   "score": 0.0037
+  },
+  {
+   "line": 11,
+   "text": "Surgical scissors and forceps",
+   "score": 0.0077
+  },
+  {
+   "line": 12,
+   "text": "Bipolar forceps",
+   "score": 0.0086
+  },
+  {
+   "line": 13,
+   "text": "Grasper",
+   "score": 0.044
+  },
+  {
+   "line": 14,
+   "text": "Specimen bag",
+   "score": 0.0214
+  },
+  {
+   "line": 15,
+   "text": "Hook",
+   "score": 0.0331
+  },
+  {
+   "line": 16,
+   "text": "Laparoscope",
+   "score": 0.0139
+  },
+  {
+   "line": 17,
+   "text": "Forceps",
+   "score": 0.0214
+  },
+  {
+   "line": 18,
+   "text": "Needle driver",
+   "score": 0.0187
+  },
+  {
+   "line": 19,
+   "text": "Specimen bag",
+   "score": 0.0214
+  },
+  {
+   "line": 20,
+   "text": "Specimen bag, forceps, and scissors",
+   "score": 0.0155
+  },
+  {
+   "line": 24,
+   "text": "Not visible.",
+   "score": 0.0269
+  },
+  {
+   "line": 28,
+   "text": "Not visible.",
+   "score": 0.0269
+  },
+  {
+   "line": 32,
+   "text": "Not visible.",
+   "score": 0.0269
+  },
+  {
+   "line": 36,
+   "text": "The gallbladder is removed and placed in a specimen bag.",
+   "score": 0.0671
+  }
+ ],
+ "seconds": 0.46
+}

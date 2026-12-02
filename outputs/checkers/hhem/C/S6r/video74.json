@@ -1,0 +1,144 @@
+{
+ "video": "video74",
+ "setup": "C",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "83c97f5fa596f827",
+ "premise": "00:00-01:27  Preparation\n01:27-10:30  Calot triangle dissection\n10:30-22:17  Gallbladder dissection\n22:17-23:47  Cleaning and coagulation\n23:47-25:29  Gallbladder packaging\n25:29-27:14  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 2,
+   "text": "Calot Triangle Dissection (01:27-10:30)",
+   "score": 0.9561
+  },
+  {
+   "line": 2,
+   "text": "Dissection and removal of the gallbladder.",
+   "score": 0.8993
+  },
+  {
+   "line": 3,
+   "text": "Gallbladder Dissection (10:30-22:17)",
+   "score": 0.9249
+  },
+  {
+   "line": 3,
+   "text": "Continued dissection and removal of the gallbladder.",
+   "score": 0.515
+  },
+  {
+   "line": 4,
+   "text": "Cleaning and Coagulation (22:17-23:47)",
+   "score": 0.9519
+  },
+  {
+   "line": 4,
+   "text": "Coagulation and cleaning of the gallbladder tissue.",
+   "score": 0.901
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Packaging (23:47-25:29)",
+   "score": 0.8628
+  },
+  {
+   "line": 5,
+   "text": "Packaging the gallbladder into a specimen bag.",
+   "score": 0.1274
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder Retraction (25:29-27:14)",
+   "score": 0.9704
+  },
+  {
+   "line": 6,
+   "text": "Retraction and final steps to ensure all tissue is removed.",
+   "score": 0.0824
+  },
+  {
+   "line": 10,
+   "text": "Bipolar forceps",
+   "score": 0.0094
+  },
+  {
+   "line": 11,
+   "text": "Scissors",
+   "score": 0.054
+  },
+  {
+   "line": 12,
+   "text": "Grasper",
+   "score": 0.0522
+  },
+  {
+   "line": 13,
+   "text": "Specimen bag",
+   "score": 0.0239
+  },
+  {
+   "line": 14,
+   "text": "Sponge",
+   "score": 0.008
+  },
+  {
+   "line": 15,
+   "text": "Laparoscopic forceps",
+   "score": 0.0084
+  },
+  {
+   "line": 16,
+   "text": "Trocar",
+   "score": 0.0319
+  },
+  {
+   "line": 17,
+   "text": "Clip applier",
+   "score": 0.0252
+  },
+  {
+   "line": 21,
+   "text": "The gallbladder was successfully removed.",
+   "score": 0.2065
+  },
+  {
+   "line": 22,
+   "text": "The gallbladder was dissected from the liver and surrounding tissues.",
+   "score": 0.0075
+  },
+  {
+   "line": 23,
+   "text": "The gallbladder was coagulated and cleaned.",
+   "score": 0.9125
+  },
+  {
+   "line": 24,
+   "text": "The gallbladder was packaged into a specimen bag.",
+   "score": 0.096
+  },
+  {
+   "line": 25,
+   "text": "The gallbladder was retracted to ensure all tissue was removed.",
+   "score": 0.0398
+  },
+  {
+   "line": 29,
+   "text": "Not visible",
+   "score": 0.0193
+  },
+  {
+   "line": 33,
+   "text": "Not visible",
+   "score": 0.0193
+  },
+  {
+   "line": 37,
+   "text": "Gallbladder removed and packaged in a specimen bag.",
+   "score": 0.2148
+  }
+ ],
+ "seconds": 0.42
+}

@@ -1,0 +1,159 @@
+{
+ "video": "video47",
+ "setup": "D",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "28dcb83e1f3682c1",
+ "premise": "00:00-03:01  Preparation\n03:01-11:12  Calot triangle dissection\n11:12-13:44  Clipping and cutting\n13:44-28:00  Gallbladder dissection\n28:00-29:06  Gallbladder packaging\n29:06-34:26  Cleaning and coagulation\n34:26-35:08  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-03:01)",
+   "score": 0.9604
+  },
+  {
+   "line": 2,
+   "text": "Surgical scissors and forceps are used to dissect and remove the gallbladder.",
+   "score": 0.057
+  },
+  {
+   "line": 3,
+   "text": "Calot Triangle Dissection (03:01-11:12)",
+   "score": 0.9233
+  },
+  {
+   "line": 3,
+   "text": "Sponge and forceps are seen, likely used to clean and manipulate the gallbladder tissue.",
+   "score": 0.0944
+  },
+  {
+   "line": 4,
+   "text": "Gallbladder Dissection (13:44-28:00)",
+   "score": 0.9536
+  },
+  {
+   "line": 4,
+   "text": "Bipolar forceps, scissors, and specimen bag.",
+   "score": 0.0414
+  },
+  {
+   "line": 4,
+   "text": "Tissue being dissected and removed.",
+   "score": 0.7929
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Packaging (28:00-29:06)",
+   "score": 0.88
+  },
+  {
+   "line": 5,
+   "text": "The image shows a view of the gallbladder during a laparoscopic cholecystectomy.",
+   "score": 0.011
+  },
+  {
+   "line": 5,
+   "text": "The tissue being removed is the gallbladder.",
+   "score": 0.5783
+  },
+  {
+   "line": 6,
+   "text": "Cleaning and Coagulation (29:06-34:26)",
+   "score": 0.957
+  },
+  {
+   "line": 6,
+   "text": "The image shows a laparoscopic cholecystectomy.",
+   "score": 0.0084
+  },
+  {
+   "line": 6,
+   "text": "The instruments visible are a grasper and a specimen bag.",
+   "score": 0.0292
+  },
+  {
+   "line": 6,
+   "text": "The tissue being removed is the gallbladder.",
+   "score": 0.5783
+  },
+  {
+   "line": 7,
+   "text": "Gallbladder Retraction (34:26-35:08)",
+   "score": 0.9789
+  },
+  {
+   "line": 7,
+   "text": "The image shows a laparoscopic cholecystectomy.",
+   "score": 0.0084
+  },
+  {
+   "line": 7,
+   "text": "The instruments visible are a grasping forceps and a specimen bag.",
+   "score": 0.0182
+  },
+  {
+   "line": 7,
+   "text": "The tissue being handled is the gallbladder.",
+   "score": 0.7032
+  },
+  {
+   "line": 11,
+   "text": "Surgical scissors",
+   "score": 0.4585
+  },
+  {
+   "line": 12,
+   "text": "Forceps",
+   "score": 0.0223
+  },
+  {
+   "line": 13,
+   "text": "Karl Storz instrument",
+   "score": 0.0082
+  },
+  {
+   "line": 14,
+   "text": "Bipolar forceps",
+   "score": 0.0087
+  },
+  {
+   "line": 15,
+   "text": "Grasper",
+   "score": 0.0894
+  },
+  {
+   "line": 16,
+   "text": "Specimen bag",
+   "score": 0.0232
+  },
+  {
+   "line": 17,
+   "text": "Hook",
+   "score": 0.1293
+  },
+  {
+   "line": 21,
+   "text": "Not visible.",
+   "score": 0.0283
+  },
+  {
+   "line": 25,
+   "text": "Not visible.",
+   "score": 0.0283
+  },
+  {
+   "line": 29,
+   "text": "Not visible.",
+   "score": 0.0283
+  },
+  {
+   "line": 33,
+   "text": "Gallbladder.",
+   "score": 0.7825
+  }
+ ],
+ "seconds": 0.58
+}

@@ -1,0 +1,94 @@
+{
+ "video": "video68",
+ "setup": "A",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "62c41e47fe58773e",
+ "premise": "00:00-01:42  Preparation\n01:42-15:29  Calot triangle dissection\n15:29-18:11  Clipping and cutting\n18:11-27:04  Gallbladder dissection\n27:04-28:13  Gallbladder packaging\n28:13-31:28  Cleaning and coagulation\n31:28-32:52  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 0,
+   "text": "Preparation (00:00-01:42)",
+   "score": 0.9648
+  },
+  {
+   "line": 0,
+   "text": "Surgical scissors and forceps are used to dissect and remove the gallbladder.",
+   "score": 0.0587
+  },
+  {
+   "line": 1,
+   "text": "Calot Triangle Dissection (01:42-15:29)",
+   "score": 0.9359
+  },
+  {
+   "line": 1,
+   "text": "Bipolar forceps and scissors are being used to dissect and ligate the gallbladder.",
+   "score": 0.0907
+  },
+  {
+   "line": 2,
+   "text": "Clipping and Cutting (15:29-18:11)",
+   "score": 0.9585
+  },
+  {
+   "line": 2,
+   "text": "Surgical scissors and forceps are visible, cutting and dissecting the gallbladder.",
+   "score": 0.243
+  },
+  {
+   "line": 3,
+   "text": "Gallbladder Dissection (18:11-27:04)",
+   "score": 0.9457
+  },
+  {
+   "line": 3,
+   "text": "Irrigating and dissecting the gallbladder.",
+   "score": 0.2708
+  },
+  {
+   "line": 4,
+   "text": "Gallbladder Packaging (27:04-28:13)",
+   "score": 0.865
+  },
+  {
+   "line": 4,
+   "text": "Specimen bag, forceps, and tissue being removed.",
+   "score": 0.0718
+  },
+  {
+   "line": 5,
+   "text": "Cleaning and Coagulation (28:13-31:28)",
+   "score": 0.9475
+  },
+  {
+   "line": 5,
+   "text": "Bipolar forceps, scissors, and specimen bag.",
+   "score": 0.0485
+  },
+  {
+   "line": 5,
+   "text": "Tissue being dissected.",
+   "score": 0.8864
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder Retraction (31:28-32:52)",
+   "score": 0.9562
+  },
+  {
+   "line": 6,
+   "text": "The image shows a view of the gallbladder during a laparoscopic cholecystectomy.",
+   "score": 0.0105
+  },
+  {
+   "line": 6,
+   "text": "The tissue being removed is the gallbladder.",
+   "score": 0.5467
+  }
+ ],
+ "seconds": 0.29
+}

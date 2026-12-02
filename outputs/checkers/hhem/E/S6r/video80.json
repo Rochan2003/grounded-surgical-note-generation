@@ -1,0 +1,159 @@
+{
+ "video": "video80",
+ "setup": "E",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "52cc9fab98fb60ca",
+ "premise": "00:00-00:32  Preparation\n00:32-15:28  Calot triangle dissection\n15:28-16:26  Gallbladder dissection\n16:26-18:57  Calot triangle dissection\n18:57-21:26  Clipping and cutting\n21:26-25:29  Gallbladder dissection\n25:29-26:20  Gallbladder packaging\n26:20-26:38  Gallbladder dissection\n26:38-27:22  Cleaning and coagulation\n27:22-28:44  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 0,
+   "text": "Preparation (00:00-00:32)",
+   "score": 0.9755
+  },
+  {
+   "line": 0,
+   "text": "The image shows a grasper and forceps, likely used to manipulate the gallbladder during a laparoscopic cholecystectomy.",
+   "score": 0.0127
+  },
+  {
+   "line": 1,
+   "text": "Calot Triangle Dissection (00:32-15:28)",
+   "score": 0.9491
+  },
+  {
+   "line": 1,
+   "text": "Grasper and scissors are visible.",
+   "score": 0.5049
+  },
+  {
+   "line": 1,
+   "text": "They are being used to dissect and remove the gallbladder.",
+   "score": 0.658
+  },
+  {
+   "line": 2,
+   "text": "Calot Triangle Dissection (16:26-18:57)",
+   "score": 0.946
+  },
+  {
+   "line": 2,
+   "text": "Suction device is being used to aspirate bile from the gallbladder.",
+   "score": 0.0242
+  },
+  {
+   "line": 3,
+   "text": "Clipping and Cutting (18:57-21:26)",
+   "score": 0.9787
+  },
+  {
+   "line": 3,
+   "text": "The image shows a laparoscopic cholecystectomy.",
+   "score": 0.0098
+  },
+  {
+   "line": 3,
+   "text": "The instruments visible are a grasper and a specimen bag.",
+   "score": 0.0352
+  },
+  {
+   "line": 3,
+   "text": "The tissue being removed is the gallbladder.",
+   "score": 0.5445
+  },
+  {
+   "line": 4,
+   "text": "Gallbladder Dissection (21:26-25:29)",
+   "score": 0.895
+  },
+  {
+   "line": 4,
+   "text": "The image shows a laparoscopic cholecystectomy.",
+   "score": 0.0098
+  },
+  {
+   "line": 4,
+   "text": "The instruments visible are a hook and a specimen bag.",
+   "score": 0.0205
+  },
+  {
+   "line": 4,
+   "text": "The hook is being used to dissect and remove the gallbladder.",
+   "score": 0.1658
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Packaging (25:29-26:20)",
+   "score": 0.9077
+  },
+  {
+   "line": 5,
+   "text": "Sponge and forceps are visible.",
+   "score": 0.0468
+  },
+  {
+   "line": 5,
+   "text": "The tissue being handled appears to be the gallbladder.",
+   "score": 0.6584
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder Dissection (26:20-26:38)",
+   "score": 0.6699
+  },
+  {
+   "line": 6,
+   "text": "The image shows a laparoscopic cholecystectomy.",
+   "score": 0.0098
+  },
+  {
+   "line": 6,
+   "text": "The instrument appears to be a laparoscopic forceps, and it is being used to grasp the gallbladder.",
+   "score": 0.0512
+  },
+  {
+   "line": 7,
+   "text": "Cleaning and Coagulation (26:38-27:22)",
+   "score": 0.9471
+  },
+  {
+   "line": 7,
+   "text": "The image shows a laparoscopic cholecystectomy.",
+   "score": 0.0098
+  },
+  {
+   "line": 7,
+   "text": "The instruments visible are forceps and scissors.",
+   "score": 0.0336
+  },
+  {
+   "line": 7,
+   "text": "They are being used to dissect and remove the gallbladder.",
+   "score": 0.658
+  },
+  {
+   "line": 8,
+   "text": "Gallbladder Retraction (27:22-28:44)",
+   "score": 0.9585
+  },
+  {
+   "line": 8,
+   "text": "The image shows a laparoscopic cholecystectomy.",
+   "score": 0.0098
+  },
+  {
+   "line": 8,
+   "text": "The instruments visible are a grasper and a hook.",
+   "score": 0.0113
+  },
+  {
+   "line": 8,
+   "text": "The hook is being used to dissect the gallbladder from the liver.",
+   "score": 0.0285
+  }
+ ],
+ "seconds": 0.88
+}

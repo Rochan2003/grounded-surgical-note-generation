@@ -1,0 +1,169 @@
+{
+ "video": "video48",
+ "setup": "E",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "b851b6a9b0d2fdb5",
+ "premise": "00:00-02:39  Preparation\n02:39-16:00  Calot triangle dissection\n16:00-16:16  Preparation\n16:16-17:36  Calot triangle dissection\n17:36-19:46  Clipping and cutting\n19:46-21:27  Gallbladder dissection\n21:27-22:09  Calot triangle dissection\n22:09-25:56  Gallbladder dissection\n25:56-26:35  Cleaning and coagulation\n26:35-28:24  Gallbladder packaging\n28:24-29:30  Cleaning and coagulation\n29:30-30:34  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-02:39)",
+   "score": 0.9633
+  },
+  {
+   "line": 2,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder.",
+   "score": 0.1473
+  },
+  {
+   "line": 3,
+   "text": "Calot Triangle Dissection (02:39-16:00)",
+   "score": 0.9609
+  },
+  {
+   "line": 3,
+   "text": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder.",
+   "score": 0.0474
+  },
+  {
+   "line": 4,
+   "text": "Calot Triangle Dissection (16:16-17:36)",
+   "score": 0.9533
+  },
+  {
+   "line": 4,
+   "text": "Bipolar, scissors, and grasper are visible, dissecting and removing the gallbladder.",
+   "score": 0.2308
+  },
+  {
+   "line": 5,
+   "text": "Clipping and Cutting (17:36-19:46)",
+   "score": 0.9772
+  },
+  {
+   "line": 5,
+   "text": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder.",
+   "score": 0.0474
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder Dissection (19:46-21:27)",
+   "score": 0.9346
+  },
+  {
+   "line": 6,
+   "text": "Forceps are used to grasp the gallbladder.",
+   "score": 0.047
+  },
+  {
+   "line": 7,
+   "text": "Gallbladder Dissection (22:09-25:56)",
+   "score": 0.9617
+  },
+  {
+   "line": 7,
+   "text": "Specimen bag, tissue being removed from the gallbladder, clip applier on gallbladder tissue, grasping forceps.",
+   "score": 0.0549
+  },
+  {
+   "line": 8,
+   "text": "Cleaning and Coagulation (25:56-26:35)",
+   "score": 0.9466
+  },
+  {
+   "line": 8,
+   "text": "Bipolar forceps, scissors, and grasper are visible, dissecting and removing the gallbladder.",
+   "score": 0.1247
+  },
+  {
+   "line": 9,
+   "text": "Gallbladder Packaging (26:35-28:24)",
+   "score": 0.8095
+  },
+  {
+   "line": 9,
+   "text": "Grasper and hook are used to manipulate the gallbladder.",
+   "score": 0.0119
+  },
+  {
+   "line": 10,
+   "text": "Cleaning and Coagulation (28:24-29:30)",
+   "score": 0.9251
+  },
+  {
+   "line": 10,
+   "text": "Surgical scissors and forceps are visible, dissecting and ligating the gallbladder.",
+   "score": 0.1233
+  },
+  {
+   "line": 11,
+   "text": "Gallbladder Retraction (29:30-30:34)",
+   "score": 0.9519
+  },
+  {
+   "line": 11,
+   "text": "Irrigator and specimen bag; removing gallbladder.",
+   "score": 0.0843
+  },
+  {
+   "line": 15,
+   "text": "Forceps",
+   "score": 0.0321
+  },
+  {
+   "line": 16,
+   "text": "Scissors",
+   "score": 0.5823
+  },
+  {
+   "line": 17,
+   "text": "Bipolar forceps",
+   "score": 0.014
+  },
+  {
+   "line": 18,
+   "text": "Grasper",
+   "score": 0.3501
+  },
+  {
+   "line": 19,
+   "text": "Hook",
+   "score": 0.2758
+  },
+  {
+   "line": 20,
+   "text": "Specimen bag",
+   "score": 0.024
+  },
+  {
+   "line": 21,
+   "text": "Clip applier",
+   "score": 0.7922
+  },
+  {
+   "line": 25,
+   "text": "Not visible.",
+   "score": 0.0354
+  },
+  {
+   "line": 29,
+   "text": "Not visible.",
+   "score": 0.0354
+  },
+  {
+   "line": 33,
+   "text": "Not visible.",
+   "score": 0.0354
+  },
+  {
+   "line": 37,
+   "text": "Gallbladder.",
+   "score": 0.7698
+  }
+ ],
+ "seconds": 1.19
+}

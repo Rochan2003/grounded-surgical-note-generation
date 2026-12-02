@@ -1,0 +1,174 @@
+{
+ "video": "video49",
+ "setup": "D",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "76bce43fe993646f",
+ "premise": "00:00-01:30  Preparation\n01:30-07:18  Calot triangle dissection\n07:18-08:20  Clipping and cutting\n08:20-17:28  Gallbladder dissection\n17:28-18:55  Gallbladder packaging\n18:55-25:22  Cleaning and coagulation\n25:22-26:48  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-01:30)",
+   "score": 0.7109
+  },
+  {
+   "line": 2,
+   "text": "The gallbladder is identified and dissected.",
+   "score": 0.6979
+  },
+  {
+   "line": 2,
+   "text": "Forceps and scissors are used to remove the gallbladder.",
+   "score": 0.073
+  },
+  {
+   "line": 3,
+   "text": "Calot Triangle Dissection (01:30-07:18)",
+   "score": 0.9428
+  },
+  {
+   "line": 3,
+   "text": "The gallbladder is dissected and removed.",
+   "score": 0.6826
+  },
+  {
+   "line": 3,
+   "text": "Surgical scissors and forceps are used.",
+   "score": 0.0174
+  },
+  {
+   "line": 4,
+   "text": "Gallbladder Dissection (07:18-17:28)",
+   "score": 0.883
+  },
+  {
+   "line": 4,
+   "text": "The gallbladder is dissected and removed.",
+   "score": 0.6826
+  },
+  {
+   "line": 4,
+   "text": "The Versaseal device is used for sealing blood vessels.",
+   "score": 0.0587
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Packaging (17:28-18:55)",
+   "score": 0.8697
+  },
+  {
+   "line": 5,
+   "text": "The gallbladder is packaged in a specimen bag.",
+   "score": 0.0977
+  },
+  {
+   "line": 5,
+   "text": "Forceps and a specimen bag are used.",
+   "score": 0.0385
+  },
+  {
+   "line": 6,
+   "text": "Cleaning and Coagulation (18:55-25:22)",
+   "score": 0.9466
+  },
+  {
+   "line": 6,
+   "text": "The surgical site is cleaned and coagulated.",
+   "score": 0.7877
+  },
+  {
+   "line": 6,
+   "text": "Bipolar forceps, scissors, and a grasper are used.",
+   "score": 0.0199
+  },
+  {
+   "line": 7,
+   "text": "Gallbladder Retraction (25:22-26:48)",
+   "score": 0.9635
+  },
+  {
+   "line": 7,
+   "text": "The gallbladder is retracted.",
+   "score": 0.9308
+  },
+  {
+   "line": 7,
+   "text": "A trocar is used to access the gallbladder.",
+   "score": 0.0147
+  },
+  {
+   "line": 11,
+   "text": "Forceps",
+   "score": 0.0238
+  },
+  {
+   "line": 12,
+   "text": "Scissors",
+   "score": 0.3499
+  },
+  {
+   "line": 13,
+   "text": "Surgical scissors",
+   "score": 0.3919
+  },
+  {
+   "line": 14,
+   "text": "Specimen bag",
+   "score": 0.0228
+  },
+  {
+   "line": 15,
+   "text": "Grasper",
+   "score": 0.0441
+  },
+  {
+   "line": 16,
+   "text": "Bipolar forceps",
+   "score": 0.0094
+  },
+  {
+   "line": 17,
+   "text": "Versaseal device",
+   "score": 0.0466
+  },
+  {
+   "line": 18,
+   "text": "Trocar",
+   "score": 0.0532
+  },
+  {
+   "line": 22,
+   "text": "The gallbladder is removed.",
+   "score": 0.5514
+  },
+  {
+   "line": 23,
+   "text": "The surgical site is cleaned and coagulated.",
+   "score": 0.7877
+  },
+  {
+   "line": 24,
+   "text": "The gallbladder is retracted.",
+   "score": 0.9308
+  },
+  {
+   "line": 28,
+   "text": "Not visible",
+   "score": 0.0183
+  },
+  {
+   "line": 32,
+   "text": "Not visible",
+   "score": 0.0183
+  },
+  {
+   "line": 36,
+   "text": "The gallbladder is removed and packaged in a specimen bag.",
+   "score": 0.0907
+  }
+ ],
+ "seconds": 0.67
+}

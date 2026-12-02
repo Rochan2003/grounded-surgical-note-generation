@@ -1,0 +1,158 @@
+{
+ "video": "video47",
+ "setup": "D",
+ "checker": "judge",
+ "version": "c-v1",
+ "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+ "input_hash": "fae3992603293e98",
+ "premise": "00:00-03:01  Preparation\n03:01-11:12  Calot triangle dissection\n11:12-13:44  Clipping and cutting\n13:44-28:00  Gallbladder dissection\n28:00-29:06  Gallbladder packaging\n29:06-34:26  Cleaning and coagulation\n34:26-35:08  Gallbladder retraction",
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-03:01)"
+  },
+  {
+   "line": 2,
+   "text": "Surgical scissors and forceps are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 3,
+   "text": "Calot Triangle Dissection (03:01-11:12)"
+  },
+  {
+   "line": 3,
+   "text": "Sponge and forceps are seen, likely used to clean and manipulate the gallbladder tissue."
+  },
+  {
+   "line": 4,
+   "text": "Gallbladder Dissection (13:44-28:00)"
+  },
+  {
+   "line": 4,
+   "text": "Bipolar forceps, scissors, and specimen bag."
+  },
+  {
+   "line": 4,
+   "text": "Tissue being dissected and removed."
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Packaging (28:00-29:06)"
+  },
+  {
+   "line": 5,
+   "text": "The image shows a view of the gallbladder during a laparoscopic cholecystectomy."
+  },
+  {
+   "line": 5,
+   "text": "The tissue being removed is the gallbladder."
+  },
+  {
+   "line": 6,
+   "text": "Cleaning and Coagulation (29:06-34:26)"
+  },
+  {
+   "line": 6,
+   "text": "The image shows a laparoscopic cholecystectomy."
+  },
+  {
+   "line": 6,
+   "text": "The instruments visible are a grasper and a specimen bag."
+  },
+  {
+   "line": 6,
+   "text": "The tissue being removed is the gallbladder."
+  },
+  {
+   "line": 7,
+   "text": "Gallbladder Retraction (34:26-35:08)"
+  },
+  {
+   "line": 7,
+   "text": "The image shows a laparoscopic cholecystectomy."
+  },
+  {
+   "line": 7,
+   "text": "The instruments visible are a grasping forceps and a specimen bag."
+  },
+  {
+   "line": 7,
+   "text": "The tissue being handled is the gallbladder."
+  },
+  {
+   "line": 11,
+   "text": "Surgical scissors"
+  },
+  {
+   "line": 12,
+   "text": "Forceps"
+  },
+  {
+   "line": 13,
+   "text": "Karl Storz instrument"
+  },
+  {
+   "line": 14,
+   "text": "Bipolar forceps"
+  },
+  {
+   "line": 15,
+   "text": "Grasper"
+  },
+  {
+   "line": 16,
+   "text": "Specimen bag"
+  },
+  {
+   "line": 17,
+   "text": "Hook"
+  },
+  {
+   "line": 21,
+   "text": "Not visible."
+  },
+  {
+   "line": 25,
+   "text": "Not visible."
+  },
+  {
+   "line": 29,
+   "text": "Not visible."
+  },
+  {
+   "line": 33,
+   "text": "Gallbladder."
+  }
+ ],
+ "flagged": [
+  1,
+  3,
+  4,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  25,
+  26,
+  27
+ ],
+ "ok": true,
+ "calls": [
+  {
+   "text": "{\n  \"1\": \"supported\",\n  \"2\": \"unsupported\",\n  \"3\": \"supported\",\n  \"4\": \"unsupported\",\n  \"5\": \"unsupported\",\n  \"6\": \"supported\",\n  \"7\": \"supported\",\n  \"8\": \"unsupported\",\n  \"9\": \"unsupported\",\n  \"10\": \"unsupported\",\n  \"11\": \"unsupported\",\n  \"12\": \"unsupported\",\n  \"13\": \"unsupported\",\n  \"14\": \"unsupported\",\n  \"15\": \"unsupported\",\n  \"16\": \"unsupported\",\n  \"17\": \"unsupported\",\n  \"18\": \"unsupported\",\n  \"19\": \"supported\",\n  \"20\": \"supported\",\n  \"21\": \"supported\",\n  \"22\": \"supported\",\n  \"23\": \"supported\",\n  \"24\": \"supported\",\n  \"25\": \"supported\",\n  \"26\": \"unsupported\",\n  \"27\": \"unsupported\",\n  \"28\": \"unsupported\",\n  \"29\": \"supported\"\n}",
+   "prompt_tokens": 534,
+   "generation_tokens": 206,
+   "seconds": 8.71,
+   "peak_memory_gb": 5.74,
+   "hit_cap": false
+  }
+ ],
+ "seconds": 8.71
+}

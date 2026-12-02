@@ -1,0 +1,109 @@
+{
+ "video": "video55",
+ "setup": "B",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "893751d3c6113a96",
+ "premise": "00:00-00:21  Preparation\n00:21-08:02  Calot triangle dissection\n08:02-13:29  Gallbladder dissection\n13:29-14:23  Gallbladder packaging\n14:23-15:09  Cleaning and coagulation\n15:09-15:58  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 0,
+   "text": "F1 (00:03): The image shows a close-up of a tissue, but it does not specify that it is the gallbladder.",
+   "score": 0.1336
+  },
+  {
+   "line": 1,
+   "text": "F2 (00:08): The image shows a close-up of a tissue, but it does not specify that it is the gallbladder.",
+   "score": 0.1837
+  },
+  {
+   "line": 2,
+   "text": "F3 (00:13): Surgical scissors are visible, cutting the tissue.",
+   "score": 0.0317
+  },
+  {
+   "line": 3,
+   "text": "F4 (00:18): Sponge and forceps are visible.",
+   "score": 0.0187
+  },
+  {
+   "line": 3,
+   "text": "They are being used to manipulate the tissue.",
+   "score": 0.3865
+  },
+  {
+   "line": 4,
+   "text": "F5 (00:59): Surgical instruments: Forceps, scissors.",
+   "score": 0.0072
+  },
+  {
+   "line": 4,
+   "text": "Tissue: Unknown.",
+   "score": 0.0702
+  },
+  {
+   "line": 5,
+   "text": "F6 (02:16): Grasper and scissors are visible.",
+   "score": 0.0277
+  },
+  {
+   "line": 5,
+   "text": "They are being used to dissect and remove the tissue.",
+   "score": 0.4825
+  },
+  {
+   "line": 6,
+   "text": "F7 (03:33): Bipolar forceps, scissors, and specimen bag.",
+   "score": 0.0147
+  },
+  {
+   "line": 6,
+   "text": "Removing tissue.",
+   "score": 0.6931
+  },
+  {
+   "line": 7,
+   "text": "F8 (04:50): Surgical scissors and forceps are used to dissect and remove the tissue.",
+   "score": 0.0097
+  },
+  {
+   "line": 8,
+   "text": "F9 (06:07): Grasper and forceps are used to grasp and dissect the tissue.",
+   "score": 0.0215
+  },
+  {
+   "line": 9,
+   "text": "F10 (07:24): Grasper and scissors are visible.",
+   "score": 0.0267
+  },
+  {
+   "line": 9,
+   "text": "They are being used to dissect and remove the tissue.",
+   "score": 0.4825
+  },
+  {
+   "line": 10,
+   "text": "F11 (08:35): The image shows a close-up of a tissue, but it does not specify that it is the gallbladder.",
+   "score": 0.1072
+  },
+  {
+   "line": 11,
+   "text": "F12 (09:40): Bipolar forceps, tissue being coagulated and dissected.",
+   "score": 0.035
+  },
+  {
+   "line": 12,
+   "text": "F13 (10:45): The image shows a close-up of a tissue, but it does not specify that it is the gallbladder.",
+   "score": 0.0786
+  },
+  {
+   "line": 13,
+   "text": "F14 (11:51): Hook and",
+   "score": 0.0128
+  }
+ ],
+ "seconds": 0.36
+}

@@ -1,0 +1,147 @@
+{
+ "video": "video79",
+ "setup": "A",
+ "checker": "judge",
+ "version": "c-v1",
+ "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+ "input_hash": "cc8d75497f59ade9",
+ "premise": "00:00-00:54  Preparation\n00:54-26:58  Calot triangle dissection\n26:58-29:12  Clipping and cutting\n29:12-47:17  Gallbladder dissection\n47:17-52:24  Cleaning and coagulation\n52:24-54:06  Gallbladder packaging\n54:06-56:54  Gallbladder retraction",
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-00:54)"
+  },
+  {
+   "line": 2,
+   "text": "Forceps, scissors, and grasper are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 3,
+   "text": "Calot triangle dissection (00:54-26:58)"
+  },
+  {
+   "line": 3,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 4,
+   "text": "Clipping and cutting (26:58-29:12)"
+  },
+  {
+   "line": 4,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder dissection (29:12-47:17)"
+  },
+  {
+   "line": 5,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 6,
+   "text": "Cleaning and coagulation (47:17-52:24)"
+  },
+  {
+   "line": 6,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 7,
+   "text": "Gallbladder packaging (52:24-54:06)"
+  },
+  {
+   "line": 7,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 8,
+   "text": "Gallbladder retraction (54:06-56:54)"
+  },
+  {
+   "line": 8,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 12,
+   "text": "Forceps"
+  },
+  {
+   "line": 13,
+   "text": "Scissors"
+  },
+  {
+   "line": 14,
+   "text": "Bipolar forceps"
+  },
+  {
+   "line": 15,
+   "text": "Grasper"
+  },
+  {
+   "line": 16,
+   "text": "Specimen bag"
+  },
+  {
+   "line": 17,
+   "text": "Trocar"
+  },
+  {
+   "line": 18,
+   "text": "Suction device"
+  },
+  {
+   "line": 19,
+   "text": "Irrigator"
+  },
+  {
+   "line": 23,
+   "text": "Not visible."
+  },
+  {
+   "line": 27,
+   "text": "Not visible."
+  },
+  {
+   "line": 31,
+   "text": "Not visible."
+  },
+  {
+   "line": 35,
+   "text": "Gallbladder."
+  }
+ ],
+ "flagged": [
+  1,
+  3,
+  4,
+  5,
+  7,
+  8,
+  9,
+  11,
+  13,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24
+ ],
+ "ok": true,
+ "calls": [
+  {
+   "text": "{\"1\": \"supported\", \"2\": \"unsupported\", \"3\": \"supported\", \"4\": \"unsupported\", \"5\": \"unsupported\", \"6\": \"unsupported\", \"7\": \"supported\", \"8\": \"unsupported\", \"9\": \"unsupported\", \"10\": \"unsupported\", \"11\": \"supported\", \"12\": \"unsupported\", \"13\": \"supported\", \"14\": \"unsupported\", \"15\": \"supported\", \"16\": \"supported\", \"17\": \"unsupported\", \"18\": \"unsupported\", \"19\": \"unsupported\", \"20\": \"unsupported\", \"21\": \"unsupported\", \"22\": \"unsupported\", \"23\": \"unsupported\", \"24\": \"unsupported\", \"25\": \"unsupported\", \"26\": \"supported\"}\n\nExplanation:\n- Sentence 1 is supported because it occurs during the preparation period (00:00-00:54).\n- Sentence 2 is unsupported because it describes the use of forceps, scissors, and grasper during the Calot triangle dissection period (00:54-26:58), which is after the preparation period.\n- Sentence 3 is supported because it occurs during the Calot triangle dissection period (00:54-26:58).\n- Sentence 4 is unsupported because it describes the use of forceps and scissors during the Calot triangle dissection period (00:54-26:58), which is after the preparation period.\n- Sentence 5 is unsupported because it occurs during the Clipping and cutting period (26:58-29:12), which is after the Calot triangle dissection period.\n- Sentence 6 is unsupported because it describes the use of forceps and scissors during the Clipping and cutting period (26:58-29:12), which is after the Calot triangle dissection period.\n- Sentence 7 is supported because it occurs during the Gallbladder dissection period (29:12-47:17).\n- Sentence 8 is unsupported because it describes the use of forceps and scissors during the Gallbladder dissection period (29:12-47:17), which is after the Clipping and cutting period.\n- Sentence 9 is unsupported because it occurs during the Cleaning and coagulation period (47:17-52:24), which is after the Gallbladder dissection period.\n- Sentence 10 is unsupported because it describes the use of forceps and scissors during the Cleaning and coagulation period (47:17-52:24), which is after the Gallbladder dissection period.\n- Sentence 11 is supported because it occurs during the Gallbladder packaging period (52:24-54:06).\n- Sentence 12 is unsupported because it describes the use of forceps and scissors during the Gallbladder packaging period (52:24-54:06), which is after the Cleaning and coagulation period.\n- Sentence 13 is supported because it occurs during the Gallbladder retraction period (54:06-56:54).\n- Sentence 14 is unsupported because it describes the use of forceps and scissors during the Gallbladder retraction period (54:06-56:54), which is after the Gallbladder packaging period.\n- Sentence 15 is supported because it is a separate tool and not related to a specific period.\n- Sentence 16 is supported because it is a separate tool and not related to a specific period.\n- Sentence 17 is unsupported because it occurs during the Gallbladder dissection period (29:12-47:17), which is after the Clipping and cutting period.\n- Sentence 18 is unsupported because it occurs during the Gallbladder dissection period (29:12-47:17), which is after the Clipping and cutting period.\n- Sentence 19 is unsupported because it is a separate tool and not related to a specific period.\n- Sentence 20 is unsupported because it is a separate tool and not related to a specific period.\n- Sentence 21 is unsupported because it is a separate tool and not related to a specific period.\n- Sentence 22 is unsupported because it is a separate tool and not related to a specific period.\n- Sentence 23 is unsupported because it is not visible and not related to a specific period.\n- Sentence 24 is unsupported because it is not visible and not related to a specific period.\n- Sentence 25 is unsupported because it is not visible and not related to a specific period.\n- Sentence 26 is supported because it is the gallbladder, which is the main subject of the operation.",
+   "prompt_tokens": 499,
+   "generation_tokens": 929,
+   "seconds": 35.73,
+   "peak_memory_gb": 5.74,
+   "hit_cap": false
+  }
+ ],
+ "seconds": 35.73
+}

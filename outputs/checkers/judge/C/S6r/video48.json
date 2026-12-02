@@ -1,0 +1,73 @@
+{
+ "video": "video48",
+ "setup": "C",
+ "checker": "judge",
+ "version": "c-v1",
+ "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+ "input_hash": "a8bdac2cbd913a0d",
+ "premise": "00:00-02:20  Preparation\n02:20-19:26  Calot triangle dissection\n19:26-25:51  Gallbladder dissection\n25:51-28:30  Gallbladder packaging\n28:30-29:15  Cleaning and coagulation\n29:15-30:34  Gallbladder retraction",
+ "units": [
+  {
+   "line": 0,
+   "text": "Preparation (00:00-02:20)"
+  },
+  {
+   "line": 0,
+   "text": "Forceps and scissors are visible, preparing the area for the operation."
+  },
+  {
+   "line": 1,
+   "text": "Calot Triangle Dissection (02:20-19:26)"
+  },
+  {
+   "line": 1,
+   "text": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 2,
+   "text": "Gallbladder Packaging (25:51-28:30)"
+  },
+  {
+   "line": 2,
+   "text": "Forceps and a grasper are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 3,
+   "text": "Cleaning and Coagulation (28:30-29:15)"
+  },
+  {
+   "line": 3,
+   "text": "Surgical scissors and forceps are visible, cleaning and coagulating the area."
+  },
+  {
+   "line": 4,
+   "text": "Gallbladder Retraction (29:15-30:34)"
+  },
+  {
+   "line": 4,
+   "text": "Sponge, forceps, and scissors are visible, retracting the gallbladder."
+  }
+ ],
+ "flagged": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "ok": true,
+ "calls": [
+  {
+   "text": "{\"1\": \"supported\", \"2\": \"supported\", \"3\": \"unsupported\", \"4\": \"unsupported\", \"5\": \"unsupported\", \"6\": \"unsupported\", \"7\": \"unsupported\", \"8\": \"unsupported\", \"9\": \"unsupported\", \"10\": \"unsupported\"}\n\nExplanation:\n- Sentence 1 is supported by the timeline, as it falls within the Preparation period (00:00-02:20).\n- Sentence 2 is supported by the timeline, as it also falls within the Preparation period (00:00-02:20).\n- Sentence 3 is unsupported by the timeline, as the Calot triangle dissection period starts after the Preparation period (02:20-19:26).\n- Sentence 4 is unsupported by the timeline, as the Calot triangle dissection period starts after the Preparation period (02:20-19:26).\n- Sentence 5 is unsupported by the timeline, as the Gallbladder packaging period starts after the Gallbladder dissection period (25:51-28:30).\n- Sentence 6 is unsupported by the timeline, as the Gallbladder packaging period starts after the Gallbladder dissection period (25:51-28:30).\n- Sentence 7 is unsupported by the timeline, as the Cleaning and coagulation period starts after the Gallbladder packaging period (28:30-29:15).\n- Sentence 8 is unsupported by the timeline, as the Cleaning and coagulation period starts after the Gallbladder packaging period (28:30-29:15).\n- Sentence 9 is unsupported by the timeline, as the Gallbladder retraction period starts after the Cleaning and coagulation period (29:15-30:34).\n- Sentence 10 is unsupported by the timeline, as the Gallbladder retraction period starts after the Cleaning and coagulation period (29:15-30:34).",
+   "prompt_tokens": 362,
+   "generation_tokens": 392,
+   "seconds": 15.75,
+   "peak_memory_gb": 5.74,
+   "hit_cap": false
+  }
+ ],
+ "seconds": 15.76
+}

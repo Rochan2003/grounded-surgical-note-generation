@@ -1,0 +1,149 @@
+{
+ "video": "video48",
+ "setup": "D",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "eba1790edb3f20e2",
+ "premise": "00:00-02:20  Preparation\n02:20-16:56  Calot triangle dissection\n16:56-18:36  Clipping and cutting\n18:36-24:11  Gallbladder dissection\n24:11-26:50  Gallbladder packaging\n26:50-27:35  Cleaning and coagulation\n27:35-28:54  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-02:20)",
+   "score": 0.9658
+  },
+  {
+   "line": 2,
+   "text": "Forceps and scissors are visible, dissecting and removing the gallbladder.",
+   "score": 0.461
+  },
+  {
+   "line": 3,
+   "text": "Calot triangle dissection (02:20-16:56)",
+   "score": 0.9599
+  },
+  {
+   "line": 3,
+   "text": "Bipolar forceps, scissors, and grasper dissect and remove the gallbladder.",
+   "score": 0.0958
+  },
+  {
+   "line": 4,
+   "text": "Clipping and cutting (16:56-18:36)",
+   "score": 0.9631
+  },
+  {
+   "line": 4,
+   "text": "Grasper grasps the gallbladder.",
+   "score": 0.092
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder dissection (18:36-24:11)",
+   "score": 0.9435
+  },
+  {
+   "line": 5,
+   "text": "Forceps and clip applier on gallbladder tissue.",
+   "score": 0.6544
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder packaging (24:11-26:50)",
+   "score": 0.9051
+  },
+  {
+   "line": 6,
+   "text": "Forceps and grasper dissect and remove the gallbladder.",
+   "score": 0.092
+  },
+  {
+   "line": 7,
+   "text": "Cleaning and coagulation (26:50-27:35)",
+   "score": 0.915
+  },
+  {
+   "line": 7,
+   "text": "Surgical scissors and forceps dissect and ligate the gallbladder.",
+   "score": 0.0904
+  },
+  {
+   "line": 8,
+   "text": "Gallbladder retraction (27:35-28:54)",
+   "score": 0.9593
+  },
+  {
+   "line": 8,
+   "text": "Sponge, forceps, and scissors handle the gallbladder.",
+   "score": 0.0079
+  },
+  {
+   "line": 12,
+   "text": "Forceps",
+   "score": 0.0302
+  },
+  {
+   "line": 13,
+   "text": "Scissors",
+   "score": 0.4584
+  },
+  {
+   "line": 14,
+   "text": "Bipolar forceps",
+   "score": 0.0121
+  },
+  {
+   "line": 15,
+   "text": "Grasper",
+   "score": 0.0883
+  },
+  {
+   "line": 16,
+   "text": "Hook",
+   "score": 0.1724
+  },
+  {
+   "line": 17,
+   "text": "Specimen bag",
+   "score": 0.0307
+  },
+  {
+   "line": 18,
+   "text": "Clip applier",
+   "score": 0.7426
+  },
+  {
+   "line": 22,
+   "text": "The gallbladder is being removed laparoscopically.",
+   "score": 0.0654
+  },
+  {
+   "line": 23,
+   "text": "The gallbladder is dissected and coagulated.",
+   "score": 0.8407
+  },
+  {
+   "line": 24,
+   "text": "The gallbladder is packaged and retracted.",
+   "score": 0.9149
+  },
+  {
+   "line": 28,
+   "text": "Not visible",
+   "score": 0.0255
+  },
+  {
+   "line": 32,
+   "text": "Not visible",
+   "score": 0.0255
+  },
+  {
+   "line": 36,
+   "text": "Gallbladder",
+   "score": 0.7207
+  }
+ ],
+ "seconds": 0.67
+}

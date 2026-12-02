@@ -1,0 +1,146 @@
+{
+ "video": "video41",
+ "setup": "B",
+ "checker": "judge",
+ "version": "c-v1",
+ "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+ "input_hash": "9300dda8e7053637",
+ "premise": "00:00-05:19  Preparation\n05:19-26:06  Calot triangle dissection\n26:06-41:24  Gallbladder dissection\n41:24-43:41  Cleaning and coagulation\n43:41-46:42  Gallbladder packaging\n46:42-48:51  Gallbladder retraction",
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-05:19)"
+  },
+  {
+   "line": 2,
+   "text": "The gallbladder is dissected and removed using surgical scissors and forceps."
+  },
+  {
+   "line": 3,
+   "text": "Calot triangle dissection (05:19-26:06)"
+  },
+  {
+   "line": 3,
+   "text": "The gallbladder is dissected and ligated using bipolar forceps and scissors."
+  },
+  {
+   "line": 4,
+   "text": "Gallbladder dissection (26:06-41:24)"
+  },
+  {
+   "line": 4,
+   "text": "The gallbladder is dissected and removed using a grasper and a specimen bag."
+  },
+  {
+   "line": 5,
+   "text": "Cleaning and coagulation (41:24-43:41)"
+  },
+  {
+   "line": 5,
+   "text": "The gallbladder is dissected and removed using bipolar forceps, scissors, and a grasper."
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder packaging (43:41-46:42)"
+  },
+  {
+   "line": 6,
+   "text": "The gallbladder is removed and placed in a specimen bag using forceps and scissors."
+  },
+  {
+   "line": 7,
+   "text": "Gallbladder retraction (46:42-48:51)"
+  },
+  {
+   "line": 7,
+   "text": "The gallbladder is retracted using a laparoscope and a grasping forceps."
+  },
+  {
+   "line": 11,
+   "text": "Surgical scissors and forceps"
+  },
+  {
+   "line": 12,
+   "text": "Bipolar forceps"
+  },
+  {
+   "line": 13,
+   "text": "Grasper"
+  },
+  {
+   "line": 14,
+   "text": "Specimen bag"
+  },
+  {
+   "line": 15,
+   "text": "Hook"
+  },
+  {
+   "line": 16,
+   "text": "Laparoscope"
+  },
+  {
+   "line": 17,
+   "text": "Forceps"
+  },
+  {
+   "line": 18,
+   "text": "Needle driver"
+  },
+  {
+   "line": 19,
+   "text": "Specimen bag"
+  },
+  {
+   "line": 20,
+   "text": "Specimen bag, forceps, and scissors"
+  },
+  {
+   "line": 24,
+   "text": "Not visible."
+  },
+  {
+   "line": 28,
+   "text": "Not visible."
+  },
+  {
+   "line": 32,
+   "text": "Not visible."
+  },
+  {
+   "line": 36,
+   "text": "The gallbladder is removed and placed in a specimen bag."
+  }
+ ],
+ "flagged": [
+  1,
+  3,
+  5,
+  7,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  22,
+  23,
+  24
+ ],
+ "ok": true,
+ "calls": [
+  {
+   "text": "{\"1\": \"supported\", \"2\": \"unsupported\", \"3\": \"supported\", \"4\": \"unsupported\", \"5\": \"supported\", \"6\": \"unsupported\", \"7\": \"supported\", \"8\": \"unsupported\", \"9\": \"supported\", \"10\": \"supported\", \"11\": \"supported\", \"12\": \"unsupported\", \"13\": \"unsupported\", \"14\": \"unsupported\", \"15\": \"unsupported\", \"16\": \"unsupported\", \"17\": \"unsupported\", \"18\": \"unsupported\", \"19\": \"unsupported\", \"20\": \"unsupported\", \"21\": \"unsupported\", \"22\": \"supported\", \"23\": \"unsupported\", \"24\": \"unsupported\", \"25\": \"unsupported\", \"26\": \"supported\"}\n\nExplanation:\n- Sentence 1 is supported because it occurs during the preparation time (00:00-05:19).\n- Sentence 2 is unsupported because it mentions the gallbladder being dissected and removed, which happens after the preparation time.\n- Sentence 3 is supported because it occurs during the Calot triangle dissection time (05:19-26:06).\n- Sentence 4 is unsupported because it mentions the gallbladder being dissected and ligated, which is not a specific action mentioned in the timeline.\n- Sentence 5 is supported because it occurs during the Gallbladder dissection time (26:06-41:24).\n- Sentence 6 is unsupported because it mentions the gallbladder being dissected and removed, which is not a specific action mentioned in the timeline.\n- Sentence 7 is supported because it occurs during the Cleaning and coagulation time (41:24-43:41).\n- Sentence 8 is unsupported because it mentions the gallbladder being dissected and removed, which is not a specific action mentioned in the timeline.\n- Sentence 9 is supported because it occurs during the Gallbladder packaging time (43:41-46:42).\n- Sentence 10 is supported because it occurs during the Gallbladder packaging time (43:41-46:42).\n- Sentence 11 is supported because it occurs during the Gallbladder retraction time (46:42-48:51).\n- Sentence 12 is unsupported because it mentions the gallbladder being retracted, which is not a specific action mentioned in the timeline.\n- Sentence 13 is unsupported because it is a list of instruments and does not correspond to a specific time in the timeline.\n- Sentence 14 is unsupported because it is a list of instruments and does not correspond to a specific time in the timeline.\n- Sentence 15 is unsupported because it is a list of instruments and does not correspond to a specific time in the timeline.\n- Sentence 16 is unsupported because it is a list of instruments and does not correspond to a specific time in the timeline.\n- Sentence 17 is unsupported because it is a list of instruments and does not correspond to a specific time in the timeline.\n- Sentence 18 is unsupported because it is a list of instruments and does not correspond to a specific time in the timeline.\n- Sentence 19 is unsupported because it is a list of instruments and does not correspond to a specific time in the timeline.\n- Sentence 20 is unsupported because it is a list of instruments and does not correspond to a specific time in the timeline.\n- Sentence 21 is unsupported because it is a list of instruments and does not correspond to a specific time in the timeline.\n- Sentence 22 is supported because it occurs during the Gallbladder packaging time (43:41-46:42).\n- Sentence 23 is unsupported because it is not visible.\n- Sentence 24 is unsupported because it is not visible.\n- Sentence 25 is unsupported because it is not visible.\n- Sentence 26 is supported because it occurs during the Gallbladder packaging time (43:41-46:42).",
+   "prompt_tokens": 498,
+   "generation_tokens": 791,
+   "seconds": 30.42,
+   "peak_memory_gb": 5.74,
+   "hit_cap": false
+  }
+ ],
+ "seconds": 30.42
+}

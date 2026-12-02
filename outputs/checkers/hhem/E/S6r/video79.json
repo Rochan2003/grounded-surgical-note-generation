@@ -1,0 +1,114 @@
+{
+ "video": "video79",
+ "setup": "E",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "315b40b43be6eda1",
+ "premise": "00:00-24:10  Calot triangle dissection\n24:10-24:43  Gallbladder dissection\n24:43-26:56  Calot triangle dissection\n26:56-29:15  Clipping and cutting\n29:15-29:34  Gallbladder packaging\n29:34-37:44  Gallbladder dissection\n37:44-38:33  Cleaning and coagulation\n38:33-47:17  Gallbladder dissection\n47:17-52:15  Cleaning and coagulation\n52:15-53:52  Gallbladder packaging\n53:52-56:08  Cleaning and coagulation\n56:08-56:54  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 0,
+   "text": "Calot Triangle Dissection (00:00-24:10)",
+   "score": 0.9419
+  },
+  {
+   "line": 0,
+   "text": "The gallbladder is dissected and removed using bipolar forceps, scissors, and a grasper.",
+   "score": 0.0082
+  },
+  {
+   "line": 1,
+   "text": "Calot Triangle Dissection (24:43-26:56)",
+   "score": 0.9272
+  },
+  {
+   "line": 1,
+   "text": "The gallbladder tissue is being dissected and removed using bipolar forceps.",
+   "score": 0.0096
+  },
+  {
+   "line": 2,
+   "text": "Clipping and Cutting (26:56-29:15)",
+   "score": 0.97
+  },
+  {
+   "line": 2,
+   "text": "The gallbladder is being dissected and removed using bipolar forceps, scissors, and a specimen bag.",
+   "score": 0.0168
+  },
+  {
+   "line": 3,
+   "text": "Gallbladder Dissection (29:34-37:44)",
+   "score": 0.8647
+  },
+  {
+   "line": 3,
+   "text": "The gallbladder is being dissected and removed using a trocar and a grasping forceps.",
+   "score": 0.0031
+  },
+  {
+   "line": 4,
+   "text": "Cleaning and Coagulation (37:44-38:33)",
+   "score": 0.9553
+  },
+  {
+   "line": 4,
+   "text": "Bipolar forceps and a grasper are used on the gallbladder tissue.",
+   "score": 0.0348
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Dissection (38:33-47:17)",
+   "score": 0.8959
+  },
+  {
+   "line": 5,
+   "text": "The gallbladder is being dissected and removed using a trocar and a grasping forceps.",
+   "score": 0.0031
+  },
+  {
+   "line": 6,
+   "text": "Cleaning and Coagulation (47:17-52:15)",
+   "score": 0.9451
+  },
+  {
+   "line": 6,
+   "text": "Forceps and a bipolar forceps are used to grasp and dissect the gallbladder tissue.",
+   "score": 0.1025
+  },
+  {
+   "line": 7,
+   "text": "Gallbladder Packaging (52:15-53:52)",
+   "score": 0.9222
+  },
+  {
+   "line": 7,
+   "text": "The gallbladder is being removed using a specimen bag and forceps.",
+   "score": 0.0066
+  },
+  {
+   "line": 8,
+   "text": "Cleaning and Coagulation (53:52-56:08)",
+   "score": 0.9185
+  },
+  {
+   "line": 8,
+   "text": "Sponge, forceps, and scissors are visible, indicating the handling of the gallbladder tissue.",
+   "score": 0.0409
+  },
+  {
+   "line": 9,
+   "text": "Gallbladder Retraction (56:08-56:54)",
+   "score": 0.9669
+  },
+  {
+   "line": 9,
+   "text": "The gallbladder is being retracted.",
+   "score": 0.9368
+  }
+ ],
+ "seconds": 0.69
+}

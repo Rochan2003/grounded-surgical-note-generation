@@ -1,0 +1,129 @@
+{
+ "video": "video57",
+ "setup": "D",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "77d28c819b6fa1c7",
+ "premise": "00:00-02:25  Preparation\n02:25-17:06  Calot triangle dissection\n17:06-20:24  Clipping and cutting\n20:24-34:10  Gallbladder dissection\n34:10-36:33  Cleaning and coagulation\n36:33-37:54  Gallbladder packaging\n37:54-40:35  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-02:25)",
+   "score": 0.9543
+  },
+  {
+   "line": 2,
+   "text": "The gallbladder is handled using sponges and forceps.",
+   "score": 0.0046
+  },
+  {
+   "line": 3,
+   "text": "Clipping and cutting (17:06-20:24)",
+   "score": 0.9549
+  },
+  {
+   "line": 3,
+   "text": "A grasper and a specimen bag are used to manipulate and remove the gallbladder.",
+   "score": 0.0937
+  },
+  {
+   "line": 4,
+   "text": "Gallbladder dissection (20:24-34:10)",
+   "score": 0.937
+  },
+  {
+   "line": 4,
+   "text": "A grasping forceps and a hook are used to dissect the gallbladder from the liver.",
+   "score": 0.0187
+  },
+  {
+   "line": 5,
+   "text": "Cleaning and coagulation (34:10-36:33)",
+   "score": 0.9296
+  },
+  {
+   "line": 5,
+   "text": "Surgical scissors and bipolar forceps are used to dissect and ligate the gallbladder.",
+   "score": 0.0333
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder packaging (36:33-37:54)",
+   "score": 0.8626
+  },
+  {
+   "line": 6,
+   "text": "Sponge, forceps, and a specimen bag are used to remove the gallbladder.",
+   "score": 0.0309
+  },
+  {
+   "line": 7,
+   "text": "Gallbladder retraction (37:54-40:35)",
+   "score": 0.9446
+  },
+  {
+   "line": 7,
+   "text": "A grasping forceps is used to grasp the gallbladder.",
+   "score": 0.0274
+  },
+  {
+   "line": 11,
+   "text": "Sponge",
+   "score": 0.0086
+  },
+  {
+   "line": 12,
+   "text": "Forceps",
+   "score": 0.027
+  },
+  {
+   "line": 13,
+   "text": "Bipolar forceps",
+   "score": 0.0115
+  },
+  {
+   "line": 14,
+   "text": "Scissors",
+   "score": 0.4639
+  },
+  {
+   "line": 15,
+   "text": "Grasper",
+   "score": 0.1089
+  },
+  {
+   "line": 16,
+   "text": "Hook",
+   "score": 0.166
+  },
+  {
+   "line": 17,
+   "text": "Specimen bag",
+   "score": 0.0223
+  },
+  {
+   "line": 21,
+   "text": "Not visible.",
+   "score": 0.031
+  },
+  {
+   "line": 25,
+   "text": "Not visible.",
+   "score": 0.031
+  },
+  {
+   "line": 29,
+   "text": "Not visible.",
+   "score": 0.031
+  },
+  {
+   "line": 33,
+   "text": "Gallbladder.",
+   "score": 0.7839
+  }
+ ],
+ "seconds": 0.45
+}

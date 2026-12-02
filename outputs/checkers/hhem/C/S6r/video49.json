@@ -1,0 +1,104 @@
+{
+ "video": "video49",
+ "setup": "C",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "9a23c72e44ece4cb",
+ "premise": "00:00-01:30  Preparation\n01:30-08:52  Calot triangle dissection\n08:52-18:31  Gallbladder dissection\n18:31-19:58  Gallbladder packaging\n19:58-26:25  Cleaning and coagulation\n26:25-27:51  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 0,
+   "text": "Preparation (00:00-01:30)",
+   "score": 0.7026
+  },
+  {
+   "line": 0,
+   "text": "The gallbladder is identified and dissected.",
+   "score": 0.7593
+  },
+  {
+   "line": 0,
+   "text": "Forceps and scissors are used to remove the gallbladder.",
+   "score": 0.0069
+  },
+  {
+   "line": 1,
+   "text": "Calot Triangle Dissection (01:30-08:52)",
+   "score": 0.9338
+  },
+  {
+   "line": 1,
+   "text": "The gallbladder is dissected and removed.",
+   "score": 0.6712
+  },
+  {
+   "line": 1,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder.",
+   "score": 0.0172
+  },
+  {
+   "line": 2,
+   "text": "Gallbladder Dissection (08:52-18:31)",
+   "score": 0.9493
+  },
+  {
+   "line": 2,
+   "text": "The gallbladder is dissected and removed.",
+   "score": 0.6712
+  },
+  {
+   "line": 2,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder.",
+   "score": 0.0172
+  },
+  {
+   "line": 3,
+   "text": "Gallbladder Packaging (18:31-19:58)",
+   "score": 0.8286
+  },
+  {
+   "line": 3,
+   "text": "The gallbladder is removed and placed in a specimen bag.",
+   "score": 0.1032
+  },
+  {
+   "line": 3,
+   "text": "Forceps and a specimen bag are used.",
+   "score": 0.0618
+  },
+  {
+   "line": 4,
+   "text": "Cleaning and Coagulation (19:58-26:25)",
+   "score": 0.9345
+  },
+  {
+   "line": 4,
+   "text": "The surgical site is cleaned and coagulated.",
+   "score": 0.8061
+  },
+  {
+   "line": 4,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder.",
+   "score": 0.0172
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Retraction (26:25-27:51)",
+   "score": 0.9775
+  },
+  {
+   "line": 5,
+   "text": "The gallbladder is retracted.",
+   "score": 0.9532
+  },
+  {
+   "line": 5,
+   "text": "A trocar is used to access the gallbladder.",
+   "score": 0.0164
+  }
+ ],
+ "seconds": 0.3
+}

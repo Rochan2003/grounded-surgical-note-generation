@@ -1,0 +1,119 @@
+{
+ "video": "video74",
+ "setup": "B",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "3f2376ab2c93a7cd",
+ "premise": "00:00-01:27  Preparation\n01:27-08:21  Calot triangle dissection\n08:21-20:08  Gallbladder dissection\n20:08-21:38  Cleaning and coagulation\n21:38-23:20  Gallbladder packaging\n23:20-25:05  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-01:27)",
+   "score": 0.9735
+  },
+  {
+   "line": 2,
+   "text": "The gallbladder is dissected and coagulated using scissors and forceps.",
+   "score": 0.0032
+  },
+  {
+   "line": 3,
+   "text": "Gallbladder Dissection (08:21-20:08)",
+   "score": 0.9554
+  },
+  {
+   "line": 3,
+   "text": "The gallbladder is dissected from the liver using scissors and forceps.",
+   "score": 0.0027
+  },
+  {
+   "line": 4,
+   "text": "Cleaning and Coagulation (20:08-21:38)",
+   "score": 0.957
+  },
+  {
+   "line": 4,
+   "text": "The gallbladder is dissected and coagulated using bipolar forceps and scissors.",
+   "score": 0.004
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Packaging (21:38-23:20)",
+   "score": 0.8879
+  },
+  {
+   "line": 5,
+   "text": "The gallbladder is removed into a specimen bag using forceps and scissors.",
+   "score": 0.0064
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder Retraction (23:20-25:05)",
+   "score": 0.9719
+  },
+  {
+   "line": 6,
+   "text": "The gallbladder is irrigated and retracted using an irrigator and forceps.",
+   "score": 0.0157
+  },
+  {
+   "line": 10,
+   "text": "Bipolar forceps",
+   "score": 0.0115
+  },
+  {
+   "line": 11,
+   "text": "Scissors",
+   "score": 0.0592
+  },
+  {
+   "line": 12,
+   "text": "Grasper",
+   "score": 0.0763
+  },
+  {
+   "line": 13,
+   "text": "Specimen bag",
+   "score": 0.0252
+  },
+  {
+   "line": 14,
+   "text": "Trocar",
+   "score": 0.0384
+  },
+  {
+   "line": 15,
+   "text": "Laparoscopic forceps",
+   "score": 0.0099
+  },
+  {
+   "line": 16,
+   "text": "Clip applier",
+   "score": 0.0279
+  },
+  {
+   "line": 20,
+   "text": "Not visible.",
+   "score": 0.0325
+  },
+  {
+   "line": 24,
+   "text": "Not visible.",
+   "score": 0.0325
+  },
+  {
+   "line": 28,
+   "text": "Not visible.",
+   "score": 0.0325
+  },
+  {
+   "line": 32,
+   "text": "Gallbladder removed into a specimen bag.",
+   "score": 0.1688
+  }
+ ],
+ "seconds": 0.41
+}

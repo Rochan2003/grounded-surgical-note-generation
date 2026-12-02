@@ -1,0 +1,128 @@
+{
+ "video": "video68",
+ "setup": "E",
+ "checker": "judge",
+ "version": "c-v1",
+ "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+ "input_hash": "b51e2ef12e8f4100",
+ "premise": "00:00-01:56  Preparation\n01:56-11:22  Calot triangle dissection\n11:22-12:37  Cleaning and coagulation\n12:37-14:30  Calot triangle dissection\n14:30-15:14  Gallbladder dissection\n15:14-18:25  Clipping and cutting\n18:25-26:44  Gallbladder dissection\n26:44-28:19  Gallbladder packaging\n28:19-30:25  Cleaning and coagulation\n30:25-30:51  Gallbladder retraction\n30:51-31:11  Preparation\n31:11-32:52  Gallbladder retraction",
+ "units": [
+  {
+   "line": 0,
+   "text": "Preparation (00:00-01:56)"
+  },
+  {
+   "line": 0,
+   "text": "Surgical scissors and forceps are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 1,
+   "text": "Calot Triangle Dissection (01:56-11:22)"
+  },
+  {
+   "line": 1,
+   "text": "Bipolar forceps and scissors are being used to dissect and ligate the gallbladder."
+  },
+  {
+   "line": 2,
+   "text": "Cleaning and Coagulation (11:22-12:37)"
+  },
+  {
+   "line": 2,
+   "text": "The image shows a cholecystectomy in progress, with the gallbladder being removed."
+  },
+  {
+   "line": 3,
+   "text": "Calot Triangle Dissection (12:37-14:30)"
+  },
+  {
+   "line": 3,
+   "text": "Surgical scissors and forceps are visible, cutting and dissecting the gallbladder."
+  },
+  {
+   "line": 4,
+   "text": "Clipping and Cutting (15:14-18:25)"
+  },
+  {
+   "line": 4,
+   "text": "Surgical scissors and forceps are visible, cutting and dissecting the gallbladder."
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Dissection (18:25-26:44)"
+  },
+  {
+   "line": 5,
+   "text": "Irrigating and dissecting the gallbladder."
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder Packaging (26:44-28:19)"
+  },
+  {
+   "line": 6,
+   "text": "Specimen bag, forceps, and tissue being removed."
+  },
+  {
+   "line": 7,
+   "text": "Cleaning and Coagulation (28:19-30:25)"
+  },
+  {
+   "line": 7,
+   "text": "Bipolar forceps, scissors, and specimen bag."
+  },
+  {
+   "line": 7,
+   "text": "Tissue being dissected."
+  },
+  {
+   "line": 8,
+   "text": "Gallbladder Retraction (30:25-30:51)"
+  },
+  {
+   "line": 8,
+   "text": "Forceps and scissors are visible."
+  },
+  {
+   "line": 8,
+   "text": "They are being used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 9,
+   "text": "Gallbladder Retraction (31:11-32:52)"
+  },
+  {
+   "line": 9,
+   "text": "The image shows a view of the gallbladder during a laparoscopic cholecystectomy."
+  },
+  {
+   "line": 9,
+   "text": "The tissue being removed is the gallbladder."
+  }
+ ],
+ "flagged": [
+  1,
+  3,
+  5,
+  7,
+  9,
+  13,
+  15,
+  16,
+  19,
+  21,
+  22
+ ],
+ "ok": true,
+ "calls": [
+  {
+   "text": "{\"1\": \"supported\", \"2\": \"unsupported\", \"3\": \"supported\", \"4\": \"unsupported\", \"5\": \"supported\", \"6\": \"unsupported\", \"7\": \"supported\", \"8\": \"unsupported\", \"9\": \"supported\", \"10\": \"unsupported\", \"11\": \"supported\", \"12\": \"supported\", \"13\": \"supported\", \"14\": \"unsupported\", \"15\": \"supported\", \"16\": \"unsupported\", \"17\": \"unsupported\", \"18\": \"supported\", \"19\": \"supported\", \"20\": \"unsupported\", \"21\": \"supported\", \"22\": \"unsupported\", \"23\": \"unsupported\"}",
+   "prompt_tokens": 629,
+   "generation_tokens": 139,
+   "seconds": 6.02,
+   "peak_memory_gb": 5.74,
+   "hit_cap": false
+  }
+ ],
+ "seconds": 6.02
+}

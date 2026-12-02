@@ -1,0 +1,128 @@
+{
+ "video": "video46",
+ "setup": "E",
+ "checker": "judge",
+ "version": "c-v1",
+ "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+ "input_hash": "4ea50d675d75ab35",
+ "premise": "00:00-02:09  Preparation\n02:09-02:45  Calot triangle dissection\n02:45-03:30  Preparation\n03:30-09:46  Calot triangle dissection\n09:46-11:37  Clipping and cutting\n11:37-17:27  Gallbladder dissection\n17:27-17:49  Preparation\n17:49-18:31  Calot triangle dissection\n18:31-21:25  Gallbladder dissection\n21:25-22:57  Gallbladder packaging\n22:57-26:13  Cleaning and coagulation\n26:13-26:36  Gallbladder packaging\n26:36-27:09  Gallbladder retraction\n27:09-27:33  Gallbladder packaging",
+ "units": [
+  {
+   "line": 0,
+   "text": "Preparation (00:00-02:09)"
+  },
+  {
+   "line": 0,
+   "text": "The gallbladder is grasped and manipulated using forceps and sponges."
+  },
+  {
+   "line": 1,
+   "text": "Calot Triangle Dissection (02:09-02:45)"
+  },
+  {
+   "line": 1,
+   "text": "Forceps and scissors are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 2,
+   "text": "Calot Triangle Dissection (03:30-09:46)"
+  },
+  {
+   "line": 2,
+   "text": "Forceps and scissors are used to dissect the gallbladder from the liver."
+  },
+  {
+   "line": 3,
+   "text": "Clipping and Cutting (09:46-11:37)"
+  },
+  {
+   "line": 3,
+   "text": "Surgical scissors and forceps are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 4,
+   "text": "Gallbladder Dissection (11:37-17:27)"
+  },
+  {
+   "line": 4,
+   "text": "Graspers and scissors are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Dissection (18:31-21:25)"
+  },
+  {
+   "line": 5,
+   "text": "Suction device aspirates blood, and surgical scissors and forceps are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder Packaging (21:25-22:57)"
+  },
+  {
+   "line": 6,
+   "text": "Graspers and hooks are used to grasp and dissect the gallbladder."
+  },
+  {
+   "line": 7,
+   "text": "Cleaning and Coagulation (22:57-26:13)"
+  },
+  {
+   "line": 7,
+   "text": "Bipolar forceps, scissors, and graspers are used to manipulate the gallbladder tissue."
+  },
+  {
+   "line": 8,
+   "text": "Gallbladder Packaging (26:13-26:36)"
+  },
+  {
+   "line": 8,
+   "text": "Graspers and hooks are used to grasp and dissect the gallbladder."
+  },
+  {
+   "line": 9,
+   "text": "Gallbladder Retraction (26:36-27:09)"
+  },
+  {
+   "line": 9,
+   "text": "Bipolar forceps and scissors are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 10,
+   "text": "Gallbladder Packaging (27:09-27:33)"
+  },
+  {
+   "line": 10,
+   "text": "Irrigator and specimen bag are used to remove the gallbladder."
+  }
+ ],
+ "flagged": [
+  1,
+  3,
+  4,
+  6,
+  7,
+  9,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "ok": true,
+ "calls": [
+  {
+   "text": "{\n  \"1\": \"supported\",\n  \"2\": \"unsupported\",\n  \"3\": \"supported\",\n  \"4\": \"unsupported\",\n  \"5\": \"unsupported\",\n  \"6\": \"supported\",\n  \"7\": \"unsupported\",\n  \"8\": \"unsupported\",\n  \"9\": \"supported\",\n  \"10\": \"unsupported\",\n  \"11\": \"supported\",\n  \"12\": \"supported\",\n  \"13\": \"unsupported\",\n  \"14\": \"unsupported\",\n  \"15\": \"unsupported\",\n  \"16\": \"unsupported\",\n  \"17\": \"unsupported\",\n  \"18\": \"unsupported\",\n  \"19\": \"unsupported\",\n  \"20\": \"unsupported\",\n  \"21\": \"unsupported\",\n  \"22\": \"supported\"\n}",
+   "prompt_tokens": 667,
+   "generation_tokens": 157,
+   "seconds": 6.79,
+   "peak_memory_gb": 5.74,
+   "hit_cap": false
+  }
+ ],
+ "seconds": 6.79
+}

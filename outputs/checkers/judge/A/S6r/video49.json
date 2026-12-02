@@ -1,0 +1,142 @@
+{
+ "video": "video49",
+ "setup": "A",
+ "checker": "judge",
+ "version": "c-v1",
+ "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+ "input_hash": "2670d3764f744baa",
+ "premise": "00:00-01:30  Preparation\n01:30-07:49  Calot triangle dissection\n07:49-08:52  Clipping and cutting\n08:52-18:31  Gallbladder dissection\n18:31-19:58  Gallbladder packaging\n19:58-26:25  Cleaning and coagulation\n26:25-27:51  Gallbladder retraction",
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-01:30)"
+  },
+  {
+   "line": 2,
+   "text": "The gallbladder is identified and dissected from the surrounding tissues."
+  },
+  {
+   "line": 2,
+   "text": "Forceps and scissors are used to remove the gallbladder."
+  },
+  {
+   "line": 3,
+   "text": "Calot Triangle Dissection (01:30-07:49)"
+  },
+  {
+   "line": 3,
+   "text": "The gallbladder is dissected from the Calot triangle, and the gallbladder is removed using forceps and scissors."
+  },
+  {
+   "line": 4,
+   "text": "Clipping and Cutting (07:49-08:52)"
+  },
+  {
+   "line": 4,
+   "text": "The gallbladder is clamped and cut, with the use of forceps and scissors."
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Dissection (08:52-18:31)"
+  },
+  {
+   "line": 5,
+   "text": "The gallbladder is further dissected and removed, with the use of forceps, scissors, and a grasper."
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder Packaging (18:31-19:58)"
+  },
+  {
+   "line": 6,
+   "text": "The gallbladder is placed into a specimen bag, with the use of forceps and scissors."
+  },
+  {
+   "line": 7,
+   "text": "Cleaning and Coagulation (19:58-26:25)"
+  },
+  {
+   "line": 7,
+   "text": "The surgical site is cleaned and coagulated, with the use of forceps, scissors, and bipolar forceps."
+  },
+  {
+   "line": 8,
+   "text": "Gallbladder Retraction (26:25-27:51)"
+  },
+  {
+   "line": 8,
+   "text": "The gallbladder is retracted, with the use of a trocar."
+  },
+  {
+   "line": 12,
+   "text": "Forceps"
+  },
+  {
+   "line": 13,
+   "text": "Scissors"
+  },
+  {
+   "line": 14,
+   "text": "Bipolar forceps"
+  },
+  {
+   "line": 15,
+   "text": "Grasper"
+  },
+  {
+   "line": 16,
+   "text": "Specimen bag"
+  },
+  {
+   "line": 17,
+   "text": "Trocar"
+  },
+  {
+   "line": 21,
+   "text": "The gallbladder was successfully removed."
+  },
+  {
+   "line": 22,
+   "text": "The surgical site was cleaned and coagulated."
+  },
+  {
+   "line": 23,
+   "text": "The gallbladder was retracted using a trocar."
+  },
+  {
+   "line": 27,
+   "text": "Not visible"
+  },
+  {
+   "line": 31,
+   "text": "Not visible"
+  },
+  {
+   "line": 35,
+   "text": "The gallbladder was removed and placed into a specimen bag."
+  }
+ ],
+ "flagged": [
+  1,
+  2,
+  4,
+  5,
+  6,
+  9,
+  10,
+  24,
+  25
+ ],
+ "ok": true,
+ "calls": [
+  {
+   "text": "{\n  \"1\": \"supported\",\n  \"2\": \"unsupported\",\n  \"3\": \"unsupported\",\n  \"4\": \"supported\",\n  \"5\": \"unsupported\",\n  \"6\": \"unsupported\",\n  \"7\": \"unsupported\",\n  \"8\": \"supported\",\n  \"9\": \"supported\",\n  \"10\": \"unsupported\",\n  \"11\": \"unsupported\",\n  \"12\": \"supported\",\n  \"13\": \"supported\",\n  \"14\": \"supported\",\n  \"15\": \"supported\",\n  \"16\": \"supported\",\n  \"17\": \"supported\",\n  \"18\": \"supported\",\n  \"19\": \"supported\",\n  \"20\": \"supported\",\n  \"21\": \"supported\",\n  \"22\": \"supported\",\n  \"23\": \"supported\",\n  \"24\": \"supported\",\n  \"25\": \"unsupported\",\n  \"26\": \"unsupported\",\n  \"27\": \"supported\"\n}",
+   "prompt_tokens": 578,
+   "generation_tokens": 192,
+   "seconds": 7.92,
+   "peak_memory_gb": 5.08,
+   "hit_cap": false
+  }
+ ],
+ "seconds": 7.93
+}

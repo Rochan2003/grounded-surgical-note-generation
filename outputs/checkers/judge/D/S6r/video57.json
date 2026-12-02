@@ -1,0 +1,129 @@
+{
+ "video": "video57",
+ "setup": "D",
+ "checker": "judge",
+ "version": "c-v1",
+ "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+ "input_hash": "4d14034e4ab2398d",
+ "premise": "00:00-02:25  Preparation\n02:25-17:06  Calot triangle dissection\n17:06-20:24  Clipping and cutting\n20:24-34:10  Gallbladder dissection\n34:10-36:33  Cleaning and coagulation\n36:33-37:54  Gallbladder packaging\n37:54-40:35  Gallbladder retraction",
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-02:25)"
+  },
+  {
+   "line": 2,
+   "text": "The gallbladder is handled using sponges and forceps."
+  },
+  {
+   "line": 3,
+   "text": "Clipping and cutting (17:06-20:24)"
+  },
+  {
+   "line": 3,
+   "text": "A grasper and a specimen bag are used to manipulate and remove the gallbladder."
+  },
+  {
+   "line": 4,
+   "text": "Gallbladder dissection (20:24-34:10)"
+  },
+  {
+   "line": 4,
+   "text": "A grasping forceps and a hook are used to dissect the gallbladder from the liver."
+  },
+  {
+   "line": 5,
+   "text": "Cleaning and coagulation (34:10-36:33)"
+  },
+  {
+   "line": 5,
+   "text": "Surgical scissors and bipolar forceps are used to dissect and ligate the gallbladder."
+  },
+  {
+   "line": 6,
+   "text": "Gallbladder packaging (36:33-37:54)"
+  },
+  {
+   "line": 6,
+   "text": "Sponge, forceps, and a specimen bag are used to remove the gallbladder."
+  },
+  {
+   "line": 7,
+   "text": "Gallbladder retraction (37:54-40:35)"
+  },
+  {
+   "line": 7,
+   "text": "A grasping forceps is used to grasp the gallbladder."
+  },
+  {
+   "line": 11,
+   "text": "Sponge"
+  },
+  {
+   "line": 12,
+   "text": "Forceps"
+  },
+  {
+   "line": 13,
+   "text": "Bipolar forceps"
+  },
+  {
+   "line": 14,
+   "text": "Scissors"
+  },
+  {
+   "line": 15,
+   "text": "Grasper"
+  },
+  {
+   "line": 16,
+   "text": "Hook"
+  },
+  {
+   "line": 17,
+   "text": "Specimen bag"
+  },
+  {
+   "line": 21,
+   "text": "Not visible."
+  },
+  {
+   "line": 25,
+   "text": "Not visible."
+  },
+  {
+   "line": 29,
+   "text": "Not visible."
+  },
+  {
+   "line": 33,
+   "text": "Gallbladder."
+  }
+ ],
+ "flagged": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  19,
+  20,
+  21
+ ],
+ "ok": true,
+ "calls": [
+  {
+   "text": "{\n  \"1\": \"supported\",\n  \"2\": \"supported\",\n  \"3\": \"unsupported\",\n  \"4\": \"unsupported\",\n  \"5\": \"unsupported\",\n  \"6\": \"unsupported\",\n  \"7\": \"unsupported\",\n  \"8\": \"unsupported\",\n  \"9\": \"unsupported\",\n  \"10\": \"unsupported\",\n  \"11\": \"unsupported\",\n  \"12\": \"supported\",\n  \"13\": \"supported\",\n  \"14\": \"supported\",\n  \"15\": \"supported\",\n  \"16\": \"supported\",\n  \"17\": \"supported\",\n  \"18\": \"supported\",\n  \"19\": \"supported\",\n  \"20\": \"unsupported\",\n  \"21\": \"unsupported\",\n  \"22\": \"unsupported\",\n  \"23\": \"supported\"\n}",
+   "prompt_tokens": 466,
+   "generation_tokens": 164,
+   "seconds": 7.01,
+   "peak_memory_gb": 5.74,
+   "hit_cap": false
+  }
+ ],
+ "seconds": 7.01
+}

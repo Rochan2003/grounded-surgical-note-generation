@@ -1,0 +1,95 @@
+{
+ "note_file": "E/S6w/video55.json",
+ "input_hash": "9d4ec51325a05de1",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being removed (F1, F2, F3)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Sponge and forceps are visible, manipulating the gallbladder (F4, F5)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Grasper and scissors are used to dissect and remove the gallbladder (F6, F7, F8, F9, F10)"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Bipolar, hook, and grasper are used to dissect and remove the gallbladder (F11, F12, F13, F14, F15)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The instrument appears to be a grasper, and it is being used to grasp the gallbladder (F16, F17, F18, F19)"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Bipolar forceps, scissors, and specimen bag. Tissue being dissected and removed (F20)"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The image shows a laparoscopic cholecystectomy, where a specimen bag is being used to remove the gallbladder (F21, F22, F23, F24)"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Bipolar forceps, grasper, specimen bag. Removing gallbladder (F25, F26, F27, F28, F29)"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The image shows a red, circular object, likely the gallbladder, but no specific instruments or actions can be discerned (F30, F31, F32)"
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "other"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being removed (F1, F2, F3)\"}, \n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Sponge and forceps are visible, manipulating the gallbladder (F4, F5)\"}, \n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Grasper and scissors are used to dissect and remove the gallbladder (F6, F7, F8, F9, F10)\"}, \n    {\"step\": \"Clipping and cutting\", \"quote\": \"Bipolar, hook, and grasper are used to dissect and remove the gallbladder (F11, F12, F13, F14, F15)\"}, \n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The instrument appears to be a grasper, and it is being used to grasp the gallbladder (F16, F17, F18, F19)\"}, \n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Bipolar forceps, scissors, and specimen bag. Tissue being dissected and removed (F20)\"}, \n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The image shows a laparoscopic cholecystectomy, where a specimen bag is being used to remove the gallbladder (F21, F22, F23, F24)\"}, \n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Bipolar forceps, grasper, specimen bag. Removing gallbladder (F25, F26, F27, F28, F29)\"}, \n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The image shows a red, circular object, likely the gallbladder, but no specific instruments or actions can be discerned (F30, F31, F32)\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"}, \n    {\"said\": \"forceps\", \"name\": \"forceps\"}, \n    {\"said\": \"grasper\", \"name\": \"grasper\"}, \n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"}, \n    {\"said\": \"hook\", \"name\": \"hook\"}, \n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 935,
+   "generation_tokens": 606,
+   "seconds": 24.25,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

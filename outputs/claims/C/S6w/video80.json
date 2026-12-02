@@ -1,0 +1,91 @@
+{
+ "note_file": "C/S6w/video80.json",
+ "input_hash": "fd00be238384690e",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Surgical instruments are prepared for the procedure."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is dissected and removed."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected and removed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgical field is cleaned and coagulated."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted."
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Hook",
+    "name": "hook"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Suction device",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible.",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 1,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Surgical instruments are prepared for the procedure.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is dissected and removed.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected and removed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgical field is cleaned and coagulated.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted.\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Hook\", \"name\": \"hook\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Suction device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible.\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 728,
+   "generation_tokens": 364,
+   "seconds": 14.64,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

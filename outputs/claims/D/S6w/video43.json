@@ -1,0 +1,103 @@
+{
+ "note_file": "D/S6w/video43.json",
+ "input_hash": "39a4c9aaec020acc",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being prepared for removal."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is dissected from the liver using various instruments including bipolar forceps, scissors, and a grasper."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is clipped and dissected from the liver using a hook and a grasper."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected from the liver using a laparoscopic forceps and a needle driver."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is removed and placed into a specimen bag using forceps and scissors."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgical site is cleaned and coagulated using scissors and forceps."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted using a grasping forceps."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder is clipped and dissected from the liver using a hook and a grasper."
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "needle driver",
+    "name": "other"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "suction device",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible.",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 1,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being prepared for removal.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is dissected from the liver using various instruments including bipolar forceps, scissors, and a grasper.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The gallbladder is clipped and dissected from the liver using a hook and a grasper.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected from the liver using a laparoscopic forceps and a needle driver.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is removed and placed into a specimen bag using forceps and scissors.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgical site is cleaned and coagulated using scissors and forceps.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted using a grasping forceps.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is clipped and dissected from the liver using a hook and a grasper.\"\n  },\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"needle driver\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"suction device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible.\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 832,
+   "generation_tokens": 496,
+   "seconds": 19.88,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

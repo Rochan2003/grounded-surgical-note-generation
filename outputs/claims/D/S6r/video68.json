@@ -1,0 +1,83 @@
+{
+ "note_file": "D/S6r/video68.json",
+ "input_hash": "364316b2e22776aa",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The scalpel and forceps are used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Forceps and scalpel are being used to dissect and ligate the gallbladder."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Forceps and scalpel are visible, cutting and dissecting the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Irrigating and dissecting the gallbladder."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Specimen bag, forceps, and tissue being removed."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Bipolar forceps, scissors, and specimen bag. Tissue being dissected."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The tissue being removed is the gallbladder."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "dissect and ligate the gallbladder"
+  },
+  "tools": [
+   {
+    "said": "scalpel",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "irrigator",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The scalpel and forceps are used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Forceps and scalpel are being used to dissect and ligate the gallbladder.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Forceps and scalpel are visible, cutting and dissecting the gallbladder.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Irrigating and dissecting the gallbladder.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Specimen bag, forceps, and tissue being removed.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Bipolar forceps, scissors, and specimen bag. Tissue being dissected.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The tissue being removed is the gallbladder.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"dissect and ligate the gallbladder\"\n  },\n  \"tools\": [\n    {\"said\": \"scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"irrigator\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 699,
+   "generation_tokens": 401,
+   "seconds": 15.96,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

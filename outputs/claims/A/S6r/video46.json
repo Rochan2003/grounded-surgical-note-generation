@@ -1,0 +1,83 @@
+{
+ "note_file": "A/S6r/video46.json",
+ "input_hash": "61e44b8ab1383c5f",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The image shows a laparoscopic cholecystectomy."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Forceps and scissors are visible."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Surgical scissors and forceps are visible."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Grasper holding gallbladder, scissors cutting tissue."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The instruments visible are a grasper and a hook."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Bipolar forceps, scissors, and grasper are visible."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The instruments visible are a grasper and a hook."
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "grasping forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "Gallbladder"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 1,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The image shows a laparoscopic cholecystectomy.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Forceps and scissors are visible.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Surgical scissors and forceps are visible.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Grasper holding gallbladder, scissors cutting tissue.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The instruments visible are a grasper and a hook.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Bipolar forceps, scissors, and grasper are visible.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The instruments visible are a grasper and a hook.\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"grasping forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"Gallbladder\"\n  }\n}",
+   "prompt_tokens": 831,
+   "generation_tokens": 356,
+   "seconds": 14.21,
+   "peak_memory_gb": 5.31,
+   "hit_cap": false
+  }
+ ]
+}

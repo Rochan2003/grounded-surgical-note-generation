@@ -1,0 +1,115 @@
+{
+ "note_file": "B/S6r/video55.json",
+ "input_hash": "ac1a59a4707a8a64",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": ""
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": ""
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": ""
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": ""
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": ""
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": ""
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "sponge",
+    "name": "other"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "surgical instruments",
+    "name": "other"
+   },
+   {
+    "said": "tissue",
+    "name": "other"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "hook",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"silent\",\n    \"quote\": \"\"\n  },\n  \"tools\": [\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"sponge\", \"name\": \"other\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"surgical instruments\", \"name\": \"other\"},\n    {\"said\": \"tissue\", \"name\": \"other\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"hook\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 735,
+   "generation_tokens": 400,
+   "seconds": 16.17,
+   "peak_memory_gb": 5.31,
+   "hit_cap": false
+  }
+ ]
+}

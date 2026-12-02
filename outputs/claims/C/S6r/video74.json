@@ -1,0 +1,95 @@
+{
+ "note_file": "C/S6r/video74.json",
+ "input_hash": "ee9ffc62e3a99363",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": ""
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Dissection and removal of the gallbladder (F5, F6, F7)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Continued dissection and removal of the gallbladder (F15, F16, F17)"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Coagulation and cleaning of the gallbladder tissue (F21, F22, F23)"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Packaging the gallbladder into a specimen bag (F25, F26, F27)"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Retraction and final steps to ensure all tissue is removed (F29, F30, F31)"
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "Bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Sponge",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "other"
+   },
+   {
+    "said": "Trocar",
+    "name": "other"
+   },
+   {
+    "said": "Clip applier",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Dissection and removal of the gallbladder (F5, F6, F7)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Continued dissection and removal of the gallbladder (F15, F16, F17)\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Coagulation and cleaning of the gallbladder tissue (F21, F22, F23)\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Packaging the gallbladder into a specimen bag (F25, F26, F27)\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Retraction and final steps to ensure all tissue is removed (F29, F30, F31)\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Grasper\", \"name\": \"grasper\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Sponge\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"other\"},\n    {\"said\": \"Trocar\", \"name\": \"other\"},\n    {\"said\": \"Clip applier\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 739,
+   "generation_tokens": 421,
+   "seconds": 16.69,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

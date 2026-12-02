@@ -1,0 +1,95 @@
+{
+ "note_file": "C/S6r/video47.json",
+ "input_hash": "37258372deac6354",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The frames and the timeline do not provide specific details about the surgical scissors and forceps being used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Sponge and forceps are seen, likely used to clean and manipulate the gallbladder tissue."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": ""
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Bipolar forceps, scissors, and specimen bag. Tissue being dissected and removed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Specimen bag, tissue being removed."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Bipolar, scissors, grasper. Removing gallbladder from liver."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The image shows a laparoscopic cholecystectomy. The instruments visible are a grasping forceps and a specimen bag. The tissue being handled is the gallbladder."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 3,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The frames and the timeline do not provide specific details about the surgical scissors and forceps being used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Sponge and forceps are seen, likely used to clean and manipulate the gallbladder tissue.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Bipolar forceps, scissors, and specimen bag. Tissue being dissected and removed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Specimen bag, tissue being removed.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Bipolar, scissors, grasper. Removing gallbladder from liver.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The image shows a laparoscopic cholecystectomy. The instruments visible are a grasping forceps and a specimen bag. The tissue being handled is the gallbladder.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"silent\",\n    \"quote\": \"\"\n  },\n  \"tools\": [\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"hook\", \"name\": \"hook\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 1371,
+   "generation_tokens": 456,
+   "seconds": 19.41,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

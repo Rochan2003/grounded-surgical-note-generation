@@ -1,0 +1,87 @@
+{
+ "note_file": "D/S6w/video47.json",
+ "input_hash": "5c57e4caa102241d",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Surgical scissors and forceps are used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Sponge and forceps are seen, likely used to clean and manipulate the gallbladder tissue."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Bipolar forceps, scissors, and specimen bag. Tissue being dissected and removed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The tissue being removed is the gallbladder."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The tissue being removed is the gallbladder."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The tissue being handled is the gallbladder."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible.",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 1,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Surgical scissors and forceps are used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Sponge and forceps are seen, likely used to clean and manipulate the gallbladder tissue.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Bipolar forceps, scissors, and specimen bag. Tissue being dissected and removed.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The tissue being removed is the gallbladder.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The tissue being removed is the gallbladder.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The tissue being handled is the gallbladder.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible.\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 808,
+   "generation_tokens": 374,
+   "seconds": 15.13,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

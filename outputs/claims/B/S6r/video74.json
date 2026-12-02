@@ -1,0 +1,87 @@
+{
+ "note_file": "B/S6r/video74.json",
+ "input_hash": "0f2eccc199927522",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is dissected and coagulated using scissors and forceps."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected from the liver using scissors and forceps."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is dissected and coagulated using bipolar forceps and scissors."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is removed into a specimen bag using forceps and scissors."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is irrigated and retracted using an irrigator and forceps."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "irrigator",
+    "name": "irrigator"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "clip applier",
+    "name": "clipper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 1,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is dissected and coagulated using scissors and forceps.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected from the liver using scissors and forceps.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is dissected and coagulated using bipolar forceps and scissors.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is removed into a specimen bag using forceps and scissors.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is irrigated and retracted using an irrigator and forceps.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"clip applier\", \"name\": \"clipper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 692,
+   "generation_tokens": 376,
+   "seconds": 14.96,
+   "peak_memory_gb": 5.31,
+   "hit_cap": false
+  }
+ ]
+}

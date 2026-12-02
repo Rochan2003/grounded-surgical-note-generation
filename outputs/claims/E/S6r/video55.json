@@ -1,0 +1,99 @@
+{
+ "note_file": "E/S6r/video55.json",
+ "input_hash": "222b4d95fb732259",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being prepared for removal"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The preparation phase continues, with the gallbladder being manipulated"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The preparation phase continues, with the gallbladder being manipulated"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The preparation phase continues, with the gallbladder being dissected and removed"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The preparation phase continues, with the gallbladder being dissected and removed"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The preparation phase continues, with the gallbladder being dissected and removed"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The preparation phase continues, with the gallbladder being dissected and removed"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The preparation phase continues, with the gallbladder being dissected and removed"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The preparation phase continues, with the gallbladder being retracted"
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar",
+    "name": "bipolar"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "clipper",
+    "name": "clipper"
+   },
+   {
+    "said": "irrigator",
+    "name": "irrigator"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being prepared for removal\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The preparation phase continues, with the gallbladder being manipulated\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The preparation phase continues, with the gallbladder being manipulated\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The preparation phase continues, with the gallbladder being dissected and removed\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The preparation phase continues, with the gallbladder being dissected and removed\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The preparation phase continues, with the gallbladder being dissected and removed\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The preparation phase continues, with the gallbladder being dissected and removed\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The preparation phase continues, with the gallbladder being dissected and removed\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The preparation phase continues, with the gallbladder being retracted\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar\", \"name\": \"bipolar\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clipper\", \"name\": \"clipper\"},\n    {\"said\": \"irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 772,
+   "generation_tokens": 469,
+   "seconds": 18.92,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "note_file": "D/S6w/video58.json",
+ "input_hash": "5ca8d2d8ce65af1b",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Surgical scissors and forceps are used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected and removed."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is being removed."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected and removed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being removed."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder tissue is being handled and coagulated."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being dissected and removed."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder is being removed."
+  },
+  "tools": [
+   {
+    "said": "Surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Graspers",
+    "name": "grasper"
+   },
+   {
+    "said": "Hook",
+    "name": "hook"
+   },
+   {
+    "said": "Trocar",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Suction device",
+    "name": "other"
+   },
+   {
+    "said": "Bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Irrigator",
+    "name": "irrigator"
+   },
+   {
+    "said": "Brush",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible.",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 1,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Surgical scissors and forceps are used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and removed.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The gallbladder is being removed.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and removed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being removed.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder tissue is being handled and coagulated.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being dissected and removed.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder is being removed.\"},\n  \"tools\": [\n    {\"said\": \"Surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Graspers\", \"name\": \"grasper\"},\n    {\"said\": \"Hook\", \"name\": \"hook\"},\n    {\"said\": \"Trocar\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Suction device\", \"name\": \"other\"},\n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"Brush\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible.\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 750,
+   "generation_tokens": 457,
+   "seconds": 18.17,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

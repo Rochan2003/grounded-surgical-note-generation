@@ -1,0 +1,99 @@
+{
+ "note_file": "E/S6w/video49.json",
+ "input_hash": "59ceba5da7307857",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is identified and removed from the abdominal cavity."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is dissected and removed."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is irrigated."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is irrigated and dissected."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is irrigated."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected and removed."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is handled and removed."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Forceps and scissors are used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted."
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "Bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Versaseal device",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is identified and removed from the abdominal cavity.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is dissected and removed.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is irrigated.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is irrigated and dissected.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is irrigated.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected and removed.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is handled and removed.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Forceps and scissors are used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted.\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Grasper\", \"name\": \"grasper\"},\n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Versaseal device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 964,
+   "generation_tokens": 440,
+   "seconds": 18.19,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

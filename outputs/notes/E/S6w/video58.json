@@ -1,0 +1,891 @@
+{
+ "calls": [
+  {
+   "calls": 32,
+   "seconds": 38.07,
+   "prompt_tokens": 7680,
+   "generation_tokens": 782,
+   "name": "observe_frames"
+  },
+  {
+   "name": "check_lines",
+   "calls": 46,
+   "seconds": 75.89,
+   "prompt_tokens": 20014,
+   "generation_tokens": 1326,
+   "hit_cap": false
+  },
+  {
+   "text": "### 1. Procedure steps in order (with approximate times)\n\n- Preparation (00:00-01:18): Surgical scissors and forceps are used to dissect and remove the gallbladder (F1, F3, F4).\n- Calot triangle dissection (01:18-03:00): Not visible.\n- Preparation (03:00-03:44): Not visible.\n- Calot triangle dissection (03:44-05:17): Not visible.\n- Preparation (05:17-06:05): The image shows a laparoscopic cholecystectomy. The instruments visible are a grasper and a hook. The tissue being dissected is the gallbladder (F5).\n- Calot triangle dissection (06:05-06:20): Not visible.\n- Preparation (06:20-08:09): Not visible.\n- Gallbladder packaging (08:09-08:46): Not visible.\n- Calot triangle dissection (08:46-09:27): Not visible.\n- Preparation (09:27-09:56): Not visible.\n- Calot triangle dissection (09:56-24:57): Forceps and scissors are visible. They are being used to dissect and remove the gallbladder (F6, F9, F13, F14, F16, F18, F20, F26, F28, F30, F32).\n- Gallbladder dissection (24:57-25:28): Not visible.\n- Calot triangle dissection (25:28-27:00): Not visible.\n- Gallbladder dissection (27:00-27:57): Not visible.\n- Calot triangle dissection (27:57-29:49): Not visible.\n- Gallbladder dissection (29:49-30:15): Not visible.\n- Calot triangle dissection (30:15-32:37): Not visible.\n- Gallbladder dissection (32:37-32:54): Not visible.\n- Calot triangle dissection (32:54-34:48): Forceps and scissors are visible. They are being used to dissect and remove the gallbladder (F8, F11, F15, F17, F19, F21, F23, F25, F27, F29, F31, F33).\n- Cleaning and coagulation (34:48-35:04): Not visible.\n- Calot triangle dissection (35:04-35:54): Not visible.\n- Gallbladder dissection (35:54-41:34): Not visible.\n- Calot triangle dissection (41:34-42:17): Not visible.\n- Clipping and cutting (42:17-42:45): Not visible.\n- Cleaning and coagulation (42:45-43:22): Not visible.\n- Clipping and cutting (43:22-43:48): Forceps and scissors are visible. They are being used to dissect and remove the gallbladder (F12, F14, F16, F18, F20, F22, F24, F26, F28, F30, F32).\n- Gallbladder dissection (43:48-44:56): Not visible.\n- Calot triangle dissection (44:56-46:17): Not visible.\n- Gallbladder dissection (46:17-47:10): Not visible.\n- Calot triangle dissection (47:10-48:09): Not visible.\n- Clipping and cutting (48:09-48:24): Not visible.\n- Calot triangle dissection (48:24-57:32): Forceps and scissors are visible. They are being used to dissect and remove the gallbladder (F10, F12, F14, F16, F18, F20, F22, F24, F26, F28, F30, F32).\n- Cleaning and coagulation (57:32-60:38): Not visible.\n- Gallbladder dissection (60:38-61:28): Forceps and scissors are visible. They are being used to dissect and remove the gallbladder (F12, F14, F16, F18, F20, F22, F24, F26, F28, F30, F32).\n- Clipping and cutting (61:28-61:45): Not visible.\n- Gallbladder dissection (61:45-63:15): Forceps and scissors are visible. They are being used to dissect and remove the gallbladder (F12, F14, F16, F18, F20, F22, F24, F26, F28, F",
+   "prompt_tokens": 3136,
+   "generation_tokens": 1200,
+   "seconds": 48.94,
+   "peak_memory_gb": 6.54,
+   "hit_cap": true,
+   "name": "write"
+  }
+ ],
+ "observations": "F1 (00:10): Surgical scissors and forceps are used to dissect and remove the gallbladder.\nF2 (00:30): Grasper holding gallbladder, scissors cutting gallbladder.\nF3 (00:50): Graspers and scissors are used to dissect and remove the gallbladder.\nF4 (01:10): Surgical scissors and forceps are used to dissect and remove the gallbladder.\nF5 (06:02): The image shows a laparoscopic cholecystectomy. The instruments visible are a grasper and a hook. The tissue being dissected is the gallbladder.\nF6 (15:27): The image shows a laparoscopic cholecystectomy. The instrument appears to be a trocar, and it is being used to access the gallbladder.\nF7 (24:51): The image shows a laparoscopic cholecystectomy. The tissue being removed is the gallbladder.\nF8 (34:16): The image shows a laparoscopic cholecystectomy. The instrument appears to be a laparoscopic forceps, and it is being used to grasp the gallbladder.\nF9 (43:40): Forceps and scissors are visible. They are being used to dissect and remove the gallbladder.\nF10 (53:05): The image shows a laparoscopic cholecystectomy, where the gallbladder is being removed.\nF11 (58:54): The image shows a surgical site with visible tissue, but specific instruments and actions cannot be identified.\nF12 (61:09): The image shows a laparoscopic cholecystectomy. The instrument appears to be a grasping forceps, and it is being used to grasp the gallbladder.\nF13 (63:24): The image shows a laparoscopic cholecystectomy. The instruments visible are a grasper and a specimen bag. The tissue being removed is the gallbladder.\nF14 (65:39): The image shows a laparoscopic cholecystectomy. The instruments visible are a grasper and a hook. The tissue being manipulated is the gallbladder.\nF15 (67:54): Bipolar forceps, scissors, and specimen bag. Tissue being dissected and removed.\nF16 (71:14): The image shows a laparoscopic cholecystectomy. The instrument appears to be a grasping forceps, and it is being used to grasp the gallbladder.\nF17 (75:39): The image shows a laparoscopic cholecystectomy. The instruments visible are a grasper and a specimen bag. The tissue being handled is the gallbladder.\nF18 (80:04): The image shows a laparoscopic cholecystectomy. The tissue being removed is the gallbladder.\nF19 (84:29): The image shows a laparoscopic cholecystectomy. The instrument appears to be a suction device, and it is being used to aspirate or remove material from the gallbladder.\nF20 (88:54): Surgical instruments: Hook, scissors, and bipolar. Tissue: Gallbladder.\nF21 (91:14): Irrigator, specimen bag, and forceps. The gallbladder is being removed.\nF22 (91:29): Irrigator, forceps, and specimen bag. The gallbladder is being removed.\nF23 (91:44): Bipolar forceps, scissors, and brush are being used to dissect and remove the gallbladder.\nF24 (91:59): Suction device, forceps, and specimen bag. Removing gallbladder.\nF25 (92:40): Sponge and forceps are visible. They are being used to handle the gallbladder tissue.\nF26 (93:48): The image shows a laparoscopic cholecystectomy. The instruments visible are a grasper and a scissors. The tissue being dissected is the gallbladder.\nF27 (94:55): Irrigator and specimen bag; tissue being removed from the gallbladder.\nF28 (96:03): Bipolar forceps, scissors, and grasper are visible. They are being used to dissect and remove the gallbladder.\nF29 (97:01): Surgical scissors and forceps are used to dissect and remove the gallbladder.\nF30 (97:50): Bipolar forceps, grasping gallbladder tissue.\nF31 (98:40): Bipolar forceps, specimen bag; tissue being dissected and removed.\nF32 (99:29): Bipolar forceps, tissue being coagulated and dissected.",
+ "checks": [
+  {
+   "seen": "The gallbladder is being dissected and retracted. The surgeon uses forceps and scissors to manipulate the gallbladder and surrounding tissues.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being dissected and retracted. The surgeon uses forceps and scissors to manipulate the gallbladder and surrounding tissues.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  null,
+  null,
+  {
+   "seen": "The gallbladder is being retracted, exposing the liver and other organs.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted, exposing the liver and other organs.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  null,
+  null,
+  null,
+  null,
+  {
+   "seen": "Frame 6: Forceps retracting the gallbladder. Frame 7: Forceps retracting the gallbladder.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"Frame 6: Forceps retracting the gallbladder. Frame 7: Forceps retracting the gallbladder.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  {
+   "seen": "The gallbladder is being retracted by a retractor, exposing the area around it.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted by a retractor, exposing the area around it.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  {
+   "seen": "The gallbladder is being retracted with forceps, exposing the liver.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted with forceps, exposing the liver.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  null,
+  null,
+  null,
+  null,
+  {
+   "seen": "The gallbladder is being retracted, exposing the liver bed.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted, exposing the liver bed.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being retracted, exposing the liver bed.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted, exposing the liver bed.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being retracted with a retractor, exposing the underlying structures.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted with a retractor, exposing the underlying structures.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  null,
+  {
+   "seen": "The gallbladder is being retracted by a retractor.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted by a retractor.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  null,
+  null,
+  {
+   "seen": "Instruments are being used to dissect and retract the gallbladder.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"Instruments are being used to dissect and retract the gallbladder.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  null,
+  {
+   "seen": "The gallbladder is being retracted and the area around it is being cleaned.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted and the area around it is being cleaned.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  {
+   "seen": "The gallbladder is retracted and the area around it is being cleaned and coagulated.",
+   "step_seen": "CleaningCoagulation",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is retracted and the area around it is being cleaned and coagulated.\",\n  \"step\": \"Cleaning and coagulation\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  {
+   "seen": "The gallbladder is being retracted and the area around it is being coagulated.",
+   "step_seen": null,
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted and the area around it is being coagulated.\",\n  \"step\": \"Gallbladder retraction, Cleaning and coagulation\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  {
+   "seen": "The gallbladder is being retracted and the area is being cleaned and coagulated.",
+   "step_seen": null,
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted and the area is being cleaned and coagulated.\",\n  \"step\": \"Gallbladder retraction, Cleaning and coagulation\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being retracted by a retractor, and a suction device is being used to remove fluid.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted by a retractor, and a suction device is being used to remove fluid.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being retracted by forceps, exposing the liver and other structures.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted by forceps, exposing the liver and other structures.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being retracted, exposing the underlying structures.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted, exposing the underlying structures.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  {
+   "seen": "The gallbladder is being retracted, exposing the liver bed.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted, exposing the liver bed.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  {
+   "seen": "The surgeon is using a forceps to grasp the gallbladder and a cautery device to coagulate the tissue.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The surgeon is using a forceps to grasp the gallbladder and a cautery device to coagulate the tissue.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  null,
+  {
+   "seen": "The gallbladder is being retracted by forceps while a clip is applied.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": true,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted by forceps while a clip is applied.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being retracted by a retractor.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted by a retractor.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  null,
+  {
+   "seen": "The gallbladder is being retracted and the area is being cleaned and coagulated.",
+   "step_seen": null,
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted and the area is being cleaned and coagulated.\",\n  \"step\": \"Gallbladder retraction, Cleaning and coagulation\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "A surgical instrument is being used to retract the gallbladder.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": true,
+   "look": "```json\n{\n  \"seen\": \"A surgical instrument is being used to retract the gallbladder.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  }
+ ],
+ "verdicts": [
+  "supported",
+  null,
+  null,
+  null,
+  "supported",
+  null,
+  null,
+  null,
+  null,
+  null,
+  "supported",
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  "supported",
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  "supported",
+  null,
+  null,
+  null,
+  null,
+  null,
+  "supported",
+  "supported",
+  "supported",
+  null,
+  null,
+  "supported",
+  null,
+  null,
+  null,
+  "supported",
+  null,
+  null,
+  "supported",
+  null,
+  "supported",
+  null,
+  "supported",
+  null,
+  "supported",
+  "supported",
+  "supported",
+  "supported",
+  null,
+  "supported",
+  null,
+  "supported",
+  null,
+  null,
+  "supported",
+  "supported",
+  null,
+  "supported",
+  "supported"
+ ],
+ "confidences": [
+  0.7,
+  0.68,
+  0.563,
+  0.481,
+  0.469,
+  0.364,
+  0.631,
+  0.377,
+  0.434,
+  0.579,
+  0.838,
+  0.618,
+  0.639,
+  0.624,
+  0.431,
+  0.448,
+  0.69,
+  0.607,
+  0.557,
+  0.311,
+  0.412,
+  0.619,
+  0.53,
+  0.425,
+  0.364,
+  0.397,
+  0.342,
+  0.356,
+  0.364,
+  0.581,
+  0.455,
+  0.524,
+  0.589,
+  0.329,
+  0.285,
+  0.489,
+  0.392,
+  0.363,
+  0.374,
+  0.392,
+  0.665,
+  0.288,
+  0.441,
+  0.816,
+  0.365,
+  0.714,
+  0.453,
+  0.766,
+  0.63,
+  0.675,
+  0.623,
+  0.629,
+  0.471,
+  0.458,
+  0.303,
+  0.442,
+  0.293,
+  0.274,
+  0.309,
+  0.44,
+  0.352,
+  0.402,
+  0.514,
+  0.448
+ ],
+ "note": "### 1. Procedure steps in order (with approximate times)\n\n- Preparation (00:00-01:18): Surgical scissors and forceps are used to dissect and remove the gallbladder (F1, F3, F4).\n- Preparation (05:17-06:05): The image shows a laparoscopic cholecystectomy. The instruments visible are a grasper and a hook. The tissue being dissected is the gallbladder (F5).",
+ "raw_note": "### 1. Procedure steps in order (with approximate times)\n\n- Preparation (00:00-01:18): Surgical scissors and forceps are used to dissect and remove the gallbladder (F1, F3, F4).\n- Calot triangle dissection (01:18-03:00): Not visible.\n- Preparation (03:00-03:44): Not visible.\n- Calot triangle dissection (03:44-05:17): Not visible.\n- Preparation (05:17-06:05): The image shows a laparoscopic cholecystectomy. The instruments visible are a grasper and a hook. The tissue being dissected is the gallbladder (F5).\n- Calot triangle dissection (06:05-06:20): Not visible.\n- Preparation (06:20-08:09): Not visible.\n- Gallbladder packaging (08:09-08:46): Not visible.\n- Calot triangle dissection (08:46-09:27): Not visible.\n- Preparation (09:27-09:56): Not visible.\n- Calot triangle dissection (09:56-24:57): Forceps and scissors are visible. They are being used to dissect and remove the gallbladder (F6, F9, F13, F14, F16, F18, F20, F26, F28, F30, F32).\n- Gallbladder dissection (24:57-25:28): Not visible.\n- Calot triangle dissection (25:28-27:00): Not visible.\n- Gallbladder dissection (27:00-27:57): Not visible.\n- Calot triangle dissection (27:57-29:49): Not visible.\n- Gallbladder dissection (29:49-30:15): Not visible.\n- Calot triangle dissection (30:15-32:37): Not visible.\n- Gallbladder dissection (32:37-32:54): Not visible.\n- Calot triangle dissection (32:54-34:48): Forceps and scissors are visible. They are being used to dissect and remove the gallbladder (F8, F11, F15, F17, F19, F21, F23, F25, F27, F29, F31, F33).\n- Cleaning and coagulation (34:48-35:04): Not visible.\n- Calot triangle dissection (35:04-35:54): Not visible.\n- Gallbladder dissection (35:54-41:34): Not visible.\n- Calot triangle dissection (41:34-42:17): Not visible.\n- Clipping and cutting (42:17-42:45): Not visible.\n- Cleaning and coagulation (42:45-43:22): Not visible.\n- Clipping and cutting (43:22-43:48): Forceps and scissors are visible. They are being used to dissect and remove the gallbladder (F12, F14, F16, F18, F20, F22, F24, F26, F28, F30, F32).\n- Gallbladder dissection (43:48-44:56): Not visible.\n- Calot triangle dissection (44:56-46:17): Not visible.\n- Gallbladder dissection (46:17-47:10): Not visible.\n- Calot triangle dissection (47:10-48:09): Not visible.\n- Clipping and cutting (48:09-48:24): Not visible.\n- Calot triangle dissection (48:24-57:32): Forceps and scissors are visible. They are being used to dissect and remove the gallbladder (F10, F12, F14, F16, F18, F20, F22, F24, F26, F28, F30, F32).\n- Cleaning and coagulation (57:32-60:38): Not visible.\n- Gallbladder dissection (60:38-61:28): Forceps and scissors are visible. They are being used to dissect and remove the gallbladder (F12, F14, F16, F18, F20, F22, F24, F26, F28, F30, F32).\n- Clipping and cutting (61:28-61:45): Not visible.\n- Gallbladder dissection (61:45-63:15): Forceps and scissors are visible. They are being used to dissect and remove the gallbladder (F12, F14, F16, F18, F20, F22, F24, F26, F28, F",
+ "filter": {
+  "dropped_lines": 34
+ },
+ "video": "video58",
+ "setup": "E",
+ "sample": "phase",
+ "safeguard": "S6w",
+ "prompt_version": "v1",
+ "input_hash": "8c651f2815c28bd9",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 78.0,
+   "planted": false,
+   "conf": 0.7
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 78.0,
+   "end": 180.0,
+   "planted": false,
+   "conf": 0.68
+  },
+  {
+   "phase": "Preparation",
+   "start": 180.0,
+   "end": 224.0,
+   "planted": false,
+   "conf": 0.563
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 224.0,
+   "end": 317.0,
+   "planted": false,
+   "conf": 0.481
+  },
+  {
+   "phase": "Preparation",
+   "start": 317.0,
+   "end": 365.0,
+   "planted": false,
+   "conf": 0.469
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 365.0,
+   "end": 380.0,
+   "planted": false,
+   "conf": 0.364
+  },
+  {
+   "phase": "Preparation",
+   "start": 380.0,
+   "end": 489.0,
+   "planted": false,
+   "conf": 0.631
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 489.0,
+   "end": 526.0,
+   "planted": false,
+   "conf": 0.377
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 526.0,
+   "end": 567.0,
+   "planted": false,
+   "conf": 0.434
+  },
+  {
+   "phase": "Preparation",
+   "start": 567.0,
+   "end": 596.0,
+   "planted": false,
+   "conf": 0.579
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 596.0,
+   "end": 1497.0,
+   "planted": false,
+   "conf": 0.838
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 1497.0,
+   "end": 1528.0,
+   "planted": false,
+   "conf": 0.618
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 1528.0,
+   "end": 1620.0,
+   "planted": false,
+   "conf": 0.639
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 1620.0,
+   "end": 1677.0,
+   "planted": false,
+   "conf": 0.624
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 1677.0,
+   "end": 1789.0,
+   "planted": false,
+   "conf": 0.431
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 1789.0,
+   "end": 1815.0,
+   "planted": false,
+   "conf": 0.448
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 1815.0,
+   "end": 1957.0,
+   "planted": false,
+   "conf": 0.69
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 1957.0,
+   "end": 1974.0,
+   "planted": false,
+   "conf": 0.607
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 1974.0,
+   "end": 2088.0,
+   "planted": false,
+   "conf": 0.557
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 2088.0,
+   "end": 2104.0,
+   "planted": false,
+   "conf": 0.311
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 2104.0,
+   "end": 2154.0,
+   "planted": false,
+   "conf": 0.412
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 2154.0,
+   "end": 2494.0,
+   "planted": false,
+   "conf": 0.619
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 2494.0,
+   "end": 2537.0,
+   "planted": false,
+   "conf": 0.53
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 2537.0,
+   "end": 2565.0,
+   "planted": false,
+   "conf": 0.425
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 2565.0,
+   "end": 2602.0,
+   "planted": false,
+   "conf": 0.364
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 2602.0,
+   "end": 2628.0,
+   "planted": false,
+   "conf": 0.397
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 2628.0,
+   "end": 2696.0,
+   "planted": false,
+   "conf": 0.342
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 2696.0,
+   "end": 2777.0,
+   "planted": false,
+   "conf": 0.356
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 2777.0,
+   "end": 2830.0,
+   "planted": false,
+   "conf": 0.364
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 2830.0,
+   "end": 2889.0,
+   "planted": false,
+   "conf": 0.581
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 2889.0,
+   "end": 2904.0,
+   "planted": false,
+   "conf": 0.455
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 2904.0,
+   "end": 3452.0,
+   "planted": false,
+   "conf": 0.524
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 3452.0,
+   "end": 3638.0,
+   "planted": false,
+   "conf": 0.589
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 3638.0,
+   "end": 3688.0,
+   "planted": false,
+   "conf": 0.329
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 3688.0,
+   "end": 3705.0,
+   "planted": false,
+   "conf": 0.285
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 3705.0,
+   "end": 3795.0,
+   "planted": false,
+   "conf": 0.489
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 3795.0,
+   "end": 3832.0,
+   "planted": false,
+   "conf": 0.392
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 3832.0,
+   "end": 3861.0,
+   "planted": false,
+   "conf": 0.363
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 3861.0,
+   "end": 3884.0,
+   "planted": false,
+   "conf": 0.374
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 3884.0,
+   "end": 3937.0,
+   "planted": false,
+   "conf": 0.392
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 3937.0,
+   "end": 4132.0,
+   "planted": false,
+   "conf": 0.665
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 4132.0,
+   "end": 4149.0,
+   "planted": false,
+   "conf": 0.288
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 4149.0,
+   "end": 4195.0,
+   "planted": false,
+   "conf": 0.441
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 4195.0,
+   "end": 4583.0,
+   "planted": false,
+   "conf": 0.816
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 4583.0,
+   "end": 4610.0,
+   "planted": false,
+   "conf": 0.365
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 4610.0,
+   "end": 5117.0,
+   "planted": false,
+   "conf": 0.714
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 5117.0,
+   "end": 5142.0,
+   "planted": false,
+   "conf": 0.453
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 5142.0,
+   "end": 5445.0,
+   "planted": false,
+   "conf": 0.766
+  },
+  {
+   "phase": "Preparation",
+   "start": 5445.0,
+   "end": 5460.0,
+   "planted": false,
+   "conf": 0.63
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 5460.0,
+   "end": 5514.0,
+   "planted": false,
+   "conf": 0.675
+  },
+  {
+   "phase": "Preparation",
+   "start": 5514.0,
+   "end": 5559.0,
+   "planted": false,
+   "conf": 0.623
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 5559.0,
+   "end": 5617.0,
+   "planted": false,
+   "conf": 0.629
+  },
+  {
+   "phase": "Preparation",
+   "start": 5617.0,
+   "end": 5635.0,
+   "planted": false,
+   "conf": 0.471
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 5635.0,
+   "end": 5657.0,
+   "planted": false,
+   "conf": 0.458
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 5657.0,
+   "end": 5720.0,
+   "planted": false,
+   "conf": 0.303
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 5720.0,
+   "end": 5742.0,
+   "planted": false,
+   "conf": 0.442
+  },
+  {
+   "phase": "Preparation",
+   "start": 5742.0,
+   "end": 5770.0,
+   "planted": false,
+   "conf": 0.293
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 5770.0,
+   "end": 5792.0,
+   "planted": false,
+   "conf": 0.274
+  },
+  {
+   "phase": "Preparation",
+   "start": 5792.0,
+   "end": 5809.0,
+   "planted": false,
+   "conf": 0.309
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 5809.0,
+   "end": 5833.0,
+   "planted": false,
+   "conf": 0.44
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 5833.0,
+   "end": 5883.0,
+   "planted": false,
+   "conf": 0.352
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 5883.0,
+   "end": 5901.0,
+   "planted": false,
+   "conf": 0.402
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 5901.0,
+   "end": 5965.0,
+   "planted": false,
+   "conf": 0.514
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 5965.0,
+   "end": 5993.04,
+   "planted": false,
+   "conf": 0.448
+  }
+ ],
+ "duration_shown": 5993.04,
+ "frame_log": {
+  "n_frames": 32,
+  "width": 448,
+  "clipping_frames": 5,
+  "times": [
+   10.0,
+   30.0,
+   50.0,
+   70.0,
+   362.24,
+   926.72,
+   1491.24,
+   2055.72,
+   2620.24,
+   3184.72,
+   3534.4,
+   3669.2,
+   3804.0,
+   3938.8,
+   4073.6,
+   4273.6,
+   4538.8,
+   4804.0,
+   5069.2,
+   5334.4,
+   5474.36,
+   5489.12,
+   5503.84,
+   5518.6,
+   5559.84,
+   5627.6,
+   5695.36,
+   5763.12,
+   5821.48,
+   5870.48,
+   5919.52,
+   5968.52
+  ]
+ },
+ "seconds_total": 124.85,
+ "s6_version": "s6-v1"
+}

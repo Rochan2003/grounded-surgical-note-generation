@@ -1,0 +1,107 @@
+{
+ "note_file": "A/S6w/video80.json",
+ "input_hash": "cf220e47fc787dae",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The grasper and forceps are used to manipulate the gallbladder"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The grasper and cautery device are used to dissect and coagulate tissue in the liver"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The grasper and specimen bag are used to grasp and manipulate the gallbladder"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The hook is used to dissect and remove the gallbladder from the liver"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Sponge and forceps are used to handle the gallbladder"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Sponge and forceps are used to clean the surgical field"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Forceps and scissors are used to dissect and remove the gallbladder"
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder"
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "other"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "sponge",
+    "name": "other"
+   },
+   {
+    "said": "suction device",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 1,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The grasper and forceps are used to manipulate the gallbladder\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The grasper and cautery device are used to dissect and coagulate tissue in the liver\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The grasper and specimen bag are used to grasp and manipulate the gallbladder\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The hook is used to dissect and remove the gallbladder from the liver\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Sponge and forceps are used to handle the gallbladder\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Sponge and forceps are used to clean the surgical field\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Forceps and scissors are used to dissect and remove the gallbladder\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder\"\n  },\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"other\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"sponge\", \"name\": \"other\"},\n    {\"said\": \"suction device\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 850,
+   "generation_tokens": 499,
+   "seconds": 20.2,
+   "peak_memory_gb": 5.31,
+   "hit_cap": false
+  }
+ ]
+}

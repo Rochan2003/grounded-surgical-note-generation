@@ -1,0 +1,91 @@
+{
+ "note_file": "B/S6r/video57.json",
+ "input_hash": "8b576480cd9b52cb",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being handled, and instruments such as a bipolar forceps, scissors, and grasper are visible."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "A grasping forceps and a hook are used to manipulate and dissect the gallbladder."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Surgical scissors and bipolar forceps are used to dissect and ligate the gallbladder."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Sponge, forceps, and specimen bag are visible, indicating the gallbladder is being removed."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "A grasping forceps is used to grasp the gallbladder."
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "sponge",
+    "name": "other"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being handled, and instruments such as a bipolar forceps, scissors, and grasper are visible.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"A grasping forceps and a hook are used to manipulate and dissect the gallbladder.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Surgical scissors and bipolar forceps are used to dissect and ligate the gallbladder.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Sponge, forceps, and specimen bag are visible, indicating the gallbladder is being removed.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"A grasping forceps is used to grasp the gallbladder.\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"sponge\", \"name\": \"other\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 697,
+   "generation_tokens": 431,
+   "seconds": 17.65,
+   "peak_memory_gb": 5.31,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "note_file": "E/S6w/video68.json",
+ "input_hash": "1561512ea4fdf9d0",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Surgical scissors and forceps are used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Bipolar forceps and scissors are being used to dissect and ligate the gallbladder."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The image shows a cholecystectomy in progress, with the gallbladder being removed."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Surgical scissors and forceps are visible, cutting and dissecting the gallbladder."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Surgical scissors and forceps are visible, cutting and dissecting the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Irrigating and dissecting the gallbladder."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Specimen bag, forceps, and tissue being removed."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Bipolar forceps, scissors, and specimen bag. Tissue being dissected."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Forceps and scissors are visible. They are being used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The image shows a view of the gallbladder during a laparoscopic cholecystectomy. The tissue being removed is the gallbladder."
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "suction device",
+    "name": "other"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible.",
+   "insufflation_pressure": "Not visible.",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 1,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Surgical scissors and forceps are used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Bipolar forceps and scissors are being used to dissect and ligate the gallbladder.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The image shows a cholecystectomy in progress, with the gallbladder being removed.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Surgical scissors and forceps are visible, cutting and dissecting the gallbladder.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Surgical scissors and forceps are visible, cutting and dissecting the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Irrigating and dissecting the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Specimen bag, forceps, and tissue being removed.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Bipolar forceps, scissors, and specimen bag. Tissue being dissected.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Forceps and scissors are visible. They are being used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The image shows a view of the gallbladder during a laparoscopic cholecystectomy. The tissue being removed is the gallbladder.\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"suction device\", \"name\": \"other\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible.\",\n    \"insufflation_pressure\": \"Not visible.\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 924,
+   "generation_tokens": 541,
+   "seconds": 21.75,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

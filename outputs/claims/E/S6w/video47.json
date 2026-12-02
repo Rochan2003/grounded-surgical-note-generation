@@ -1,0 +1,103 @@
+{
+ "note_file": "E/S6w/video47.json",
+ "input_hash": "f2646f8fea196acf",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Procedure Steps in Order (with approximate times)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Procedure Steps in Order (with approximate times)"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Procedure Steps in Order (with approximate times)"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Procedure Steps in Order (with approximate times)"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Procedure Steps in Order (with approximate times)"
+   },
+   {
+    "step": "other",
+    "quote": "Procedure Steps in Order (with approximate times)"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Procedure Steps in Order (with approximate times)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Procedure Steps in Order (with approximate times)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Procedure Steps in Order (with approximate times)"
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "Surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Karl Storz instrument",
+    "name": "other"
+   },
+   {
+    "said": "Bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Suction device",
+    "name": "other"
+   },
+   {
+    "said": "Hook",
+    "name": "hook"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible.",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 1,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Procedure Steps in Order (with approximate times)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Procedure Steps in Order (with approximate times)\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Procedure Steps in Order (with approximate times)\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Procedure Steps in Order (with approximate times)\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Procedure Steps in Order (with approximate times)\"},\n    {\"step\": \"other\", \"quote\": \"Procedure Steps in Order (with approximate times)\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Procedure Steps in Order (with approximate times)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Procedure Steps in Order (with approximate times)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Procedure Steps in Order (with approximate times)\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"Surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Karl Storz instrument\", \"name\": \"other\"},\n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Grasper\", \"name\": \"grasper\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Suction device\", \"name\": \"other\"},\n    {\"said\": \"Hook\", \"name\": \"hook\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible.\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 465,
+   "generation_tokens": 431,
+   "seconds": 16.7,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

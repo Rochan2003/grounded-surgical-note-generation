@@ -1,0 +1,79 @@
+{
+ "note_file": "C/S6r/video42.json",
+ "input_hash": "88df3908e71cf7fd",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being removed, and various instruments such as bipolar forceps, scissors, and a grasper are used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected from the liver using various instruments like scissors, forceps, and a grasper."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected and removed, with the use of a hook, scissors, forceps, and a specimen bag."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being handled and placed into a specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area is being cleaned and coagulated, with the use of scissors and forceps."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being retracted using a grasper and a hook."
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being removed, and various instruments such as bipolar forceps, scissors, and a grasper are used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being dissected from the liver using various instruments like scissors, forceps, and a grasper.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is being dissected and removed, with the use of a hook, scissors, forceps, and a specimen bag.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being handled and placed into a specimen bag.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The area is being cleaned and coagulated, with the use of scissors and forceps.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is being retracted using a grasper and a hook.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"silent\",\n    \"quote\": \"\"\n  },\n  \"tools\": [\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 689,
+   "generation_tokens": 407,
+   "seconds": 16.22,
+   "peak_memory_gb": 5.31,
+   "hit_cap": false
+  }
+ ]
+}

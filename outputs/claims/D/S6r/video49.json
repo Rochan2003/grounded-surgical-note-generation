@@ -1,0 +1,103 @@
+{
+ "note_file": "D/S6r/video49.json",
+ "input_hash": "3dd111f8ed483e14",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is identified and dissected. Forceps and scissors are used to remove the gallbladder"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is dissected and removed. Surgical scissors and forceps are used"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected and removed. The Versaseal device is used for sealing blood vessels"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged in a specimen bag. Forceps and a specimen bag are used"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgical site is cleaned and coagulated. Bipolar forceps, scissors, and a grasper are used"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted. A trocar is used to access the gallbladder"
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder is removed."
+   },
+   {
+    "step": "other",
+    "quote": "The surgical site is cleaned and coagulated."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder is retracted."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder is dissected and removed. The Versaseal device is used for sealing blood vessels"
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "grasper"
+   },
+   {
+    "said": "surgical scissors",
+    "name": "grasper"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Versaseal device",
+    "name": "other"
+   },
+   {
+    "said": "trocar",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is identified and dissected. Forceps and scissors are used to remove the gallbladder\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is dissected and removed. Surgical scissors and forceps are used\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is dissected and removed. The Versaseal device is used for sealing blood vessels\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is packaged in a specimen bag. Forceps and a specimen bag are used\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgical site is cleaned and coagulated. Bipolar forceps, scissors, and a grasper are used\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is retracted. A trocar is used to access the gallbladder\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder is removed.\"},\n    {\"step\": \"other\", \"quote\": \"The surgical site is cleaned and coagulated.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder is retracted.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder is dissected and removed. The Versaseal device is used for sealing blood vessels\"},\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"grasper\"},\n    {\"said\": \"surgical scissors\", \"name\": \"grasper\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Versaseal device\", \"name\": \"other\"},\n    {\"said\": \"trocar\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 816,
+   "generation_tokens": 516,
+   "seconds": 20.57,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

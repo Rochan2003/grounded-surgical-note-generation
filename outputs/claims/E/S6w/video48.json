@@ -1,0 +1,103 @@
+{
+ "note_file": "E/S6w/video48.json",
+ "input_hash": "25529c592c0f49a2",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Forceps and scissors are used to dissect and remove the gallbladder (F1, F4)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder (F5, F6, F7, F9)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Bipolar, scissors, and grasper are visible, dissecting and removing the gallbladder (F10)"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder (F11, F12, F13, F14)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Forceps are used to grasp the gallbladder (F15, F16)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Specimen bag, tissue being removed from the gallbladder, clip applier on gallbladder tissue, grasping forceps (F17, F18, F19)"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Bipolar forceps, scissors, and grasper are visible, dissecting and removing the gallbladder (F20)"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Grasper and hook are used to manipulate the gallbladder (F21, F22, F23, F24)"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Surgical scissors and forceps are visible, dissecting and ligating the gallbladder (F25, F26, F27, F28, F29)"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Irrigator and specimen bag; removing gallbladder (F30, F31, F32)"
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder (F11, F12, F13, F14)"
+  },
+  "tools": [
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "Hook",
+    "name": "hook"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Clip applier",
+    "name": "clipper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible.",
+   "insufflation_pressure": "Not visible.",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 1,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Forceps and scissors are used to dissect and remove the gallbladder (F1, F4)\"}, \n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder (F5, F6, F7, F9)\"}, \n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Bipolar, scissors, and grasper are visible, dissecting and removing the gallbladder (F10)\"}, \n    {\"step\": \"Clipping and cutting\", \"quote\": \"Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder (F11, F12, F13, F14)\"}, \n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Forceps are used to grasp the gallbladder (F15, F16)\"}, \n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Specimen bag, tissue being removed from the gallbladder, clip applier on gallbladder tissue, grasping forceps (F17, F18, F19)\"}, \n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Bipolar forceps, scissors, and grasper are visible, dissecting and removing the gallbladder (F20)\"}, \n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Grasper and hook are used to manipulate the gallbladder (F21, F22, F23, F24)\"}, \n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Surgical scissors and forceps are visible, dissecting and ligating the gallbladder (F25, F26, F27, F28, F29)\"}, \n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Irrigator and specimen bag; removing gallbladder (F30, F31, F32)\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder (F11, F12, F13, F14)\"},\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"}, \n    {\"said\": \"Scissors\", \"name\": \"scissors\"}, \n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"}, \n    {\"said\": \"Grasper\", \"name\": \"grasper\"}, \n    {\"said\": \"Hook\", \"name\": \"hook\"}, \n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"}, \n    {\"said\": \"Clip applier\", \"name\": \"clipper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible.\",\n    \"insufflation_pressure\": \"Not visible.\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 907,
+   "generation_tokens": 683,
+   "seconds": 27.24,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

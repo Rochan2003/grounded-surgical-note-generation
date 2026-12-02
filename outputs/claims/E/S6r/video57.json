@@ -1,0 +1,123 @@
+{
+ "note_file": "E/S6r/video57.json",
+ "input_hash": "9b198753cebb0e53",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Sponge and forceps are visible, likely handling the gallbladder"
+   },
+   {
+    "step": "Preparation",
+    "quote": "Bipolar, scissors, and grasper are visible, dissecting and removing the gallbladder"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Clipping and cutting are performed"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Clipping and cutting are performed"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Clipping and cutting are performed"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Endoscopic instrument, possibly a grasping forceps, manipulating the gallbladder"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Gallbladder is packaged"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning and coagulation are performed"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Gallbladder is packaged"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Gallbladder is retracted"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Gallbladder is packaged"
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Clipping and cutting are performed"
+  },
+  "tools": [
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "other"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 1,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Sponge and forceps are visible, likely handling the gallbladder\"},\n    {\"step\": \"Preparation\", \"quote\": \"Bipolar, scissors, and grasper are visible, dissecting and removing the gallbladder\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Clipping and cutting are performed\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Clipping and cutting are performed\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Clipping and cutting are performed\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Endoscopic instrument, possibly a grasping forceps, manipulating the gallbladder\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Gallbladder is packaged\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Cleaning and coagulation are performed\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Gallbladder is packaged\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Gallbladder is retracted\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Gallbladder is packaged\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Clipping and cutting are performed\"},\n  \"tools\": [\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 1062,
+   "generation_tokens": 649,
+   "seconds": 26.51,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

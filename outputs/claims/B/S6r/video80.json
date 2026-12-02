@@ -1,0 +1,99 @@
+{
+ "note_file": "B/S6r/video80.json",
+ "input_hash": "50901cb784b0011e",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The grasper and forceps are used to manipulate the gallbladder"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The grasper and cautery device are used to dissect and coagulate tissue in the liver"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "A hook is used to dissect and remove the gallbladder"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Sponge and forceps are visible, handling the gallbladder"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "A surgical instrument, possibly a hook or clip applier, is used on the gallbladder tissue"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The instrument appears to be a trocar, used to access the abdominal cavity"
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The grasper and cautery device are used to dissect and coagulate tissue in the liver"
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "sponge",
+    "name": "other"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "trocar",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The grasper and forceps are used to manipulate the gallbladder\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The grasper and cautery device are used to dissect and coagulate tissue in the liver\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"A hook is used to dissect and remove the gallbladder\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Sponge and forceps are visible, handling the gallbladder\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"A surgical instrument, possibly a hook or clip applier, is used on the gallbladder tissue\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The instrument appears to be a trocar, used to access the abdominal cavity\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The grasper and cautery device are used to dissect and coagulate tissue in the liver\"\n  },\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"sponge\", \"name\": \"other\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"trocar\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 813,
+   "generation_tokens": 466,
+   "seconds": 18.7,
+   "peak_memory_gb": 5.31,
+   "hit_cap": false
+  }
+ ]
+}

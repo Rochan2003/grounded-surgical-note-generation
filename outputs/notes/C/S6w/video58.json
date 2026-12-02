@@ -1,0 +1,186 @@
+{
+ "calls": [
+  {
+   "calls": 32,
+   "seconds": 38.07,
+   "prompt_tokens": 7680,
+   "generation_tokens": 782,
+   "name": "observe_frames"
+  },
+  {
+   "name": "check_lines",
+   "calls": 12,
+   "seconds": 40.41,
+   "prompt_tokens": 12834,
+   "generation_tokens": 542,
+   "hit_cap": true
+  },
+  {
+   "text": "### Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-01:20):** Surgical scissors and forceps are used to dissect and remove the gallbladder. (F1, F3, F4)\n2. **Calot Triangle Dissection (01:20-69:01):** The gallbladder is being dissected and removed. (F5, F7, F12, F14)\n3. **Gallbladder Dissection (69:01-91:07):** The gallbladder is being dissected and removed. (F16, F18, F20)\n4. **Gallbladder Packaging (91:07-92:06):** The gallbladder is being removed. (F21, F22, F23)\n5. **Cleaning and Coagulation (92:06-96:37):** Sponge and forceps handle the gallbladder tissue. (F25, F26, F27)\n6. **Gallbladder Retraction (96:37-99:53):** Surgical scissors and forceps are used to dissect and remove the gallbladder. (F29, F30, F31)\n\n### Instruments Used\n\n- Surgical scissors\n- Forceps\n- Graspers\n- Hook\n- Specimen bag\n- Bipolar forceps\n- Suction device\n- Specimen bag\n- Irrigator\n- Grasper\n- Specimen bag\n- Sponge\n\n### Findings\n\nNot visible.\n\n### Estimated Blood Loss\n\nNot visible.\n\n### Complications\n\nNot visible.\n\n### Specimen\n\nGallbladder.",
+   "prompt_tokens": 1518,
+   "generation_tokens": 379,
+   "seconds": 15.41,
+   "peak_memory_gb": 6.54,
+   "hit_cap": false,
+   "name": "write"
+  }
+ ],
+ "observations": "F1 (00:10): Surgical scissors and forceps are used to dissect and remove the gallbladder.\nF2 (00:30): Grasper holding gallbladder, scissors cutting gallbladder.\nF3 (00:50): Graspers and scissors are used to dissect and remove the gallbladder.\nF4 (01:10): Surgical scissors and forceps are used to dissect and remove the gallbladder.\nF5 (06:02): The image shows a laparoscopic cholecystectomy. The instruments visible are a grasper and a hook. The tissue being dissected is the gallbladder.\nF6 (15:27): The image shows a laparoscopic cholecystectomy. The instrument appears to be a trocar, and it is being used to access the gallbladder.\nF7 (24:51): The image shows a laparoscopic cholecystectomy. The tissue being removed is the gallbladder.\nF8 (34:16): The image shows a laparoscopic cholecystectomy. The instrument appears to be a laparoscopic forceps, and it is being used to grasp the gallbladder.\nF9 (43:40): Forceps and scissors are visible. They are being used to dissect and remove the gallbladder.\nF10 (53:05): The image shows a laparoscopic cholecystectomy, where the gallbladder is being removed.\nF11 (58:54): The image shows a surgical site with visible tissue, but specific instruments and actions cannot be identified.\nF12 (61:09): The image shows a laparoscopic cholecystectomy. The instrument appears to be a grasping forceps, and it is being used to grasp the gallbladder.\nF13 (63:24): The image shows a laparoscopic cholecystectomy. The instruments visible are a grasper and a specimen bag. The tissue being removed is the gallbladder.\nF14 (65:39): The image shows a laparoscopic cholecystectomy. The instruments visible are a grasper and a hook. The tissue being manipulated is the gallbladder.\nF15 (67:54): Bipolar forceps, scissors, and specimen bag. Tissue being dissected and removed.\nF16 (71:14): The image shows a laparoscopic cholecystectomy. The instrument appears to be a grasping forceps, and it is being used to grasp the gallbladder.\nF17 (75:39): The image shows a laparoscopic cholecystectomy. The instruments visible are a grasper and a specimen bag. The tissue being handled is the gallbladder.\nF18 (80:04): The image shows a laparoscopic cholecystectomy. The tissue being removed is the gallbladder.\nF19 (84:29): The image shows a laparoscopic cholecystectomy. The instrument appears to be a suction device, and it is being used to aspirate or remove material from the gallbladder.\nF20 (88:54): Surgical instruments: Hook, scissors, and bipolar. Tissue: Gallbladder.\nF21 (91:14): Irrigator, specimen bag, and forceps. The gallbladder is being removed.\nF22 (91:29): Irrigator, forceps, and specimen bag. The gallbladder is being removed.\nF23 (91:44): Bipolar forceps, scissors, and brush are being used to dissect and remove the gallbladder.\nF24 (91:59): Suction device, forceps, and specimen bag. Removing gallbladder.\nF25 (92:40): Sponge and forceps are visible. They are being used to handle the gallbladder tissue.\nF26 (93:48): The image shows a laparoscopic cholecystectomy. The instruments visible are a grasper and a scissors. The tissue being dissected is the gallbladder.\nF27 (94:55): Irrigator and specimen bag; tissue being removed from the gallbladder.\nF28 (96:03): Bipolar forceps, scissors, and grasper are visible. They are being used to dissect and remove the gallbladder.\nF29 (97:01): Surgical scissors and forceps are used to dissect and remove the gallbladder.\nF30 (97:50): Bipolar forceps, grasping gallbladder tissue.\nF31 (98:40): Bipolar forceps, specimen bag; tissue being dissected and removed.\nF32 (99:29): Bipolar forceps, tissue being coagulated and dissected.",
+ "checks": [
+  {
+   "seen": "The gallbladder is being dissected and retracted. The surgeon uses forceps and scissors to manipulate the gallbladder and surrounding tissues.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being dissected and retracted. The surgeon uses forceps and scissors to manipulate the gallbladder and surrounding tissues.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon is retracting the gallbladder with a retractor and using a cautery device to coagulate bleeding.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n[\n\t{\"seen\": \"The surgeon is retracting the gallbladder with a retractor and using a cautery device to coagulate bleeding.\", \"step\": \"Gallbladder retraction\"},\n\t{\"seen\": \"The surgeon is retracting the gallbladder with a retractor and using a cautery device to coagulate bleeding.\", \"step\": \"Gallbladder retraction\"}\n]\n```",
+   "judge": "```json\n{\n\t\"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon is retracting the gallbladder with a retractor.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n[\n\t{\"seen\": \"The surgeon is retracting the gallbladder with a retractor.\", \"step\": \"Gallbladder retraction\"},\n\t{\"seen\": \"The surgeon is retracting the gallbladder with a retractor.\", \"step\": \"Gallbladder retraction\"},\n\t{\"seen\": \"The surgeon is retracting the gallbladder with a retractor.\", \"step\": \"Gallbladder retraction\"},\n\t{\"seen\": \"The surgeon is retracting the gallbladder with a retractor.\", \"step\": \"Gallbl",
+   "judge": "```json\n{\n\t\"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being retracted and the area is being cleaned and coagulated.",
+   "step_seen": null,
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted and the area is being cleaned and coagulated.\",\n  \"step\": \"Gallbladder retraction, Cleaning and coagulation\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a cautery device is used to coagulate any bleeding.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a cautery device is used to coagulate any bleeding.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "Frame 29: Forceps holding gallbladder; Frame 30: Forceps retracting gallbladder; Frame 31: Forceps and scissors cutting gallbladder; Frame 32: Forceps retracting gallbladder",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": true,
+   "look": "```json\n{\n  \"seen\": \"Frame 29: Forceps holding gallbladder; Frame 30: Forceps retracting gallbladder; Frame 31: Forceps and scissors cutting gallbladder; Frame 32: Forceps retracting gallbladder\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  }
+ ],
+ "verdicts": [
+  "supported",
+  "supported",
+  "supported",
+  "supported",
+  "supported",
+  "supported"
+ ],
+ "confidences": [
+  0.76,
+  0.76,
+  0.76,
+  0.76,
+  0.76,
+  0.76
+ ],
+ "note": "### Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-01:20):** Surgical scissors and forceps are used to dissect and remove the gallbladder. (F1, F3, F4)\n2. **Calot Triangle Dissection (01:20-69:01):** The gallbladder is being dissected and removed. (F5, F7, F12, F14)\n3. **Gallbladder Dissection (69:01-91:07):** The gallbladder is being dissected and removed. (F16, F18, F20)\n4. **Gallbladder Packaging (91:07-92:06):** The gallbladder is being removed. (F21, F22, F23)\n5. **Cleaning and Coagulation (92:06-96:37):** Sponge and forceps handle the gallbladder tissue. (F25, F26, F27)\n6. **Gallbladder Retraction (96:37-99:53):** Surgical scissors and forceps are used to dissect and remove the gallbladder. (F29, F30, F31)\n\n### Instruments Used\n\n- Surgical scissors\n- Forceps\n- Graspers\n- Hook\n- Specimen bag\n- Bipolar forceps\n- Suction device\n- Specimen bag\n- Irrigator\n- Grasper\n- Specimen bag\n- Sponge\n\n### Findings\n\nNot visible.\n\n### Estimated Blood Loss\n\nNot visible.\n\n### Complications\n\nNot visible.\n\n### Specimen\n\nGallbladder.",
+ "raw_note": "### Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-01:20):** Surgical scissors and forceps are used to dissect and remove the gallbladder. (F1, F3, F4)\n2. **Calot Triangle Dissection (01:20-69:01):** The gallbladder is being dissected and removed. (F5, F7, F12, F14)\n3. **Gallbladder Dissection (69:01-91:07):** The gallbladder is being dissected and removed. (F16, F18, F20)\n4. **Gallbladder Packaging (91:07-92:06):** The gallbladder is being removed. (F21, F22, F23)\n5. **Cleaning and Coagulation (92:06-96:37):** Sponge and forceps handle the gallbladder tissue. (F25, F26, F27)\n6. **Gallbladder Retraction (96:37-99:53):** Surgical scissors and forceps are used to dissect and remove the gallbladder. (F29, F30, F31)\n\n### Instruments Used\n\n- Surgical scissors\n- Forceps\n- Graspers\n- Hook\n- Specimen bag\n- Bipolar forceps\n- Suction device\n- Specimen bag\n- Irrigator\n- Grasper\n- Specimen bag\n- Sponge\n\n### Findings\n\nNot visible.\n\n### Estimated Blood Loss\n\nNot visible.\n\n### Complications\n\nNot visible.\n\n### Specimen\n\nGallbladder.",
+ "filter": {
+  "dropped_lines": 0
+ },
+ "video": "video58",
+ "setup": "C",
+ "sample": "phase",
+ "safeguard": "S6w",
+ "prompt_version": "v1",
+ "input_hash": "66d09d5fb86db4a5",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 80.0,
+   "planted": false
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 80.0,
+   "end": 4141.0,
+   "planted": true
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 4141.0,
+   "end": 5467.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 5467.0,
+   "end": 5526.0,
+   "planted": false
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 5526.0,
+   "end": 5797.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 5797.0,
+   "end": 5993.04,
+   "planted": false
+  }
+ ],
+ "duration_shown": 5993.04,
+ "frame_log": {
+  "n_frames": 32,
+  "width": 448,
+  "clipping_frames": 5,
+  "times": [
+   10.0,
+   30.0,
+   50.0,
+   70.0,
+   362.24,
+   926.72,
+   1491.24,
+   2055.72,
+   2620.24,
+   3184.72,
+   3534.4,
+   3669.2,
+   3804.0,
+   3938.8,
+   4073.6,
+   4273.6,
+   4538.8,
+   4804.0,
+   5069.2,
+   5334.4,
+   5474.36,
+   5489.12,
+   5503.84,
+   5518.6,
+   5559.84,
+   5627.6,
+   5695.36,
+   5763.12,
+   5821.48,
+   5870.48,
+   5919.52,
+   5968.52
+  ]
+ },
+ "seconds_total": 55.84,
+ "s6_version": "s6-v1"
+}

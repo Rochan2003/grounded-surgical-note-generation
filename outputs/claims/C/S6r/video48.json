@@ -1,0 +1,79 @@
+{
+ "note_file": "C/S6r/video48.json",
+ "input_hash": "0d38a380dea816e3",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "preparing the area for the operation"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "dissect and remove the gallbladder"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "dissect and remove the gallbladder"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "cleaning and coagulating the area"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "retracting the gallbladder"
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "sponge",
+    "name": "other"
+   },
+   {
+    "said": "clipper",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"preparing the area for the operation\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"dissect and remove the gallbladder\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"dissect and remove the gallbladder\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"cleaning and coagulating the area\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"retracting the gallbladder\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"sponge\", \"name\": \"other\"},\n    {\"said\": \"clipper\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 601,
+   "generation_tokens": 305,
+   "seconds": 12.32,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

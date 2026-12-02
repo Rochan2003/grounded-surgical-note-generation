@@ -1,0 +1,103 @@
+{
+ "note_file": "E/S6r/video80.json",
+ "input_hash": "a1a6d05ae97188e6",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The image shows a grasper and forceps, likely used to manipulate the gallbladder during a laparoscopic cholecystectomy."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Grasper and scissors are visible. They are being used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Suction device is being used to aspirate bile from the gallbladder."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The instruments visible are a grasper and a specimen bag."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The instruments visible are a hook and a specimen bag."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Sponge and forceps are visible."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The instrument appears to be a laparoscopic forceps, and it is being used to grasp the gallbladder."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The instruments visible are forceps and scissors."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The instruments visible are a grasper and a hook."
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "sponge",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The image shows a grasper and forceps, likely used to manipulate the gallbladder during a laparoscopic cholecystectomy.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Grasper and scissors are visible. They are being used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Suction device is being used to aspirate bile from the gallbladder.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The instruments visible are a grasper and a specimen bag.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The instruments visible are a hook and a specimen bag.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Sponge and forceps are visible.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The instrument appears to be a laparoscopic forceps, and it is being used to grasp the gallbladder.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The instruments visible are forceps and scissors.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The instruments visible are a grasper and a hook.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"silent\",\n    \"quote\": \"\"\n  },\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"sponge\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 914,
+   "generation_tokens": 500,
+   "seconds": 20.43,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

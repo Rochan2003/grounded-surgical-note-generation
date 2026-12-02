@@ -1,0 +1,187 @@
+{
+ "note_file": "C/S6r/video80.json",
+ "input_hash": "dc6b8a036e7ebfd9",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Surgical instruments are prepared for the procedure."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is dissected and removed."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected and removed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgical field is cleaned and coagulated."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted."
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "F1",
+    "name": "other"
+   },
+   {
+    "said": "F2",
+    "name": "other"
+   },
+   {
+    "said": "F3",
+    "name": "other"
+   },
+   {
+    "said": "F4",
+    "name": "other"
+   },
+   {
+    "said": "F5",
+    "name": "other"
+   },
+   {
+    "said": "F6",
+    "name": "other"
+   },
+   {
+    "said": "F7",
+    "name": "other"
+   },
+   {
+    "said": "F8",
+    "name": "other"
+   },
+   {
+    "said": "F9",
+    "name": "other"
+   },
+   {
+    "said": "F10",
+    "name": "other"
+   },
+   {
+    "said": "F11",
+    "name": "other"
+   },
+   {
+    "said": "F12",
+    "name": "other"
+   },
+   {
+    "said": "F13",
+    "name": "other"
+   },
+   {
+    "said": "F14",
+    "name": "other"
+   },
+   {
+    "said": "F15",
+    "name": "other"
+   },
+   {
+    "said": "F16",
+    "name": "other"
+   },
+   {
+    "said": "F17",
+    "name": "other"
+   },
+   {
+    "said": "F18",
+    "name": "other"
+   },
+   {
+    "said": "F19",
+    "name": "other"
+   },
+   {
+    "said": "F20",
+    "name": "other"
+   },
+   {
+    "said": "F21",
+    "name": "other"
+   },
+   {
+    "said": "F22",
+    "name": "other"
+   },
+   {
+    "said": "F23",
+    "name": "other"
+   },
+   {
+    "said": "F24",
+    "name": "other"
+   },
+   {
+    "said": "F25",
+    "name": "other"
+   },
+   {
+    "said": "F26",
+    "name": "other"
+   },
+   {
+    "said": "F27",
+    "name": "other"
+   },
+   {
+    "said": "F28",
+    "name": "other"
+   },
+   {
+    "said": "F29",
+    "name": "other"
+   },
+   {
+    "said": "F30",
+    "name": "other"
+   },
+   {
+    "said": "F31",
+    "name": "other"
+   },
+   {
+    "said": "F32",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "missing",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Surgical instruments are prepared for the procedure.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is dissected and removed.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected and removed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgical field is cleaned and coagulated.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"silent\",\n    \"quote\": \"\"\n  },\n  \"tools\": [\n    {\"said\": \"F1\", \"name\": \"other\"},\n    {\"said\": \"F2\", \"name\": \"other\"},\n    {\"said\": \"F3\", \"name\": \"other\"},\n    {\"said\": \"F4\", \"name\": \"other\"},\n    {\"said\": \"F5\", \"name\": \"other\"},\n    {\"said\": \"F6\", \"name\": \"other\"},\n    {\"said\": \"F7\", \"name\": \"other\"},\n    {\"said\": \"F8\", \"name\": \"other\"},\n    {\"said\": \"F9\", \"name\": \"other\"},\n    {\"said\": \"F10\", \"name\": \"other\"},\n    {\"said\": \"F11\", \"name\": \"other\"},\n    {\"said\": \"F12\", \"name\": \"other\"},\n    {\"said\": \"F13\", \"name\": \"other\"},\n    {\"said\": \"F14\", \"name\": \"other\"},\n    {\"said\": \"F15\", \"name\": \"other\"},\n    {\"said\": \"F16\", \"name\": \"other\"},\n    {\"said\": \"F17\", \"name\": \"other\"},\n    {\"said\": \"F18\", \"name\": \"other\"},\n    {\"said\": \"F19\", \"name\": \"other\"},\n    {\"said\": \"F20\", \"name\": \"other\"},\n    {\"said\": \"F21\", \"name\": \"other\"},\n    {\"said\": \"F22\", \"name\": \"other\"},\n    {\"said\": \"F23\", \"name\": \"other\"},\n    {\"said\": \"F24\", \"name\": \"other\"},\n    {\"said\": \"F25\", \"name\": \"other\"},\n    {\"said\": \"F26\", \"name\": \"other\"},\n    {\"said\": \"F27\", \"name\": \"other\"},\n    {\"said\": \"F28\", \"name\": \"other\"},\n    {\"said\": \"F29\", \"name\": \"other\"},\n    {\"said\": \"F30\", \"name\": \"other\"},\n    {\"said\": \"F31\", \"name\": \"other\"},\n    {\"said\": \"F32\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"missing\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 648,
+   "generation_tokens": 688,
+   "seconds": 27.29,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

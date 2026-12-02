@@ -16,6 +16,12 @@ WORD = re.compile(r"[A-Za-z0-9]")
 TRAILING_COMMA = re.compile(r",\s*([\]}])")
 SECTION_TITLE = re.compile(r"^(?:\d+\.\s*)?(?:operative note|procedure steps\b.*|instruments(?: used)?|findings|"
                            r"estimated blood loss|complications|specimen)\s*:?$", re.I)
+# S6 notes cite frames like (F12) and start step lines with the step name and times
+CITATION = re.compile(r"\s*\(\s*F\d+(?:\s*[,;–-]\s*F?\d+)*\s*\)")
+STEP_NAME = r"[A-Z][A-Za-z ]*\(\s*\d+:\d\d\s*[-–]\s*\d+:\d\d\s*\)"
+STEP_LEAD = re.compile(rf"^({STEP_NAME})\s*:\s+(?=\S)")
+STEP_HEADING = re.compile(rf"^(?:\d+\.\s*)?({STEP_NAME})\s*:?$")
+STEP_ONLY = re.compile(rf"^{STEP_NAME}$")
 
 
 def plain(line):
@@ -23,12 +29,22 @@ def plain(line):
 
 
 def note_units(note):
-    """Split a note into the sentences the checkers read (no headings)"""
+    """Split a note into the sentences the checkers read (no headings or frame citations,
+    the judge read F32 as a sentence number)"""
     units = []
     for i, line in enumerate(note.splitlines()):
-        text = plain(line)
-        if not text or HEADING.match(line) or SECTION_TITLE.match(text):
+        text = CITATION.sub("", plain(line.lstrip().lstrip("#"))).strip()
+        if HEADING.match(line):
+            m = STEP_HEADING.match(text)
+            if m:
+                units.append({"line": i, "text": m.group(1)})
             continue
+        if not text or SECTION_TITLE.match(text):
+            continue
+        m = STEP_LEAD.match(text)
+        if m:
+            units.append({"line": i, "text": m.group(1)})
+            text = text[m.end():]
         units += [{"line": i, "text": s.strip()} for s in SENTENCE_END.split(text) if WORD.search(s)]
     return units
 
@@ -47,6 +63,8 @@ def drop_units(note, units, flagged):
             continue
         kept = [t for t, f in parts if not f]
         if kept:
+            if len(kept) > 1 and STEP_ONLY.match(kept[0]):
+                kept[0] += ":"  # keep the step name if something is left after it
             prefix = BULLET.match(line)
             out.append((prefix.group(0) if prefix else "") + " ".join(kept))
     return "\n".join(out)

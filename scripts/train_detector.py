@@ -1,7 +1,7 @@
 """Train the step detector on videos 1-32 and keep the epoch with the lowest validation loss (33-40).
 Fine-tunes ResNet-50 by default, --mode frozen is a logistic regression fallback
 
-python scripts/train_detector.py [--mode frozen] [--epochs N] [--limit N --out DIR for a quick test]
+python scripts/train_detector.py [--mode frozen] [--tools] [--epochs N] [--limit N --out DIR for a quick test]
 """
 import argparse
 import json
@@ -30,8 +30,10 @@ def set_seed(seed):
 
 def finetune(cfg, args, train, val, ckpt_dir, log_dir, log):
     dc, dev = cfg["detector"], get_device()
+    name = "resnet50_tools" if args.tools else "resnet50"
+    log_name = "train_finetune_tools.json" if args.tools else "train_finetune.json"
     w = class_weights(train.labels())
-    net = resnet50().to(dev)
+    net = resnet50(tools=args.tools).to(dev)
     loss_fn = torch.nn.CrossEntropyLoss(weight=torch.tensor(w, dtype=torch.float32, device=dev), reduction="sum")
     opt = torch.optim.AdamW(net.parameters(), lr=dc["lr"], weight_decay=1e-4)
     epochs = args.epochs or dc["epochs"]
@@ -50,16 +52,17 @@ def finetune(cfg, args, train, val, ckpt_dir, log_dir, log):
         sched.step()
         history.append({"epoch": epoch, "offset": sampler.offset(), "n_frames": len(sampler), "train_loss": tr[0],
                         "train_acc": tr[1], "val_loss": va[0], "val_acc": va[1], "val_balanced_acc": va[2],
-                        "seconds": round(time.time() - t)})
+                        "train_tool_loss": tr[3], "val_tool_loss": va[3], "seconds": round(time.time() - t)})
         if best is None or va[0] < history[best - 1]["val_loss"]:
             best = epoch
-            torch.save(net.state_dict(), ckpt_dir / "resnet50_best.pt")
-        save(log_dir / "train_finetune.json", {"mode": "finetune", "settings": dc, "class_weights": w.tolist(),
-                                              "n_train": len(train), "n_val": len(val),
-                                              "best_epoch": best, "history": history})
+            torch.save(net.state_dict(), ckpt_dir / f"{name}_best.pt")
+        save(log_dir / log_name, {"mode": "finetune", "tools": args.tools, "settings": dc,
+                                  "class_weights": w.tolist(), "n_train": len(train), "n_val": len(val),
+                                  "best_epoch": best, "history": history})
+        tools = f" | tool loss {tr[3]:.3f} / {va[3]:.3f}" if args.tools else ""
         log(f"epoch {epoch}/{epochs}: train loss {tr[0]:.3f} acc {tr[1]:.3f} | val loss {va[0]:.3f} "
-            f"acc {va[1]:.3f} balanced {va[2]:.3f} | {time.time() - t:.0f} s" + (" *" if best == epoch else ""))
-    log(f"best epoch {best}, saved to {ckpt_dir / 'resnet50_best.pt'}")
+            f"acc {va[1]:.3f} balanced {va[2]:.3f}{tools} | {time.time() - t:.0f} s" + (" *" if best == epoch else ""))
+    log(f"best epoch {best}, saved to {ckpt_dir / f'{name}_best.pt'}")
 
 
 def frozen(cfg, args, train, val, ckpt_dir, log_dir, log):
@@ -102,6 +105,7 @@ def frozen(cfg, args, train, val, ckpt_dir, log_dir, log):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", choices=["finetune", "frozen"], default="finetune")
+    ap.add_argument("--tools", action="store_true", help="also learn which tools are in view (finetune only)")
     ap.add_argument("--epochs", type=int)
     ap.add_argument("--limit", type=int, help="use only the first N frames of each split (quick test)")
     ap.add_argument("--out", help="folder for the model and log instead of the usual ones (quick test)")
@@ -119,10 +123,13 @@ def main():
     ckpt_dir.mkdir(parents=True, exist_ok=True)
     log_dir.mkdir(parents=True, exist_ok=True)
 
-    log = Log(cfg, f"train_{args.mode}")
     tune = args.mode == "finetune"
-    train = Frames(root, splits["train"], train=tune, every=1 if tune else dc["train_every"], limit=args.limit)
-    val = Frames(root, splits["val"], every=dc["val_every"], limit=args.limit)
+    if args.tools and not tune:
+        raise SystemExit("--tools only works with --mode finetune")
+    log = Log(cfg, f"train_{args.mode}" + ("_tools" if args.tools else ""))
+    train = Frames(root, splits["train"], train=tune, every=1 if tune else dc["train_every"], limit=args.limit,
+                   tools=args.tools)
+    val = Frames(root, splits["val"], every=dc["val_every"], limit=args.limit, tools=args.tools)
     log(f"{args.mode}: {len(train)} training frames" + (f" (1/{dc['train_every']} per epoch)" if tune else "")
         + f", {len(val)} validation frames, on {get_device()}")
     (finetune if args.mode == "finetune" else frozen)(cfg, args, train, val, ckpt_dir, log_dir, log)

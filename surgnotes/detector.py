@@ -4,12 +4,13 @@ from pathlib import Path
 
 import numpy as np
 import torch
+import torch.nn.functional as F
 from PIL import Image
 from torch import nn
 from torch.utils.data import DataLoader, Dataset, Sampler
 from torchvision import models, transforms
 
-from .labels import CLIP, PHASES, video_name
+from .labels import CLIP, PHASES, TOOLS, video_name
 
 MEAN, STD = [0.485, 0.456, 0.406], [0.229, 0.224, 0.225]
 
@@ -24,14 +25,14 @@ def read_index(folder):
 
 
 class Frames(Dataset):
-    """1 fps frames with their step labels"""
+    """1 fps frames with step labels (and tool labels if tools=True)"""
 
-    def __init__(self, root, videos, train=False, every=1, limit=None):
-        self.items = []
+    def __init__(self, root, videos, train=False, every=1, limit=None, tools=False):
+        self.items, self.tools = [], tools
         for v in videos:
             folder = Path(root) / video_name(v)
-            self.items += [(str(folder / r["file"]), PHASES.index(r["phase"]), int(r["second"]))
-                           for r in read_index(folder)[::every]]
+            self.items += [(str(folder / r["file"]), PHASES.index(r["phase"]), int(r["second"]),
+                            [float(r[t]) for t in TOOLS]) for r in read_index(folder)[::every]]
         if limit:
             self.items = self.items[:limit]
         aug = [transforms.RandomResizedCrop(224, scale=(0.8, 1.0), ratio=(0.9, 1.1)),
@@ -43,9 +44,10 @@ class Frames(Dataset):
         return len(self.items)
 
     def __getitem__(self, i):
-        path, y, _ = self.items[i]
+        path, y, _, tools = self.items[i]
         with Image.open(path) as im:
-            return self.tf(im.convert("RGB")), y
+            x = self.tf(im.convert("RGB"))
+        return (x, y, torch.tensor(tools)) if self.tools else (x, y)
 
     def labels(self):
         return np.array([it[1] for it in self.items])
@@ -79,9 +81,10 @@ def loader(ds, batch, shuffle=False, seed=42, workers=4, sampler=None):
                       generator=torch.Generator().manual_seed(seed), persistent_workers=workers > 0)
 
 
-def resnet50(pretrained=True):
+def resnet50(pretrained=True, tools=False):
+    """ImageNet ResNet-50 with a new last layer: 7 step outputs, plus 7 tool outputs when tools=True"""
     net = models.resnet50(weights=models.ResNet50_Weights.IMAGENET1K_V2 if pretrained else None)
-    net.fc = nn.Linear(net.fc.in_features, len(PHASES))
+    net.fc = nn.Linear(net.fc.in_features, len(PHASES) + (len(TOOLS) if tools else 0))
     return net
 
 
@@ -96,32 +99,42 @@ def class_weights(y):
 
 def run_epoch(net, batches, loss_fn, dev, opt=None):
     """One pass over the data (trains if an optimiser is given).
-    Returns the loss, accuracy and balanced accuracy"""
+    Returns the step loss, accuracy, balanced accuracy and the tool loss (None without tool labels)"""
+    n = len(PHASES)
     net.train(opt is not None)
-    loss_sum, weight_sum = 0.0, 0.0
-    hits, counts = np.zeros(len(PHASES)), np.zeros(len(PHASES))
+    loss_sum, weight_sum, tool_sum, n_batches, has_tools = 0.0, 0.0, 0.0, 0, False
+    hits, counts = np.zeros(n), np.zeros(n)
     with torch.set_grad_enabled(opt is not None):
-        for x, y in batches:
-            x, y = x.to(dev), y.to(dev)
+        for batch in batches:
+            x, y = batch[0].to(dev), batch[1].to(dev)
             out = net(x)
-            loss = loss_fn(out, y)
+            loss = loss_fn(out[:, :n], y)
             w = loss_fn.weight[y].sum()
+            total = loss / w
+            if len(batch) > 2:
+                tool_loss = F.binary_cross_entropy_with_logits(out[:, n:], batch[2].to(dev))
+                total = total + tool_loss
+                tool_sum += tool_loss.item()
+                has_tools = True
             if opt is not None:
                 opt.zero_grad(set_to_none=True)
-                (loss / w).backward()
+                total.backward()
                 opt.step()
             loss_sum += loss.item()
             weight_sum += w.item()
-            yc, pc = y.cpu().numpy(), out.argmax(1).cpu().numpy()
-            hits += np.bincount(yc[pc == yc], minlength=len(PHASES))
-            counts += np.bincount(yc, minlength=len(PHASES))
-    return loss_sum / weight_sum, hits.sum() / counts.sum(), (hits[counts > 0] / counts[counts > 0]).mean()
+            n_batches += 1
+            yc, pc = y.cpu().numpy(), out[:, :n].argmax(1).cpu().numpy()
+            hits += np.bincount(yc[pc == yc], minlength=n)
+            counts += np.bincount(yc, minlength=n)
+    tools = tool_sum / n_batches if has_tools else None
+    return loss_sum / weight_sum, hits.sum() / counts.sum(), (hits[counts > 0] / counts[counts > 0]).mean(), tools
 
 
 @torch.no_grad()
 def predict_probs(net, ds, dev, batch=128):
     net.eval()
-    return np.concatenate([torch.softmax(net(x.to(dev)), 1).cpu().numpy() for x, _ in loader(ds, batch)])
+    return np.concatenate([torch.softmax(net(x.to(dev))[:, :len(PHASES)], 1).cpu().numpy()
+                           for x, _ in loader(ds, batch)])
 
 
 @torch.no_grad()

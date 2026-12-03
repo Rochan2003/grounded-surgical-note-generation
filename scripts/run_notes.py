@@ -44,6 +44,8 @@ def note_inputs(cfg, sg, setup, draft=None):
               "max_tokens": cfg["models"]["max_tokens"], "safeguard": sg,
               "frames": [(f["file"], f["time_shown"]) for f in setup["frames"]],
               "timeline": setup["timeline"]}
+    if cfg["models"].get("thinking") is not None:
+        inputs["thinking"] = cfg["models"]["thinking"]
     if sg in S2_FAMILY:
         inputs.update(s2_prompts=prompts.S2_VERSION, s2=cfg["s2"])
     if sg == "S6w":
@@ -102,7 +104,7 @@ def main():
             continue
         if model is None:
             from surgnotes.vlm import Model
-            model = Model(cfg["models"]["writer"])
+            model = Model(cfg["models"]["writer"], cfg["models"].get("thinking"))
         t0 = time.time()
         rec = SAFEGUARDS[sg](model, setup, cfg)
         rec.update({

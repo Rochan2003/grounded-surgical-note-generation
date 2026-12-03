@@ -45,12 +45,16 @@ def main():
     z = open_zip(cfg)
 
     from surgnotes.vlm import Model
-    model = Model(cfg["models"]["writer"])
+    model = Model(cfg["models"]["writer"], cfg["models"].get("thinking"))
+    # cache key: the writer (+ the thinking switch if set)
+    writer_key = cfg["models"]["writer"]
+    if cfg["models"].get("thinking") is not None:
+        writer_key = f"{writer_key} thinking={cfg['models']['thinking']}"
     t_start = time.time()
 
     # blind note: no video or timeline, so one call covers all videos
     path = out / "notes" / "blind" / "S0" / "blind.json"
-    key = input_hash({"prompts": prompts.PROMPT_VERSION, "model": cfg["models"]["writer"], "blind": True})
+    key = input_hash({"prompts": prompts.PROMPT_VERSION, "model": writer_key, "blind": True})
     if not load_done(path, key):
         r = model.ask(prompts.blind_messages(), [], cfg["models"]["max_tokens"])
         save(path, {"calls": [dict(r, name="note")], "note": r["text"], "input_hash": key,
@@ -64,7 +68,7 @@ def main():
 
         # E0: the writer's own frames for each step
         path = out / "perception" / f"e0_{video_name(v)}.json"
-        key = input_hash({"prompts": prompts.PROMPT_VERSION, "model": cfg["models"]["writer"],
+        key = input_hash({"prompts": prompts.PROMPT_VERSION, "model": writer_key,
                           "frames": [f["file"] for f in frames]})
         if "e0" in checks and not load_done(path, key):
             answers = []
@@ -83,7 +87,7 @@ def main():
         clip_end = sheet["clipping"]["end"]
         after = [dict(f, time_shown=f["time"]) for f in frames if f["phase"] != CLIP and f["time"] >= clip_end]
         path = out / "perception" / f"clips_{video_name(v)}.json"
-        key = input_hash({"prompts": prompts.PROMPT_VERSION, "model": cfg["models"]["writer"],
+        key = input_hash({"prompts": prompts.PROMPT_VERSION, "model": writer_key,
                           "frames": [f["file"] for f in after]})
         if "clips" in checks and not load_done(path, key):
             r = model.ask(prompts.clips_visible_messages(after), [f["file"] for f in after], 40)

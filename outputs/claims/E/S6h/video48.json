@@ -1,0 +1,83 @@
+{
+ "note_file": "E/S6h/video48.json",
+ "input_hash": "85e35af314d75622",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Preparation (00:00-02:39)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Calot Triangle Dissection (02:39-16:00)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Calot Triangle Dissection (16:16-17:36)"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Clipping and Cutting (17:36-19:46)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Gallbladder Dissection (19:46-21:27)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Gallbladder Dissection (22:09-25:56)"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning and Coagulation (25:56-26:35)"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Gallbladder Packaging (26:35-28:24)"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning and Coagulation (28:24-29:30)"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Gallbladder Retraction (29:30-30:34)"
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "Scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Clip applier",
+    "name": "clipper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Estimated Blood Loss",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "Specimen: Gallbladder."
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (00:00-02:39)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot Triangle Dissection (02:39-16:00)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot Triangle Dissection (16:16-17:36)\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Clipping and Cutting (17:36-19:46)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Gallbladder Dissection (19:46-21:27)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Gallbladder Dissection (22:09-25:56)\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Cleaning and Coagulation (25:56-26:35)\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Gallbladder Packaging (26:35-28:24)\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Cleaning and Coagulation (28:24-29:30)\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Gallbladder Retraction (29:30-30:34)\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"Scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Clip applier\", \"name\": \"clipper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Estimated Blood Loss\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"Specimen: Gallbladder.\"\n  }\n}",
+   "prompt_tokens": 585,
+   "generation_tokens": 418,
+   "seconds": 16.72,
+   "peak_memory_gb": 5.22,
+   "hit_cap": false
+  }
+ ]
+}

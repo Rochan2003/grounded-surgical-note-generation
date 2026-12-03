@@ -1,0 +1,58 @@
+{
+ "note_file": "D/S6h/video79.json",
+ "input_hash": "cd91150d80196fb3",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Preparation (00:00-00:54)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Calot triangle dissection (00:54-25:51)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Gallbladder dissection (28:05-45:03)"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning and coagulation (45:03-50:10)"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Gallbladder packaging (50:10-51:52)"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Gallbladder retraction (51:52-54:40)"
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (00:00-00:54)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot triangle dissection (00:54-25:51)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Gallbladder dissection (28:05-45:03)\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Cleaning and coagulation (45:03-50:10)\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Gallbladder packaging (50:10-51:52)\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Gallbladder retraction (51:52-54:40)\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 519,
+   "generation_tokens": 268,
+   "seconds": 10.5,
+   "peak_memory_gb": 5.06,
+   "hit_cap": false
+  }
+ ]
+}

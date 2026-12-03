@@ -1,0 +1,95 @@
+{
+ "note_file": "E/S6h/video74.json",
+ "input_hash": "cb00a68dc1e2e1d5",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Preparation (00:00-01:20)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Calot triangle dissection (01:20-03:52)"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Clipping and cutting (03:52-05:05)"
+   },
+   {
+    "step": "Preparation",
+    "quote": "Preparation (10:58-11:34)"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning and coagulation (12:38-13:36)"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning and coagulation (13:51-16:37)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Calot triangle dissection (16:37-18:15)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Calot triangle dissection (19:17-19:44)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Gallbladder dissection (20:35-22:21)"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning and coagulation (22:21-23:46)"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Gallbladder packaging (23:46-25:26)"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning and coagulation (25:26-26:32)"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Gallbladder retraction (26:32-27:14): Clip applier on the gallbladder (F31, F32)"
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Clip applier on the gallbladder (F31, F32)"
+  },
+  "tools": [
+   {
+    "said": "Clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "F31, F32",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (00:00-01:20)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot triangle dissection (01:20-03:52)\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Clipping and cutting (03:52-05:05)\"},\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (10:58-11:34)\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Cleaning and coagulation (12:38-13:36)\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Cleaning and coagulation (13:51-16:37)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot triangle dissection (16:37-18:15)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot triangle dissection (19:17-19:44)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Gallbladder dissection (20:35-22:21)\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Cleaning and coagulation (22:21-23:46)\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Gallbladder packaging (23:46-25:26)\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Cleaning and coagulation (25:26-26:32)\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Gallbladder retraction (26:32-27:14): Clip applier on the gallbladder (F31, F32)\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Clip applier on the gallbladder (F31, F32)\"},\n  \"tools\": [\n    {\"said\": \"Clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"F31, F32\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 602,
+   "generation_tokens": 528,
+   "seconds": 20.75,
+   "peak_memory_gb": 5.22,
+   "hit_cap": false
+  }
+ ]
+}

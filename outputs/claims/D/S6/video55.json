@@ -1,0 +1,55 @@
+{
+ "note_file": "D/S6/video55.json",
+ "input_hash": "daeab4f2a2ebed0b",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The tissue being removed is the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "They are being used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "They are being used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Removing gallbladder."
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "tissue",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "missing",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 5,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The tissue being removed is the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"They are being used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"They are being used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Removing gallbladder.\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"tissue\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"missing\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 452,
+   "generation_tokens": 207,
+   "seconds": 8.08,
+   "peak_memory_gb": 5.06,
+   "hit_cap": false
+  }
+ ]
+}

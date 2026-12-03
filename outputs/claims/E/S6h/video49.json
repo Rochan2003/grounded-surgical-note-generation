@@ -1,0 +1,103 @@
+{
+ "note_file": "E/S6h/video49.json",
+ "input_hash": "fde0dd822ff29cee",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Preparation (00:00-01:35)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Calot Triangle Dissection (01:35-06:23)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected and removed."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Calot Triangle Dissection (06:42-07:43)"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Clipping and Cutting (07:43-09:03)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected and removed."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Gallbladder Packaging (18:10-19:45)"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning and Coagulation (19:45-26:23)"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder is dissected and removed."
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar",
+    "name": "bipolar"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "clipper",
+    "name": "clipper"
+   },
+   {
+    "said": "irrigator",
+    "name": "irrigator"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (00:00-01:35)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot Triangle Dissection (01:35-06:23)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected and removed.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot Triangle Dissection (06:42-07:43)\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Clipping and Cutting (07:43-09:03)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected and removed.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Gallbladder Packaging (18:10-19:45)\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Cleaning and Coagulation (19:45-26:23)\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder is dissected and removed.\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar\", \"name\": \"bipolar\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clipper\", \"name\": \"clipper\"},\n    {\"said\": \"irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 592,
+   "generation_tokens": 483,
+   "seconds": 19.01,
+   "peak_memory_gb": 5.22,
+   "hit_cap": false
+  }
+ ]
+}

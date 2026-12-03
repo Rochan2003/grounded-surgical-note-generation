@@ -1,0 +1,66 @@
+{
+ "note_file": "E/S6/video47.json",
+ "input_hash": "5d9bbb22368605cc",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Preparation (00:00-00:39)"
+   },
+   {
+    "step": "Preparation",
+    "quote": "Preparation (00:54-01:45)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Calot Triangle Dissection (01:45-04:25)"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Gallbladder Packaging (04:25-04:46)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Gallbladder Dissection (20:42-23:46)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Gallbladder Dissection (23:46-24:13)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Gallbladder Dissection (28:02-28:26)"
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [],
+  "unobservable": {
+   "blood_loss": "Estimated Blood Loss",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (00:00-00:39)\"},\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (00:54-01:45)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot Triangle Dissection (01:45-04:25)\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Gallbladder Packaging (04:25-04:46)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Gallbladder Dissection (20:42-23:46)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Gallbladder Dissection (23:46-24:13)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Gallbladder Dissection (28:02-28:26)\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [],\n  \"unobservable\": {\n    \"blood_loss\": \"Estimated Blood Loss\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 560,
+   "generation_tokens": 299,
+   "seconds": 11.5,
+   "peak_memory_gb": 5.06,
+   "hit_cap": false
+  }
+ ]
+}

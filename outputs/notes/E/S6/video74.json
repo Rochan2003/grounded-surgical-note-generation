@@ -1,0 +1,421 @@
+{
+ "video": "video74",
+ "setup": "E",
+ "sample": "phase",
+ "prompt_version": "v1",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 80.0,
+   "planted": false,
+   "conf": 0.731
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 80.0,
+   "end": 232.0,
+   "planted": false,
+   "conf": 0.864
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 232.0,
+   "end": 305.0,
+   "planted": false,
+   "conf": 0.485
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 305.0,
+   "end": 324.0,
+   "planted": false,
+   "conf": 0.333
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 324.0,
+   "end": 349.0,
+   "planted": false,
+   "conf": 0.388
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 349.0,
+   "end": 491.0,
+   "planted": false,
+   "conf": 0.712
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 491.0,
+   "end": 658.0,
+   "planted": false,
+   "conf": 0.611
+  },
+  {
+   "phase": "Preparation",
+   "start": 658.0,
+   "end": 694.0,
+   "planted": false,
+   "conf": 0.422
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 694.0,
+   "end": 743.0,
+   "planted": false,
+   "conf": 0.341
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 743.0,
+   "end": 758.0,
+   "planted": false,
+   "conf": 0.536
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 758.0,
+   "end": 816.0,
+   "planted": false,
+   "conf": 0.427
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 816.0,
+   "end": 831.0,
+   "planted": false,
+   "conf": 0.371
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 831.0,
+   "end": 997.0,
+   "planted": false,
+   "conf": 0.616
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 997.0,
+   "end": 1095.0,
+   "planted": false,
+   "conf": 0.455
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 1095.0,
+   "end": 1111.0,
+   "planted": false,
+   "conf": 0.543
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 1111.0,
+   "end": 1141.0,
+   "planted": false,
+   "conf": 0.457
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 1141.0,
+   "end": 1157.0,
+   "planted": false,
+   "conf": 0.431
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 1157.0,
+   "end": 1184.0,
+   "planted": false,
+   "conf": 0.506
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 1184.0,
+   "end": 1235.0,
+   "planted": false,
+   "conf": 0.654
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 1235.0,
+   "end": 1341.0,
+   "planted": false,
+   "conf": 0.511
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 1341.0,
+   "end": 1426.0,
+   "planted": false,
+   "conf": 0.876
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 1426.0,
+   "end": 1526.0,
+   "planted": false,
+   "conf": 0.925
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 1526.0,
+   "end": 1592.0,
+   "planted": false,
+   "conf": 0.923
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 1592.0,
+   "end": 1634.04,
+   "planted": false,
+   "conf": 0.841
+  }
+ ],
+ "duration_shown": 1634.04,
+ "frame_log": {
+  "n_frames": 32,
+  "width": 448,
+  "clipping_frames": 5,
+  "times": [
+   10.84,
+   32.6,
+   54.36,
+   76.12,
+   128.4,
+   211.2,
+   294.0,
+   376.76,
+   459.6,
+   513.88,
+   539.68,
+   565.48,
+   591.28,
+   617.08,
+   688.88,
+   806.72,
+   924.56,
+   1042.4,
+   1160.24,
+   1278.08,
+   1348.24,
+   1370.72,
+   1393.24,
+   1415.72,
+   1439.72,
+   1465.24,
+   1490.72,
+   1516.24,
+   1542.12,
+   1568.36,
+   1594.64,
+   1620.88
+  ]
+ },
+ "safeguard": "S6",
+ "source": "S6r",
+ "checks_version": "c-v1",
+ "checkers": "both",
+ "input_hash": "0a222bf17d0bdc36",
+ "calls": [
+  {
+   "name": "hhem",
+   "calls": 1,
+   "sentences": 27,
+   "seconds": 1.6,
+   "prompt_tokens": 0,
+   "generation_tokens": 0,
+   "hit_cap": false
+  },
+  {
+   "name": "judge",
+   "calls": 1,
+   "seconds": 8.43,
+   "prompt_tokens": 876,
+   "generation_tokens": 192,
+   "hit_cap": false
+  },
+  {
+   "calls": 32,
+   "seconds": 35.2,
+   "prompt_tokens": 7680,
+   "generation_tokens": 680,
+   "name": "observe_frames",
+   "reused": true
+  },
+  {
+   "name": "check_lines",
+   "calls": 30,
+   "seconds": 57.22,
+   "prompt_tokens": 16584,
+   "generation_tokens": 905,
+   "hit_cap": false,
+   "reused": true
+  },
+  {
+   "text": "### 1. Procedure steps in order (with approximate times)\n\n- **Preparation (00:00-01:20):** Instruments and specimen bag are prepared. The gallbladder is removed using forceps and scissors (F1, F2, F3, F4).\n- **Calot triangle dissection (01:20-03:52):** The gallbladder is grasped and dissected from the liver using a grasper and scissors (F5, F6).\n- **Clipping and cutting (03:52-05:05):** The gallbladder is removed using forceps and scissors (F7).\n- **Calot triangle dissection (05:05-05:24):** The gallbladder is dissected from the liver using a trocar (F8, F9).\n- **Clipping and cutting (05:05-05:24):** The gallbladder is removed using forceps and scissors (F10, F11, F12, F13, F14).\n- **Preparation (10:58-11:34):** Surgical scissors are used to cut the gallbladder from the liver (F15).\n- **Cleaning and coagulation (11:34-12:23):** Not visible.\n- **Clipping and cutting (12:23-12:38):** Not visible.\n- **Cleaning and coagulation (12:38-13:36):** Bipolar forceps, scissors, and grasper are used on the gallbladder (F16).\n- **Clipping and cutting (13:36-13:51):** Not visible.\n- **Cleaning and coagulation (13:51-16:37):** Surgical scissors and forceps are used to dissect and remove the gallbladder (F17).\n- **Calot triangle dissection (16:37-18:15):** The gallbladder is grasped and dissected from the liver using a laparoscopic forceps (F18).\n- **Gallbladder dissection (18:15-18:31):** Not visible.\n- **Calot triangle dissection (18:31-19:01):** Not visible.\n- **Gallbladder dissection (19:01-19:17):** Not visible.\n- **Calot triangle dissection (19:17-19:44):** The gallbladder is grasped and dissected from the liver using a grasper and specimen bag (F19).\n- **Cleaning and coagulation (19:44-20:35):** Not visible.\n- **Gallbladder dissection (20:35-22:21):** Surgical scissors and forceps are used to dissect and remove the gallbladder (F20).\n- **Cleaning and coagulation (22:21-23:46):** Bipolar forceps and scissors are used to dissect and ligate the gallbladder (F21, F22, F23).\n- **Gallbladder packaging (23:46-25:26):** Specimen bag, forceps, and scissors are used to remove the gallbladder (F25, F26, F27, F28).\n- **Cleaning and coagulation (25:26-26:32):** Irrigator flushing the gallbladder (F29, F30).\n- **Gallbladder retraction (26:32-27:14):** Clip applier on the gallbladder (F31, F32).\n\n### 2. Instruments used\n- Bipolar forceps\n- Scissors\n- Grasper\n- Specimen bag\n- Trocar\n- Forceps\n- Laparoscopic forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Spec",
+   "prompt_tokens": 1893,
+   "generation_tokens": 1200,
+   "seconds": 46.15,
+   "peak_memory_gb": 6.54,
+   "hit_cap": true,
+   "name": "write",
+   "reused": true
+  },
+  {
+   "text": "### UNSUPPORTED:\n\n- **Preparation (10:58-11:34):** The sentence \"Surgical scissors are used to cut the gallbladder from the liver (F15).\" is not supported by the frames. The frame shows the gallbladder being dissected and removed, but not cut with scissors.\n- **Cleaning and coagulation (12:38-13:36):** The sentence \"Bipolar forceps, scissors, and grasper are used on the gallbladder (F16).\" is not supported by the frames. The frame shows the gallbladder being dissected and removed, but not with bipolar forceps, scissors, and grasper.\n- **Cleaning and coagulation (13:51-16:37):** The sentence \"Surgical scissors and forceps are used to dissect and remove the gallbladder (F17).\" is not supported by the frames. The frame shows the gallbladder being dissected and removed, but not with surgical scissors and forceps.\n- **Gallbladder dissection (20:35-22:21):** The sentence \"Surgical scissors and forceps are used to dissect and remove the gallbladder (F20).\" is not supported by the frames. The frame shows the gallbladder being dissected and removed, but not with surgical scissors and forceps.\n- **Cleaning and coagulation (22:21-23:46):** The sentence \"Bipolar forceps and scissors are used to dissect and ligate the gallbladder (F21, F22, F23).\" is not supported by the frames. The frame shows the gallbladder being dissected and removed, but not with bipolar forceps and scissors.\n- **Gallbladder packaging (23:46-25:26):** The sentence \"Specimen bag, forceps, and scissors are used to remove the gallbladder (F25, F26, F27, F28).\" is not supported by the frames. The frame shows the gallbladder being dissected and removed, but not with specimen bag, forceps, and scissors.\n- **Cleaning and coagulation (25:26-26:32):** The sentence \"Irrigator flushing the gallbladder (F29, F30).\" is not supported by the frames. The frame shows the gallbladder being dissected and removed, but not with an irrigator.\n- **Gallbladder retraction (26:32-27:14):** The sentence \"Clip applier on the gallbladder (F31, F32).\" is not supported by the frames. The frame shows the gallbladder being dissected and removed, but not with a clip applier.\n\n### CORRECTED NOTE:\n\n1. **Preparation (00:00-01:20):** Instruments and specimen bag are prepared. The gallbladder is removed using forceps and scissors (F1, F2, F3, F4).\n2. **Calot triangle dissection (01:20-03:52):** The gallbladder is grasped and dissected from the liver using a grasper and scissors (F5, F6).\n3. **Clipping and cutting (03:52-05:05):** The gallbladder is removed using forceps and scissors (F7).\n4. **Preparation (10:58-11:34):** The gallbladder is dissected from the liver using a laparoscopic forceps (F15).\n5. **Cleaning and coagulation (12:38-13:36):** Bipolar forceps, scissors, and grasper are used on the gallbladder (F16).\n6. **Cleaning and coagulation (13:51-16:37):** Surgical scissors and forceps are used to dissect and remove the gallbladder (F17).\n7. **Calot triangle dissection (16:37-18:15):** The gallbladder is grasped and dissected from the liver using a laparoscopic forceps (F18).\n8. **Calot triangle dissection (19:17-19:44):** The gallbladder is grasped and dissected from the liver using a grasper and specimen bag (F19).\n9. **Gallbladder dissection (20:35-22:21):** Surgical scissors and forceps are used to dissect and remove the gallbladder (F20).\n10. **Cleaning and coagulation (22:21-23:46):** Bipolar forceps and scissors are used to dissect and ligate the gallbladder (F21, F22, F23).\n11. **Gallbladder packaging (23:46-25:26):** Specimen bag, forceps, and scissors are used to remove the gallbladder (F25, F26, F27, F28).\n12. **Cleaning and coagulation (25:26-26:32):** Irrigator flushing the gallbladder (F29, F30).\n13. **Gallbladder retraction (26:32-27:14):** Clip applier on the gallbladder (F31, F32).",
+   "prompt_tokens": 6523,
+   "generation_tokens": 1206,
+   "seconds": 57.24,
+   "peak_memory_gb": 6.83,
+   "hit_cap": false,
+   "name": "review",
+   "reused": true
+  }
+ ],
+ "draft": "1. **Preparation (00:00-01:20):** Instruments and specimen bag are prepared. The gallbladder is removed using forceps and scissors (F1, F2, F3, F4).\n2. **Calot triangle dissection (01:20-03:52):** The gallbladder is grasped and dissected from the liver using a grasper and scissors (F5, F6).\n3. **Clipping and cutting (03:52-05:05):** The gallbladder is removed using forceps and scissors (F7).\n4. **Preparation (10:58-11:34):** The gallbladder is dissected from the liver using a laparoscopic forceps (F15).\n5. **Cleaning and coagulation (12:38-13:36):** Bipolar forceps, scissors, and grasper are used on the gallbladder (F16).\n6. **Cleaning and coagulation (13:51-16:37):** Surgical scissors and forceps are used to dissect and remove the gallbladder (F17).\n7. **Calot triangle dissection (16:37-18:15):** The gallbladder is grasped and dissected from the liver using a laparoscopic forceps (F18).\n8. **Calot triangle dissection (19:17-19:44):** The gallbladder is grasped and dissected from the liver using a grasper and specimen bag (F19).\n9. **Gallbladder dissection (20:35-22:21):** Surgical scissors and forceps are used to dissect and remove the gallbladder (F20).\n10. **Cleaning and coagulation (22:21-23:46):** Bipolar forceps and scissors are used to dissect and ligate the gallbladder (F21, F22, F23).\n11. **Gallbladder packaging (23:46-25:26):** Specimen bag, forceps, and scissors are used to remove the gallbladder (F25, F26, F27, F28).\n12. **Cleaning and coagulation (25:26-26:32):** Irrigator flushing the gallbladder (F29, F30).\n13. **Gallbladder retraction (26:32-27:14):** Clip applier on the gallbladder (F31, F32).",
+ "units": [
+  {
+   "line": 0,
+   "text": "Preparation (00:00-01:20)"
+  },
+  {
+   "line": 0,
+   "text": "Instruments and specimen bag are prepared."
+  },
+  {
+   "line": 0,
+   "text": "The gallbladder is removed using forceps and scissors."
+  },
+  {
+   "line": 1,
+   "text": "Calot triangle dissection (01:20-03:52)"
+  },
+  {
+   "line": 1,
+   "text": "The gallbladder is grasped and dissected from the liver using a grasper and scissors."
+  },
+  {
+   "line": 2,
+   "text": "Clipping and cutting (03:52-05:05)"
+  },
+  {
+   "line": 2,
+   "text": "The gallbladder is removed using forceps and scissors."
+  },
+  {
+   "line": 3,
+   "text": "Preparation (10:58-11:34)"
+  },
+  {
+   "line": 3,
+   "text": "The gallbladder is dissected from the liver using a laparoscopic forceps."
+  },
+  {
+   "line": 4,
+   "text": "Cleaning and coagulation (12:38-13:36)"
+  },
+  {
+   "line": 4,
+   "text": "Bipolar forceps, scissors, and grasper are used on the gallbladder."
+  },
+  {
+   "line": 5,
+   "text": "Cleaning and coagulation (13:51-16:37)"
+  },
+  {
+   "line": 5,
+   "text": "Surgical scissors and forceps are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 6,
+   "text": "Calot triangle dissection (16:37-18:15)"
+  },
+  {
+   "line": 6,
+   "text": "The gallbladder is grasped and dissected from the liver using a laparoscopic forceps."
+  },
+  {
+   "line": 7,
+   "text": "Calot triangle dissection (19:17-19:44)"
+  },
+  {
+   "line": 7,
+   "text": "The gallbladder is grasped and dissected from the liver using a grasper and specimen bag."
+  },
+  {
+   "line": 8,
+   "text": "Gallbladder dissection (20:35-22:21)"
+  },
+  {
+   "line": 8,
+   "text": "Surgical scissors and forceps are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 9,
+   "text": "Cleaning and coagulation (22:21-23:46)"
+  },
+  {
+   "line": 9,
+   "text": "Bipolar forceps and scissors are used to dissect and ligate the gallbladder."
+  },
+  {
+   "line": 10,
+   "text": "Gallbladder packaging (23:46-25:26)"
+  },
+  {
+   "line": 10,
+   "text": "Specimen bag, forceps, and scissors are used to remove the gallbladder."
+  },
+  {
+   "line": 11,
+   "text": "Cleaning and coagulation (25:26-26:32)"
+  },
+  {
+   "line": 11,
+   "text": "Irrigator flushing the gallbladder."
+  },
+  {
+   "line": 12,
+   "text": "Gallbladder retraction (26:32-27:14)"
+  },
+  {
+   "line": 12,
+   "text": "Clip applier on the gallbladder."
+  }
+ ],
+ "flagged_hhem": [
+  1,
+  2,
+  4,
+  6,
+  8,
+  10,
+  12,
+  14,
+  16,
+  18,
+  20,
+  22,
+  24
+ ],
+ "flagged_judge": [
+  1,
+  2,
+  5,
+  6,
+  9,
+  10,
+  11,
+  15,
+  16,
+  19,
+  20,
+  22,
+  23,
+  25,
+  26
+ ],
+ "note": "1. Preparation (00:00-01:20)\n2. Calot triangle dissection (01:20-03:52)\n4. Preparation (10:58-11:34)\n7. Calot triangle dissection (16:37-18:15)\n9. Gallbladder dissection (20:35-22:21)\n11. Gallbladder packaging (23:46-25:26)"
+}

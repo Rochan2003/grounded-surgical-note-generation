@@ -1,0 +1,59 @@
+{
+ "note_file": "D/S6h/video74.json",
+ "input_hash": "15654306f7b75a44",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Preparation (00:00-01:27)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Gallbladder dissection (09:26-20:08)"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning and coagulation (20:08-21:38)"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Gallbladder packaging (21:38-23:20)"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Gallbladder retraction (23:20-25:05)"
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (00:00-01:27)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Gallbladder dissection (09:26-20:08)\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Cleaning and coagulation (20:08-21:38)\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Gallbladder packaging (21:38-23:20)\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Gallbladder retraction (23:20-25:05)\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 471,
+   "generation_tokens": 252,
+   "seconds": 9.65,
+   "peak_memory_gb": 5.06,
+   "hit_cap": false
+  }
+ ]
+}

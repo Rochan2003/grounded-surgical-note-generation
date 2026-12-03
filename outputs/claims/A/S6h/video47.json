@@ -1,0 +1,71 @@
+{
+ "note_file": "A/S6h/video47.json",
+ "input_hash": "e3c3794e06b46bad",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Preparation (00:00-03:01)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Calot Triangle Dissection (03:01-12:28)"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Clipping and Cutting (12:28-14:59)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Gallbladder Dissection (14:59-30:31): Tissue being dissected and removed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Gallbladder Packaging (30:31-31:37): The tissue being removed is the gallbladder."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning and Coagulation (31:37-36:57)"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Gallbladder Retraction (36:57-37:39): The tissue being handled is the gallbladder."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Estimated Blood Loss",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "Specimen"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (00:00-03:01)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot Triangle Dissection (03:01-12:28)\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Clipping and Cutting (12:28-14:59)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Gallbladder Dissection (14:59-30:31): Tissue being dissected and removed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Gallbladder Packaging (30:31-31:37): The tissue being removed is the gallbladder.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Cleaning and Coagulation (31:37-36:57)\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Gallbladder Retraction (36:57-37:39): The tissue being handled is the gallbladder.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Estimated Blood Loss\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"Specimen\"\n  }\n}",
+   "prompt_tokens": 556,
+   "generation_tokens": 343,
+   "seconds": 14.81,
+   "peak_memory_gb": 5.05,
+   "hit_cap": false
+  }
+ ]
+}

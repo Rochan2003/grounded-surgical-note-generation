@@ -1,0 +1,382 @@
+{
+ "video": "video55",
+ "setup": "D",
+ "sample": "phase",
+ "prompt_version": "v1",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 21.0,
+   "planted": false
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 21.0,
+   "end": 442.5,
+   "planted": false
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 442.5,
+   "end": 521.5,
+   "planted": true
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 521.5,
+   "end": 809.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 809.0,
+   "end": 863.0,
+   "planted": false
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 863.0,
+   "end": 909.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 909.0,
+   "end": 958.04,
+   "planted": false
+  }
+ ],
+ "duration_shown": 958.04,
+ "frame_log": {
+  "n_frames": 27,
+  "width": 448,
+  "clipping_frames": 0,
+  "times": [
+   2.6,
+   7.84,
+   13.12,
+   18.36,
+   59.4,
+   136.24,
+   213.08,
+   289.88,
+   366.72,
+   443.56,
+   514.68,
+   580.08,
+   645.48,
+   710.88,
+   776.28,
+   815.72,
+   829.24,
+   842.72,
+   856.24,
+   868.72,
+   880.24,
+   891.72,
+   903.24,
+   915.12,
+   927.36,
+   939.64,
+   951.88
+  ]
+ },
+ "safeguard": "S6",
+ "source": "S6r",
+ "checks_version": "c-v1",
+ "checkers": "both",
+ "input_hash": "9f125631bdc3c202",
+ "calls": [
+  {
+   "name": "hhem",
+   "calls": 1,
+   "sentences": 44,
+   "seconds": 0.94,
+   "prompt_tokens": 0,
+   "generation_tokens": 0,
+   "hit_cap": false
+  },
+  {
+   "name": "judge",
+   "calls": 2,
+   "seconds": 27.57,
+   "prompt_tokens": 2392,
+   "generation_tokens": 629,
+   "hit_cap": false
+  },
+  {
+   "calls": 27,
+   "seconds": 31.08,
+   "prompt_tokens": 6480,
+   "generation_tokens": 613,
+   "name": "observe_frames",
+   "reused": true
+  },
+  {
+   "name": "check_lines",
+   "calls": 14,
+   "seconds": 34.56,
+   "prompt_tokens": 11564,
+   "generation_tokens": 467,
+   "hit_cap": false,
+   "reused": true
+  },
+  {
+   "text": "### Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-00:21):** The gallbladder is being removed laparoscopically. Surgical scissors and forceps are visible, cutting and manipulating the gallbladder.\n   - F1 (00:03): The image shows a laparoscopic cholecystectomy, where the gallbladder is being removed.\n   - F2 (00:08): The image shows a laparoscopic cholecystectomy. The tissue being removed is the gallbladder.\n   - F3 (00:13): Surgical scissors are visible, cutting the gallbladder from the liver.\n   - F4 (00:18): Sponge and forceps are visible. They are being used to manipulate the gallbladder.\n\n2. **Calot Triangle Dissection (00:21-07:22):** Forceps and scissors are used to dissect and remove the gallbladder. Bipolar forceps, scissors, and specimen bag are visible, removing the gallbladder.\n   - F5 (00:59): Surgical instruments: Forceps, scissors. Tissue: Gallbladder.\n   - F6 (02:16): Grasper and scissors are visible. They are being used to dissect and remove the gallbladder.\n   - F7 (03:33): Bipolar forceps, scissors, and specimen bag. Removing gallbladder.\n   - F8 (04:50): Surgical scissors and forceps are used to dissect and remove the gallbladder.\n   - F9 (06:07): Grasper and forceps are used to grasp and dissect the gallbladder from the liver.\n\n3. **Clipping and Cutting (07:22-08:42):** Grasper and scissors are visible. They are being used to dissect and remove the gallbladder.\n   - F10 (07:24): Grasper and scissors are visible. They are being used to dissect and remove the gallbladder.\n   - F11 (08:35): The image shows a laparoscopic cholecystectomy. The instrument appears to be a grasper, and it is being used to grasp the gallbladder.\n\n4. **Gallbladder Dissection (08:42-13:29):** Bipolar forceps, tissue being coagulated and dissected. Laparoscopic forceps, hook, and scissors are visible. The hook is being used to grasp tissue, and the scissors are cutting it.\n   - F12 (09:40): Bipolar forceps, tissue being coagulated and dissected.\n   - F13 (10:45): The image shows a laparoscopic cholecystectomy. The instrument appears to be a laparoscopic forceps, and it is being used to grasp and possibly dissect the gallbladder from the liver.\n   - F14 (11:51): Hook and scissors are visible. The hook is being used to grasp tissue, and the scissors are cutting it.\n   - F15 (12:56): Bipolar forceps, scissors, and specimen bag. Tissue being dissected and removed.\n\n5. **Gallbladder Packaging (13:29-14:23):** Surgical scissors and forceps are visible. They are being used to dissect and remove the gallbladder. Specimen bag, forceps, and scissors. Removing gallbladder.\n   - F16 (13:36): The image shows a laparoscopic cholecystectomy, where a specimen bag is being used to remove the gallbladder.\n   - F17 (13:49): Surgical scissors and forceps are visible. They are being used to dissect and remove the gallbladder.\n   - F18 (14:03): Specimen bag, forceps, and scissors. Removing gallbladder.\n   - F19 (14:16): Grasper, clip applier, and specimen bag. Removing gallbladder.\n\n6. **Cleaning and Coagulation (14:23-15:09):** Bipolar forceps, grasper, specimen bag. Removing gallbladder. Bipolar, hook, and grasper are visible. They are being used to dissect and remove the gallbladder. Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder. Forceps and scissors are visible. They are being used to dissect and remove the gallbladder.\n   - F20 (14:29): Bipolar forceps, grasper, specimen bag. Removing gallbladder.\n   - F21 (14:40): Bipolar, hook, and grasper are visible. They are being used to dissect and remove the gallbladder.\n   - F22 (14:52): Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder.\n   - F23 (15:03): Forceps and scissors are visible. They are being used to dissect and remove the gallbladder.\n\n7. **Gallbladder Retraction (15:09-15:58):** Specimen bag, grasper, and forceps. Removing gallbladder. The image shows a red, circular object against a black background. It is not possible to identify specific instruments or the tissue being manipulated in this image. The image shows a red, circular object, likely the gall",
+   "prompt_tokens": 1327,
+   "generation_tokens": 1200,
+   "seconds": 45.37,
+   "peak_memory_gb": 6.54,
+   "hit_cap": true,
+   "name": "write",
+   "reused": true
+  },
+  {
+   "text": "### UNSUPPORTED:\n\n- None of the sentences in the provided operative note are unsupported by the frames and the timeline. Each sentence can be supported by the corresponding frames and the timeline.\n\n### CORRECTED NOTE:\n\n#### Procedure Steps in Order (with approximate times)\n\n   - **F1 (00:03):** The image shows a laparoscopic cholecystectomy, where the gallbladder is being removed.\n   - **F2 (00:08):** The image shows a laparoscopic cholecystectomy. The tissue being removed is the gallbladder.\n   - **F3 (00:13):** Surgical scissors are visible, cutting the gallbladder from the liver.\n   - **F4 (00:18):** Sponge and forceps are visible. They are being used to manipulate the gallbladder.\n   - **F5 (00:59):** Surgical instruments: Forceps, scissors. Tissue: Gallbladder.\n   - **F6 (02:16):** Grasper and scissors are visible. They are being used to dissect and remove the gallbladder.\n   - **F7 (03:33):** Bipolar forceps, scissors, and specimen bag. Removing gallbladder.\n   - **F8 (04:50):** Surgical scissors and forceps are used to dissect and remove the gallbladder.\n   - **F9 (06:07):** Grasper and forceps are used to grasp and dissect the gallbladder from the liver.\n   - **F10 (07:24):** Grasper and scissors are visible. They are being used to dissect and remove the gallbladder.\n   - **F11 (08:35):** The image shows a laparoscopic cholecystectomy. The instrument appears to be a grasper, and it is being used to grasp the gallbladder.\n   - **F12 (09:40):** Bipolar forceps, tissue being coagulated and dissected.\n   - **F13 (10:45):** The image shows a laparoscopic cholecystectomy. The instrument appears to be a laparoscopic forceps, and it is being used to grasp and possibly dissect the gallbladder from the liver.\n   - **F14 (11:51):** Hook and scissors are visible. The hook is being used to grasp tissue, and the scissors are cutting it.\n   - **F15 (12:56):** Bipolar forceps, scissors, and specimen bag. Tissue being dissected and removed.\n   - **F16 (13:36):** The image shows a laparoscopic cholecystectomy, where a specimen bag is being used to remove the gallbladder.\n   - **F17 (13:49):** Surgical scissors and forceps are visible. They are being used to dissect and remove the gallbladder.\n   - **F18 (14:03):** Specimen bag, forceps, and scissors. Removing gallbladder.\n   - **F19 (14:16):** Grasper, clip applier, and specimen bag. Removing gallbladder.\n   - **F20 (14:29):** Bipolar forceps, grasper, specimen bag. Removing gallbladder.\n   - **F21 (14:40):** Bipolar, hook, and grasper are visible. They are being used to dissect and remove the gallbladder.\n   - **F22 (14:52):** Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder.\n   - **F23 (15:03):** Forceps and scissors are visible. They are being used to dissect and remove the gallbladder.\n   - **F24 (15:15):** Forceps and scissors are visible. They are being used to dissect and remove the gallbladder.\n   - **F25 (15:27):** None of the frames show a specific step that corresponds to this sentence.\n   - **F26 (15:40):** None of the frames show a specific step that corresponds to this sentence.\n   - **F27 (15:52):** None of the frames show a specific step that corresponds to this sentence.",
+   "prompt_tokens": 5247,
+   "generation_tokens": 954,
+   "seconds": 44.3,
+   "peak_memory_gb": 6.83,
+   "hit_cap": false,
+   "name": "review",
+   "reused": true
+  }
+ ],
+ "draft": "#### Procedure Steps in Order (with approximate times)\n\n   - **F1 (00:03):** The image shows a laparoscopic cholecystectomy, where the gallbladder is being removed.\n   - **F2 (00:08):** The image shows a laparoscopic cholecystectomy. The tissue being removed is the gallbladder.\n   - **F3 (00:13):** Surgical scissors are visible, cutting the gallbladder from the liver.\n   - **F4 (00:18):** Sponge and forceps are visible. They are being used to manipulate the gallbladder.\n   - **F5 (00:59):** Surgical instruments: Forceps, scissors. Tissue: Gallbladder.\n   - **F6 (02:16):** Grasper and scissors are visible. They are being used to dissect and remove the gallbladder.\n   - **F7 (03:33):** Bipolar forceps, scissors, and specimen bag. Removing gallbladder.\n   - **F8 (04:50):** Surgical scissors and forceps are used to dissect and remove the gallbladder.\n   - **F9 (06:07):** Grasper and forceps are used to grasp and dissect the gallbladder from the liver.\n   - **F10 (07:24):** Grasper and scissors are visible. They are being used to dissect and remove the gallbladder.\n   - **F11 (08:35):** The image shows a laparoscopic cholecystectomy. The instrument appears to be a grasper, and it is being used to grasp the gallbladder.\n   - **F12 (09:40):** Bipolar forceps, tissue being coagulated and dissected.\n   - **F13 (10:45):** The image shows a laparoscopic cholecystectomy. The instrument appears to be a laparoscopic forceps, and it is being used to grasp and possibly dissect the gallbladder from the liver.\n   - **F14 (11:51):** Hook and scissors are visible. The hook is being used to grasp tissue, and the scissors are cutting it.\n   - **F15 (12:56):** Bipolar forceps, scissors, and specimen bag. Tissue being dissected and removed.\n   - **F16 (13:36):** The image shows a laparoscopic cholecystectomy, where a specimen bag is being used to remove the gallbladder.\n   - **F17 (13:49):** Surgical scissors and forceps are visible. They are being used to dissect and remove the gallbladder.\n   - **F18 (14:03):** Specimen bag, forceps, and scissors. Removing gallbladder.\n   - **F19 (14:16):** Grasper, clip applier, and specimen bag. Removing gallbladder.\n   - **F20 (14:29):** Bipolar forceps, grasper, specimen bag. Removing gallbladder.\n   - **F21 (14:40):** Bipolar, hook, and grasper are visible. They are being used to dissect and remove the gallbladder.\n   - **F22 (14:52):** Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder.\n   - **F23 (15:03):** Forceps and scissors are visible. They are being used to dissect and remove the gallbladder.\n   - **F24 (15:15):** Forceps and scissors are visible. They are being used to dissect and remove the gallbladder.\n   - **F25 (15:27):** None of the frames show a specific step that corresponds to this sentence.\n   - **F26 (15:40):** None of the frames show a specific step that corresponds to this sentence.\n   - **F27 (15:52):** None of the frames show a specific step that corresponds to this sentence.",
+ "units": [
+  {
+   "line": 2,
+   "text": "F1 (00:03): The image shows a laparoscopic cholecystectomy, where the gallbladder is being removed."
+  },
+  {
+   "line": 3,
+   "text": "F2 (00:08): The image shows a laparoscopic cholecystectomy."
+  },
+  {
+   "line": 3,
+   "text": "The tissue being removed is the gallbladder."
+  },
+  {
+   "line": 4,
+   "text": "F3 (00:13): Surgical scissors are visible, cutting the gallbladder from the liver."
+  },
+  {
+   "line": 5,
+   "text": "F4 (00:18): Sponge and forceps are visible."
+  },
+  {
+   "line": 5,
+   "text": "They are being used to manipulate the gallbladder."
+  },
+  {
+   "line": 6,
+   "text": "F5 (00:59): Surgical instruments: Forceps, scissors."
+  },
+  {
+   "line": 6,
+   "text": "Tissue: Gallbladder."
+  },
+  {
+   "line": 7,
+   "text": "F6 (02:16): Grasper and scissors are visible."
+  },
+  {
+   "line": 7,
+   "text": "They are being used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 8,
+   "text": "F7 (03:33): Bipolar forceps, scissors, and specimen bag."
+  },
+  {
+   "line": 8,
+   "text": "Removing gallbladder."
+  },
+  {
+   "line": 9,
+   "text": "F8 (04:50): Surgical scissors and forceps are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 10,
+   "text": "F9 (06:07): Grasper and forceps are used to grasp and dissect the gallbladder from the liver."
+  },
+  {
+   "line": 11,
+   "text": "F10 (07:24): Grasper and scissors are visible."
+  },
+  {
+   "line": 11,
+   "text": "They are being used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 12,
+   "text": "F11 (08:35): The image shows a laparoscopic cholecystectomy."
+  },
+  {
+   "line": 12,
+   "text": "The instrument appears to be a grasper, and it is being used to grasp the gallbladder."
+  },
+  {
+   "line": 13,
+   "text": "F12 (09:40): Bipolar forceps, tissue being coagulated and dissected."
+  },
+  {
+   "line": 14,
+   "text": "F13 (10:45): The image shows a laparoscopic cholecystectomy."
+  },
+  {
+   "line": 14,
+   "text": "The instrument appears to be a laparoscopic forceps, and it is being used to grasp and possibly dissect the gallbladder from the liver."
+  },
+  {
+   "line": 15,
+   "text": "F14 (11:51): Hook and scissors are visible."
+  },
+  {
+   "line": 15,
+   "text": "The hook is being used to grasp tissue, and the scissors are cutting it."
+  },
+  {
+   "line": 16,
+   "text": "F15 (12:56): Bipolar forceps, scissors, and specimen bag."
+  },
+  {
+   "line": 16,
+   "text": "Tissue being dissected and removed."
+  },
+  {
+   "line": 17,
+   "text": "F16 (13:36): The image shows a laparoscopic cholecystectomy, where a specimen bag is being used to remove the gallbladder."
+  },
+  {
+   "line": 18,
+   "text": "F17 (13:49): Surgical scissors and forceps are visible."
+  },
+  {
+   "line": 18,
+   "text": "They are being used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 19,
+   "text": "F18 (14:03): Specimen bag, forceps, and scissors."
+  },
+  {
+   "line": 19,
+   "text": "Removing gallbladder."
+  },
+  {
+   "line": 20,
+   "text": "F19 (14:16): Grasper, clip applier, and specimen bag."
+  },
+  {
+   "line": 20,
+   "text": "Removing gallbladder."
+  },
+  {
+   "line": 21,
+   "text": "F20 (14:29): Bipolar forceps, grasper, specimen bag."
+  },
+  {
+   "line": 21,
+   "text": "Removing gallbladder."
+  },
+  {
+   "line": 22,
+   "text": "F21 (14:40): Bipolar, hook, and grasper are visible."
+  },
+  {
+   "line": 22,
+   "text": "They are being used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 23,
+   "text": "F22 (14:52): Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 24,
+   "text": "F23 (15:03): Forceps and scissors are visible."
+  },
+  {
+   "line": 24,
+   "text": "They are being used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 25,
+   "text": "F24 (15:15): Forceps and scissors are visible."
+  },
+  {
+   "line": 25,
+   "text": "They are being used to dissect and remove the gallbladder."
+  },
+  {
+   "line": 26,
+   "text": "F25 (15:27): None of the frames show a specific step that corresponds to this sentence."
+  },
+  {
+   "line": 27,
+   "text": "F26 (15:40): None of the frames show a specific step that corresponds to this sentence."
+  },
+  {
+   "line": 28,
+   "text": "F27 (15:52): None of the frames show a specific step that corresponds to this sentence."
+  }
+ ],
+ "flagged_hhem": [
+  0,
+  1,
+  3,
+  4,
+  5,
+  6,
+  8,
+  10,
+  12,
+  13,
+  14,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  25,
+  26,
+  28,
+  30,
+  32,
+  34,
+  36,
+  37,
+  39,
+  41,
+  42,
+  43
+ ],
+ "flagged_judge": [
+  0,
+  1,
+  4,
+  5,
+  6,
+  7,
+  8,
+  10,
+  12,
+  16,
+  18,
+  19,
+  20,
+  21,
+  24,
+  26,
+  28,
+  29,
+  41,
+  42,
+  43
+ ],
+ "note": "#### Procedure Steps in Order (with approximate times)\n\n   - The tissue being removed is the gallbladder.\n   - They are being used to dissect and remove the gallbladder.\n   - Removing gallbladder.\n   - They are being used to dissect and remove the gallbladder.\n   - They are being used to dissect and remove the gallbladder.\n   - Removing gallbladder.\n   - Removing gallbladder.\n   - They are being used to dissect and remove the gallbladder.\n   - They are being used to dissect and remove the gallbladder.\n   - They are being used to dissect and remove the gallbladder."
+}

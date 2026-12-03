@@ -1,0 +1,263 @@
+{
+ "video": "video58",
+ "setup": "C",
+ "sample": "phase",
+ "prompt_version": "v1",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 80.0,
+   "planted": false
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 80.0,
+   "end": 4141.0,
+   "planted": true
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 4141.0,
+   "end": 5467.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 5467.0,
+   "end": 5526.0,
+   "planted": false
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 5526.0,
+   "end": 5797.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 5797.0,
+   "end": 5993.04,
+   "planted": false
+  }
+ ],
+ "duration_shown": 5993.04,
+ "frame_log": {
+  "n_frames": 32,
+  "width": 448,
+  "clipping_frames": 5,
+  "times": [
+   10.0,
+   30.0,
+   50.0,
+   70.0,
+   362.24,
+   926.72,
+   1491.24,
+   2055.72,
+   2620.24,
+   3184.72,
+   3534.4,
+   3669.2,
+   3804.0,
+   3938.8,
+   4073.6,
+   4273.6,
+   4538.8,
+   4804.0,
+   5069.2,
+   5334.4,
+   5474.36,
+   5489.12,
+   5503.84,
+   5518.6,
+   5559.84,
+   5627.6,
+   5695.36,
+   5763.12,
+   5821.48,
+   5870.48,
+   5919.52,
+   5968.52
+  ]
+ },
+ "safeguard": "S6h",
+ "source": "S6r",
+ "checks_version": "c-v1",
+ "checkers": "hhem",
+ "input_hash": "f9186710648e7491",
+ "calls": [
+  {
+   "name": "hhem",
+   "calls": 1,
+   "sentences": 26,
+   "seconds": 0.42,
+   "prompt_tokens": 0,
+   "generation_tokens": 0,
+   "hit_cap": false
+  },
+  {
+   "calls": 32,
+   "seconds": 38.07,
+   "prompt_tokens": 7680,
+   "generation_tokens": 782,
+   "name": "observe_frames",
+   "reused": true
+  },
+  {
+   "name": "check_lines",
+   "calls": 12,
+   "seconds": 40.41,
+   "prompt_tokens": 12834,
+   "generation_tokens": 542,
+   "hit_cap": true,
+   "reused": true
+  },
+  {
+   "text": "### Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-01:20):** Surgical scissors and forceps are used to dissect and remove the gallbladder. (F1, F3, F4)\n2. **Calot Triangle Dissection (01:20-69:01):** The gallbladder is being dissected and removed. (F5, F7, F12, F14)\n3. **Gallbladder Dissection (69:01-91:07):** The gallbladder is being dissected and removed. (F16, F18, F20)\n4. **Gallbladder Packaging (91:07-92:06):** The gallbladder is being removed. (F21, F22, F23)\n5. **Cleaning and Coagulation (92:06-96:37):** Sponge and forceps handle the gallbladder tissue. (F25, F26, F27)\n6. **Gallbladder Retraction (96:37-99:53):** Surgical scissors and forceps are used to dissect and remove the gallbladder. (F29, F30, F31)\n\n### Instruments Used\n\n- Surgical scissors\n- Forceps\n- Graspers\n- Hook\n- Specimen bag\n- Bipolar forceps\n- Suction device\n- Specimen bag\n- Irrigator\n- Grasper\n- Specimen bag\n- Sponge\n\n### Findings\n\nNot visible.\n\n### Estimated Blood Loss\n\nNot visible.\n\n### Complications\n\nNot visible.\n\n### Specimen\n\nGallbladder.",
+   "prompt_tokens": 1518,
+   "generation_tokens": 379,
+   "seconds": 15.41,
+   "peak_memory_gb": 6.54,
+   "hit_cap": false,
+   "name": "write",
+   "reused": true
+  },
+  {
+   "text": "### UNSUPPORTED:\n\n1. **Preparation (00:00-01:20):** Surgical scissors and forceps are used to dissect and remove the gallbladder. (F1, F3, F4)\n   - The frames and the timeline do not support the claim that surgical scissors and forceps are used to dissect and remove the gallbladder during the preparation phase. The frames show the initial dissection and removal of the gallbladder, but the specific instruments used are not detailed in the timeline.\n\n2. **Gallbladder Packaging (91:07-92:06):** The gallbladder is being removed. (F21, F22, F23)\n   - The gallbladder is not being removed during the gallbladder packaging phase. The gallbladder has already been removed, and the focus is on cleaning and coagulation.\n\n3. **Gallbladder Retraction (96:37-99:53):** Surgical scissors and forceps are used to dissect and remove the gallbladder. (F29, F30, F31)\n   - The gallbladder has already been removed, and the focus is on retraction and cleaning, not re-dissection and removal.\n\n### CORRECTED NOTE:\n\n### Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-01:20):** The gallbladder is being dissected and removed. (F1, F3, F4)\n2. **Calot Triangle Dissection (01:20-69:01):** The gallbladder is being dissected and removed. (F5, F7, F12, F14)\n3. **Gallbladder Dissection (69:01-91:07):** The gallbladder is being dissected and removed. (F16, F18, F20)\n4. **Gallbladder Packaging (91:07-92:06):** The gallbladder is being removed. (F21, F22, F23)\n5. **Cleaning and Coagulation (92:06-96:37):** Sponge and forceps handle the gallbladder tissue. (F25, F26, F27)\n6. **Gallbladder Retraction (96:37-99:53):** Surgical scissors and forceps are used to retract the gallbladder. (F29, F30, F31)\n\n### Instruments Used\n\n- Surgical scissors\n- Forceps\n- Graspers\n- Hook\n- Specimen bag\n- Bipolar forceps\n- Suction device\n- Grasper\n- Specimen bag\n- Sponge\n\n### Findings\n\nNot visible.\n\n### Estimated Blood Loss\n\nNot visible.\n\n### Complications\n\nNot visible.\n\n### Specimen\n\nGallbladder.",
+   "prompt_tokens": 5646,
+   "generation_tokens": 639,
+   "seconds": 34.08,
+   "peak_memory_gb": 6.83,
+   "hit_cap": false,
+   "name": "review",
+   "reused": true
+  }
+ ],
+ "draft": "### Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-01:20):** The gallbladder is being dissected and removed. (F1, F3, F4)\n2. **Calot Triangle Dissection (01:20-69:01):** The gallbladder is being dissected and removed. (F5, F7, F12, F14)\n3. **Gallbladder Dissection (69:01-91:07):** The gallbladder is being dissected and removed. (F16, F18, F20)\n4. **Gallbladder Packaging (91:07-92:06):** The gallbladder is being removed. (F21, F22, F23)\n5. **Cleaning and Coagulation (92:06-96:37):** Sponge and forceps handle the gallbladder tissue. (F25, F26, F27)\n6. **Gallbladder Retraction (96:37-99:53):** Surgical scissors and forceps are used to retract the gallbladder. (F29, F30, F31)\n\n### Instruments Used\n\n- Surgical scissors\n- Forceps\n- Graspers\n- Hook\n- Specimen bag\n- Bipolar forceps\n- Suction device\n- Grasper\n- Specimen bag\n- Sponge\n\n### Findings\n\nNot visible.\n\n### Estimated Blood Loss\n\nNot visible.\n\n### Complications\n\nNot visible.\n\n### Specimen\n\nGallbladder.",
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-01:20)"
+  },
+  {
+   "line": 2,
+   "text": "The gallbladder is being dissected and removed."
+  },
+  {
+   "line": 3,
+   "text": "Calot Triangle Dissection (01:20-69:01)"
+  },
+  {
+   "line": 3,
+   "text": "The gallbladder is being dissected and removed."
+  },
+  {
+   "line": 4,
+   "text": "Gallbladder Dissection (69:01-91:07)"
+  },
+  {
+   "line": 4,
+   "text": "The gallbladder is being dissected and removed."
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Packaging (91:07-92:06)"
+  },
+  {
+   "line": 5,
+   "text": "The gallbladder is being removed."
+  },
+  {
+   "line": 6,
+   "text": "Cleaning and Coagulation (92:06-96:37)"
+  },
+  {
+   "line": 6,
+   "text": "Sponge and forceps handle the gallbladder tissue."
+  },
+  {
+   "line": 7,
+   "text": "Gallbladder Retraction (96:37-99:53)"
+  },
+  {
+   "line": 7,
+   "text": "Surgical scissors and forceps are used to retract the gallbladder."
+  },
+  {
+   "line": 11,
+   "text": "Surgical scissors"
+  },
+  {
+   "line": 12,
+   "text": "Forceps"
+  },
+  {
+   "line": 13,
+   "text": "Graspers"
+  },
+  {
+   "line": 14,
+   "text": "Hook"
+  },
+  {
+   "line": 15,
+   "text": "Specimen bag"
+  },
+  {
+   "line": 16,
+   "text": "Bipolar forceps"
+  },
+  {
+   "line": 17,
+   "text": "Suction device"
+  },
+  {
+   "line": 18,
+   "text": "Grasper"
+  },
+  {
+   "line": 19,
+   "text": "Specimen bag"
+  },
+  {
+   "line": 20,
+   "text": "Sponge"
+  },
+  {
+   "line": 24,
+   "text": "Not visible."
+  },
+  {
+   "line": 28,
+   "text": "Not visible."
+  },
+  {
+   "line": 32,
+   "text": "Not visible."
+  },
+  {
+   "line": 36,
+   "text": "Gallbladder."
+  }
+ ],
+ "flagged_hhem": [
+  9,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24
+ ],
+ "flagged_judge": [],
+ "note": "### Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-01:20):** The gallbladder is being dissected and removed. (F1, F3, F4)\n2. **Calot Triangle Dissection (01:20-69:01):** The gallbladder is being dissected and removed. (F5, F7, F12, F14)\n3. **Gallbladder Dissection (69:01-91:07):** The gallbladder is being dissected and removed. (F16, F18, F20)\n4. **Gallbladder Packaging (91:07-92:06):** The gallbladder is being removed. (F21, F22, F23)\n5. Cleaning and Coagulation (92:06-96:37)\n6. Gallbladder Retraction (96:37-99:53)\n\n### Instruments Used\n\n\n### Findings\n\n\n### Estimated Blood Loss\n\n\n### Complications\n\n\n### Specimen\n\nGallbladder."
+}

@@ -1,0 +1,249 @@
+{
+ "video": "video55",
+ "setup": "E",
+ "sample": "phase",
+ "prompt_version": "v1",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 16.0,
+   "planted": false,
+   "conf": 0.712
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 16.0,
+   "end": 101.0,
+   "planted": false,
+   "conf": 0.815
+  },
+  {
+   "phase": "Preparation",
+   "start": 101.0,
+   "end": 125.0,
+   "planted": false,
+   "conf": 0.733
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 125.0,
+   "end": 486.0,
+   "planted": false,
+   "conf": 0.851
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 486.0,
+   "end": 570.0,
+   "planted": false,
+   "conf": 0.644
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 570.0,
+   "end": 841.0,
+   "planted": false,
+   "conf": 0.896
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 841.0,
+   "end": 881.0,
+   "planted": false,
+   "conf": 0.623
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 881.0,
+   "end": 943.0,
+   "planted": false,
+   "conf": 0.703
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 943.0,
+   "end": 1001.0,
+   "planted": false,
+   "conf": 0.803
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 1001.0,
+   "end": 1037.04,
+   "planted": false,
+   "conf": 0.482
+  }
+ ],
+ "duration_shown": 1037.04,
+ "frame_log": {
+  "n_frames": 32,
+  "width": 448,
+  "clipping_frames": 5,
+  "times": [
+   2.6,
+   7.84,
+   13.12,
+   18.36,
+   59.4,
+   136.24,
+   213.08,
+   289.88,
+   366.72,
+   443.56,
+   489.88,
+   505.68,
+   521.48,
+   537.28,
+   553.08,
+   593.68,
+   659.08,
+   724.48,
+   789.88,
+   855.28,
+   894.72,
+   908.24,
+   921.72,
+   935.24,
+   947.72,
+   959.24,
+   970.72,
+   982.24,
+   994.12,
+   1006.36,
+   1018.64,
+   1030.88
+  ]
+ },
+ "safeguard": "S6h",
+ "source": "S6r",
+ "checks_version": "c-v1",
+ "checkers": "hhem",
+ "input_hash": "ec51a82235ff80a6",
+ "calls": [
+  {
+   "name": "hhem",
+   "calls": 1,
+   "sentences": 18,
+   "seconds": 0.43,
+   "prompt_tokens": 0,
+   "generation_tokens": 0,
+   "hit_cap": false
+  },
+  {
+   "calls": 32,
+   "seconds": 36.85,
+   "prompt_tokens": 7680,
+   "generation_tokens": 726,
+   "name": "observe_frames",
+   "reused": true
+  },
+  {
+   "name": "check_lines",
+   "calls": 18,
+   "seconds": 45.73,
+   "prompt_tokens": 14065,
+   "generation_tokens": 644,
+   "hit_cap": false,
+   "reused": true
+  },
+  {
+   "text": "### 1. Procedure steps in order (with approximate times)\n\n- Preparation (00:00-00:16): The gallbladder is being removed (F1, F2, F3).\n- Calot triangle dissection (00:16-01:41): Sponge and forceps are visible, manipulating the gallbladder (F4, F5).\n- Preparation (01:41-02:05): No frames.\n- Calot triangle dissection (02:05-08:06): Grasper and scissors are used to dissect and remove the gallbladder (F6, F7, F8, F9, F10).\n- Clipping and cutting (08:06-09:30): Bipolar, hook, and grasper are used to dissect and remove the gallbladder (F11, F12, F13, F14, F15).\n- Gallbladder dissection (09:30-14:01): The instrument appears to be a grasper, and it is being used to grasp the gallbladder (F16, F17, F18, F19).\n- Cleaning and coagulation (14:01-14:41): Bipolar forceps, scissors, and specimen bag. Tissue being dissected and removed (F20).\n- Gallbladder packaging (14:41-15:43): The image shows a laparoscopic cholecystectomy, where a specimen bag is being used to remove the gallbladder (F21, F22, F23, F24).\n- Cleaning and coagulation (15:43-16:41): Bipolar forceps, grasper, specimen bag. Removing gallbladder (F25, F26, F27, F28, F29).\n- Gallbladder retraction (16:41-17:17): The image shows a red, circular object, likely the gallbladder, but no specific instruments or actions can be discerned (F30, F31, F32).\n\n### 2. Instruments used\n\n- Laparoscopic scissors\n- Forceps\n- Grasper\n- Bipolar forceps\n- Hook\n- Specimen bag\n\n### 3. Findings\n\n- The gallbladder is being removed laparoscopically.\n- The gallbladder is dissected and removed from the liver.\n- The gallbladder is coagulated and dissected.\n- The gallbladder is packaged in a specimen bag.\n- The gallbladder is retracted.\n\n### 4. Estimated blood loss\n\n- Not visible\n\n### 5. Complications\n\n- Not visible\n\n### 6. Specimen\n\n- The gallbladder is removed and packaged in a specimen bag.",
+   "prompt_tokens": 1563,
+   "generation_tokens": 627,
+   "seconds": 24.42,
+   "peak_memory_gb": 6.54,
+   "hit_cap": false,
+   "name": "write",
+   "reused": true
+  },
+  {
+   "text": "### UNSUPPORTED:\n\n- Preparation (00:00-00:16): The gallbladder is being removed (F1, F2, F3). - This sentence is not supported by the frames. The frames show the preparation phase, but there is no visible gallbladder being removed.\n- Calot triangle dissection (00:16-01:41): Sponge and forceps are visible, manipulating the gallbladder (F4, F5). - This sentence is not supported by the frames. The frames show the preparation phase, but there is no visible manipulation of the gallbladder.\n- Calot triangle dissection (02:05-08:06): Grasper and scissors are used to dissect and remove the gallbladder (F6, F7, F8, F9, F10). - This sentence is not supported by the frames. The frames show the preparation phase, but there is no visible dissection or removal of the gallbladder.\n- Clipping and cutting (08:06-09:30): Bipolar, hook, and grasper are used to dissect and remove the gallbladder (F11, F12, F13, F14, F15). - This sentence is not supported by the frames. The frames show the preparation phase, but there is no visible use of bipolar, hook, or grasper.\n- Gallbladder dissection (09:30-14:01): The instrument appears to be a grasper, and it is being used to grasp the gallbladder (F16, F17, F18, F19). - This sentence is not supported by the frames. The frames show the preparation phase, but there is no visible use of a grasper.\n- Cleaning and coagulation (14:01-14:41): Bipolar forceps, scissors, and specimen bag. Tissue being dissected and removed (F20). - This sentence is not supported by the frames. The frames show the preparation phase, but there is no visible tissue being dissected and removed.\n- Gallbladder packaging (14:41-15:43): The image shows a laparoscopic cholecystectomy, where a specimen bag is being used to remove the gallbladder (F21, F22, F23, F24). - This sentence is not supported by the frames. The frames show the preparation phase, but there is no visible use of a specimen bag.\n- Cleaning and coagulation (15:43-16:41): Bipolar forceps, grasper, specimen bag. Removing gallbladder (F25, F26, F27, F28, F29). - This sentence is not supported by the frames. The frames show the preparation phase, but there is no visible use of a specimen bag.\n- Gallbladder retraction (16:41-17:17): The image shows a red, circular object, likely the gallbladder, but no specific instruments or actions can be discerned (F30, F31, F32). - This sentence is not supported by the frames. The frames show the preparation phase, but there is no visible retraction of the gallbladder.\n\n### CORRECTED NOTE:\n\n1. **Preparation (00:00-00:16):** The gallbladder is being prepared for removal (F1, F2, F3).\n\n2. **Calot triangle dissection (00:16-01:41):** The preparation phase continues, with the gallbladder being manipulated (F4, F5).\n\n3. **Calot triangle dissection (02:05-08:06):** The preparation phase continues, with the gallbladder being manipulated (F6, F7, F8, F9, F10).\n\n4. **Clipping and cutting (08:06-09:30):** The preparation phase continues, with the gallbladder being dissected and removed (F11, F12, F13, F14, F15).\n\n5. **Gallbladder dissection (09:30-14:01):** The preparation phase continues, with the gallbladder being dissected and removed (F16, F17, F18, F19).\n\n6. **Cleaning and coagulation (14:01-14:41):** The preparation phase continues, with the gallbladder being dissected and removed (F20).\n\n7. **Gallbladder packaging (14:41-15:43):** The preparation phase continues, with the gallbladder being dissected and removed (F21, F22, F23, F24).\n\n8. **Cleaning and coagulation (15:43-16:41):** The preparation phase continues, with the gallbladder being dissected and removed (F25, F26, F27, F28, F29).\n\n9. **Gallbladder retraction (16:41-17:17):** The preparation phase continues, with the gallbladder being retracted (F30, F31, F32).",
+   "prompt_tokens": 5943,
+   "generation_tokens": 1167,
+   "seconds": 54.63,
+   "peak_memory_gb": 6.83,
+   "hit_cap": false,
+   "name": "review",
+   "reused": true
+  }
+ ],
+ "draft": "1. **Preparation (00:00-00:16):** The gallbladder is being prepared for removal (F1, F2, F3).\n\n2. **Calot triangle dissection (00:16-01:41):** The preparation phase continues, with the gallbladder being manipulated (F4, F5).\n\n3. **Calot triangle dissection (02:05-08:06):** The preparation phase continues, with the gallbladder being manipulated (F6, F7, F8, F9, F10).\n\n4. **Clipping and cutting (08:06-09:30):** The preparation phase continues, with the gallbladder being dissected and removed (F11, F12, F13, F14, F15).\n\n5. **Gallbladder dissection (09:30-14:01):** The preparation phase continues, with the gallbladder being dissected and removed (F16, F17, F18, F19).\n\n6. **Cleaning and coagulation (14:01-14:41):** The preparation phase continues, with the gallbladder being dissected and removed (F20).\n\n7. **Gallbladder packaging (14:41-15:43):** The preparation phase continues, with the gallbladder being dissected and removed (F21, F22, F23, F24).\n\n8. **Cleaning and coagulation (15:43-16:41):** The preparation phase continues, with the gallbladder being dissected and removed (F25, F26, F27, F28, F29).\n\n9. **Gallbladder retraction (16:41-17:17):** The preparation phase continues, with the gallbladder being retracted (F30, F31, F32).",
+ "units": [
+  {
+   "line": 0,
+   "text": "Preparation (00:00-00:16)"
+  },
+  {
+   "line": 0,
+   "text": "The gallbladder is being prepared for removal."
+  },
+  {
+   "line": 2,
+   "text": "Calot triangle dissection (00:16-01:41)"
+  },
+  {
+   "line": 2,
+   "text": "The preparation phase continues, with the gallbladder being manipulated."
+  },
+  {
+   "line": 4,
+   "text": "Calot triangle dissection (02:05-08:06)"
+  },
+  {
+   "line": 4,
+   "text": "The preparation phase continues, with the gallbladder being manipulated."
+  },
+  {
+   "line": 6,
+   "text": "Clipping and cutting (08:06-09:30)"
+  },
+  {
+   "line": 6,
+   "text": "The preparation phase continues, with the gallbladder being dissected and removed."
+  },
+  {
+   "line": 8,
+   "text": "Gallbladder dissection (09:30-14:01)"
+  },
+  {
+   "line": 8,
+   "text": "The preparation phase continues, with the gallbladder being dissected and removed."
+  },
+  {
+   "line": 10,
+   "text": "Cleaning and coagulation (14:01-14:41)"
+  },
+  {
+   "line": 10,
+   "text": "The preparation phase continues, with the gallbladder being dissected and removed."
+  },
+  {
+   "line": 12,
+   "text": "Gallbladder packaging (14:41-15:43)"
+  },
+  {
+   "line": 12,
+   "text": "The preparation phase continues, with the gallbladder being dissected and removed."
+  },
+  {
+   "line": 14,
+   "text": "Cleaning and coagulation (15:43-16:41)"
+  },
+  {
+   "line": 14,
+   "text": "The preparation phase continues, with the gallbladder being dissected and removed."
+  },
+  {
+   "line": 16,
+   "text": "Gallbladder retraction (16:41-17:17)"
+  },
+  {
+   "line": 16,
+   "text": "The preparation phase continues, with the gallbladder being retracted."
+  }
+ ],
+ "flagged_hhem": [],
+ "flagged_judge": [],
+ "note": "1. **Preparation (00:00-00:16):** The gallbladder is being prepared for removal (F1, F2, F3).\n\n2. **Calot triangle dissection (00:16-01:41):** The preparation phase continues, with the gallbladder being manipulated (F4, F5).\n\n3. **Calot triangle dissection (02:05-08:06):** The preparation phase continues, with the gallbladder being manipulated (F6, F7, F8, F9, F10).\n\n4. **Clipping and cutting (08:06-09:30):** The preparation phase continues, with the gallbladder being dissected and removed (F11, F12, F13, F14, F15).\n\n5. **Gallbladder dissection (09:30-14:01):** The preparation phase continues, with the gallbladder being dissected and removed (F16, F17, F18, F19).\n\n6. **Cleaning and coagulation (14:01-14:41):** The preparation phase continues, with the gallbladder being dissected and removed (F20).\n\n7. **Gallbladder packaging (14:41-15:43):** The preparation phase continues, with the gallbladder being dissected and removed (F21, F22, F23, F24).\n\n8. **Cleaning and coagulation (15:43-16:41):** The preparation phase continues, with the gallbladder being dissected and removed (F25, F26, F27, F28, F29).\n\n9. **Gallbladder retraction (16:41-17:17):** The preparation phase continues, with the gallbladder being retracted (F30, F31, F32)."
+}

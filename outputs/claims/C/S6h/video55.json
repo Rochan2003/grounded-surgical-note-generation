@@ -1,0 +1,67 @@
+{
+ "note_file": "C/S6h/video55.json",
+ "input_hash": "429e99635422d2e8",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The tissue being removed is the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "They are being used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "They are being used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The tissue being manipulated is the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The tissue being dissected is the gallbladder."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Tissue being dissected and removed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Removing gallbladder."
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "tissue",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 5,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The tissue being removed is the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"They are being used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"They are being used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The tissue being manipulated is the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The tissue being dissected is the gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Tissue being dissected and removed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Removing gallbladder.\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"tissue\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 496,
+   "generation_tokens": 289,
+   "seconds": 11.07,
+   "peak_memory_gb": 5.06,
+   "hit_cap": false
+  }
+ ]
+}

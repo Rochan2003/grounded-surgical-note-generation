@@ -1,0 +1,103 @@
+{
+ "note_file": "E/S6/video41.json",
+ "input_hash": "95f54a1ef8b778b9",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Preparation (00:00-00:58)"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Gallbladder packaging (00:58-02:09)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Calot triangle dissection (02:09-02:48)"
+   },
+   {
+    "step": "Preparation",
+    "quote": "Preparation (03:21-04:26)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Calot triangle dissection (04:26-25:59)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Gallbladder dissection (30:56-42:34)"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning and coagulation (42:34-43:09)"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Gallbladder packaging (46:33-49:44)"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Gallbladder retraction (49:44-50:03)"
+   },
+   {
+    "step": "Preparation",
+    "quote": "Preparation (50:03-50:26)"
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar",
+    "name": "bipolar"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "clipper",
+    "name": "clipper"
+   },
+   {
+    "said": "irrigator",
+    "name": "irrigator"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (00:00-00:58)\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Gallbladder packaging (00:58-02:09)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot triangle dissection (02:09-02:48)\"},\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (03:21-04:26)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot triangle dissection (04:26-25:59)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Gallbladder dissection (30:56-42:34)\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Cleaning and coagulation (42:34-43:09)\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Gallbladder packaging (46:33-49:44)\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Gallbladder retraction (49:44-50:03)\"},\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (50:03-50:26)\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar\", \"name\": \"bipolar\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clipper\", \"name\": \"clipper\"},\n    {\"said\": \"irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 535,
+   "generation_tokens": 483,
+   "seconds": 18.45,
+   "peak_memory_gb": 5.06,
+   "hit_cap": false
+  }
+ ]
+}

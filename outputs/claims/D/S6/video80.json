@@ -1,0 +1,59 @@
+{
+ "note_file": "D/S6/video80.json",
+ "input_hash": "de8388354d9975da",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Preparation (00:00-00:57)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Calot triangle dissection (00:57-17:50)"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Gallbladder packaging (23:19-24:05)"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Gallbladder retraction (24:27-26:32)"
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Estimated Blood Loss",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (00:00-00:57)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot triangle dissection (00:57-17:50)\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Gallbladder packaging (23:19-24:05)\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Gallbladder retraction (24:27-26:32)\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Estimated Blood Loss\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 475,
+   "generation_tokens": 227,
+   "seconds": 8.86,
+   "peak_memory_gb": 5.06,
+   "hit_cap": false
+  }
+ ]
+}

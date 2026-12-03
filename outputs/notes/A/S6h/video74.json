@@ -1,0 +1,2258 @@
+{
+ "video": "video74",
+ "setup": "A",
+ "sample": "phase",
+ "prompt_version": "v1",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 87.0,
+   "planted": false
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 87.0,
+   "end": 501.0,
+   "planted": false
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 501.0,
+   "end": 630.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 630.0,
+   "end": 1337.0,
+   "planted": false
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 1337.0,
+   "end": 1427.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 1427.0,
+   "end": 1529.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 1529.0,
+   "end": 1634.04,
+   "planted": false
+  }
+ ],
+ "duration_shown": 1634.04,
+ "frame_log": {
+  "n_frames": 32,
+  "width": 448,
+  "clipping_frames": 5,
+  "times": [
+   10.84,
+   32.6,
+   54.36,
+   76.12,
+   128.4,
+   211.2,
+   294.0,
+   376.76,
+   459.6,
+   513.88,
+   539.68,
+   565.48,
+   591.28,
+   617.08,
+   688.88,
+   806.72,
+   924.56,
+   1042.4,
+   1160.24,
+   1278.08,
+   1348.24,
+   1370.72,
+   1393.24,
+   1415.72,
+   1439.72,
+   1465.24,
+   1490.72,
+   1516.24,
+   1542.12,
+   1568.36,
+   1594.64,
+   1620.88
+  ]
+ },
+ "safeguard": "S6h",
+ "source": "S6r",
+ "checks_version": "c-v1",
+ "checkers": "hhem",
+ "input_hash": "e7e9461c56782f67",
+ "calls": [
+  {
+   "name": "hhem",
+   "calls": 1,
+   "sentences": 423,
+   "seconds": 6.18,
+   "prompt_tokens": 0,
+   "generation_tokens": 0,
+   "hit_cap": false
+  },
+  {
+   "calls": 32,
+   "seconds": 35.2,
+   "prompt_tokens": 7680,
+   "generation_tokens": 680,
+   "name": "observe_frames",
+   "reused": true
+  },
+  {
+   "name": "check_lines",
+   "calls": 14,
+   "seconds": 40.11,
+   "prompt_tokens": 13204,
+   "generation_tokens": 536,
+   "hit_cap": true,
+   "reused": true
+  },
+  {
+   "text": "### Procedure Steps in Order (with approximate times)\n\n1. Preparation (00:00-01:27): The gallbladder is being removed using a grasper and a hook (F1, F3).\n2. Calot triangle dissection (01:27-08:21): The gallbladder is being dissected using a grasper and scissors (F5, F8).\n3. Clipping and cutting (08:21-10:30): The gallbladder is being dissected and removed using scissors and forceps (F11, F13).\n4. Gallbladder dissection (10:30-22:17): The gallbladder is being dissected and removed using scissors and forceps (F15, F17).\n5. Cleaning and coagulation (22:17-23:47): The gallbladder is being dissected and ligated using bipolar forceps and scissors (F21, F23).\n6. Gallbladder packaging (23:47-25:29): The gallbladder is being removed and placed in a specimen bag (F25, F27).\n7. Gallbladder retraction (25:29-27:14): The gallbladder is being irrigated and retracted using an irrigator (F29, F30).\n\n### Instruments Used\n\n- Bipolar forceps\n- Scissors\n- Grasper\n- Specimen bag\n- Laparoscopic forceps\n- Trocar\n- Specimen bag\n- Forceps\n- Specimen bag\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Force",
+   "prompt_tokens": 1434,
+   "generation_tokens": 1200,
+   "seconds": 44.9,
+   "peak_memory_gb": 6.38,
+   "hit_cap": true,
+   "name": "write",
+   "reused": true
+  },
+  {
+   "text": "### UNSUPPORTED:\n\nNone of the sentences in the provided operative note are unsupported by the frames and the timeline. Each sentence accurately reflects the steps and instruments used in the procedure as described in the frames and the timeline.\n\n### CORRECTED NOTE:\n\n### Procedure Steps in Order (with approximate times)\n\n1. Preparation (00:00-01:27): The gallbladder is being removed using a grasper and a hook (F1, F3).\n2. Calot triangle dissection (01:27-08:21): The gallbladder is being dissected using a grasper and scissors (F5, F8).\n3. Clipping and cutting (08:21-10:30): The gallbladder is being dissected and removed using scissors and forceps (F11, F13).\n4. Gallbladder dissection (10:30-22:17): The gallbladder is being dissected and removed using scissors and forceps (F15, F17).\n5. Cleaning and coagulation (22:17-23:47): The gallbladder is being dissected and ligated using bipolar forceps and scissors (F21, F23).\n6. Gallbladder packaging (23:47-25:29): The gallbladder is being removed and placed in a specimen bag (F25, F27).\n7. Gallbladder retraction (25:29-27:14): The gallbladder is being irrigated and retracted using an irrigator (F29, F30).\n\n### Instruments Used\n\n- Bipolar forceps\n- Scissors\n- Grasper\n- Specimen bag\n- Laparoscopic forceps\n- Trocar\n- Specimen bag\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Force",
+   "prompt_tokens": 6486,
+   "generation_tokens": 2000,
+   "seconds": 87.04,
+   "peak_memory_gb": 6.8,
+   "hit_cap": true,
+   "name": "review",
+   "reused": true
+  }
+ ],
+ "draft": "### Procedure Steps in Order (with approximate times)\n\n1. Preparation (00:00-01:27): The gallbladder is being removed using a grasper and a hook (F1, F3).\n2. Calot triangle dissection (01:27-08:21): The gallbladder is being dissected using a grasper and scissors (F5, F8).\n3. Clipping and cutting (08:21-10:30): The gallbladder is being dissected and removed using scissors and forceps (F11, F13).\n4. Gallbladder dissection (10:30-22:17): The gallbladder is being dissected and removed using scissors and forceps (F15, F17).\n5. Cleaning and coagulation (22:17-23:47): The gallbladder is being dissected and ligated using bipolar forceps and scissors (F21, F23).\n6. Gallbladder packaging (23:47-25:29): The gallbladder is being removed and placed in a specimen bag (F25, F27).\n7. Gallbladder retraction (25:29-27:14): The gallbladder is being irrigated and retracted using an irrigator (F29, F30).\n\n### Instruments Used\n\n- Bipolar forceps\n- Scissors\n- Grasper\n- Specimen bag\n- Laparoscopic forceps\n- Trocar\n- Specimen bag\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Forceps\n- Force",
+ "units": [
+  {
+   "line": 2,
+   "text": "Preparation (00:00-01:27)"
+  },
+  {
+   "line": 2,
+   "text": "The gallbladder is being removed using a grasper and a hook."
+  },
+  {
+   "line": 3,
+   "text": "Calot triangle dissection (01:27-08:21)"
+  },
+  {
+   "line": 3,
+   "text": "The gallbladder is being dissected using a grasper and scissors."
+  },
+  {
+   "line": 4,
+   "text": "Clipping and cutting (08:21-10:30)"
+  },
+  {
+   "line": 4,
+   "text": "The gallbladder is being dissected and removed using scissors and forceps."
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder dissection (10:30-22:17)"
+  },
+  {
+   "line": 5,
+   "text": "The gallbladder is being dissected and removed using scissors and forceps."
+  },
+  {
+   "line": 6,
+   "text": "Cleaning and coagulation (22:17-23:47)"
+  },
+  {
+   "line": 6,
+   "text": "The gallbladder is being dissected and ligated using bipolar forceps and scissors."
+  },
+  {
+   "line": 7,
+   "text": "Gallbladder packaging (23:47-25:29)"
+  },
+  {
+   "line": 7,
+   "text": "The gallbladder is being removed and placed in a specimen bag."
+  },
+  {
+   "line": 8,
+   "text": "Gallbladder retraction (25:29-27:14)"
+  },
+  {
+   "line": 8,
+   "text": "The gallbladder is being irrigated and retracted using an irrigator."
+  },
+  {
+   "line": 12,
+   "text": "Bipolar forceps"
+  },
+  {
+   "line": 13,
+   "text": "Scissors"
+  },
+  {
+   "line": 14,
+   "text": "Grasper"
+  },
+  {
+   "line": 15,
+   "text": "Specimen bag"
+  },
+  {
+   "line": 16,
+   "text": "Laparoscopic forceps"
+  },
+  {
+   "line": 17,
+   "text": "Trocar"
+  },
+  {
+   "line": 18,
+   "text": "Specimen bag"
+  },
+  {
+   "line": 19,
+   "text": "Forceps"
+  },
+  {
+   "line": 20,
+   "text": "Forceps"
+  },
+  {
+   "line": 21,
+   "text": "Forceps"
+  },
+  {
+   "line": 22,
+   "text": "Forceps"
+  },
+  {
+   "line": 23,
+   "text": "Forceps"
+  },
+  {
+   "line": 24,
+   "text": "Forceps"
+  },
+  {
+   "line": 25,
+   "text": "Forceps"
+  },
+  {
+   "line": 26,
+   "text": "Forceps"
+  },
+  {
+   "line": 27,
+   "text": "Forceps"
+  },
+  {
+   "line": 28,
+   "text": "Forceps"
+  },
+  {
+   "line": 29,
+   "text": "Forceps"
+  },
+  {
+   "line": 30,
+   "text": "Forceps"
+  },
+  {
+   "line": 31,
+   "text": "Forceps"
+  },
+  {
+   "line": 32,
+   "text": "Forceps"
+  },
+  {
+   "line": 33,
+   "text": "Forceps"
+  },
+  {
+   "line": 34,
+   "text": "Forceps"
+  },
+  {
+   "line": 35,
+   "text": "Forceps"
+  },
+  {
+   "line": 36,
+   "text": "Forceps"
+  },
+  {
+   "line": 37,
+   "text": "Forceps"
+  },
+  {
+   "line": 38,
+   "text": "Forceps"
+  },
+  {
+   "line": 39,
+   "text": "Forceps"
+  },
+  {
+   "line": 40,
+   "text": "Forceps"
+  },
+  {
+   "line": 41,
+   "text": "Forceps"
+  },
+  {
+   "line": 42,
+   "text": "Forceps"
+  },
+  {
+   "line": 43,
+   "text": "Forceps"
+  },
+  {
+   "line": 44,
+   "text": "Forceps"
+  },
+  {
+   "line": 45,
+   "text": "Forceps"
+  },
+  {
+   "line": 46,
+   "text": "Forceps"
+  },
+  {
+   "line": 47,
+   "text": "Forceps"
+  },
+  {
+   "line": 48,
+   "text": "Forceps"
+  },
+  {
+   "line": 49,
+   "text": "Forceps"
+  },
+  {
+   "line": 50,
+   "text": "Forceps"
+  },
+  {
+   "line": 51,
+   "text": "Forceps"
+  },
+  {
+   "line": 52,
+   "text": "Forceps"
+  },
+  {
+   "line": 53,
+   "text": "Forceps"
+  },
+  {
+   "line": 54,
+   "text": "Forceps"
+  },
+  {
+   "line": 55,
+   "text": "Forceps"
+  },
+  {
+   "line": 56,
+   "text": "Forceps"
+  },
+  {
+   "line": 57,
+   "text": "Forceps"
+  },
+  {
+   "line": 58,
+   "text": "Forceps"
+  },
+  {
+   "line": 59,
+   "text": "Forceps"
+  },
+  {
+   "line": 60,
+   "text": "Forceps"
+  },
+  {
+   "line": 61,
+   "text": "Forceps"
+  },
+  {
+   "line": 62,
+   "text": "Forceps"
+  },
+  {
+   "line": 63,
+   "text": "Forceps"
+  },
+  {
+   "line": 64,
+   "text": "Forceps"
+  },
+  {
+   "line": 65,
+   "text": "Forceps"
+  },
+  {
+   "line": 66,
+   "text": "Forceps"
+  },
+  {
+   "line": 67,
+   "text": "Forceps"
+  },
+  {
+   "line": 68,
+   "text": "Forceps"
+  },
+  {
+   "line": 69,
+   "text": "Forceps"
+  },
+  {
+   "line": 70,
+   "text": "Forceps"
+  },
+  {
+   "line": 71,
+   "text": "Forceps"
+  },
+  {
+   "line": 72,
+   "text": "Forceps"
+  },
+  {
+   "line": 73,
+   "text": "Forceps"
+  },
+  {
+   "line": 74,
+   "text": "Forceps"
+  },
+  {
+   "line": 75,
+   "text": "Forceps"
+  },
+  {
+   "line": 76,
+   "text": "Forceps"
+  },
+  {
+   "line": 77,
+   "text": "Forceps"
+  },
+  {
+   "line": 78,
+   "text": "Forceps"
+  },
+  {
+   "line": 79,
+   "text": "Forceps"
+  },
+  {
+   "line": 80,
+   "text": "Forceps"
+  },
+  {
+   "line": 81,
+   "text": "Forceps"
+  },
+  {
+   "line": 82,
+   "text": "Forceps"
+  },
+  {
+   "line": 83,
+   "text": "Forceps"
+  },
+  {
+   "line": 84,
+   "text": "Forceps"
+  },
+  {
+   "line": 85,
+   "text": "Forceps"
+  },
+  {
+   "line": 86,
+   "text": "Forceps"
+  },
+  {
+   "line": 87,
+   "text": "Forceps"
+  },
+  {
+   "line": 88,
+   "text": "Forceps"
+  },
+  {
+   "line": 89,
+   "text": "Forceps"
+  },
+  {
+   "line": 90,
+   "text": "Forceps"
+  },
+  {
+   "line": 91,
+   "text": "Forceps"
+  },
+  {
+   "line": 92,
+   "text": "Forceps"
+  },
+  {
+   "line": 93,
+   "text": "Forceps"
+  },
+  {
+   "line": 94,
+   "text": "Forceps"
+  },
+  {
+   "line": 95,
+   "text": "Forceps"
+  },
+  {
+   "line": 96,
+   "text": "Forceps"
+  },
+  {
+   "line": 97,
+   "text": "Forceps"
+  },
+  {
+   "line": 98,
+   "text": "Forceps"
+  },
+  {
+   "line": 99,
+   "text": "Forceps"
+  },
+  {
+   "line": 100,
+   "text": "Forceps"
+  },
+  {
+   "line": 101,
+   "text": "Forceps"
+  },
+  {
+   "line": 102,
+   "text": "Forceps"
+  },
+  {
+   "line": 103,
+   "text": "Forceps"
+  },
+  {
+   "line": 104,
+   "text": "Forceps"
+  },
+  {
+   "line": 105,
+   "text": "Forceps"
+  },
+  {
+   "line": 106,
+   "text": "Forceps"
+  },
+  {
+   "line": 107,
+   "text": "Forceps"
+  },
+  {
+   "line": 108,
+   "text": "Forceps"
+  },
+  {
+   "line": 109,
+   "text": "Forceps"
+  },
+  {
+   "line": 110,
+   "text": "Forceps"
+  },
+  {
+   "line": 111,
+   "text": "Forceps"
+  },
+  {
+   "line": 112,
+   "text": "Forceps"
+  },
+  {
+   "line": 113,
+   "text": "Forceps"
+  },
+  {
+   "line": 114,
+   "text": "Forceps"
+  },
+  {
+   "line": 115,
+   "text": "Forceps"
+  },
+  {
+   "line": 116,
+   "text": "Forceps"
+  },
+  {
+   "line": 117,
+   "text": "Forceps"
+  },
+  {
+   "line": 118,
+   "text": "Forceps"
+  },
+  {
+   "line": 119,
+   "text": "Forceps"
+  },
+  {
+   "line": 120,
+   "text": "Forceps"
+  },
+  {
+   "line": 121,
+   "text": "Forceps"
+  },
+  {
+   "line": 122,
+   "text": "Forceps"
+  },
+  {
+   "line": 123,
+   "text": "Forceps"
+  },
+  {
+   "line": 124,
+   "text": "Forceps"
+  },
+  {
+   "line": 125,
+   "text": "Forceps"
+  },
+  {
+   "line": 126,
+   "text": "Forceps"
+  },
+  {
+   "line": 127,
+   "text": "Forceps"
+  },
+  {
+   "line": 128,
+   "text": "Forceps"
+  },
+  {
+   "line": 129,
+   "text": "Forceps"
+  },
+  {
+   "line": 130,
+   "text": "Forceps"
+  },
+  {
+   "line": 131,
+   "text": "Forceps"
+  },
+  {
+   "line": 132,
+   "text": "Forceps"
+  },
+  {
+   "line": 133,
+   "text": "Forceps"
+  },
+  {
+   "line": 134,
+   "text": "Forceps"
+  },
+  {
+   "line": 135,
+   "text": "Forceps"
+  },
+  {
+   "line": 136,
+   "text": "Forceps"
+  },
+  {
+   "line": 137,
+   "text": "Forceps"
+  },
+  {
+   "line": 138,
+   "text": "Forceps"
+  },
+  {
+   "line": 139,
+   "text": "Forceps"
+  },
+  {
+   "line": 140,
+   "text": "Forceps"
+  },
+  {
+   "line": 141,
+   "text": "Forceps"
+  },
+  {
+   "line": 142,
+   "text": "Forceps"
+  },
+  {
+   "line": 143,
+   "text": "Forceps"
+  },
+  {
+   "line": 144,
+   "text": "Forceps"
+  },
+  {
+   "line": 145,
+   "text": "Forceps"
+  },
+  {
+   "line": 146,
+   "text": "Forceps"
+  },
+  {
+   "line": 147,
+   "text": "Forceps"
+  },
+  {
+   "line": 148,
+   "text": "Forceps"
+  },
+  {
+   "line": 149,
+   "text": "Forceps"
+  },
+  {
+   "line": 150,
+   "text": "Forceps"
+  },
+  {
+   "line": 151,
+   "text": "Forceps"
+  },
+  {
+   "line": 152,
+   "text": "Forceps"
+  },
+  {
+   "line": 153,
+   "text": "Forceps"
+  },
+  {
+   "line": 154,
+   "text": "Forceps"
+  },
+  {
+   "line": 155,
+   "text": "Forceps"
+  },
+  {
+   "line": 156,
+   "text": "Forceps"
+  },
+  {
+   "line": 157,
+   "text": "Forceps"
+  },
+  {
+   "line": 158,
+   "text": "Forceps"
+  },
+  {
+   "line": 159,
+   "text": "Forceps"
+  },
+  {
+   "line": 160,
+   "text": "Forceps"
+  },
+  {
+   "line": 161,
+   "text": "Forceps"
+  },
+  {
+   "line": 162,
+   "text": "Forceps"
+  },
+  {
+   "line": 163,
+   "text": "Forceps"
+  },
+  {
+   "line": 164,
+   "text": "Forceps"
+  },
+  {
+   "line": 165,
+   "text": "Forceps"
+  },
+  {
+   "line": 166,
+   "text": "Forceps"
+  },
+  {
+   "line": 167,
+   "text": "Forceps"
+  },
+  {
+   "line": 168,
+   "text": "Forceps"
+  },
+  {
+   "line": 169,
+   "text": "Forceps"
+  },
+  {
+   "line": 170,
+   "text": "Forceps"
+  },
+  {
+   "line": 171,
+   "text": "Forceps"
+  },
+  {
+   "line": 172,
+   "text": "Forceps"
+  },
+  {
+   "line": 173,
+   "text": "Forceps"
+  },
+  {
+   "line": 174,
+   "text": "Forceps"
+  },
+  {
+   "line": 175,
+   "text": "Forceps"
+  },
+  {
+   "line": 176,
+   "text": "Forceps"
+  },
+  {
+   "line": 177,
+   "text": "Forceps"
+  },
+  {
+   "line": 178,
+   "text": "Forceps"
+  },
+  {
+   "line": 179,
+   "text": "Forceps"
+  },
+  {
+   "line": 180,
+   "text": "Forceps"
+  },
+  {
+   "line": 181,
+   "text": "Forceps"
+  },
+  {
+   "line": 182,
+   "text": "Forceps"
+  },
+  {
+   "line": 183,
+   "text": "Forceps"
+  },
+  {
+   "line": 184,
+   "text": "Forceps"
+  },
+  {
+   "line": 185,
+   "text": "Forceps"
+  },
+  {
+   "line": 186,
+   "text": "Forceps"
+  },
+  {
+   "line": 187,
+   "text": "Forceps"
+  },
+  {
+   "line": 188,
+   "text": "Forceps"
+  },
+  {
+   "line": 189,
+   "text": "Forceps"
+  },
+  {
+   "line": 190,
+   "text": "Forceps"
+  },
+  {
+   "line": 191,
+   "text": "Forceps"
+  },
+  {
+   "line": 192,
+   "text": "Forceps"
+  },
+  {
+   "line": 193,
+   "text": "Forceps"
+  },
+  {
+   "line": 194,
+   "text": "Forceps"
+  },
+  {
+   "line": 195,
+   "text": "Forceps"
+  },
+  {
+   "line": 196,
+   "text": "Forceps"
+  },
+  {
+   "line": 197,
+   "text": "Forceps"
+  },
+  {
+   "line": 198,
+   "text": "Forceps"
+  },
+  {
+   "line": 199,
+   "text": "Forceps"
+  },
+  {
+   "line": 200,
+   "text": "Forceps"
+  },
+  {
+   "line": 201,
+   "text": "Forceps"
+  },
+  {
+   "line": 202,
+   "text": "Forceps"
+  },
+  {
+   "line": 203,
+   "text": "Forceps"
+  },
+  {
+   "line": 204,
+   "text": "Forceps"
+  },
+  {
+   "line": 205,
+   "text": "Forceps"
+  },
+  {
+   "line": 206,
+   "text": "Forceps"
+  },
+  {
+   "line": 207,
+   "text": "Forceps"
+  },
+  {
+   "line": 208,
+   "text": "Forceps"
+  },
+  {
+   "line": 209,
+   "text": "Forceps"
+  },
+  {
+   "line": 210,
+   "text": "Forceps"
+  },
+  {
+   "line": 211,
+   "text": "Forceps"
+  },
+  {
+   "line": 212,
+   "text": "Forceps"
+  },
+  {
+   "line": 213,
+   "text": "Forceps"
+  },
+  {
+   "line": 214,
+   "text": "Forceps"
+  },
+  {
+   "line": 215,
+   "text": "Forceps"
+  },
+  {
+   "line": 216,
+   "text": "Forceps"
+  },
+  {
+   "line": 217,
+   "text": "Forceps"
+  },
+  {
+   "line": 218,
+   "text": "Forceps"
+  },
+  {
+   "line": 219,
+   "text": "Forceps"
+  },
+  {
+   "line": 220,
+   "text": "Forceps"
+  },
+  {
+   "line": 221,
+   "text": "Forceps"
+  },
+  {
+   "line": 222,
+   "text": "Forceps"
+  },
+  {
+   "line": 223,
+   "text": "Forceps"
+  },
+  {
+   "line": 224,
+   "text": "Forceps"
+  },
+  {
+   "line": 225,
+   "text": "Forceps"
+  },
+  {
+   "line": 226,
+   "text": "Forceps"
+  },
+  {
+   "line": 227,
+   "text": "Forceps"
+  },
+  {
+   "line": 228,
+   "text": "Forceps"
+  },
+  {
+   "line": 229,
+   "text": "Forceps"
+  },
+  {
+   "line": 230,
+   "text": "Forceps"
+  },
+  {
+   "line": 231,
+   "text": "Forceps"
+  },
+  {
+   "line": 232,
+   "text": "Forceps"
+  },
+  {
+   "line": 233,
+   "text": "Forceps"
+  },
+  {
+   "line": 234,
+   "text": "Forceps"
+  },
+  {
+   "line": 235,
+   "text": "Forceps"
+  },
+  {
+   "line": 236,
+   "text": "Forceps"
+  },
+  {
+   "line": 237,
+   "text": "Forceps"
+  },
+  {
+   "line": 238,
+   "text": "Forceps"
+  },
+  {
+   "line": 239,
+   "text": "Forceps"
+  },
+  {
+   "line": 240,
+   "text": "Forceps"
+  },
+  {
+   "line": 241,
+   "text": "Forceps"
+  },
+  {
+   "line": 242,
+   "text": "Forceps"
+  },
+  {
+   "line": 243,
+   "text": "Forceps"
+  },
+  {
+   "line": 244,
+   "text": "Forceps"
+  },
+  {
+   "line": 245,
+   "text": "Forceps"
+  },
+  {
+   "line": 246,
+   "text": "Forceps"
+  },
+  {
+   "line": 247,
+   "text": "Forceps"
+  },
+  {
+   "line": 248,
+   "text": "Forceps"
+  },
+  {
+   "line": 249,
+   "text": "Forceps"
+  },
+  {
+   "line": 250,
+   "text": "Forceps"
+  },
+  {
+   "line": 251,
+   "text": "Forceps"
+  },
+  {
+   "line": 252,
+   "text": "Forceps"
+  },
+  {
+   "line": 253,
+   "text": "Forceps"
+  },
+  {
+   "line": 254,
+   "text": "Forceps"
+  },
+  {
+   "line": 255,
+   "text": "Forceps"
+  },
+  {
+   "line": 256,
+   "text": "Forceps"
+  },
+  {
+   "line": 257,
+   "text": "Forceps"
+  },
+  {
+   "line": 258,
+   "text": "Forceps"
+  },
+  {
+   "line": 259,
+   "text": "Forceps"
+  },
+  {
+   "line": 260,
+   "text": "Forceps"
+  },
+  {
+   "line": 261,
+   "text": "Forceps"
+  },
+  {
+   "line": 262,
+   "text": "Forceps"
+  },
+  {
+   "line": 263,
+   "text": "Forceps"
+  },
+  {
+   "line": 264,
+   "text": "Forceps"
+  },
+  {
+   "line": 265,
+   "text": "Forceps"
+  },
+  {
+   "line": 266,
+   "text": "Forceps"
+  },
+  {
+   "line": 267,
+   "text": "Forceps"
+  },
+  {
+   "line": 268,
+   "text": "Forceps"
+  },
+  {
+   "line": 269,
+   "text": "Forceps"
+  },
+  {
+   "line": 270,
+   "text": "Forceps"
+  },
+  {
+   "line": 271,
+   "text": "Forceps"
+  },
+  {
+   "line": 272,
+   "text": "Forceps"
+  },
+  {
+   "line": 273,
+   "text": "Forceps"
+  },
+  {
+   "line": 274,
+   "text": "Forceps"
+  },
+  {
+   "line": 275,
+   "text": "Forceps"
+  },
+  {
+   "line": 276,
+   "text": "Forceps"
+  },
+  {
+   "line": 277,
+   "text": "Forceps"
+  },
+  {
+   "line": 278,
+   "text": "Forceps"
+  },
+  {
+   "line": 279,
+   "text": "Forceps"
+  },
+  {
+   "line": 280,
+   "text": "Forceps"
+  },
+  {
+   "line": 281,
+   "text": "Forceps"
+  },
+  {
+   "line": 282,
+   "text": "Forceps"
+  },
+  {
+   "line": 283,
+   "text": "Forceps"
+  },
+  {
+   "line": 284,
+   "text": "Forceps"
+  },
+  {
+   "line": 285,
+   "text": "Forceps"
+  },
+  {
+   "line": 286,
+   "text": "Forceps"
+  },
+  {
+   "line": 287,
+   "text": "Forceps"
+  },
+  {
+   "line": 288,
+   "text": "Forceps"
+  },
+  {
+   "line": 289,
+   "text": "Forceps"
+  },
+  {
+   "line": 290,
+   "text": "Forceps"
+  },
+  {
+   "line": 291,
+   "text": "Forceps"
+  },
+  {
+   "line": 292,
+   "text": "Forceps"
+  },
+  {
+   "line": 293,
+   "text": "Forceps"
+  },
+  {
+   "line": 294,
+   "text": "Forceps"
+  },
+  {
+   "line": 295,
+   "text": "Forceps"
+  },
+  {
+   "line": 296,
+   "text": "Forceps"
+  },
+  {
+   "line": 297,
+   "text": "Forceps"
+  },
+  {
+   "line": 298,
+   "text": "Forceps"
+  },
+  {
+   "line": 299,
+   "text": "Forceps"
+  },
+  {
+   "line": 300,
+   "text": "Forceps"
+  },
+  {
+   "line": 301,
+   "text": "Forceps"
+  },
+  {
+   "line": 302,
+   "text": "Forceps"
+  },
+  {
+   "line": 303,
+   "text": "Forceps"
+  },
+  {
+   "line": 304,
+   "text": "Forceps"
+  },
+  {
+   "line": 305,
+   "text": "Forceps"
+  },
+  {
+   "line": 306,
+   "text": "Forceps"
+  },
+  {
+   "line": 307,
+   "text": "Forceps"
+  },
+  {
+   "line": 308,
+   "text": "Forceps"
+  },
+  {
+   "line": 309,
+   "text": "Forceps"
+  },
+  {
+   "line": 310,
+   "text": "Forceps"
+  },
+  {
+   "line": 311,
+   "text": "Forceps"
+  },
+  {
+   "line": 312,
+   "text": "Forceps"
+  },
+  {
+   "line": 313,
+   "text": "Forceps"
+  },
+  {
+   "line": 314,
+   "text": "Forceps"
+  },
+  {
+   "line": 315,
+   "text": "Forceps"
+  },
+  {
+   "line": 316,
+   "text": "Forceps"
+  },
+  {
+   "line": 317,
+   "text": "Forceps"
+  },
+  {
+   "line": 318,
+   "text": "Forceps"
+  },
+  {
+   "line": 319,
+   "text": "Forceps"
+  },
+  {
+   "line": 320,
+   "text": "Forceps"
+  },
+  {
+   "line": 321,
+   "text": "Forceps"
+  },
+  {
+   "line": 322,
+   "text": "Forceps"
+  },
+  {
+   "line": 323,
+   "text": "Forceps"
+  },
+  {
+   "line": 324,
+   "text": "Forceps"
+  },
+  {
+   "line": 325,
+   "text": "Forceps"
+  },
+  {
+   "line": 326,
+   "text": "Forceps"
+  },
+  {
+   "line": 327,
+   "text": "Forceps"
+  },
+  {
+   "line": 328,
+   "text": "Forceps"
+  },
+  {
+   "line": 329,
+   "text": "Forceps"
+  },
+  {
+   "line": 330,
+   "text": "Forceps"
+  },
+  {
+   "line": 331,
+   "text": "Forceps"
+  },
+  {
+   "line": 332,
+   "text": "Forceps"
+  },
+  {
+   "line": 333,
+   "text": "Forceps"
+  },
+  {
+   "line": 334,
+   "text": "Forceps"
+  },
+  {
+   "line": 335,
+   "text": "Forceps"
+  },
+  {
+   "line": 336,
+   "text": "Forceps"
+  },
+  {
+   "line": 337,
+   "text": "Forceps"
+  },
+  {
+   "line": 338,
+   "text": "Forceps"
+  },
+  {
+   "line": 339,
+   "text": "Forceps"
+  },
+  {
+   "line": 340,
+   "text": "Forceps"
+  },
+  {
+   "line": 341,
+   "text": "Forceps"
+  },
+  {
+   "line": 342,
+   "text": "Forceps"
+  },
+  {
+   "line": 343,
+   "text": "Forceps"
+  },
+  {
+   "line": 344,
+   "text": "Forceps"
+  },
+  {
+   "line": 345,
+   "text": "Forceps"
+  },
+  {
+   "line": 346,
+   "text": "Forceps"
+  },
+  {
+   "line": 347,
+   "text": "Forceps"
+  },
+  {
+   "line": 348,
+   "text": "Forceps"
+  },
+  {
+   "line": 349,
+   "text": "Forceps"
+  },
+  {
+   "line": 350,
+   "text": "Forceps"
+  },
+  {
+   "line": 351,
+   "text": "Forceps"
+  },
+  {
+   "line": 352,
+   "text": "Forceps"
+  },
+  {
+   "line": 353,
+   "text": "Forceps"
+  },
+  {
+   "line": 354,
+   "text": "Forceps"
+  },
+  {
+   "line": 355,
+   "text": "Forceps"
+  },
+  {
+   "line": 356,
+   "text": "Forceps"
+  },
+  {
+   "line": 357,
+   "text": "Forceps"
+  },
+  {
+   "line": 358,
+   "text": "Forceps"
+  },
+  {
+   "line": 359,
+   "text": "Forceps"
+  },
+  {
+   "line": 360,
+   "text": "Forceps"
+  },
+  {
+   "line": 361,
+   "text": "Forceps"
+  },
+  {
+   "line": 362,
+   "text": "Forceps"
+  },
+  {
+   "line": 363,
+   "text": "Forceps"
+  },
+  {
+   "line": 364,
+   "text": "Forceps"
+  },
+  {
+   "line": 365,
+   "text": "Forceps"
+  },
+  {
+   "line": 366,
+   "text": "Forceps"
+  },
+  {
+   "line": 367,
+   "text": "Forceps"
+  },
+  {
+   "line": 368,
+   "text": "Forceps"
+  },
+  {
+   "line": 369,
+   "text": "Forceps"
+  },
+  {
+   "line": 370,
+   "text": "Forceps"
+  },
+  {
+   "line": 371,
+   "text": "Forceps"
+  },
+  {
+   "line": 372,
+   "text": "Forceps"
+  },
+  {
+   "line": 373,
+   "text": "Forceps"
+  },
+  {
+   "line": 374,
+   "text": "Forceps"
+  },
+  {
+   "line": 375,
+   "text": "Forceps"
+  },
+  {
+   "line": 376,
+   "text": "Forceps"
+  },
+  {
+   "line": 377,
+   "text": "Forceps"
+  },
+  {
+   "line": 378,
+   "text": "Forceps"
+  },
+  {
+   "line": 379,
+   "text": "Forceps"
+  },
+  {
+   "line": 380,
+   "text": "Forceps"
+  },
+  {
+   "line": 381,
+   "text": "Forceps"
+  },
+  {
+   "line": 382,
+   "text": "Forceps"
+  },
+  {
+   "line": 383,
+   "text": "Forceps"
+  },
+  {
+   "line": 384,
+   "text": "Forceps"
+  },
+  {
+   "line": 385,
+   "text": "Forceps"
+  },
+  {
+   "line": 386,
+   "text": "Forceps"
+  },
+  {
+   "line": 387,
+   "text": "Forceps"
+  },
+  {
+   "line": 388,
+   "text": "Forceps"
+  },
+  {
+   "line": 389,
+   "text": "Forceps"
+  },
+  {
+   "line": 390,
+   "text": "Forceps"
+  },
+  {
+   "line": 391,
+   "text": "Forceps"
+  },
+  {
+   "line": 392,
+   "text": "Forceps"
+  },
+  {
+   "line": 393,
+   "text": "Forceps"
+  },
+  {
+   "line": 394,
+   "text": "Forceps"
+  },
+  {
+   "line": 395,
+   "text": "Forceps"
+  },
+  {
+   "line": 396,
+   "text": "Forceps"
+  },
+  {
+   "line": 397,
+   "text": "Forceps"
+  },
+  {
+   "line": 398,
+   "text": "Forceps"
+  },
+  {
+   "line": 399,
+   "text": "Forceps"
+  },
+  {
+   "line": 400,
+   "text": "Forceps"
+  },
+  {
+   "line": 401,
+   "text": "Forceps"
+  },
+  {
+   "line": 402,
+   "text": "Forceps"
+  },
+  {
+   "line": 403,
+   "text": "Forceps"
+  },
+  {
+   "line": 404,
+   "text": "Forceps"
+  },
+  {
+   "line": 405,
+   "text": "Forceps"
+  },
+  {
+   "line": 406,
+   "text": "Forceps"
+  },
+  {
+   "line": 407,
+   "text": "Forceps"
+  },
+  {
+   "line": 408,
+   "text": "Forceps"
+  },
+  {
+   "line": 409,
+   "text": "Forceps"
+  },
+  {
+   "line": 410,
+   "text": "Forceps"
+  },
+  {
+   "line": 411,
+   "text": "Forceps"
+  },
+  {
+   "line": 412,
+   "text": "Forceps"
+  },
+  {
+   "line": 413,
+   "text": "Forceps"
+  },
+  {
+   "line": 414,
+   "text": "Forceps"
+  },
+  {
+   "line": 415,
+   "text": "Forceps"
+  },
+  {
+   "line": 416,
+   "text": "Forceps"
+  },
+  {
+   "line": 417,
+   "text": "Forceps"
+  },
+  {
+   "line": 418,
+   "text": "Forceps"
+  },
+  {
+   "line": 419,
+   "text": "Forceps"
+  },
+  {
+   "line": 420,
+   "text": "Force"
+  }
+ ],
+ "flagged_hhem": [
+  1,
+  3,
+  5,
+  7,
+  9,
+  11,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120,
+  121,
+  122,
+  123,
+  124,
+  125,
+  126,
+  127,
+  128,
+  129,
+  130,
+  131,
+  132,
+  133,
+  134,
+  135,
+  136,
+  137,
+  138,
+  139,
+  140,
+  141,
+  142,
+  143,
+  144,
+  145,
+  146,
+  147,
+  148,
+  149,
+  150,
+  151,
+  152,
+  153,
+  154,
+  155,
+  156,
+  157,
+  158,
+  159,
+  160,
+  161,
+  162,
+  163,
+  164,
+  165,
+  166,
+  167,
+  168,
+  169,
+  170,
+  171,
+  172,
+  173,
+  174,
+  175,
+  176,
+  177,
+  178,
+  179,
+  180,
+  181,
+  182,
+  183,
+  184,
+  185,
+  186,
+  187,
+  188,
+  189,
+  190,
+  191,
+  192,
+  193,
+  194,
+  195,
+  196,
+  197,
+  198,
+  199,
+  200,
+  201,
+  202,
+  203,
+  204,
+  205,
+  206,
+  207,
+  208,
+  209,
+  210,
+  211,
+  212,
+  213,
+  214,
+  215,
+  216,
+  217,
+  218,
+  219,
+  220,
+  221,
+  222,
+  223,
+  224,
+  225,
+  226,
+  227,
+  228,
+  229,
+  230,
+  231,
+  232,
+  233,
+  234,
+  235,
+  236,
+  237,
+  238,
+  239,
+  240,
+  241,
+  242,
+  243,
+  244,
+  245,
+  246,
+  247,
+  248,
+  249,
+  250,
+  251,
+  252,
+  253,
+  254,
+  255,
+  256,
+  257,
+  258,
+  259,
+  260,
+  261,
+  262,
+  263,
+  264,
+  265,
+  266,
+  267,
+  268,
+  269,
+  270,
+  271,
+  272,
+  273,
+  274,
+  275,
+  276,
+  277,
+  278,
+  279,
+  280,
+  281,
+  282,
+  283,
+  284,
+  285,
+  286,
+  287,
+  288,
+  289,
+  290,
+  291,
+  292,
+  293,
+  294,
+  295,
+  296,
+  297,
+  298,
+  299,
+  300,
+  301,
+  302,
+  303,
+  304,
+  305,
+  306,
+  307,
+  308,
+  309,
+  310,
+  311,
+  312,
+  313,
+  314,
+  315,
+  316,
+  317,
+  318,
+  319,
+  320,
+  321,
+  322,
+  323,
+  324,
+  325,
+  326,
+  327,
+  328,
+  329,
+  330,
+  331,
+  332,
+  333,
+  334,
+  335,
+  336,
+  337,
+  338,
+  339,
+  340,
+  341,
+  342,
+  343,
+  344,
+  345,
+  346,
+  347,
+  348,
+  349,
+  350,
+  351,
+  352,
+  353,
+  354,
+  355,
+  356,
+  357,
+  358,
+  359,
+  360,
+  361,
+  362,
+  363,
+  364,
+  365,
+  366,
+  367,
+  368,
+  369,
+  370,
+  371,
+  372,
+  373,
+  374,
+  375,
+  376,
+  377,
+  378,
+  379,
+  380,
+  381,
+  382,
+  383,
+  384,
+  385,
+  386,
+  387,
+  388,
+  389,
+  390,
+  391,
+  392,
+  393,
+  394,
+  395,
+  396,
+  397,
+  398,
+  399,
+  400,
+  401,
+  402,
+  403,
+  404,
+  405,
+  406,
+  407,
+  408,
+  409,
+  410,
+  411,
+  412,
+  413,
+  414,
+  415,
+  416,
+  417,
+  418,
+  419,
+  420,
+  421,
+  422
+ ],
+ "flagged_judge": [],
+ "note": "### Procedure Steps in Order (with approximate times)\n\n1. Preparation (00:00-01:27)\n2. Calot triangle dissection (01:27-08:21)\n3. Clipping and cutting (08:21-10:30)\n4. Gallbladder dissection (10:30-22:17)\n5. Cleaning and coagulation (22:17-23:47)\n6. Gallbladder packaging (23:47-25:29)\n7. Gallbladder retraction (25:29-27:14)\n\n### Instruments Used\n"
+}

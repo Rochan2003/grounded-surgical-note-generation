@@ -1,7 +1,7 @@
 """Train the LoViT-style model on the ResNet-50 features (videos 1-32), keep the best epoch on 33-40.
 One AdamW step per video with warm-up and cosine decay (LoViT uses SGD but that needs many steps per video)
 
-python scripts/train_temporal.py [--offline] [--epochs N]
+python scripts/train_temporal.py [--offline] [--tools] [--epochs N]
 """
 import argparse
 import json
@@ -48,6 +48,7 @@ def evaluate(net, videos, weights):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--offline", action="store_true", help="let the model look ahead (default: past only, as LoViT)")
+    ap.add_argument("--tools", action="store_true", help="use the features from the ResNet-50 trained with tools")
     ap.add_argument("--epochs", type=int, default=50)
     ap.add_argument("--allow-battery", action="store_true")
     args = ap.parse_args()
@@ -60,11 +61,11 @@ def main():
     torch.manual_seed(seed)
     data = cfg["paths"]["data"]
     splits = json.loads((data / "splits.json").read_text())
-    name = "lovit_offline" if args.offline else "lovit"
+    name = ("lovit_offline" if args.offline else "lovit") + ("_tools" if args.tools else "")
     log = Log(cfg, f"train_{name}")
     dev = get_device()
 
-    feat_dir = data / "detector" / "features"
+    feat_dir = data / "detector" / ("features_tools" if args.tools else "features")
     train = load_videos(feat_dir, splits["train"], dev)
     val = load_videos(feat_dir, splits["val"], dev)
     w = class_weights(np.concatenate([y.cpu().numpy() for _, y, _ in train]))

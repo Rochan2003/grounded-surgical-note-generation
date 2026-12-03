@@ -17,7 +17,8 @@ from surgnotes.config import load_config
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", choices=["finetune", "frozen"], default="finetune")
+    ap.add_argument("--mode", default="finetune",
+                    choices=["finetune", "frozen", "lovit", "lovit_offline", "lovit_tools", "lovit_offline_tools"])
     args = ap.parse_args()
     cfg = load_config()
     folder = cfg["paths"]["outputs"] / "detector" / args.mode

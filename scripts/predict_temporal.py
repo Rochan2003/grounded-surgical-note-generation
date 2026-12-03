@@ -1,7 +1,7 @@
 """Timelines from the LoViT-style model for the validation and test videos.
 The smoothing settings are picked on the validation videos
 
-python scripts/predict_temporal.py [--offline]
+python scripts/predict_temporal.py [--offline] [--tools]
 """
 import argparse
 import json
@@ -27,12 +27,14 @@ MIN_SEGMENTS = (1, 5, 10, 15, 30, 60)
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--offline", action="store_true")
+    ap.add_argument("--tools", action="store_true", help="the model trained on the tool-aware features")
     args = ap.parse_args()
 
     cfg = load_config()
     data = cfg["paths"]["data"]
     splits = json.loads((data / "splits.json").read_text())
-    name = "lovit_offline" if args.offline else "lovit"
+    name = ("lovit_offline" if args.offline else "lovit") + ("_tools" if args.tools else "")
+    feat_dir = data / "detector" / ("features_tools" if args.tools else "features")
     out_dir = cfg["paths"]["outputs"] / "detector" / name
     log = Log(cfg, f"predict_{name}")
     dev = get_device()
@@ -42,7 +44,7 @@ def main():
 
     probs = {}
     for v in splits["val"] + splits["test"]:
-        z = np.load(data / "detector" / "features" / f"{video_name(v)}.npz")
+        z = np.load(feat_dir / f"{video_name(v)}.npz")
         with torch.no_grad():
             logits, _ = net(torch.tensor(z["feats"], dtype=torch.float32, device=dev))
         probs[v] = (torch.softmax(logits, 1).cpu().numpy(), z["y"].astype(int))

@@ -1,6 +1,6 @@
 """Save 2048-d ResNet-50 features of every 1 fps frame, per video, for the temporal model
 
-python scripts/extract_features.py [--videos 33 34]
+python scripts/extract_features.py [--tools] [--videos 33 34]
 """
 import argparse
 import json
@@ -22,6 +22,7 @@ from surgnotes.runs import Log, preflight
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--videos", type=int, nargs="*")
+    ap.add_argument("--tools", action="store_true", help="use the ResNet-50 trained with tool labels too")
     ap.add_argument("--allow-battery", action="store_true")
     args = ap.parse_args()
 
@@ -30,13 +31,14 @@ def main():
     data = cfg["paths"]["data"]
     splits = json.loads((data / "splits.json").read_text())
     root = data / "frames_1fps"
-    out_dir = data / "detector" / "features"
+    out_dir = data / "detector" / ("features_tools" if args.tools else "features")
     out_dir.mkdir(parents=True, exist_ok=True)
-    log = Log(cfg, "extract_features")
+    log = Log(cfg, "extract_features" + ("_tools" if args.tools else ""))
 
     dev = get_device()
-    net = resnet50(pretrained=False)
-    net.load_state_dict(torch.load(data / "detector" / "resnet50_best.pt", map_location="cpu"))
+    net = resnet50(pretrained=False, tools=args.tools)
+    ckpt = "resnet50_tools_best.pt" if args.tools else "resnet50_best.pt"
+    net.load_state_dict(torch.load(data / "detector" / ckpt, map_location="cpu"))
     net.to(dev)
 
     # one pass per split (restarting the workers for every video is slow)

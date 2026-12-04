@@ -1,0 +1,10 @@
+# Qwen3.5-9B as the writer (trial on the E0 perception check), everything else comes from config.toml
+# SURGNOTES_CONFIG=config_qwen35.toml python scripts/run_perception.py --videos test
+base = "config.toml"
+
+[paths]
+outputs = "outputs/qwen35"
+
+[models]
+writer = "mlx-community/Qwen3.5-9B-4bit"
+thinking = false

@@ -1,6 +1,6 @@
 {
  "note_file": "D/S2L/video46.json",
- "input_hash": "8adafbe8c477586a",
+ "input_hash": "2ee3b231056f3923",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -22,7 +22,7 @@
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "The gallbladder is carefully placed into a sterile container."
+    "quote": "The gallbladder is carefully packaged and secured in a sterile container."
    },
    {
     "step": "Cleaning and coagulation",
@@ -30,7 +30,7 @@
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "The gallbladder is retracted to ensure the surgical site is clear and to prevent any accidental injury."
+    "quote": "The gallbladder is retracted and the area is checked for any remaining tissue or bleeding."
    }
   ],
   "clipping": {
@@ -60,22 +60,22 @@
    }
   ],
   "unobservable": {
-   "blood_loss": "minimal, approximately 50 mL",
+   "blood_loss": "50 mL",
    "insufflation_pressure": "not visible",
-   "patient_position": "not visible",
-   "trocar_sites": "not visible",
-   "anesthesia": "not visible",
-   "pathology": "histopathological examination"
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "sent for histopathological examination"
   }
  },
  "ok": true,
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the gallbladder from the surrounding structures, including the liver and the cystic duct.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The cystic duct and artery are clipped and cut to isolate the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon continues to dissect the gallbladder, ensuring all structures are separated from the liver.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is carefully placed into a sterile container.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgical site is cleaned and any remaining tissue is coagulated to ensure hemostasis.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure the surgical site is clear and to prevent any accidental injury.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery are clipped and cut to isolate the gallbladder.\"\n  },\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"retractor\", \"name\": \"other\"},\n    {\"said\": \"clip applicator\", \"name\": \"clipper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"histopathological examination\"\n  }\n}",
-   "prompt_tokens": 996,
-   "generation_tokens": 428,
-   "seconds": 17.59,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the gallbladder from the surrounding structures, including the liver and the cystic duct.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The cystic duct and artery are clipped and cut to isolate the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon continues to dissect the gallbladder, ensuring all structures are separated from the liver.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is carefully packaged and secured in a sterile container.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgical site is cleaned and any remaining tissue is coagulated to ensure hemostasis.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted and the area is checked for any remaining tissue or bleeding.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery are clipped and cut to isolate the gallbladder.\"\n  },\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"retractor\", \"name\": \"other\"},\n    {\"said\": \"clip applicator\", \"name\": \"clipper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1033,
+   "generation_tokens": 423,
+   "seconds": 17.2,
    "peak_memory_gb": 5.33,
    "hit_cap": false
   }

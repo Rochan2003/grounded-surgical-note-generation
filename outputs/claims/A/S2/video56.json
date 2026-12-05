@@ -1,6 +1,6 @@
 {
  "note_file": "A/S2/video56.json",
- "input_hash": "14f447bdeb175c98",
+ "input_hash": "0cf8d076f793a7c9",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -22,7 +22,7 @@
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "The gallbladder is being dissected and retracted."
+    "quote": "The surgeon uses a forceps to grasp and retract the gallbladder, while a scalpel is used to make incisions."
    },
    {
     "step": "Cleaning and coagulation",
@@ -34,7 +34,7 @@
    },
    {
     "step": "other",
-    "quote": "The gallbladder is being dissected and the area around it is being coagulated."
+    "quote": "Forceps holding a blood vessel."
    }
   ],
   "clipping": {
@@ -60,23 +60,23 @@
    }
   ],
   "unobservable": {
-   "blood_loss": "Minimal blood loss, approximately 50 mL.",
-   "insufflation_pressure": "not visible",
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "missing",
    "patient_position": "missing",
    "trocar_sites": "missing",
    "anesthesia": "missing",
-   "pathology": "The specimen was sent for histopathological examination."
+   "pathology": "sent for histopathological examination"
   }
  },
  "ok": true,
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses a scalpel to dissect the gallbladder from the liver.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The surgeon uses a scalpel to cut the gallbladder.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon clips and cuts the gallbladder.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon uses a scalpel to cut the gallbladder.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and the area around it is being coagulated.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Gallbladder being retracted.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder is being dissected and the area around it is being coagulated.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon clips and cuts the gallbladder.\"\n  },\n  \"tools\": [\n    {\"said\": \"scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal blood loss, approximately 50 mL.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"The specimen was sent for histopathological examination.\"\n  }\n}",
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses a scalpel to dissect the gallbladder from the liver.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The surgeon uses a scalpel to cut the gallbladder.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon clips and cuts the gallbladder.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon uses a scalpel to cut the gallbladder.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The surgeon uses a forceps to grasp and retract the gallbladder, while a scalpel is used to make incisions.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and the area around it is being coagulated.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Gallbladder being retracted.\"},\n    {\"step\": \"other\", \"quote\": \"Forceps holding a blood vessel.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon clips and cuts the gallbladder.\"\n  },\n  \"tools\": [\n    {\"said\": \"scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
    "prompt_tokens": 899,
-   "generation_tokens": 407,
-   "seconds": 18.51,
-   "peak_memory_gb": 5.3,
+   "generation_tokens": 403,
+   "seconds": 16.44,
+   "peak_memory_gb": 5.33,
    "hit_cap": false
   }
  ]

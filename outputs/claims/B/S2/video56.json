@@ -1,6 +1,6 @@
 {
  "note_file": "B/S2/video56.json",
- "input_hash": "f6f24ec8cf9b0b8f",
+ "input_hash": "17ba34a1cd2d61ae",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -54,21 +54,21 @@
   "unobservable": {
    "blood_loss": "minimal, approximately 50 mL",
    "insufflation_pressure": "not visible",
-   "patient_position": "missing",
-   "trocar_sites": "missing",
-   "anesthesia": "missing",
-   "pathology": "sent for histopathological examination"
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
   }
  },
  "ok": true,
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a scalpel to dissect the gallbladder from the liver.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon uses a scalpel to cut the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being dissected and the area around it is being coagulated.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Forceps hold the gallbladder.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is also being cut and clamped.\"\n  },\n  \"tools\": [\n    {\"said\": \"scalpel\", \"name\": \"hook\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"retractor\", \"name\": \"bipolar\"},\n    {\"said\": \"clamp\", \"name\": \"clipper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
-   "prompt_tokens": 918,
-   "generation_tokens": 346,
-   "seconds": 15.95,
-   "peak_memory_gb": 5.31,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a scalpel to dissect the gallbladder from the liver.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon uses a scalpel to cut the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being dissected and the area around it is being coagulated.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Forceps hold the gallbladder.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is also being cut and clamped.\"\n  },\n  \"tools\": [\n    {\"said\": \"scalpel\", \"name\": \"hook\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"retractor\", \"name\": \"bipolar\"},\n    {\"said\": \"clamp\", \"name\": \"clipper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 912,
+   "generation_tokens": 345,
+   "seconds": 14.1,
+   "peak_memory_gb": 5.33,
    "hit_cap": false
   }
  ]

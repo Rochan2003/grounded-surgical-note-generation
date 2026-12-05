@@ -1,36 +1,36 @@
 {
  "note_file": "C/S2/video41.json",
- "input_hash": "7eeab63775f00152",
+ "input_hash": "0a387b52f4880842",
  "extractor_version": "x2",
  "claims": {
   "steps": [
    {
     "step": "Preparation",
-    "quote": "The surgeon prepares the surgical site and instruments."
+    "quote": "The surgeon prepares the patient and the surgical field, ensuring all necessary instruments and equipment are ready."
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "The surgeon carefully dissects the Calot triangle, exposing the gallbladder and its connections."
+    "quote": "The surgeon carefully dissects the Calot triangle, which is the area surrounding the gallbladder and its connections to the liver and bile ducts."
    },
    {
     "step": "Gallbladder dissection",
-    "quote": "The surgeon uses a scalpel and forceps to dissect the gallbladder from the surrounding structures, ensuring a clean dissection."
+    "quote": "The gallbladder is dissected from the surrounding tissues."
    },
    {
     "step": "Cleaning and coagulation",
-    "quote": "The area is cleaned and coagulated to stop any bleeding."
+    "quote": "The area is cleaned and any remaining blood or tissue is coagulated to prevent bleeding and ensure a clean surgical field."
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "The gallbladder is packaged in a sterile bag, ready for removal."
+    "quote": "The gallbladder is carefully packaged in a sterile bag, ready for removal from the body."
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "The gallbladder is retracted to ensure a clear view and to stop any bleeding from the stump."
+    "quote": "The gallbladder is retracted to ensure a clear view of the surgical site and to facilitate the final steps of the procedure."
    },
    {
     "step": "other",
-    "quote": "The surgeon uses a forceps to retract the liver and gallbladder, exposing the area for dissection."
+    "quote": "There were no significant complications observed during the procedure."
    }
   ],
   "clipping": {
@@ -40,51 +40,59 @@
   "tools": [
    {
     "said": "scalpel",
-    "name": "scissors"
+    "name": "other"
    },
    {
     "said": "forceps",
     "name": "grasper"
    },
    {
-    "said": "suturing material",
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "surgical clamps",
+    "name": "clipper"
+   },
+   {
+    "said": "hemostatic forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "surgical sutures and needle driver",
     "name": "other"
    },
    {
-    "said": "sterile gloves",
+    "said": "surgical retractors",
     "name": "other"
    },
    {
-    "said": "sterile surgical drapes",
-    "name": "other"
+    "said": "surgical suction device",
+    "name": "irrigator"
    },
    {
-    "said": "sterile surgical instruments",
-    "name": "other"
-   },
-   {
-    "said": "sterile surgical instruments",
+    "said": "sterile gloves and surgical drapes",
     "name": "other"
    }
   ],
   "unobservable": {
-   "blood_loss": "not visible",
-   "insufflation_pressure": "missing",
-   "patient_position": "missing",
-   "trocar_sites": "missing",
-   "anesthesia": "missing",
-   "pathology": "missing"
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "prepared for histopathological examination"
   }
  },
  "ok": true,
- "repeated_lines_dropped": 143,
+ "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the surgical site and instruments.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, exposing the gallbladder and its connections.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon uses a scalpel and forceps to dissect the gallbladder from the surrounding structures, ensuring a clean dissection.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area is cleaned and coagulated to stop any bleeding.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged in a sterile bag, ready for removal.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure a clear view and to stop any bleeding from the stump.\"},\n    {\"step\": \"other\", \"quote\": \"The surgeon uses a forceps to retract the liver and gallbladder, exposing the area for dissection.\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"suturing material\", \"name\": \"other\"},\n    {\"said\": \"sterile gloves\", \"name\": \"other\"},\n    {\"said\": \"sterile surgical drapes\", \"name\": \"other\"},\n    {\"said\": \"sterile surgical instruments\", \"name\": \"other\"},\n    {\"said\": \"sterile surgical instruments\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
-   "prompt_tokens": 703,
-   "generation_tokens": 428,
-   "seconds": 16.25,
-   "peak_memory_gb": 5.31,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field, ensuring all necessary instruments and equipment are ready.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, which is the area surrounding the gallbladder and its connections to the liver and bile ducts.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected from the surrounding tissues.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area is cleaned and any remaining blood or tissue is coagulated to prevent bleeding and ensure a clean surgical field.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is carefully packaged in a sterile bag, ready for removal from the body.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure a clear view of the surgical site and to facilitate the final steps of the procedure.\"},\n    {\"step\": \"other\", \"quote\": \"There were no significant complications observed during the procedure.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"silent\",\n    \"quote\": \"\"\n  },\n  \"tools\": [\n    {\"said\": \"scalpel\", \"name\": \"other\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"surgical clamps\", \"name\": \"clipper\"},\n    {\"said\": \"hemostatic forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"surgical sutures and needle driver\", \"name\": \"other\"},\n    {\"said\": \"surgical retractors\", \"name\": \"other\"},\n    {\"said\": \"surgical suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"sterile gloves and surgical drapes\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"prepared for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1028,
+   "generation_tokens": 504,
+   "seconds": 20.35,
+   "peak_memory_gb": 5.33,
    "hit_cap": false
   }
  ]

@@ -3,7 +3,7 @@
   {
    "name": "check_lines",
    "calls": 12,
-   "seconds": 41.06,
+   "seconds": 41.14,
    "prompt_tokens": 12887,
    "generation_tokens": 594,
    "hit_cap": true
@@ -12,7 +12,7 @@
    "text": "### Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 02:25)**\n   - The gallbladder is being dissected and retracted.\n   \n2. **Calot Triangle Dissection (02:25 - 22:02)**\n   - The surgeon uses a Karl Storz instrument to cut the gallbladder.\n   - The gallbladder is retracted and the surgeon is working on the gallbladder neck.\n   \n3. **Gallbladder Dissection (22:02 - 37:27)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder.\n   - The gallbladder is retracted and the surgeon is working on the gallbladder bed.\n   \n4. **Cleaning and Coagulation (37:27 - 39:50)**\n   - The surgeon uses a scalpel to cut the gallbladder.\n   - The gallbladder is retracted and the area is cleaned.\n   \n5. **Gallbladder Packaging (39:50 - 41:11)**\n   - The surgeon uses a trocar and forceps to retract the liver and gallbladder, preparing the area for dissection.\n   \n6. **Gallbladder Retraction (41:11 - 43:52)**\n   - The gallbladder is being retracted and the area is being cleaned and coagulated.\n\n### Instruments Used\n- Karl Storz instruments\n- Cautery device\n- Scalpel\n- Trocar and forceps\n\n### Findings\n- The gallbladder was found to be inflamed and distended.\n- There were no visible stones or other abnormalities in the gallbladder.\n- The surrounding tissues were healthy and there were no signs of perforation or bleeding.\n\n### Estimated Blood Loss\n- The estimated blood loss was minimal, approximately 50 mL.\n\n### Complications\n- No significant complications were observed during the procedure.\n\n### Specimen\n- The gallbladder was successfully removed and packaged for histopathological examination.",
    "prompt_tokens": 5817,
    "generation_tokens": 455,
-   "seconds": 26.68,
+   "seconds": 27.32,
    "peak_memory_gb": 6.83,
    "hit_cap": false,
    "name": "write"
@@ -77,12 +77,12 @@
   "supported"
  ],
  "confidences": [
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95
  ],
  "note": "### Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 02:25)**\n   - The gallbladder is being dissected and retracted.\n   \n2. **Calot Triangle Dissection (02:25 - 22:02)**\n   - The surgeon uses a Karl Storz instrument to cut the gallbladder.\n   - The gallbladder is retracted and the surgeon is working on the gallbladder neck.\n   \n3. **Gallbladder Dissection (22:02 - 37:27)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder.\n   - The gallbladder is retracted and the surgeon is working on the gallbladder bed.\n   \n4. **Cleaning and Coagulation (37:27 - 39:50)**\n   - The surgeon uses a scalpel to cut the gallbladder.\n   - The gallbladder is retracted and the area is cleaned.\n   \n5. **Gallbladder Packaging (39:50 - 41:11)**\n   - The surgeon uses a trocar and forceps to retract the liver and gallbladder, preparing the area for dissection.\n   \n6. **Gallbladder Retraction (41:11 - 43:52)**\n   - The gallbladder is being retracted and the area is being cleaned and coagulated.\n\n### Instruments Used\n- Karl Storz instruments\n- Cautery device\n- Scalpel\n- Trocar and forceps\n\n### Findings\n- The gallbladder was found to be inflamed and distended.\n- There were no visible stones or other abnormalities in the gallbladder.\n- The surrounding tissues were healthy and there were no signs of perforation or bleeding.\n\n### Estimated Blood Loss\n- The estimated blood loss was minimal, approximately 50 mL.\n\n### Complications\n- No significant complications were observed during the procedure.\n\n### Specimen\n- The gallbladder was successfully removed and packaged for histopathological examination.",
  "video": "video57",
@@ -90,7 +90,7 @@
  "sample": "phase",
  "safeguard": "S2",
  "prompt_version": "v1",
- "input_hash": "7eb778ba51db7d1b",
+ "input_hash": "b9b0c4990f7adeb6",
  "timeline": [
   {
    "phase": "Preparation",
@@ -169,5 +169,5 @@
    2611.88
   ]
  },
- "seconds_total": 67.75
+ "seconds_total": 68.47
 }

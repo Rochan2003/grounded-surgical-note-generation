@@ -10,7 +10,7 @@
   {
    "name": "check_lines",
    "calls": 14,
-   "seconds": 46.37,
+   "seconds": 40.73,
    "prompt_tokens": 12030,
    "generation_tokens": 617,
    "hit_cap": true
@@ -19,7 +19,7 @@
    "text": "### 1. Procedure steps in order (with approximate times)\n\n- Preparation (00:00-01:39): The image shows a laparoscopic cholecystectomy. The instrument appears to be a grasping forceps, and it is being used to grasp the gallbladder (F1, F2, F3).\n- Calot triangle dissection (01:39-08:48): Forceps and scissors are visible. They are being used to dissect and remove the gallbladder (F5, F6, F7).\n- Clipping and cutting (08:48-10:40): Grasper holding gallbladder, scissors cutting tissue (F9, F10).\n- Gallbladder dissection (10:40-19:29): The image shows a laparoscopic cholecystectomy. The tissue being removed is the gallbladder (F11, F12, F13).\n- Gallbladder packaging (19:29-21:04): The image shows a laparoscopic cholecystectomy. The instruments visible are a grasper and a hook. The tissue being manipulated is the gallbladder (F17, F18, F19).\n- Cleaning and coagulation (21:04-24:16): Bipolar forceps, scissors, and grasper are visible. The tissue being manipulated appears to be the gallbladder (F20, F21, F22).\n- Gallbladder retraction (24:16-25:40): The image shows a laparoscopic cholecystectomy. The instruments visible are a grasper and a hook. The hook is being used to grasp and dissect the gallbladder from the liver (F25, F26, F27).\n\n### 2. Instruments used\n\n- Grasping forceps\n- Scissors\n- Hook\n- Bipolar forceps\n- Specimen bag\n\n### 3. Findings\n\n- The gallbladder was successfully removed.\n- The gallbladder was dissected from the liver.\n- The gallbladder was packaged and removed.\n- The gallbladder was cleaned and coagulated.\n- The gallbladder was retracted from the liver.\n\n### 4. Estimated blood loss\n\n- The estimated blood loss is not specified in the provided frames.\n\n### 5. Complications\n\n- No specific complications are mentioned in the provided frames.\n\n### 6. Specimen\n\n- The gallbladder was removed and packaged in a specimen bag.",
    "prompt_tokens": 1356,
    "generation_tokens": 554,
-   "seconds": 24.39,
+   "seconds": 21.2,
    "peak_memory_gb": 6.38,
    "hit_cap": false,
    "name": "write"
@@ -33,7 +33,7 @@
    "verdict": "supported",
    "pick_matches": false,
    "look": "```json\n[\n\t{\"seen\": \"The surgeon is using a forceps to grasp the gallbladder. The gallbladder is being retracted.\", \"step\": \"Gallbladder retraction\"},\n\t{\"seen\": \"The surgeon is using a forceps to grasp the gallbladder. The gallbladder is being retracted.\", \"step\": \"Gallbladder retraction\"},\n\t{\"seen\": \"The surgeon is using a forceps to grasp the gallbladder. The gallbladder is being retracted.\", \"step\": \"Gallbladder retraction",
-   "judge": "```json\n{\n\t\"verdict\": \"supported\"\n}\n```"
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
   },
   {
    "seen": "The gallbladder is being dissected and retracted. The surgeon uses a forceps and a cautery device.",
@@ -94,13 +94,13 @@
   "supported"
  ],
  "confidences": [
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95
  ],
  "note": "### 1. Procedure steps in order (with approximate times)\n\n- Preparation (00:00-01:39): The image shows a laparoscopic cholecystectomy. The instrument appears to be a grasping forceps, and it is being used to grasp the gallbladder (F1, F2, F3).\n- Calot triangle dissection (01:39-08:48): Forceps and scissors are visible. They are being used to dissect and remove the gallbladder (F5, F6, F7).\n- Clipping and cutting (08:48-10:40): Grasper holding gallbladder, scissors cutting tissue (F9, F10).\n- Gallbladder dissection (10:40-19:29): The image shows a laparoscopic cholecystectomy. The tissue being removed is the gallbladder (F11, F12, F13).\n- Gallbladder packaging (19:29-21:04): The image shows a laparoscopic cholecystectomy. The instruments visible are a grasper and a hook. The tissue being manipulated is the gallbladder (F17, F18, F19).\n- Cleaning and coagulation (21:04-24:16): Bipolar forceps, scissors, and grasper are visible. The tissue being manipulated appears to be the gallbladder (F20, F21, F22).\n- Gallbladder retraction (24:16-25:40): The image shows a laparoscopic cholecystectomy. The instruments visible are a grasper and a hook. The hook is being used to grasp and dissect the gallbladder from the liver (F25, F26, F27).\n\n### 2. Instruments used\n\n- Grasping forceps\n- Scissors\n- Hook\n- Bipolar forceps\n- Specimen bag\n\n### 3. Findings\n\n- The gallbladder was successfully removed.\n- The gallbladder was dissected from the liver.\n- The gallbladder was packaged and removed.\n- The gallbladder was cleaned and coagulated.\n- The gallbladder was retracted from the liver.\n\n### 4. Estimated blood loss\n\n- The estimated blood loss is not specified in the provided frames.\n\n### 5. Complications\n\n- No specific complications are mentioned in the provided frames.\n\n### 6. Specimen\n\n- The gallbladder was removed and packaged in a specimen bag.",
  "raw_note": "### 1. Procedure steps in order (with approximate times)\n\n- Preparation (00:00-01:39): The image shows a laparoscopic cholecystectomy. The instrument appears to be a grasping forceps, and it is being used to grasp the gallbladder (F1, F2, F3).\n- Calot triangle dissection (01:39-08:48): Forceps and scissors are visible. They are being used to dissect and remove the gallbladder (F5, F6, F7).\n- Clipping and cutting (08:48-10:40): Grasper holding gallbladder, scissors cutting tissue (F9, F10).\n- Gallbladder dissection (10:40-19:29): The image shows a laparoscopic cholecystectomy. The tissue being removed is the gallbladder (F11, F12, F13).\n- Gallbladder packaging (19:29-21:04): The image shows a laparoscopic cholecystectomy. The instruments visible are a grasper and a hook. The tissue being manipulated is the gallbladder (F17, F18, F19).\n- Cleaning and coagulation (21:04-24:16): Bipolar forceps, scissors, and grasper are visible. The tissue being manipulated appears to be the gallbladder (F20, F21, F22).\n- Gallbladder retraction (24:16-25:40): The image shows a laparoscopic cholecystectomy. The instruments visible are a grasper and a hook. The hook is being used to grasp and dissect the gallbladder from the liver (F25, F26, F27).\n\n### 2. Instruments used\n\n- Grasping forceps\n- Scissors\n- Hook\n- Bipolar forceps\n- Specimen bag\n\n### 3. Findings\n\n- The gallbladder was successfully removed.\n- The gallbladder was dissected from the liver.\n- The gallbladder was packaged and removed.\n- The gallbladder was cleaned and coagulated.\n- The gallbladder was retracted from the liver.\n\n### 4. Estimated blood loss\n\n- The estimated blood loss is not specified in the provided frames.\n\n### 5. Complications\n\n- No specific complications are mentioned in the provided frames.\n\n### 6. Specimen\n\n- The gallbladder was removed and packaged in a specimen bag.",
@@ -112,7 +112,7 @@
  "sample": "phase",
  "safeguard": "S12",
  "prompt_version": "v1",
- "input_hash": "f4cc5f72227936d6",
+ "input_hash": "35e655a18eb66680",
  "timeline": [
   {
    "phase": "Preparation",
@@ -193,5 +193,5 @@
    1529.52
   ]
  },
- "seconds_total": 70.78
+ "seconds_total": 61.95
 }

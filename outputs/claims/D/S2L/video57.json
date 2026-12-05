@@ -1,6 +1,6 @@
 {
  "note_file": "D/S2L/video57.json",
- "input_hash": "e9e7068664c61281",
+ "input_hash": "5bfcff05850996fa",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -10,19 +10,19 @@
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "The surgeon is using a cautery device to coagulate and cut the gallbladder."
+    "quote": "The surgeon is using a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted to expose the area."
    },
    {
     "step": "Clipping and cutting",
-    "quote": "The surgeon uses a hook cautery to coagulate and cut the gallbladder."
+    "quote": "The surgeon uses a hook cautery to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues."
    },
    {
     "step": "Gallbladder dissection",
-    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder."
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues."
    },
    {
     "step": "Cleaning and coagulation",
-    "quote": "The surgeon uses a scalpel to cut the gallbladder."
+    "quote": "The surgeon uses a scalpel to cut the gallbladder. The gallbladder is retracted and the area is cleaned."
    },
    {
     "step": "Gallbladder packaging",
@@ -34,49 +34,45 @@
    }
   ],
   "clipping": {
-   "claim": "done",
-   "quote": "The gallbladder was found to be inflamed and distended."
+   "claim": "silent",
+   "quote": ""
   },
   "tools": [
    {
-    "said": "hook cautery",
+    "said": "Hook cautery",
     "name": "hook"
    },
    {
-    "said": "scalpel",
+    "said": "Scalpel",
     "name": "scissors"
    },
    {
-    "said": "forceps",
+    "said": "Forceps",
     "name": "grasper"
    },
    {
-    "said": "trocar",
+    "said": "Trocar",
     "name": "other"
    },
    {
-    "said": "cautery device",
+    "said": "Cautery device",
     "name": "bipolar"
    },
    {
-    "said": "scissors",
+    "said": "Scissors",
     "name": "scissors"
    },
    {
-    "said": "cautery device",
-    "name": "bipolar"
-   },
-   {
-    "said": "forceps",
+    "said": "Forceps",
     "name": "grasper"
    }
   ],
   "unobservable": {
    "blood_loss": "minimal, approximately 50 mL",
    "insufflation_pressure": "not visible",
-   "patient_position": "not visible",
-   "trocar_sites": "not visible",
-   "anesthesia": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
    "pathology": "histopathological examination"
   }
  },
@@ -84,10 +80,10 @@
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon is using a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon uses a hook cautery to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgeon uses a scalpel to cut the gallbladder.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The surgeon uses a trocar and forceps to retract the liver and gallbladder, preparing the area for dissection.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is being retracted and the area is being cleaned and coagulated.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder was found to be inflamed and distended.\"},\n  \"tools\": [\n    {\"said\": \"hook cautery\", \"name\": \"hook\"},\n    {\"said\": \"scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"trocar\", \"name\": \"trocar\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"histopathological examination\"\n  }\n}",
-   "prompt_tokens": 903,
-   "generation_tokens": 471,
-   "seconds": 18.36,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon is using a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted to expose the area.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon uses a hook cautery to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgeon uses a scalpel to cut the gallbladder. The gallbladder is retracted and the area is cleaned.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The surgeon uses a trocar and forceps to retract the liver and gallbladder, preparing the area for dissection.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is being retracted and the area is being cleaned and coagulated.\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"Hook cautery\", \"name\": \"hook\"},\n    {\"said\": \"Scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Trocar\", \"name\": \"trocar\"},\n    {\"said\": \"Cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Forceps\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"histopathological examination\"\n  }\n}",
+   "prompt_tokens": 908,
+   "generation_tokens": 488,
+   "seconds": 19.6,
    "peak_memory_gb": 5.33,
    "hit_cap": false
   }

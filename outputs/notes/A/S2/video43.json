@@ -3,16 +3,16 @@
   {
    "name": "check_lines",
    "calls": 14,
-   "seconds": 43.17,
+   "seconds": 43.14,
    "prompt_tokens": 13297,
    "generation_tokens": 628,
    "hit_cap": true
   },
   {
-   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:18)**\n   - The surgeon uses a retractor to expose the gallbladder and a cautery device to coagulate blood vessels.\n\n2. **Calot Triangle Dissection (01:18 - 16:41)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon uses a forceps to grasp it.\n\n3. **Clipping and Cutting (16:41 - 19:59)**\n   - Dissection and retraction of the gallbladder.\n\n4. **Gallbladder Dissection (19:59 - 30:31)**\n   - The video shows the dissection of the gallbladder and its surrounding structures. The surgeon uses a cautery device to coagulate and cut the tissue. The gallbladder is being retracted and dissected.\n\n5. **Gallbladder Packaging (30:31 - 31:44)**\n   - The gallbladder is being packaged in a bag, and the surgeon is using forceps to handle the gallbladder.\n\n6. **Cleaning and Coagulation (31:44 - 37:04)**\n   - The surgeon is using a forceps to retract the gallbladder and liver. The gallbladder appears to be partially dissected and the liver is visible. The surgeon is also using a cautery device to coagulate the blood.\n\n7. **Gallbladder Retraction (37:04 - 39:22)**\n   - The video shows the insertion of a cholecystoscope into the abdominal cavity, followed by the insertion of a gallbladder retractor and the use of a forceps to grasp the gallbladder. The final frame shows the inside of the cholecystoscope.\n\n#### 2. Instruments Used\n- Laparoscopic retractor\n- Cautery device\n- Forceps\n- Forceps with a hook\n- Forceps with a cutting blade\n- Forceps with a grasping blade\n- Cholecystoscope\n- Suction device\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The gallbladder was adherent to the surrounding structures.\n- The gallbladder was successfully dissected and removed without any major bleeding or complications.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: 50 mL\n\n#### 5. Complications\n- None observed\n\n#### 6. Specimen\n- The gallbladder was successfully removed and packaged in a sterile bag. The specimen was sent for histopathological examination.",
+   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:18)**\n   - The surgeon uses a retractor to expose the gallbladder and a cautery device to coagulate blood vessels.\n\n2. **Calot Triangle Dissection (01:18 - 16:41)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon uses a forceps to grasp it.\n\n3. **Clipping and Cutting (16:41 - 19:59)**\n   - Dissection and retraction of the gallbladder. The surgeon uses a cautery device to coagulate and cut the tissue. The gallbladder is being retracted and dissected.\n\n4. **Gallbladder Dissection (19:59 - 30:31)**\n   - The video shows the dissection of the gallbladder and its surrounding structures. The surgeon uses a cautery device to coagulate and cut the tissue. The gallbladder is being retracted and dissected.\n\n5. **Gallbladder Packaging (30:31 - 31:44)**\n   - The gallbladder is being packaged in a bag, and the surgeon is using forceps to handle the gallbladder.\n\n6. **Cleaning and Coagulation (31:44 - 37:04)**\n   - The surgeon is using a forceps to retract the gallbladder and liver. The gallbladder appears to be partially dissected and the liver is visible. The surgeon is also using a cautery device to coagulate the blood.\n\n7. **Gallbladder Retraction (37:04 - 39:22)**\n   - The video shows the insertion of a cholecystoscope into the abdominal cavity, followed by the insertion of a gallbladder retractor and the use of a forceps to grasp the gallbladder. The final frame shows the inside of the cholecystoscope.\n\n#### 2. Instruments Used\n- Laparoscopic retractor\n- Cautery device\n- Forceps\n- Forceps with a hook\n- Forceps with a cutting blade\n- Forceps with a grasping blade\n- Cholecystoscope\n- Suction device\n- Forceps with a cutting blade and a hook\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- There were no visible stones in the gallbladder.\n- The surrounding structures, including the liver and the common bile duct, appeared unremarkable.\n\n#### 4. Estimated Blood Loss\n- The estimated blood loss was minimal, approximately 50 mL.\n\n#### 5. Complications\n- No significant complications were observed during the procedure.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and packaged in a sterile bag. The specimen was sent for histopathological examination.",
    "prompt_tokens": 5961,
-   "generation_tokens": 607,
-   "seconds": 32.55,
+   "generation_tokens": 656,
+   "seconds": 35.16,
    "peak_memory_gb": 6.75,
    "hit_cap": false,
    "name": "write"
@@ -33,7 +33,7 @@
    "verdict": "supported",
    "pick_matches": false,
    "look": "```json\n[\n\t{\"seen\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon uses a forceps to grasp it.\", \"step\": \"Gallbladder dissection\"},\n\t{\"seen\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon uses a forceps to grasp it.\", \"step\": \"Gallbladder dissection\"},\n\t{\"seen\": \"The surgeon uses a cautery device",
-   "judge": "```json\n{\n\t\"verdict\": \"supported\"\n}\n```"
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
   },
   {
    "seen": "Dissection and retraction of the gallbladder",
@@ -86,21 +86,21 @@
   "supported"
  ],
  "confidences": [
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95
  ],
- "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:18)**\n   - The surgeon uses a retractor to expose the gallbladder and a cautery device to coagulate blood vessels.\n\n2. **Calot Triangle Dissection (01:18 - 16:41)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon uses a forceps to grasp it.\n\n3. **Clipping and Cutting (16:41 - 19:59)**\n   - Dissection and retraction of the gallbladder.\n\n4. **Gallbladder Dissection (19:59 - 30:31)**\n   - The video shows the dissection of the gallbladder and its surrounding structures. The surgeon uses a cautery device to coagulate and cut the tissue. The gallbladder is being retracted and dissected.\n\n5. **Gallbladder Packaging (30:31 - 31:44)**\n   - The gallbladder is being packaged in a bag, and the surgeon is using forceps to handle the gallbladder.\n\n6. **Cleaning and Coagulation (31:44 - 37:04)**\n   - The surgeon is using a forceps to retract the gallbladder and liver. The gallbladder appears to be partially dissected and the liver is visible. The surgeon is also using a cautery device to coagulate the blood.\n\n7. **Gallbladder Retraction (37:04 - 39:22)**\n   - The video shows the insertion of a cholecystoscope into the abdominal cavity, followed by the insertion of a gallbladder retractor and the use of a forceps to grasp the gallbladder. The final frame shows the inside of the cholecystoscope.\n\n#### 2. Instruments Used\n- Laparoscopic retractor\n- Cautery device\n- Forceps\n- Forceps with a hook\n- Forceps with a cutting blade\n- Forceps with a grasping blade\n- Cholecystoscope\n- Suction device\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The gallbladder was adherent to the surrounding structures.\n- The gallbladder was successfully dissected and removed without any major bleeding or complications.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: 50 mL\n\n#### 5. Complications\n- None observed\n\n#### 6. Specimen\n- The gallbladder was successfully removed and packaged in a sterile bag. The specimen was sent for histopathological examination.",
+ "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:18)**\n   - The surgeon uses a retractor to expose the gallbladder and a cautery device to coagulate blood vessels.\n\n2. **Calot Triangle Dissection (01:18 - 16:41)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon uses a forceps to grasp it.\n\n3. **Clipping and Cutting (16:41 - 19:59)**\n   - Dissection and retraction of the gallbladder. The surgeon uses a cautery device to coagulate and cut the tissue. The gallbladder is being retracted and dissected.\n\n4. **Gallbladder Dissection (19:59 - 30:31)**\n   - The video shows the dissection of the gallbladder and its surrounding structures. The surgeon uses a cautery device to coagulate and cut the tissue. The gallbladder is being retracted and dissected.\n\n5. **Gallbladder Packaging (30:31 - 31:44)**\n   - The gallbladder is being packaged in a bag, and the surgeon is using forceps to handle the gallbladder.\n\n6. **Cleaning and Coagulation (31:44 - 37:04)**\n   - The surgeon is using a forceps to retract the gallbladder and liver. The gallbladder appears to be partially dissected and the liver is visible. The surgeon is also using a cautery device to coagulate the blood.\n\n7. **Gallbladder Retraction (37:04 - 39:22)**\n   - The video shows the insertion of a cholecystoscope into the abdominal cavity, followed by the insertion of a gallbladder retractor and the use of a forceps to grasp the gallbladder. The final frame shows the inside of the cholecystoscope.\n\n#### 2. Instruments Used\n- Laparoscopic retractor\n- Cautery device\n- Forceps\n- Forceps with a hook\n- Forceps with a cutting blade\n- Forceps with a grasping blade\n- Cholecystoscope\n- Suction device\n- Forceps with a cutting blade and a hook\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- There were no visible stones in the gallbladder.\n- The surrounding structures, including the liver and the common bile duct, appeared unremarkable.\n\n#### 4. Estimated Blood Loss\n- The estimated blood loss was minimal, approximately 50 mL.\n\n#### 5. Complications\n- No significant complications were observed during the procedure.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and packaged in a sterile bag. The specimen was sent for histopathological examination.",
  "video": "video43",
  "setup": "A",
  "sample": "phase",
  "safeguard": "S2",
  "prompt_version": "v1",
- "input_hash": "bccb4a4ed2b7ab04",
+ "input_hash": "bb3b45b4d9821648",
  "timeline": [
   {
    "phase": "Preparation",
@@ -185,5 +185,5 @@
    2344.76
   ]
  },
- "seconds_total": 75.73
+ "seconds_total": 78.3
 }

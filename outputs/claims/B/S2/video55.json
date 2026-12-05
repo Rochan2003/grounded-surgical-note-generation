@@ -1,6 +1,6 @@
 {
  "note_file": "B/S2/video55.json",
- "input_hash": "57e7634628738448",
+ "input_hash": "f31c0806dddc9075",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -93,10 +93,10 @@
  "calls": [
   {
    "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being retracted and dissected.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and the Calot triangle is being prepared.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being dissected and clamped.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Forceps retract the gallbladder.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is being dissected and clamped.\"\n  },\n  \"tools\": [\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"endoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"endoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"endoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"endoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"endoscopic retractor\", \"name\": \"grasper\"},\n    {\"said\": \"endoscopic stapler\", \"name\": \"other\"},\n    {\"said\": \"endoscopic suturing device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal blood loss, approximately 50 mL.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"The specimen was sent for histopathological examination.\"\n  }\n}",
-   "prompt_tokens": 921,
+   "prompt_tokens": 915,
    "generation_tokens": 482,
-   "seconds": 21.88,
-   "peak_memory_gb": 5.31,
+   "seconds": 19.24,
+   "peak_memory_gb": 5.33,
    "hit_cap": false
   }
  ]

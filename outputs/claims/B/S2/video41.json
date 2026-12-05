@@ -1,6 +1,6 @@
 {
  "note_file": "B/S2/video41.json",
- "input_hash": "f20636bb76a1e4b5",
+ "input_hash": "2e168fc9401eef7d",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -83,8 +83,8 @@
    "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field, ensuring all necessary instruments and equipment are ready.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, which is the area surrounding the gallbladder and its connections to the liver and bile ducts.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon continues the dissection, carefully separating the gallbladder from the surrounding structures.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Bleeding points are coagulated using a cautery device to ensure hemostasis.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged in a sterile bag, ready for removal from the body.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted and the stump is clipped and sutured to prevent any potential bleeding.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is retracted and the stump is clipped and sutured to prevent any potential bleeding.\"\n  },\n  \"tools\": [\n    {\"said\": \"scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"suturing material\", \"name\": \"other\"},\n    {\"said\": \"sterile surgical gloves\", \"name\": \"other\"},\n    {\"said\": \"sterile surgical drapes\", \"name\": \"other\"},\n    {\"said\": \"sterile surgical lighting\", \"name\": \"other\"},\n    {\"said\": \"sterile surgical bags\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"controlled conditions\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
    "prompt_tokens": 933,
    "generation_tokens": 479,
-   "seconds": 21.54,
-   "peak_memory_gb": 5.31,
+   "seconds": 18.83,
+   "peak_memory_gb": 5.33,
    "hit_cap": false
   }
  ]

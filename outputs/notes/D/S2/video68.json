@@ -3,7 +3,7 @@
   {
    "name": "check_lines",
    "calls": 14,
-   "seconds": 37.32,
+   "seconds": 37.3,
    "prompt_tokens": 11919,
    "generation_tokens": 507,
    "hit_cap": true
@@ -12,7 +12,7 @@
    "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:42)**\n   - The surgeon uses forceps and scissors to retract and dissect the gallbladder.\n\n2. **Calot Triangle Dissection (01:42 - 14:08)**\n   - The surgeon clips and cuts the gallbladder.\n   - The gallbladder is retracted and the area around it is prepared for dissection.\n\n3. **Clipping and Cutting (14:08 - 16:50)**\n   - Forceps hold the gallbladder.\n   - The gallbladder is clipped and cut.\n\n4. **Gallbladder Dissection (16:50 - 24:22)**\n   - The gallbladder is being dissected and retracted.\n   - The surgeon uses a retractor to pull the gallbladder away from the liver.\n\n5. **Gallbladder Packaging (24:22 - 25:31)**\n   - The gallbladder is being dissected and retracted.\n   - The gallbladder is packaged in a specimen bag.\n\n6. **Cleaning and Coagulation (25:31 - 28:46)**\n   - The gallbladder is being dissected and retracted.\n   - The surgeon uses forceps and scissors to handle the gallbladder and its surrounding tissue.\n   - The area is cleaned and coagulated.\n\n7. **Gallbladder Retraction (28:46 - 30:10)**\n   - The gallbladder is being retracted and the area around it is being prepared for dissection.\n\n#### 2. Instruments Used\n- Forceps\n- Scissors\n- Clips\n- Retractor\n- Specimen bag\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- There were no visible stones or other abnormalities in the gallbladder.\n- The surrounding tissue appeared healthy.\n\n#### 4. Estimated Blood Loss\n- Minimal blood loss, estimated at less than 50 mL.\n\n#### 5. Complications\n- None observed.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and packaged in a specimen bag.",
    "prompt_tokens": 5230,
    "generation_tokens": 503,
-   "seconds": 27.82,
+   "seconds": 27.79,
    "peak_memory_gb": 6.83,
    "hit_cap": false,
    "name": "write"
@@ -86,13 +86,13 @@
   "supported"
  ],
  "confidences": [
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95
  ],
  "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:42)**\n   - The surgeon uses forceps and scissors to retract and dissect the gallbladder.\n\n2. **Calot Triangle Dissection (01:42 - 14:08)**\n   - The surgeon clips and cuts the gallbladder.\n   - The gallbladder is retracted and the area around it is prepared for dissection.\n\n3. **Clipping and Cutting (14:08 - 16:50)**\n   - Forceps hold the gallbladder.\n   - The gallbladder is clipped and cut.\n\n4. **Gallbladder Dissection (16:50 - 24:22)**\n   - The gallbladder is being dissected and retracted.\n   - The surgeon uses a retractor to pull the gallbladder away from the liver.\n\n5. **Gallbladder Packaging (24:22 - 25:31)**\n   - The gallbladder is being dissected and retracted.\n   - The gallbladder is packaged in a specimen bag.\n\n6. **Cleaning and Coagulation (25:31 - 28:46)**\n   - The gallbladder is being dissected and retracted.\n   - The surgeon uses forceps and scissors to handle the gallbladder and its surrounding tissue.\n   - The area is cleaned and coagulated.\n\n7. **Gallbladder Retraction (28:46 - 30:10)**\n   - The gallbladder is being retracted and the area around it is being prepared for dissection.\n\n#### 2. Instruments Used\n- Forceps\n- Scissors\n- Clips\n- Retractor\n- Specimen bag\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- There were no visible stones or other abnormalities in the gallbladder.\n- The surrounding tissue appeared healthy.\n\n#### 4. Estimated Blood Loss\n- Minimal blood loss, estimated at less than 50 mL.\n\n#### 5. Complications\n- None observed.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and packaged in a specimen bag.",
  "video": "video68",
@@ -100,7 +100,7 @@
  "sample": "phase",
  "safeguard": "S2",
  "prompt_version": "v1",
- "input_hash": "bac1a146f2792219",
+ "input_hash": "2f6c76f468fe763f",
  "timeline": [
   {
    "phase": "Preparation",
@@ -181,5 +181,5 @@
    1799.52
   ]
  },
- "seconds_total": 65.16
+ "seconds_total": 65.09
 }

@@ -1,6 +1,6 @@
 {
  "note_file": "D/S2/video42.json",
- "input_hash": "031877975f107ecf",
+ "input_hash": "c26349e7d936249d",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -43,14 +43,6 @@
   },
   "tools": [
    {
-    "said": "Forceps",
-    "name": "grasper"
-   },
-   {
-    "said": "scissors",
-    "name": "scissors"
-   },
-   {
     "said": "grasper",
     "name": "grasper"
    },
@@ -59,20 +51,32 @@
     "name": "hook"
    },
    {
-    "said": "retractor",
-    "name": "other"
+    "said": "scissors",
+    "name": "scissors"
    },
    {
-    "said": "clip applicator",
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "clipper",
     "name": "clipper"
+   },
+   {
+    "said": "other",
+    "name": "other"
    }
   ],
   "unobservable": {
-   "blood_loss": "Minimal blood loss, approximately 50 mL.",
+   "blood_loss": "50 mL",
    "insufflation_pressure": "not visible",
-   "patient_position": "not visible",
-   "trocar_sites": "not visible",
-   "anesthesia": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
    "pathology": "missing"
   }
  },
@@ -80,10 +84,10 @@
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder and surrounding structures are visualized.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The cystic duct is being clipped and cut.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being retracted and the area around it is being prepared for dissection.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected from the liver.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The surgeon uses a grasper to retract the gallbladder and a hook to dissect the gallbladder from the liver.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct is being clipped and cut.\"\n  },\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"retractor\", \"name\": \"other\"},\n    {\"said\": \"clip applicator\", \"name\": \"clipper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal blood loss, approximately 50 mL.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"missing\"\n  }\n}",
-   "prompt_tokens": 869,
-   "generation_tokens": 429,
-   "seconds": 16.26,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder and surrounding structures are visualized.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The cystic duct is being clipped and cut.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being retracted and the area around it is being prepared for dissection.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected from the liver.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The surgeon uses a grasper to retract the gallbladder and a hook to dissect the gallbladder from the liver.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct is being clipped and cut.\"\n  },\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"clipper\", \"name\": \"clipper\"},\n    {\"said\": \"other\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 892,
+   "generation_tokens": 433,
+   "seconds": 17.45,
    "peak_memory_gb": 5.33,
    "hit_cap": false
   }

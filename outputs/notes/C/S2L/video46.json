@@ -3,16 +3,16 @@
   {
    "name": "check_lines",
    "calls": 12,
-   "seconds": 44.52,
+   "seconds": 44.34,
    "prompt_tokens": 12966,
    "generation_tokens": 671,
    "hit_cap": true
   },
   {
-   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-01:39)**\n   - The surgeon prepares the patient and sets up the laparoscopic instruments.\n   - The gallbladder is visualized and retracted using forceps.\n\n2. **Calot Triangle Dissection (01:39-11:37)**\n   - The surgeon carefully dissects the Calot triangle, isolating the cystic duct and artery.\n   - The dissection is performed under direct visualization and using cautery to coagulate any bleeding points.\n\n3. **Gallbladder Dissection (11:37-21:22)**\n   - The gallbladder is dissected from the surrounding structures, including the liver bed.\n   - The gallbladder is carefully separated from the liver and other surrounding tissues.\n   - The gallbladder is retracted and coagulated using a cautery device.\n\n4. **Gallbladder Packaging (21:22-22:57)**\n   - The gallbladder is placed into a sterile specimen bag.\n   - The bag is secured and the gallbladder is removed from the abdominal cavity.\n\n5. **Cleaning and Coagulation (22:57-26:09)**\n   - The area around the gallbladder is cleaned and coagulated to stop any bleeding.\n   - The liver bed and surrounding tissues are inspected for any remaining bleeding points.\n   - The area is coagulated using a cautery device and a retractor is used to retract the liver.\n\n6. **Gallbladder Retraction (26:09-27:33)**\n   - The gallbladder is retracted and coagulated using a cautery device.\n   - The liver bed is inspected and coagulated to stop any bleeding.\n   - The area is cleaned and inspected to ensure there are no remaining bleeding points.\n\n#### 2. Instruments Used\n- Laparoscopic camera\n- Laparoscopic forceps\n- Laparoscopic cautery device\n- Laparoscopic retractor\n- Sterile specimen bag\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and contained a significant amount of bile.\n- The cystic duct and artery were clearly visualized and isolated.\n- The liver bed and surrounding tissues were inspected for any signs of injury or bleeding.\n- The gallbladder was successfully removed without any major complications.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: 50 mL\n\n#### 5. Complications\n- None observed\n\n#### 6. Specimen\n- The gallbladder was successfully removed and placed in a sterile specimen bag. The specimen was sent for histopathological examination.",
+   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-01:39)**\n   - The surgeon prepares the patient and sets up the laparoscopic instruments.\n   - The gallbladder is visualized and retracted using forceps.\n\n2. **Calot Triangle Dissection (01:39-11:37)**\n   - The surgeon carefully dissects the Calot triangle, isolating the cystic duct and artery.\n   - The dissection is meticulous, ensuring no damage to surrounding structures.\n\n3. **Gallbladder Dissection (11:37-21:22)**\n   - The gallbladder is dissected from the liver bed, ensuring all ligaments and attachments are divided.\n   - The gallbladder is fully mobilized and prepared for removal.\n\n4. **Gallbladder Packaging (21:22-22:57)**\n   - The gallbladder is placed into a sterile specimen bag.\n   - The bag is secured and ready for removal.\n\n5. **Cleaning and Coagulation (22:57-26:09)**\n   - The area around the gallbladder is cleaned and coagulated to stop any bleeding.\n   - The liver bed is inspected for any remaining tissue or bleeding points.\n\n6. **Gallbladder Retraction (26:09-27:33)**\n   - The surgeon uses a cautery device to coagulate any remaining blood vessels.\n   - The liver is retracted to ensure a clear view of the area and to prevent any accidental injury.\n\n#### 2. Instruments Used\n- Laparoscopic camera\n- Laparoscopic forceps\n- Laparoscopic scissors\n- Laparoscopic cautery device\n- Specimen bag\n- Retractors\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and slightly adherent to the liver.\n- No significant adhesions were noted in the surrounding area.\n- The cystic duct and artery were clearly visualized and isolated without any complications.\n\n#### 4. Estimated Blood Loss\n- Minimal blood loss, estimated at less than 50 mL.\n\n#### 5. Complications\n- None noted during the procedure.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and placed in a sterile specimen bag. The bag was sealed and ready for removal from the operating room.",
    "prompt_tokens": 5756,
-   "generation_tokens": 597,
-   "seconds": 33.24,
+   "generation_tokens": 528,
+   "seconds": 30.12,
    "peak_memory_gb": 6.75,
    "hit_cap": false,
    "name": "write"
@@ -25,7 +25,7 @@
    "verdict": "supported",
    "pick_matches": false,
    "look": "```json\n[\n\t{\"seen\": \"The surgeon is using a forceps to grasp the gallbladder. The gallbladder is being retracted.\", \"step\": \"Gallbladder retraction\"},\n\t{\"seen\": \"The surgeon is using a forceps to grasp the gallbladder. The gallbladder is being retracted.\", \"step\": \"Gallbladder retraction\"},\n\t{\"seen\": \"The surgeon is using a forceps to grasp the gallbladder. The gallbladder is being retracted.\", \"step\": \"Gallbladder retraction",
-   "judge": "```json\n{\n\t\"verdict\": \"supported\"\n}\n```"
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
   },
   {
    "seen": null,
@@ -77,20 +77,20 @@
   "supported"
  ],
  "confidences": [
-  0.76,
-  0.53,
-  0.76,
-  0.76,
-  0.76,
-  0.76
+  0.95,
+  0.89,
+  0.95,
+  0.95,
+  0.95,
+  0.95
  ],
- "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-01:39)**\n   - The surgeon prepares the patient and sets up the laparoscopic instruments.\n   - The gallbladder is visualized and retracted using forceps.\n\n2. **Calot Triangle Dissection (01:39-11:37)**\n   - The surgeon carefully dissects the Calot triangle, isolating the cystic duct and artery.\n   - The dissection is performed under direct visualization and using cautery to coagulate any bleeding points.\n\n3. **Gallbladder Dissection (11:37-21:22)**\n   - The gallbladder is dissected from the surrounding structures, including the liver bed.\n   - The gallbladder is carefully separated from the liver and other surrounding tissues.\n   - The gallbladder is retracted and coagulated using a cautery device.\n\n4. **Gallbladder Packaging (21:22-22:57)**\n   - The gallbladder is placed into a sterile specimen bag.\n   - The bag is secured and the gallbladder is removed from the abdominal cavity.\n\n5. **Cleaning and Coagulation (22:57-26:09)**\n   - The area around the gallbladder is cleaned and coagulated to stop any bleeding.\n   - The liver bed and surrounding tissues are inspected for any remaining bleeding points.\n   - The area is coagulated using a cautery device and a retractor is used to retract the liver.\n\n6. **Gallbladder Retraction (26:09-27:33)**\n   - The gallbladder is retracted and coagulated using a cautery device.\n   - The liver bed is inspected and coagulated to stop any bleeding.\n   - The area is cleaned and inspected to ensure there are no remaining bleeding points.\n\n#### 2. Instruments Used\n- Laparoscopic camera\n- Laparoscopic forceps\n- Laparoscopic cautery device\n- Laparoscopic retractor\n- Sterile specimen bag\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and contained a significant amount of bile.\n- The cystic duct and artery were clearly visualized and isolated.\n- The liver bed and surrounding tissues were inspected for any signs of injury or bleeding.\n- The gallbladder was successfully removed without any major complications.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: 50 mL\n\n#### 5. Complications\n- None observed\n\n#### 6. Specimen\n- The gallbladder was successfully removed and placed in a sterile specimen bag. The specimen was sent for histopathological examination.",
+ "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-01:39)**\n   - The surgeon prepares the patient and sets up the laparoscopic instruments.\n   - The gallbladder is visualized and retracted using forceps.\n\n2. **Calot Triangle Dissection (01:39-11:37)**\n   - The surgeon carefully dissects the Calot triangle, isolating the cystic duct and artery.\n   - The dissection is meticulous, ensuring no damage to surrounding structures.\n\n3. **Gallbladder Dissection (11:37-21:22)**\n   - The gallbladder is dissected from the liver bed, ensuring all ligaments and attachments are divided.\n   - The gallbladder is fully mobilized and prepared for removal.\n\n4. **Gallbladder Packaging (21:22-22:57)**\n   - The gallbladder is placed into a sterile specimen bag.\n   - The bag is secured and ready for removal.\n\n5. **Cleaning and Coagulation (22:57-26:09)**\n   - The area around the gallbladder is cleaned and coagulated to stop any bleeding.\n   - The liver bed is inspected for any remaining tissue or bleeding points.\n\n6. **Gallbladder Retraction (26:09-27:33)**\n   - The surgeon uses a cautery device to coagulate any remaining blood vessels.\n   - The liver is retracted to ensure a clear view of the area and to prevent any accidental injury.\n\n#### 2. Instruments Used\n- Laparoscopic camera\n- Laparoscopic forceps\n- Laparoscopic scissors\n- Laparoscopic cautery device\n- Specimen bag\n- Retractors\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and slightly adherent to the liver.\n- No significant adhesions were noted in the surrounding area.\n- The cystic duct and artery were clearly visualized and isolated without any complications.\n\n#### 4. Estimated Blood Loss\n- Minimal blood loss, estimated at less than 50 mL.\n\n#### 5. Complications\n- None noted during the procedure.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and placed in a sterile specimen bag. The bag was sealed and ready for removal from the operating room.",
  "video": "video46",
  "setup": "C",
  "sample": "phase",
  "safeguard": "S2L",
  "prompt_version": "v1",
- "input_hash": "2fbc6cf6b30484d6",
+ "input_hash": "7281b5a7c5f20ff1",
  "timeline": [
   {
    "phase": "Preparation",
@@ -169,5 +169,5 @@
    1642.52
   ]
  },
- "seconds_total": 77.78
+ "seconds_total": 74.47
 }

@@ -1,6 +1,6 @@
 {
  "note_file": "C/S2L/video56.json",
- "input_hash": "b84f18a980ba2356",
+ "input_hash": "89551991d6978829",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -26,15 +26,15 @@
    },
    {
     "step": "Cleaning and coagulation",
-    "quote": "The surgeon uses a scalpel to make incisions and coagulates any bleeding points."
+    "quote": "The gallbladder is being coagulated."
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "The gallbladder is retracted."
+    "quote": "The gallbladder is retracted and prepared for removal."
    },
    {
     "step": "other",
-    "quote": "Forceps hold a blood vessel."
+    "quote": "The gallbladder is being dissected and the area around it is being coagulated."
    }
   ],
   "clipping": {
@@ -65,17 +65,17 @@
    "patient_position": "missing",
    "trocar_sites": "missing",
    "anesthesia": "missing",
-   "pathology": "missing"
+   "pathology": "histopathological examination"
   }
  },
  "ok": true,
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a scalpel to dissect the gallbladder from the liver.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon uses a scalpel to cut the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon uses a scalpel to cut the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged and prepared for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon uses a scalpel to make incisions and coagulates any bleeding points.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted.\"},\n    {\"step\": \"other\", \"quote\": \"Forceps hold a blood vessel.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"silent\",\n    \"quote\": \"\"\n  },\n  \"tools\": [\n    {\"said\": \"scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
-   "prompt_tokens": 902,
-   "generation_tokens": 374,
-   "seconds": 15.13,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a scalpel to dissect the gallbladder from the liver.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon uses a scalpel to cut the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon uses a scalpel to cut the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged and prepared for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being coagulated.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted and prepared for removal.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder is being dissected and the area around it is being coagulated.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"silent\",\n    \"quote\": \"\"\n  },\n  \"tools\": [\n    {\"said\": \"scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"histopathological examination\"\n  }\n}",
+   "prompt_tokens": 934,
+   "generation_tokens": 385,
+   "seconds": 15.61,
    "peak_memory_gb": 5.33,
    "hit_cap": false
   }

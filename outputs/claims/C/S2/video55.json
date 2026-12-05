@@ -1,6 +1,6 @@
 {
  "note_file": "C/S2/video55.json",
- "input_hash": "1ffcaf877af3794d",
+ "input_hash": "96d3a03d9fa3b565",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -72,7 +72,7 @@
    }
   ],
   "unobservable": {
-   "blood_loss": "Minimal blood loss, approximately 50 mL.",
+   "blood_loss": "Minimal blood loss, estimated at less than 50 mL.",
    "insufflation_pressure": "not visible",
    "patient_position": "missing",
    "trocar_sites": "missing",
@@ -84,11 +84,11 @@
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being retracted and dissected.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is retracted and dissected from the surrounding structures.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is retracted and the dissection continues.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being dissected and clamped.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is packaged in a bag, and the abdominal cavity is visually inspected.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is being dissected and clamped.\"\n  },\n  \"tools\": [\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"endoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"endoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"suction device\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal blood loss, approximately 50 mL.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"The specimen was sent for histopathological examination.\"\n  }\n}",
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being retracted and dissected.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is retracted and dissected from the surrounding structures.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is retracted and the dissection continues.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being dissected and clamped.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is packaged in a bag, and the abdominal cavity is visually inspected.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is being dissected and clamped.\"\n  },\n  \"tools\": [\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"endoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"endoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"suction device\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal blood loss, estimated at less than 50 mL.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"The specimen was sent for histopathological examination.\"\n  }\n}",
    "prompt_tokens": 880,
-   "generation_tokens": 438,
-   "seconds": 17.99,
-   "peak_memory_gb": 5.32,
+   "generation_tokens": 441,
+   "seconds": 17.64,
+   "peak_memory_gb": 5.33,
    "hit_cap": false
   }
  ]

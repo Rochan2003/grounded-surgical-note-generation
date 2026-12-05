@@ -3,7 +3,7 @@
   {
    "name": "check_lines",
    "calls": 12,
-   "seconds": 36.71,
+   "seconds": 36.9,
    "prompt_tokens": 12753,
    "generation_tokens": 462,
    "hit_cap": false
@@ -12,7 +12,7 @@
    "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 00:21)**\n   - The gallbladder is being retracted and dissected. The surgeon uses a retractor and scissors to expose the gallbladder and its connections.\n\n2. **Calot Triangle Dissection (00:21 - 09:21)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and dissected from the surrounding structures.\n\n3. **Gallbladder Dissection (09:21 - 14:48)**\n   - The surgeon continues the dissection, using a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.\n\n4. **Gallbladder Packaging (14:48 - 15:42)**\n   - The gallbladder is being dissected and clamped. The gallbladder is being packaged in a bag.\n\n5. **Cleaning and Coagulation (15:42 - 16:28)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. Forceps retract the gallbladder.\n\n6. **Gallbladder Retraction (16:28 - 17:17)**\n   - Forceps hold the gallbladder, which is being retracted and dissected. The gallbladder is packaged in a bag, and the abdominal cavity is visually inspected.\n\n#### 2. Instruments Used\n- Endoscopic camera\n- Endoscopic scissors\n- Endoscopic cautery device\n- Forceps\n- Retractor\n- Suction device\n- Specimen bag\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and filled with stones.\n- The surrounding structures were healthy, with no signs of perforation or bleeding.\n- The gallbladder was successfully dissected and removed without any complications.\n\n#### 4. Estimated Blood Loss\n- Minimal blood loss, estimated at less than 50 mL.\n\n#### 5. Complications\n- None observed.\n\n#### 6. Specimen\n- The gallbladder, along with the stones, was successfully removed and packaged in a sterile specimen bag. The specimen was sent for histopathological examination.",
    "prompt_tokens": 5849,
    "generation_tokens": 520,
-   "seconds": 28.76,
+   "seconds": 29.59,
    "peak_memory_gb": 6.75,
    "hit_cap": false,
    "name": "write"
@@ -77,12 +77,12 @@
   "supported"
  ],
  "confidences": [
-  0.76,
-  0.53,
-  0.76,
-  0.76,
-  0.76,
-  0.76
+  0.95,
+  0.89,
+  0.95,
+  0.95,
+  0.95,
+  0.95
  ],
  "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 00:21)**\n   - The gallbladder is being retracted and dissected. The surgeon uses a retractor and scissors to expose the gallbladder and its connections.\n\n2. **Calot Triangle Dissection (00:21 - 09:21)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and dissected from the surrounding structures.\n\n3. **Gallbladder Dissection (09:21 - 14:48)**\n   - The surgeon continues the dissection, using a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.\n\n4. **Gallbladder Packaging (14:48 - 15:42)**\n   - The gallbladder is being dissected and clamped. The gallbladder is being packaged in a bag.\n\n5. **Cleaning and Coagulation (15:42 - 16:28)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. Forceps retract the gallbladder.\n\n6. **Gallbladder Retraction (16:28 - 17:17)**\n   - Forceps hold the gallbladder, which is being retracted and dissected. The gallbladder is packaged in a bag, and the abdominal cavity is visually inspected.\n\n#### 2. Instruments Used\n- Endoscopic camera\n- Endoscopic scissors\n- Endoscopic cautery device\n- Forceps\n- Retractor\n- Suction device\n- Specimen bag\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and filled with stones.\n- The surrounding structures were healthy, with no signs of perforation or bleeding.\n- The gallbladder was successfully dissected and removed without any complications.\n\n#### 4. Estimated Blood Loss\n- Minimal blood loss, estimated at less than 50 mL.\n\n#### 5. Complications\n- None observed.\n\n#### 6. Specimen\n- The gallbladder, along with the stones, was successfully removed and packaged in a sterile specimen bag. The specimen was sent for histopathological examination.",
  "video": "video55",
@@ -90,7 +90,7 @@
  "sample": "phase",
  "safeguard": "S2L",
  "prompt_version": "v1",
- "input_hash": "789e4722efc719fe",
+ "input_hash": "702d390af965e1f4",
  "timeline": [
   {
    "phase": "Preparation",
@@ -169,5 +169,5 @@
    1030.88
   ]
  },
- "seconds_total": 65.48
+ "seconds_total": 66.51
 }

@@ -1,6 +1,6 @@
 {
  "note_file": "D/S2/video48.json",
- "input_hash": "501af87d41e8d858",
+ "input_hash": "a2f2d6c6c4158253",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -43,24 +43,24 @@
   },
   "tools": [
    {
-    "said": "forceps",
+    "said": "Forceps",
     "name": "grasper"
    },
    {
-    "said": "scissors",
+    "said": "Scissors",
     "name": "scissors"
    },
    {
-    "said": "cautery device",
+    "said": "Cautery device",
     "name": "bipolar"
    },
    {
-    "said": "needle driver",
-    "name": "other"
+    "said": "Needle driver",
+    "name": "hook"
    }
   ],
   "unobservable": {
-   "blood_loss": "50 mL",
+   "blood_loss": "minimal, approximately 50 mL",
    "insufflation_pressure": "not visible",
    "patient_position": "missing",
    "trocar_sites": "missing",
@@ -69,13 +69,13 @@
   }
  },
  "ok": true,
- "repeated_lines_dropped": 2,
+ "repeated_lines_dropped": 4,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is retracted and the area around it is prepared for dissection.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder appears to be partially dissected and is being retracted to expose the underlying structures.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon uses a forceps to retract the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and the cystic artery is being clipped.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon uses a forceps to retract the gallbladder and a needle driver to suture the gallbladder.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder wall.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted and the area around it is being prepared for dissection.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery was identified and clipped.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"needle driver\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
-   "prompt_tokens": 886,
-   "generation_tokens": 415,
-   "seconds": 15.77,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is retracted and the area around it is prepared for dissection.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder appears to be partially dissected and is being retracted to expose the underlying structures.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon uses a forceps to retract the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and the cystic artery is being clipped.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon uses a forceps to retract the gallbladder and a needle driver to suture the gallbladder.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder wall.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted and the area around it is being prepared for dissection.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery was identified and clipped.\"\n  },\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Needle driver\", \"name\": \"hook\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 875,
+   "generation_tokens": 420,
+   "seconds": 17.03,
    "peak_memory_gb": 5.33,
    "hit_cap": false
   }

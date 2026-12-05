@@ -1,6 +1,6 @@
 {
  "note_file": "C/S2/video48.json",
- "input_hash": "d4ca82135345cd11",
+ "input_hash": "88964a7084d52eac",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -81,10 +81,10 @@
  "calls": [
   {
    "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is prepared by clipping and cutting it.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is prepared by clipping and cutting it.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder wall.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is prepared by clipping and cutting it.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"retractor\", \"name\": \"other\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"trocar\", \"name\": \"other\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
-   "prompt_tokens": 865,
+   "prompt_tokens": 863,
    "generation_tokens": 409,
-   "seconds": 15.92,
-   "peak_memory_gb": 5.32,
+   "seconds": 16.53,
+   "peak_memory_gb": 5.33,
    "hit_cap": false
   }
  ]

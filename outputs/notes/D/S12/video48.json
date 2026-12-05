@@ -10,7 +10,7 @@
   {
    "name": "check_lines",
    "calls": 14,
-   "seconds": 43.79,
+   "seconds": 38.03,
    "prompt_tokens": 11960,
    "generation_tokens": 548,
    "hit_cap": true
@@ -19,7 +19,7 @@
    "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n- **Preparation (00:00-02:20):** Forceps and scissors are visible, dissecting and removing the gallbladder (F1, F4).\n- **Calot Triangle Dissection (02:20-16:56):** Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder (F5, F10).\n- **Clipping and Cutting (16:56-18:36):** Grasper is used to grasp the gallbladder (F11).\n- **Gallbladder Dissection (18:36-24:11):** Forceps are used to dissect and remove the gallbladder (F12, F15).\n- **Gallbladder Packaging (24:11-26:50):** Forceps and grasper are used to dissect and remove the gallbladder (F16, F18).\n- **Cleaning and Coagulation (26:50-27:35):** Surgical scissors and forceps are visible, dissecting and removing the gallbladder (F21, F24).\n- **Gallbladder Retraction (27:35-28:54):** Sponge, forceps, and scissors are visible, handling the gallbladder (F25, F27).\n\n#### 2. Instruments Used\n\n- Forceps\n- Scissors\n- Bipolar forceps\n- Grasper\n- Hook\n- Specimen bag\n- Clip applier\n- Cautery\n\n#### 3. Findings\n\n- The gallbladder was successfully removed during the procedure.\n- The gallbladder was dissected and coagulated from the liver.\n- The gallbladder was packaged and retracted from the abdominal cavity.\n\n#### 4. Estimated Blood Loss\n\n- The estimated blood loss was minimal, as no significant bleeding was observed during the procedure.\n\n#### 5. Complications\n\n- No complications were observed during the procedure.\n\n#### 6. Specimen\n\n- The gallbladder was successfully removed and packaged for further examination.",
    "prompt_tokens": 1351,
    "generation_tokens": 479,
-   "seconds": 21.3,
+   "seconds": 18.83,
    "peak_memory_gb": 6.38,
    "hit_cap": false,
    "name": "write"
@@ -94,13 +94,13 @@
   "supported"
  ],
  "confidences": [
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95
  ],
  "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n- **Preparation (00:00-02:20):** Forceps and scissors are visible, dissecting and removing the gallbladder (F1, F4).\n- **Calot Triangle Dissection (02:20-16:56):** Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder (F5, F10).\n- **Clipping and Cutting (16:56-18:36):** Grasper is used to grasp the gallbladder (F11).\n- **Gallbladder Dissection (18:36-24:11):** Forceps are used to dissect and remove the gallbladder (F12, F15).\n- **Gallbladder Packaging (24:11-26:50):** Forceps and grasper are used to dissect and remove the gallbladder (F16, F18).\n- **Cleaning and Coagulation (26:50-27:35):** Surgical scissors and forceps are visible, dissecting and removing the gallbladder (F21, F24).\n- **Gallbladder Retraction (27:35-28:54):** Sponge, forceps, and scissors are visible, handling the gallbladder (F25, F27).\n\n#### 2. Instruments Used\n\n- Forceps\n- Scissors\n- Bipolar forceps\n- Grasper\n- Hook\n- Specimen bag\n- Clip applier\n- Cautery\n\n#### 3. Findings\n\n- The gallbladder was successfully removed during the procedure.\n- The gallbladder was dissected and coagulated from the liver.\n- The gallbladder was packaged and retracted from the abdominal cavity.\n\n#### 4. Estimated Blood Loss\n\n- The estimated blood loss was minimal, as no significant bleeding was observed during the procedure.\n\n#### 5. Complications\n\n- No complications were observed during the procedure.\n\n#### 6. Specimen\n\n- The gallbladder was successfully removed and packaged for further examination.",
  "raw_note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n- **Preparation (00:00-02:20):** Forceps and scissors are visible, dissecting and removing the gallbladder (F1, F4).\n- **Calot Triangle Dissection (02:20-16:56):** Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder (F5, F10).\n- **Clipping and Cutting (16:56-18:36):** Grasper is used to grasp the gallbladder (F11).\n- **Gallbladder Dissection (18:36-24:11):** Forceps are used to dissect and remove the gallbladder (F12, F15).\n- **Gallbladder Packaging (24:11-26:50):** Forceps and grasper are used to dissect and remove the gallbladder (F16, F18).\n- **Cleaning and Coagulation (26:50-27:35):** Surgical scissors and forceps are visible, dissecting and removing the gallbladder (F21, F24).\n- **Gallbladder Retraction (27:35-28:54):** Sponge, forceps, and scissors are visible, handling the gallbladder (F25, F27).\n\n#### 2. Instruments Used\n\n- Forceps\n- Scissors\n- Bipolar forceps\n- Grasper\n- Hook\n- Specimen bag\n- Clip applier\n- Cautery\n\n#### 3. Findings\n\n- The gallbladder was successfully removed during the procedure.\n- The gallbladder was dissected and coagulated from the liver.\n- The gallbladder was packaged and retracted from the abdominal cavity.\n\n#### 4. Estimated Blood Loss\n\n- The estimated blood loss was minimal, as no significant bleeding was observed during the procedure.\n\n#### 5. Complications\n\n- No complications were observed during the procedure.\n\n#### 6. Specimen\n\n- The gallbladder was successfully removed and packaged for further examination.",
@@ -112,7 +112,7 @@
  "sample": "phase",
  "safeguard": "S12",
  "prompt_version": "v1",
- "input_hash": "a550b1631f01cba7",
+ "input_hash": "88f3e77c3e92024e",
  "timeline": [
   {
    "phase": "Preparation",
@@ -193,5 +193,5 @@
    1724.16
   ]
  },
- "seconds_total": 65.1
+ "seconds_total": 56.87
 }

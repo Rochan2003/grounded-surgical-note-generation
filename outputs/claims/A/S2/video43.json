@@ -1,6 +1,6 @@
 {
  "note_file": "A/S2/video43.json",
- "input_hash": "b7a4aacd3b21fbe7",
+ "input_hash": "57dba2e52bc3ba38",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -14,7 +14,7 @@
    },
    {
     "step": "Clipping and cutting",
-    "quote": "Dissection and retraction of the gallbladder."
+    "quote": "Dissection and retraction of the gallbladder. The surgeon uses a cautery device to coagulate and cut the tissue. The gallbladder is being retracted and dissected."
    },
    {
     "step": "Gallbladder dissection",
@@ -73,10 +73,14 @@
    {
     "said": "suction device",
     "name": "other"
+   },
+   {
+    "said": "forceps with a cutting blade and a hook",
+    "name": "other"
    }
   ],
   "unobservable": {
-   "blood_loss": "50 mL",
+   "blood_loss": "minimal, approximately 50 mL",
    "insufflation_pressure": "not visible",
    "patient_position": "missing",
    "trocar_sites": "missing",
@@ -88,11 +92,11 @@
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses a retractor to expose the gallbladder and a cautery device to coagulate blood vessels.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon uses a forceps to grasp it.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Dissection and retraction of the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The video shows the dissection of the gallbladder and its surrounding structures. The surgeon uses a cautery device to coagulate and cut the tissue. The gallbladder is being retracted and dissected.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being packaged in a bag, and the surgeon is using forceps to handle the gallbladder.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon is using a forceps to retract the gallbladder and liver. The gallbladder appears to be partially dissected and the liver is visible. The surgeon is also using a cautery device to coagulate the blood.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The video shows the insertion of a cholecystoscope into the abdominal cavity, followed by the insertion of a gallbladder retractor and the use of a forceps to grasp the gallbladder. The final frame shows the inside of the cholecystoscope.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"laparoscopic retractor\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"forceps with a hook\", \"name\": \"hook\"},\n    {\"said\": \"forceps with a cutting blade\", \"name\": \"scissors\"},\n    {\"said\": \"forceps with a grasping blade\", \"name\": \"grasper\"},\n    {\"said\": \"cholecystoscope\", \"name\": \"other\"},\n    {\"said\": \"suction device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
-   "prompt_tokens": 963,
-   "generation_tokens": 592,
-   "seconds": 26.59,
-   "peak_memory_gb": 5.28,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses a retractor to expose the gallbladder and a cautery device to coagulate blood vessels.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon uses a forceps to grasp it.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Dissection and retraction of the gallbladder. The surgeon uses a cautery device to coagulate and cut the tissue. The gallbladder is being retracted and dissected.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The video shows the dissection of the gallbladder and its surrounding structures. The surgeon uses a cautery device to coagulate and cut the tissue. The gallbladder is being retracted and dissected.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being packaged in a bag, and the surgeon is using forceps to handle the gallbladder.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon is using a forceps to retract the gallbladder and liver. The gallbladder appears to be partially dissected and the liver is visible. The surgeon is also using a cautery device to coagulate the blood.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The video shows the insertion of a cholecystoscope into the abdominal cavity, followed by the insertion of a gallbladder retractor and the use of a forceps to grasp the gallbladder. The final frame shows the inside of the cholecystoscope.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"laparoscopic retractor\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"forceps with a hook\", \"name\": \"hook\"},\n    {\"said\": \"forceps with a cutting blade\", \"name\": \"scissors\"},\n    {\"said\": \"forceps with a grasping blade\", \"name\": \"grasper\"},\n    {\"said\": \"cholecystoscope\", \"name\": \"other\"},\n    {\"said\": \"suction device\", \"name\": \"other\"},\n    {\"said\": \"forceps with a cutting blade and a hook\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1012,
+   "generation_tokens": 645,
+   "seconds": 24.98,
+   "peak_memory_gb": 5.33,
    "hit_cap": false
   }
  ]

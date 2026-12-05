@@ -1,6 +1,6 @@
 {
  "note_file": "C/S2L/video46.json",
- "input_hash": "4de0a2e084cd1405",
+ "input_hash": "b5f758f384e344af",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -14,7 +14,7 @@
    },
    {
     "step": "Gallbladder dissection",
-    "quote": "The gallbladder is dissected from the surrounding structures, including the liver bed."
+    "quote": "The gallbladder is dissected from the liver bed, ensuring all ligaments and attachments are divided."
    },
    {
     "step": "Gallbladder packaging",
@@ -26,12 +26,16 @@
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "The gallbladder is retracted and coagulated using a cautery device."
+    "quote": "The liver is retracted to ensure a clear view of the area and to prevent any accidental injury."
+   },
+   {
+    "step": "other",
+    "quote": "The surgeon uses a cautery device to coagulate any remaining blood vessels."
    }
   ],
   "clipping": {
    "claim": "done",
-   "quote": "The cystic duct and artery were clearly visualized and isolated."
+   "quote": "The cystic duct and artery were clearly visualized and isolated without any complications."
   },
   "tools": [
    {
@@ -43,35 +47,39 @@
     "name": "grasper"
    },
    {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
     "said": "laparoscopic cautery device",
     "name": "bipolar"
    },
    {
-    "said": "laparoscopic retractor",
-    "name": "hook"
+    "said": "specimen bag",
+    "name": "specimen bag"
    },
    {
-    "said": "sterile specimen bag",
-    "name": "specimen bag"
+    "said": "retractors",
+    "name": "other"
    }
   ],
   "unobservable": {
-   "blood_loss": "50 mL",
+   "blood_loss": "less than 50 mL",
    "insufflation_pressure": "not visible",
    "patient_position": "missing",
    "trocar_sites": "missing",
    "anesthesia": "missing",
-   "pathology": "sent for histopathological examination"
+   "pathology": "missing"
   }
  },
  "ok": true,
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, isolating the cystic duct and artery.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected from the surrounding structures, including the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area around the gallbladder is cleaned and coagulated to stop any bleeding.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted and coagulated using a cautery device.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were clearly visualized and isolated.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic retractor\", \"name\": \"hook\"},\n    {\"said\": \"sterile specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
-   "prompt_tokens": 957,
-   "generation_tokens": 392,
-   "seconds": 15.7,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, isolating the cystic duct and artery.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected from the liver bed, ensuring all ligaments and attachments are divided.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area around the gallbladder is cleaned and coagulated to stop any bleeding.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The liver is retracted to ensure a clear view of the area and to prevent any accidental injury.\"},\n    {\"step\": \"other\", \"quote\": \"The surgeon uses a cautery device to coagulate any remaining blood vessels.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were clearly visualized and isolated without any complications.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"retractors\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"less than 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 888,
+   "generation_tokens": 441,
+   "seconds": 17.49,
    "peak_memory_gb": 5.33,
    "hit_cap": false
   }

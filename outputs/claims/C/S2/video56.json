@@ -1,6 +1,6 @@
 {
  "note_file": "C/S2/video56.json",
- "input_hash": "c66e1269bc8980b7",
+ "input_hash": "89551991d6978829",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -13,30 +13,38 @@
     "quote": "The surgeon uses a scalpel to dissect the gallbladder from the liver."
    },
    {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses a scalpel to cut the gallbladder."
+   },
+   {
     "step": "Gallbladder dissection",
-    "quote": "The surgeon continues to dissect the gallbladder, making incisions and retraction."
+    "quote": "The surgeon uses a scalpel to cut the gallbladder."
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "The gallbladder is being dissected and retracted."
+    "quote": "The gallbladder is packaged and prepared for removal."
    },
    {
     "step": "Cleaning and coagulation",
-    "quote": "The gallbladder is being dissected and the area around it is being coagulated."
+    "quote": "The gallbladder is being coagulated."
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "Gallbladder being retracted."
+    "quote": "The gallbladder is retracted and prepared for removal."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder is being dissected and the area around it is being coagulated."
    }
   ],
   "clipping": {
-   "claim": "done",
-   "quote": "The gallbladder was successfully removed and packaged for histopathological examination."
+   "claim": "silent",
+   "quote": ""
   },
   "tools": [
    {
     "said": "scalpel",
-    "name": "hook"
+    "name": "scissors"
    },
    {
     "said": "forceps",
@@ -45,26 +53,30 @@
    {
     "said": "retractor",
     "name": "grasper"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
    }
   ],
   "unobservable": {
-   "blood_loss": "Approximately 50 mL of blood loss was estimated during the procedure.",
-   "insufflation_pressure": "not visible",
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "missing",
    "patient_position": "missing",
    "trocar_sites": "missing",
    "anesthesia": "missing",
-   "pathology": "The gallbladder was successfully removed and packaged for histopathological examination."
+   "pathology": "histopathological examination"
   }
  },
  "ok": true,
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a scalpel to dissect the gallbladder from the liver.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon continues to dissect the gallbladder, making incisions and retraction.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being dissected and the area around it is being coagulated.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Gallbladder being retracted.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was successfully removed and packaged for histopathological examination.\"\n  },\n  \"tools\": [\n    {\"said\": \"scalpel\", \"name\": \"hook\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Approximately 50 mL of blood loss was estimated during the procedure.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"The gallbladder was successfully removed and packaged for histopathological examination.\"\n  }\n}",
-   "prompt_tokens": 830,
-   "generation_tokens": 353,
-   "seconds": 14.3,
-   "peak_memory_gb": 5.32,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a scalpel to dissect the gallbladder from the liver.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon uses a scalpel to cut the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon uses a scalpel to cut the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged and prepared for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being coagulated.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted and prepared for removal.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder is being dissected and the area around it is being coagulated.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"silent\",\n    \"quote\": \"\"\n  },\n  \"tools\": [\n    {\"said\": \"scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"histopathological examination\"\n  }\n}",
+   "prompt_tokens": 934,
+   "generation_tokens": 385,
+   "seconds": 14.92,
+   "peak_memory_gb": 5.33,
    "hit_cap": false
   }
  ]

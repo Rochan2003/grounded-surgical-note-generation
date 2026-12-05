@@ -1,6 +1,6 @@
 {
  "note_file": "B/S2/video42.json",
- "input_hash": "de9c1cad4f79b27a",
+ "input_hash": "8f69413ef66c678d",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -30,53 +30,57 @@
    },
    {
     "step": "other",
-    "quote": ""
+    "quote": "The gallbladder was found to be inflamed and distended."
    }
   ],
   "clipping": {
    "claim": "done",
-   "quote": "The cystic duct and artery were clearly visualized and clamped."
+   "quote": "The cystic duct and artery were clearly visualized and dissected."
   },
   "tools": [
    {
-    "said": "grasper",
+    "said": "Forceps",
     "name": "grasper"
    },
    {
-    "said": "scissors",
+    "said": "Scissors",
     "name": "scissors"
    },
    {
-    "said": "forceps",
-    "name": "grasper"
-   },
-   {
-    "said": "cautery device",
+    "said": "Cautery device",
     "name": "bipolar"
    },
    {
-    "said": "hook",
+    "said": "Grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "Hook",
     "name": "hook"
+   },
+   {
+    "said": "Clamp",
+    "name": "clipper"
    }
   ],
   "unobservable": {
-   "blood_loss": "50 mL",
-   "insufflation_pressure": "not visible",
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "missing",
    "patient_position": "missing",
    "trocar_sites": "missing",
    "anesthesia": "missing",
-   "pathology": "histopathological examination"
+   "pathology": "missing"
   }
  },
  "ok": true,
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder and surrounding structures are visualized.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being retracted and the area around it is being prepared for dissection.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being dissected from the liver.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon uses a grasper to retract the gallbladder and a hook to dissect the gallbladder from the liver.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were clearly visualized and clamped.\"\n  },\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"hook\", \"name\": \"hook\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"histopathological examination\"\n  }\n}",
-   "prompt_tokens": 837,
-   "generation_tokens": 397,
-   "seconds": 18.04,
-   "peak_memory_gb": 5.31,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder and surrounding structures are visualized.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being retracted and the area around it is being prepared for dissection.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected from the liver.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The surgeon uses a grasper to retract the gallbladder and a hook to dissect the gallbladder from the liver.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was found to be inflamed and distended.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were clearly visualized and dissected.\"\n  },\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Grasper\", \"name\": \"grasper\"},\n    {\"said\": \"Hook\", \"name\": \"hook\"},\n    {\"said\": \"Clamp\", \"name\": \"clipper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 825,
+   "generation_tokens": 427,
+   "seconds": 16.75,
+   "peak_memory_gb": 5.33,
    "hit_cap": false
   }
  ]

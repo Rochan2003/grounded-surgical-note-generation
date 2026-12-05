@@ -1,6 +1,6 @@
 {
  "note_file": "C/S2L/video47.json",
- "input_hash": "64af7e77cda578aa",
+ "input_hash": "d169644d727f5bbd",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -22,7 +22,7 @@
    },
    {
     "step": "Cleaning and coagulation",
-    "quote": "The gallbladder is being dissected and the cystic duct is being clamped and cut."
+    "quote": "The gallbladder is being dissected and the cystic duct is being clamped and cut. The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and dissected from the surrounding structures."
    },
    {
     "step": "Gallbladder retraction",
@@ -35,7 +35,7 @@
   ],
   "clipping": {
    "claim": "done",
-   "quote": "The cystic duct and artery were identified and clamped before dissection."
+   "quote": "The cystic duct and artery were identified and clamped."
   },
   "tools": [
    {
@@ -56,7 +56,7 @@
    },
    {
     "said": "clamps",
-    "name": "clipper"
+    "name": "other"
    }
   ],
   "unobservable": {
@@ -65,17 +65,17 @@
    "patient_position": "missing",
    "trocar_sites": "missing",
    "anesthesia": "missing",
-   "pathology": "histopathological examination"
+   "pathology": "missing"
   }
  },
  "ok": true,
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses a Karl Storz instrument to retract the gallbladder and dissect the Calot triangle.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon uses a forceps to hold it in place.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and dissected from the surrounding structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon inspects the gallbladder and its surrounding area.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being cut and clamped.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was found to be inflamed and adherent to the surrounding structures.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were identified and clamped before dissection.\"\n  },\n  \"tools\": [\n    {\"said\": \"Karl Storz instrument\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"clamps\", \"name\": \"clipper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"histopathological examination\"\n  }\n}",
-   "prompt_tokens": 841,
-   "generation_tokens": 486,
-   "seconds": 18.52,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses a Karl Storz instrument to retract the gallbladder and dissect the Calot triangle.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon uses a forceps to hold it in place.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and dissected from the surrounding structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon inspects the gallbladder and its surrounding area.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut. The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and dissected from the surrounding structures.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being cut and clamped.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was found to be inflamed and adherent to the surrounding structures.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were identified and clamped.\"\n  },\n  \"tools\": [\n    {\"said\": \"Karl Storz instrument\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"clamps\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 869,
+   "generation_tokens": 512,
+   "seconds": 20.33,
    "peak_memory_gb": 5.33,
    "hit_cap": false
   }

@@ -1,6 +1,6 @@
 {
  "note_file": "D/S2L/video80.json",
- "input_hash": "05b2e5cb9e836a26",
+ "input_hash": "fb805a67e48518cf",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -13,21 +13,29 @@
     "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder."
    },
    {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is clamped and cut."
+   },
+   {
     "step": "Gallbladder dissection",
-    "quote": "The gallbladder is being dissected and retracted."
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder."
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "The gallbladder is being dissected and retracted."
+    "quote": "The gallbladder is being clamped and cut."
    },
    {
     "step": "Cleaning and coagulation",
     "quote": "The surgeon uses a scalpel to cut the gallbladder."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being retracted and the area around it is being prepared for dissection."
    }
   ],
   "clipping": {
    "claim": "done",
-   "quote": "The forceps are also used to clip and cut the gallbladder."
+   "quote": "The gallbladder is clamped and cut."
   },
   "tools": [
    {
@@ -40,19 +48,19 @@
    },
    {
     "said": "scalpel",
-    "name": "scissors"
+    "name": "hook"
    },
    {
     "said": "retractor",
     "name": "other"
    },
    {
-    "said": "forceps",
-    "name": "grasper"
+    "said": "surgical scissors",
+    "name": "scissors"
    },
    {
-    "said": "sterile bag",
-    "name": "specimen bag"
+    "said": "forceps",
+    "name": "grasper"
    }
   ],
   "unobservable": {
@@ -61,17 +69,17 @@
    "patient_position": "missing",
    "trocar_sites": "missing",
    "anesthesia": "missing",
-   "pathology": "healthy, with no signs of infection or other pathologies"
+   "pathology": "missing"
   }
  },
  "ok": true,
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses forceps to retract the liver and gallbladder, exposing the gallbladder neck.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgeon uses a scalpel to cut the gallbladder.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The forceps are also used to clip and cut the gallbladder.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"retractor\", \"name\": \"retractor\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"sterile bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"healthy, with no signs of infection or other pathologies\"\n  }\n}",
-   "prompt_tokens": 858,
-   "generation_tokens": 372,
-   "seconds": 14.85,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses forceps to retract the liver and gallbladder, exposing the gallbladder neck.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The gallbladder is clamped and cut.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being clamped and cut.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgeon uses a scalpel to cut the gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted and the area around it is being prepared for dissection.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is clamped and cut.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"scalpel\", \"name\": \"hook\"},\n    {\"said\": \"retractor\", \"name\": \"other\"},\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 893,
+   "generation_tokens": 419,
+   "seconds": 16.88,
    "peak_memory_gb": 5.33,
    "hit_cap": false
   }

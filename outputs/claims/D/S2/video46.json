@@ -1,6 +1,6 @@
 {
  "note_file": "D/S2/video46.json",
- "input_hash": "77bcdab6e79686ae",
+ "input_hash": "5f5eb5983a951705",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -30,7 +30,7 @@
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "The gallbladder is retracted using forceps to ensure the area is clear and ready for closure."
+    "quote": "The gallbladder is retracted and the area is inspected to ensure all structures are retracted and the area is clean."
    }
   ],
   "clipping": {
@@ -39,55 +39,43 @@
   },
   "tools": [
    {
-    "said": "forceps",
+    "said": "Forceps",
     "name": "grasper"
    },
    {
-    "said": "Cautery device",
+    "said": "cautery device",
     "name": "bipolar"
    },
    {
-    "said": "Scissors",
+    "said": "scissors",
     "name": "scissors"
    },
    {
-    "said": "Clips",
-    "name": "clipper"
-   },
-   {
-    "said": "Suction device",
-    "name": "irrigator"
-   },
-   {
-    "said": "Sterile gloves and gown",
+    "said": "retractor",
     "name": "other"
    },
    {
-    "said": "Sterile field",
-    "name": "other"
-   },
-   {
-    "said": "Sterile surgical drapes",
-    "name": "other"
+    "said": "forceps for retraction",
+    "name": "grasper"
    }
   ],
   "unobservable": {
-   "blood_loss": "Minimal blood loss was observed during the procedure.",
+   "blood_loss": "not visible",
    "insufflation_pressure": "not visible",
    "patient_position": "not visible",
    "trocar_sites": "not visible",
    "anesthesia": "not visible",
-   "pathology": "The gallbladder was successfully removed and placed in a sterile bag for histopathological examination."
+   "pathology": "not visible"
   }
  },
  "ok": true,
- "repeated_lines_dropped": 0,
+ "repeated_lines_dropped": 85,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, isolating the gallbladder from the surrounding structures.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon clips the cystic duct and artery to stop bleeding.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon continues to dissect the gallbladder, ensuring all structures are separated from the liver.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile bag for removal.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The area around the gallbladder is cleaned and coagulated to stop any remaining bleeding.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted using forceps to ensure the area is clear and ready for closure.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon clips the cystic duct and artery to stop bleeding.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Clips\", \"name\": \"clipper\"},\n    {\"said\": \"Suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"Sterile gloves and gown\", \"name\": \"other\"},\n    {\"said\": \"Sterile field\", \"name\": \"other\"},\n    {\"said\": \"Sterile surgical drapes\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal blood loss was observed during the procedure.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"The gallbladder was successfully removed and placed in a sterile bag for histopathological examination.\"\n  }\n}",
-   "prompt_tokens": 994,
-   "generation_tokens": 486,
-   "seconds": 18.47,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, isolating the gallbladder from the surrounding structures.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon clips the cystic duct and artery to stop bleeding.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon continues to dissect the gallbladder, ensuring all structures are separated from the liver.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile bag for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area around the gallbladder is cleaned and coagulated to stop any remaining bleeding.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted and the area is inspected to ensure all structures are retracted and the area is clean.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon clips the cystic duct and artery to stop bleeding.\"\n  },\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"retractor\", \"name\": \"other\"},\n    {\"said\": \"forceps for retraction\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 878,
+   "generation_tokens": 419,
+   "seconds": 16.78,
    "peak_memory_gb": 5.33,
    "hit_cap": false
   }

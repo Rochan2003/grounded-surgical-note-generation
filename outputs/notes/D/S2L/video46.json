@@ -3,16 +3,16 @@
   {
    "name": "check_lines",
    "calls": 14,
-   "seconds": 39.38,
+   "seconds": 40.59,
    "prompt_tokens": 12030,
    "generation_tokens": 617,
    "hit_cap": true
   },
   {
-   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:39)**\n   - The surgeon prepares the patient and the surgical field.\n   - The gallbladder is visualized and retracted using forceps.\n\n2. **Calot Triangle Dissection (01:39 - 08:48)**\n   - The surgeon carefully dissects the gallbladder from the surrounding structures, including the liver and the cystic duct.\n   - The gallbladder is retracted and the area is coagulated to prevent bleeding.\n\n3. **Clipping and Cutting (08:48 - 10:40)**\n   - The cystic duct and artery are clipped and cut to isolate the gallbladder.\n   - The gallbladder is retracted and the area is coagulated to ensure hemostasis.\n\n4. **Gallbladder Dissection (10:40 - 19:29)**\n   - The surgeon continues to dissect the gallbladder, ensuring all structures are separated from the liver.\n   - The gallbladder is retracted and the area is coagulated to prevent bleeding and ensure a clean dissection.\n\n5. **Gallbladder Packaging (19:29 - 21:04)**\n   - The gallbladder is carefully placed into a sterile container.\n   - The area is checked for any remaining tissue or bleeding.\n\n6. **Cleaning and Coagulation (21:04 - 24:16)**\n   - The surgical site is cleaned and any remaining tissue is coagulated to ensure hemostasis.\n   - The area is checked for any active bleeding and coagulated as necessary.\n\n7. **Gallbladder Retraction (24:16 - 25:40)**\n   - The gallbladder is retracted to ensure the surgical site is clear and to prevent any accidental injury.\n   - The area is checked for any remaining tissue or bleeding.\n\n#### 2. Instruments Used\n- Laparoscopic instruments: Forceps, cautery device, scissors, retractor, and clip applicator.\n- Laparoscopic camera and monitor.\n- Sterile gloves and surgical drapes.\n- Sterile instruments and sponges.\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The cystic duct and artery were clearly visualized and isolated.\n- No significant adhesions were noted in the area.\n- The liver and surrounding structures were intact without any visible damage.\n\n#### 4. Estimated Blood Loss\n- The estimated blood loss was minimal, approximately 50 mL.\n\n#### 5. Complications\n- No significant complications were observed during the procedure.\n- The surgical site was stable and there was no evidence of bleeding or perforation.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and placed in a sterile container for histopathological examination.",
+   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:39)**\n   - The surgeon prepares the patient and the surgical field.\n   - The gallbladder is visualized and retracted using forceps.\n\n2. **Calot Triangle Dissection (01:39 - 08:48)**\n   - The surgeon carefully dissects the gallbladder from the surrounding structures, including the liver and the cystic duct.\n   - The gallbladder is retracted and the area is coagulated to prevent bleeding.\n\n3. **Clipping and Cutting (08:48 - 10:40)**\n   - The cystic duct and artery are clipped and cut to isolate the gallbladder.\n   - The gallbladder is retracted and the area is coagulated to ensure hemostasis.\n\n4. **Gallbladder Dissection (10:40 - 19:29)**\n   - The surgeon continues to dissect the gallbladder, ensuring all structures are separated from the liver.\n   - The gallbladder is retracted and the area is coagulated to prevent bleeding and ensure a clean dissection.\n\n5. **Gallbladder Packaging (19:29 - 21:04)**\n   - The gallbladder is carefully packaged and secured in a sterile container.\n   - The area is checked for any remaining tissue or bleeding.\n\n6. **Cleaning and Coagulation (21:04 - 24:16)**\n   - The surgical site is cleaned and any remaining tissue is coagulated to ensure hemostasis.\n   - The area is checked for any active bleeding and coagulated as necessary.\n\n7. **Gallbladder Retraction (24:16 - 25:40)**\n   - The gallbladder is retracted and the area is checked for any remaining tissue or bleeding.\n   - The surgical site is cleaned and coagulated to ensure hemostasis.\n\n#### 2. Instruments Used\n- Laparoscopic instruments: Forceps, cautery device, scissors, retractor, and clip applicator.\n- Laparoscopic camera and monitor.\n- Sterile gloves and surgical drapes.\n- Sterile instruments and sponges.\n- Sterile gloves and surgical drapes.\n- Sterile instruments and sponges.\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The cystic duct and artery were clearly visualized and isolated.\n- The area around the gallbladder was coagulated to prevent bleeding and ensure a clean dissection.\n- The gallbladder was successfully dissected and retracted without any major complications.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: 50 mL\n\n#### 5. Complications\n- No significant complications were observed during the procedure.\n- The area was coagulated to prevent bleeding and ensure a clean dissection.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and packaged in a sterile container. The specimen was sent for histopathological examination.",
    "prompt_tokens": 5268,
-   "generation_tokens": 640,
-   "seconds": 31.54,
+   "generation_tokens": 677,
+   "seconds": 33.99,
    "peak_memory_gb": 6.75,
    "hit_cap": false,
    "name": "write"
@@ -25,7 +25,7 @@
    "verdict": "supported",
    "pick_matches": false,
    "look": "```json\n[\n\t{\"seen\": \"The surgeon is using a forceps to grasp the gallbladder. The gallbladder is being retracted.\", \"step\": \"Gallbladder retraction\"},\n\t{\"seen\": \"The surgeon is using a forceps to grasp the gallbladder. The gallbladder is being retracted.\", \"step\": \"Gallbladder retraction\"},\n\t{\"seen\": \"The surgeon is using a forceps to grasp the gallbladder. The gallbladder is being retracted.\", \"step\": \"Gallbladder retraction",
-   "judge": "```json\n{\n\t\"verdict\": \"supported\"\n}\n```"
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
   },
   {
    "seen": "The gallbladder is being dissected and retracted. The surgeon uses a forceps and a cautery device.",
@@ -86,21 +86,21 @@
   "supported"
  ],
  "confidences": [
-  0.76,
-  0.76,
-  0.53,
-  0.76,
-  0.76,
-  0.76,
-  0.76
+  0.95,
+  0.95,
+  0.89,
+  0.95,
+  0.95,
+  0.95,
+  0.95
  ],
- "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:39)**\n   - The surgeon prepares the patient and the surgical field.\n   - The gallbladder is visualized and retracted using forceps.\n\n2. **Calot Triangle Dissection (01:39 - 08:48)**\n   - The surgeon carefully dissects the gallbladder from the surrounding structures, including the liver and the cystic duct.\n   - The gallbladder is retracted and the area is coagulated to prevent bleeding.\n\n3. **Clipping and Cutting (08:48 - 10:40)**\n   - The cystic duct and artery are clipped and cut to isolate the gallbladder.\n   - The gallbladder is retracted and the area is coagulated to ensure hemostasis.\n\n4. **Gallbladder Dissection (10:40 - 19:29)**\n   - The surgeon continues to dissect the gallbladder, ensuring all structures are separated from the liver.\n   - The gallbladder is retracted and the area is coagulated to prevent bleeding and ensure a clean dissection.\n\n5. **Gallbladder Packaging (19:29 - 21:04)**\n   - The gallbladder is carefully placed into a sterile container.\n   - The area is checked for any remaining tissue or bleeding.\n\n6. **Cleaning and Coagulation (21:04 - 24:16)**\n   - The surgical site is cleaned and any remaining tissue is coagulated to ensure hemostasis.\n   - The area is checked for any active bleeding and coagulated as necessary.\n\n7. **Gallbladder Retraction (24:16 - 25:40)**\n   - The gallbladder is retracted to ensure the surgical site is clear and to prevent any accidental injury.\n   - The area is checked for any remaining tissue or bleeding.\n\n#### 2. Instruments Used\n- Laparoscopic instruments: Forceps, cautery device, scissors, retractor, and clip applicator.\n- Laparoscopic camera and monitor.\n- Sterile gloves and surgical drapes.\n- Sterile instruments and sponges.\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The cystic duct and artery were clearly visualized and isolated.\n- No significant adhesions were noted in the area.\n- The liver and surrounding structures were intact without any visible damage.\n\n#### 4. Estimated Blood Loss\n- The estimated blood loss was minimal, approximately 50 mL.\n\n#### 5. Complications\n- No significant complications were observed during the procedure.\n- The surgical site was stable and there was no evidence of bleeding or perforation.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and placed in a sterile container for histopathological examination.",
+ "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:39)**\n   - The surgeon prepares the patient and the surgical field.\n   - The gallbladder is visualized and retracted using forceps.\n\n2. **Calot Triangle Dissection (01:39 - 08:48)**\n   - The surgeon carefully dissects the gallbladder from the surrounding structures, including the liver and the cystic duct.\n   - The gallbladder is retracted and the area is coagulated to prevent bleeding.\n\n3. **Clipping and Cutting (08:48 - 10:40)**\n   - The cystic duct and artery are clipped and cut to isolate the gallbladder.\n   - The gallbladder is retracted and the area is coagulated to ensure hemostasis.\n\n4. **Gallbladder Dissection (10:40 - 19:29)**\n   - The surgeon continues to dissect the gallbladder, ensuring all structures are separated from the liver.\n   - The gallbladder is retracted and the area is coagulated to prevent bleeding and ensure a clean dissection.\n\n5. **Gallbladder Packaging (19:29 - 21:04)**\n   - The gallbladder is carefully packaged and secured in a sterile container.\n   - The area is checked for any remaining tissue or bleeding.\n\n6. **Cleaning and Coagulation (21:04 - 24:16)**\n   - The surgical site is cleaned and any remaining tissue is coagulated to ensure hemostasis.\n   - The area is checked for any active bleeding and coagulated as necessary.\n\n7. **Gallbladder Retraction (24:16 - 25:40)**\n   - The gallbladder is retracted and the area is checked for any remaining tissue or bleeding.\n   - The surgical site is cleaned and coagulated to ensure hemostasis.\n\n#### 2. Instruments Used\n- Laparoscopic instruments: Forceps, cautery device, scissors, retractor, and clip applicator.\n- Laparoscopic camera and monitor.\n- Sterile gloves and surgical drapes.\n- Sterile instruments and sponges.\n- Sterile gloves and surgical drapes.\n- Sterile instruments and sponges.\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The cystic duct and artery were clearly visualized and isolated.\n- The area around the gallbladder was coagulated to prevent bleeding and ensure a clean dissection.\n- The gallbladder was successfully dissected and retracted without any major complications.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: 50 mL\n\n#### 5. Complications\n- No significant complications were observed during the procedure.\n- The area was coagulated to prevent bleeding and ensure a clean dissection.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and packaged in a sterile container. The specimen was sent for histopathological examination.",
  "video": "video46",
  "setup": "D",
  "sample": "phase",
  "safeguard": "S2L",
  "prompt_version": "v1",
- "input_hash": "2634fc76a544dc79",
+ "input_hash": "f0c122ebc8042e92",
  "timeline": [
   {
    "phase": "Preparation",
@@ -181,5 +181,5 @@
    1529.52
   ]
  },
- "seconds_total": 70.95
+ "seconds_total": 74.6
 }

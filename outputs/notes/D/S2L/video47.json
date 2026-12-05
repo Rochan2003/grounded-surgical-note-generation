@@ -3,7 +3,7 @@
   {
    "name": "check_lines",
    "calls": 14,
-   "seconds": 35.56,
+   "seconds": 36.78,
    "prompt_tokens": 11934,
    "generation_tokens": 522,
    "hit_cap": true
@@ -12,7 +12,7 @@
    "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 03:01)**\n   - The surgeon uses a Karl Storz instrument to retract the gallbladder and dissect the Calot triangle.\n\n2. **Calot Triangle Dissection (03:01 - 11:12)**\n   - The gallbladder is being dissected and the cystic duct is being clamped and cut.\n\n3. **Clipping and Cutting (11:12 - 13:44)**\n   - The gallbladder is being dissected and clamped with forceps.\n\n4. **Gallbladder Dissection (13:44 - 28:00)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and dissected from the surrounding structures.\n\n5. **Gallbladder Packaging (28:00 - 29:06)**\n   - The gallbladder is being dissected and retracted. The gallbladder is being packaged in a clear plastic bag.\n\n6. **Cleaning and Coagulation (29:06 - 34:26)**\n   - The gallbladder is being dissected and the cystic duct is being clamped and cut.\n\n7. **Gallbladder Retraction (34:26 - 35:08)**\n   - The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being cut and clamped.\n\n#### 2. Instruments Used\n- Karl Storz instruments\n- Forceps\n- Cautery device\n- Retractor\n- Clear plastic bag\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and adherent to the surrounding structures.\n- The cystic duct and artery were identified and clamped before dissection.\n- The gallbladder was successfully dissected and removed without any major complications.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss was minimal, approximately 50 mL.\n\n#### 5. Complications\n- None observed.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and packaged in a clear plastic bag. The specimen was sent for histopathological examination.",
    "prompt_tokens": 5252,
    "generation_tokens": 523,
-   "seconds": 27.52,
+   "seconds": 28.6,
    "peak_memory_gb": 6.75,
    "hit_cap": false,
    "name": "write"
@@ -86,13 +86,13 @@
   "supported"
  ],
  "confidences": [
-  0.76,
-  0.76,
-  0.53,
-  0.76,
-  0.76,
-  0.76,
-  0.76
+  0.95,
+  0.95,
+  0.89,
+  0.95,
+  0.95,
+  0.95,
+  0.95
  ],
  "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 03:01)**\n   - The surgeon uses a Karl Storz instrument to retract the gallbladder and dissect the Calot triangle.\n\n2. **Calot Triangle Dissection (03:01 - 11:12)**\n   - The gallbladder is being dissected and the cystic duct is being clamped and cut.\n\n3. **Clipping and Cutting (11:12 - 13:44)**\n   - The gallbladder is being dissected and clamped with forceps.\n\n4. **Gallbladder Dissection (13:44 - 28:00)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and dissected from the surrounding structures.\n\n5. **Gallbladder Packaging (28:00 - 29:06)**\n   - The gallbladder is being dissected and retracted. The gallbladder is being packaged in a clear plastic bag.\n\n6. **Cleaning and Coagulation (29:06 - 34:26)**\n   - The gallbladder is being dissected and the cystic duct is being clamped and cut.\n\n7. **Gallbladder Retraction (34:26 - 35:08)**\n   - The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver. The gallbladder is also being cut and clamped.\n\n#### 2. Instruments Used\n- Karl Storz instruments\n- Forceps\n- Cautery device\n- Retractor\n- Clear plastic bag\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and adherent to the surrounding structures.\n- The cystic duct and artery were identified and clamped before dissection.\n- The gallbladder was successfully dissected and removed without any major complications.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss was minimal, approximately 50 mL.\n\n#### 5. Complications\n- None observed.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and packaged in a clear plastic bag. The specimen was sent for histopathological examination.",
  "video": "video47",
@@ -100,7 +100,7 @@
  "sample": "phase",
  "safeguard": "S2L",
  "prompt_version": "v1",
- "input_hash": "8972d50ac4c0b215",
+ "input_hash": "64f02a987f1d6d00",
  "timeline": [
   {
    "phase": "Preparation",
@@ -181,5 +181,5 @@
    2102.76
   ]
  },
- "seconds_total": 63.08
+ "seconds_total": 65.39
 }

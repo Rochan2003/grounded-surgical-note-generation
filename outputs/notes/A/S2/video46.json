@@ -3,7 +3,7 @@
   {
    "name": "check_lines",
    "calls": 14,
-   "seconds": 42.98,
+   "seconds": 43.69,
    "prompt_tokens": 13330,
    "generation_tokens": 660,
    "hit_cap": true
@@ -12,7 +12,7 @@
    "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-01:39)**\n   - The surgeon prepares the patient and sets up the laparoscopic instruments.\n   - The gallbladder is visualized and retracted using forceps.\n\n2. **Calot Triangle Dissection (01:39-09:44)**\n   - The surgeon carefully dissects the Calot triangle, isolating the cystic duct and artery.\n   - The cystic duct and artery are clamped and cut.\n\n3. **Clipping and Cutting (09:44-11:37)**\n   - The surgeon clips and cuts the cystic duct and artery to ensure hemostasis.\n   - Bleeding points are coagulated using a cautery device.\n\n4. **Gallbladder Dissection (11:37-21:22)**\n   - The gallbladder is dissected from the surrounding structures.\n   - The gallbladder is retracted and the area around it is coagulated to stop bleeding.\n\n5. **Gallbladder Packaging (21:22-22:57)**\n   - The gallbladder is placed into a sterile container for removal.\n\n6. **Cleaning and Coagulation (22:57-26:09)**\n   - The area around the gallbladder is cleaned and coagulated to stop any remaining bleeding.\n   - The liver and surrounding structures are retracted to ensure a clear field of view.\n\n7. **Gallbladder Retraction (26:09-27:33)**\n   - The gallbladder is retracted and the area is coagulated to ensure hemostasis.\n   - The liver and surrounding structures are retracted to ensure a clear field of view.\n\n#### 2. Instruments Used\n- Laparoscopic trocars and cannulas\n- Laparoscopic forceps\n- Laparoscopic scissors\n- Laparoscopic cautery device\n- Laparoscopic clip applier\n- Sterile forceps\n- Sterile retractor\n- Sterile specimen container\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The cystic duct and artery were clearly visualized and isolated.\n- There were no significant adhesions or other pathologies noted in the surrounding structures.\n- The area around the gallbladder was coagulated to ensure hemostasis.\n\n#### 4. Estimated Blood Loss\n- The estimated blood loss was minimal, approximately 50 mL.\n\n#### 5. Complications\n- There were no significant complications observed during the procedure.\n- The area around the gallbladder was coagulated to ensure hemostasis, and there were no signs of active bleeding.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and placed in a sterile specimen container for histopathological examination.",
    "prompt_tokens": 5858,
    "generation_tokens": 633,
-   "seconds": 33.13,
+   "seconds": 33.92,
    "peak_memory_gb": 6.75,
    "hit_cap": false,
    "name": "write"
@@ -25,7 +25,7 @@
    "verdict": "supported",
    "pick_matches": false,
    "look": "```json\n[\n\t{\"seen\": \"The surgeon is using a forceps to grasp the gallbladder. The gallbladder is being retracted.\", \"step\": \"Gallbladder retraction\"},\n\t{\"seen\": \"The surgeon is using a forceps to grasp the gallbladder. The gallbladder is being retracted.\", \"step\": \"Gallbladder retraction\"},\n\t{\"seen\": \"The surgeon is using a forceps to grasp the gallbladder. The gallbladder is being retracted.\", \"step\": \"Gallbladder retraction",
-   "judge": "```json\n{\n\t\"verdict\": \"supported\"\n}\n```"
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
   },
   {
    "seen": "The gallbladder is being dissected and the cystic duct is being clamped and cut.",
@@ -86,13 +86,13 @@
   "supported"
  ],
  "confidences": [
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95
  ],
  "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-01:39)**\n   - The surgeon prepares the patient and sets up the laparoscopic instruments.\n   - The gallbladder is visualized and retracted using forceps.\n\n2. **Calot Triangle Dissection (01:39-09:44)**\n   - The surgeon carefully dissects the Calot triangle, isolating the cystic duct and artery.\n   - The cystic duct and artery are clamped and cut.\n\n3. **Clipping and Cutting (09:44-11:37)**\n   - The surgeon clips and cuts the cystic duct and artery to ensure hemostasis.\n   - Bleeding points are coagulated using a cautery device.\n\n4. **Gallbladder Dissection (11:37-21:22)**\n   - The gallbladder is dissected from the surrounding structures.\n   - The gallbladder is retracted and the area around it is coagulated to stop bleeding.\n\n5. **Gallbladder Packaging (21:22-22:57)**\n   - The gallbladder is placed into a sterile container for removal.\n\n6. **Cleaning and Coagulation (22:57-26:09)**\n   - The area around the gallbladder is cleaned and coagulated to stop any remaining bleeding.\n   - The liver and surrounding structures are retracted to ensure a clear field of view.\n\n7. **Gallbladder Retraction (26:09-27:33)**\n   - The gallbladder is retracted and the area is coagulated to ensure hemostasis.\n   - The liver and surrounding structures are retracted to ensure a clear field of view.\n\n#### 2. Instruments Used\n- Laparoscopic trocars and cannulas\n- Laparoscopic forceps\n- Laparoscopic scissors\n- Laparoscopic cautery device\n- Laparoscopic clip applier\n- Sterile forceps\n- Sterile retractor\n- Sterile specimen container\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The cystic duct and artery were clearly visualized and isolated.\n- There were no significant adhesions or other pathologies noted in the surrounding structures.\n- The area around the gallbladder was coagulated to ensure hemostasis.\n\n#### 4. Estimated Blood Loss\n- The estimated blood loss was minimal, approximately 50 mL.\n\n#### 5. Complications\n- There were no significant complications observed during the procedure.\n- The area around the gallbladder was coagulated to ensure hemostasis, and there were no signs of active bleeding.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and placed in a sterile specimen container for histopathological examination.",
  "video": "video46",
@@ -100,7 +100,7 @@
  "sample": "phase",
  "safeguard": "S2",
  "prompt_version": "v1",
- "input_hash": "19b4d58cc401214b",
+ "input_hash": "a794d0c38b5df52f",
  "timeline": [
   {
    "phase": "Preparation",
@@ -185,5 +185,5 @@
    1642.52
   ]
  },
- "seconds_total": 76.13
+ "seconds_total": 77.63
 }

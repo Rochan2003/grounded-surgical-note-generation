@@ -1,41 +1,41 @@
 {
  "note_file": "C/S2L/video49.json",
- "input_hash": "b76fe943e0616195",
+ "input_hash": "3013178738be6b97",
  "extractor_version": "x2",
  "claims": {
   "steps": [
    {
     "step": "Preparation",
-    "quote": "Preparation of the surgical field."
+    "quote": "Forceps retracting the gallbladder. Preparation of the surgical field."
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "Identification and retraction of the gallbladder."
+    "quote": "Careful dissection of the gallbladder from the surrounding structures. Identification and retraction of the gallbladder."
    },
    {
     "step": "Gallbladder dissection",
-    "quote": "Identification and resection of the gallbladder."
+    "quote": "Use of a Versaseal device to seal a blood vessel. Continued dissection and retraction of the gallbladder. Identification and coagulation of bleeding points."
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "Preparation of the gallbladder for removal."
+    "quote": "The gallbladder is being retracted and dissected. Forceps are used to grasp and pull the gallbladder, exposing the underlying structures."
    },
    {
     "step": "Cleaning and coagulation",
-    "quote": "Cleaning of the surgical field."
+    "quote": "The gallbladder is being dissected and retracted. Forceps are used to grasp and retract the gallbladder, exposing the underlying structures. The gallbladder is also being cut and clamped."
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "Final retraction and preparation for removal."
+    "quote": "The gallbladder is being dissected and retracted. Forceps are used to grasp and retract the gallbladder, exposing the underlying structures. The gallbladder is also being cut and clamped."
    },
    {
     "step": "other",
-    "quote": "Forceps retracting the gallbladder."
+    "quote": ""
    }
   ],
   "clipping": {
    "claim": "done",
-   "quote": "Identification and retraction of the gallbladder."
+   "quote": "The gallbladder is also being cut and clamped."
   },
   "tools": [
    {
@@ -47,35 +47,31 @@
     "name": "scissors"
    },
    {
-    "said": "Cautery device",
+    "said": "Cautery device (Versaseal)",
     "name": "bipolar"
    },
    {
-    "said": "Versaseal device",
-    "name": "other"
-   },
-   {
-    "said": "Surgical retractors",
+    "said": "Laparoscopic instruments",
     "name": "other"
    }
   ],
   "unobservable": {
-   "blood_loss": "minimal, approximately 50 mL",
+   "blood_loss": "Approximately 50 mL of blood loss was estimated.",
    "insufflation_pressure": "not visible",
-   "patient_position": "missing",
-   "trocar_sites": "missing",
-   "anesthesia": "missing",
-   "pathology": "being prepared for histopathological examination"
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "The gallbladder was successfully removed intact and was sent for histopathological examination."
   }
  },
  "ok": true,
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Preparation of the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and retraction of the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Identification and resection of the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Preparation of the gallbladder for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Cleaning of the surgical field.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Final retraction and preparation for removal.\"},\n    {\"step\": \"other\", \"quote\": \"Forceps retracting the gallbladder.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Identification and retraction of the gallbladder.\"},\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"Cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Versaseal device\", \"name\": \"other\"},\n    {\"said\": \"Surgical retractors\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"being prepared for histopathological examination\"\n  }\n}",
-   "prompt_tokens": 838,
-   "generation_tokens": 355,
-   "seconds": 14.15,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Forceps retracting the gallbladder. Preparation of the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Careful dissection of the gallbladder from the surrounding structures. Identification and retraction of the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Use of a Versaseal device to seal a blood vessel. Continued dissection and retraction of the gallbladder. Identification and coagulation of bleeding points.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being retracted and dissected. Forceps are used to grasp and pull the gallbladder, exposing the underlying structures.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being dissected and retracted. Forceps are used to grasp and retract the gallbladder, exposing the underlying structures. The gallbladder is also being cut and clamped.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being dissected and retracted. Forceps are used to grasp and retract the gallbladder, exposing the underlying structures. The gallbladder is also being cut and clamped.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder is also being cut and clamped.\"},\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"Cautery device (Versaseal)\", \"name\": \"bipolar\"},\n    {\"said\": \"Laparoscopic instruments\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Approximately 50 mL of blood loss was estimated.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"The gallbladder was successfully removed intact and was sent for histopathological examination.\"\n  }\n}",
+   "prompt_tokens": 875,
+   "generation_tokens": 488,
+   "seconds": 19.4,
    "peak_memory_gb": 5.33,
    "hit_cap": false
   }

@@ -1,6 +1,6 @@
 {
  "note_file": "B/S2/video58.json",
- "input_hash": "1c22a98b4d0ebe3a",
+ "input_hash": "073ace523645d6ba",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -10,15 +10,15 @@
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "The surgeon is retracting the gallbladder with a retractor."
+    "quote": "The surgeon is retracting the gallbladder with a retractor. The gallbladder is being dissected and the area is being cleaned and coagulated."
    },
    {
     "step": "Gallbladder dissection",
-    "quote": "The surgeon is retracting the gallbladder with a retractor."
+    "quote": "The surgeon is retracting the gallbladder with a retractor. The gallbladder is being dissected and the area is being cleaned and coagulated."
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "The gallbladder is being retracted and the area is being cleaned and coagulated."
+    "quote": "The gallbladder is being retracted and the area is being cleaned and coagulated. The gallbladder is being packaged in a sterile bag."
    },
    {
     "step": "Cleaning and coagulation",
@@ -30,12 +30,12 @@
    },
    {
     "step": "other",
-    "quote": "The gallbladder was successfully removed and packaged for histopathological examination."
+    "quote": "The gallbladder is being dissected and retracted. The surgeon uses forceps and scissors to manipulate the gallbladder and surrounding tissues."
    }
   ],
   "clipping": {
-   "claim": "done",
-   "quote": "The gallbladder was successfully removed and packaged for histopathological examination."
+   "claim": "silent",
+   "quote": ""
   },
   "tools": [
    {
@@ -53,6 +53,10 @@
    {
     "said": "cautery device",
     "name": "bipolar"
+   },
+   {
+    "said": "sterile bag",
+    "name": "specimen bag"
    }
   ],
   "unobservable": {
@@ -61,18 +65,18 @@
    "patient_position": "missing",
    "trocar_sites": "missing",
    "anesthesia": "missing",
-   "pathology": "missing"
+   "pathology": "sent for histopathological examination"
   }
  },
  "ok": true,
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses forceps and scissors to manipulate the gallbladder and surrounding tissues.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The surgeon is retracting the gallbladder with a retractor.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon is retracting the gallbladder with a retractor.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being retracted and the area is being cleaned and coagulated.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a cautery device is used to coagulate any bleeding.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Forceps holding gallbladder; Forceps retracting gallbladder; Forceps and scissors preparing for dissection; Forceps retracting gallbladder.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was successfully removed and packaged for histopathological examination.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder was successfully removed and packaged for histopathological examination.\"},\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
-   "prompt_tokens": 817,
-   "generation_tokens": 440,
-   "seconds": 19.83,
-   "peak_memory_gb": 5.31,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses forceps and scissors to manipulate the gallbladder and surrounding tissues.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The surgeon is retracting the gallbladder with a retractor. The gallbladder is being dissected and the area is being cleaned and coagulated.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon is retracting the gallbladder with a retractor. The gallbladder is being dissected and the area is being cleaned and coagulated.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being retracted and the area is being cleaned and coagulated. The gallbladder is being packaged in a sterile bag.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a cautery device is used to coagulate any bleeding.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Forceps holding gallbladder; Forceps retracting gallbladder; Forceps and scissors preparing for dissection; Forceps retracting gallbladder.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses forceps and scissors to manipulate the gallbladder and surrounding tissues.\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"sterile bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 882,
+   "generation_tokens": 511,
+   "seconds": 20.12,
+   "peak_memory_gb": 5.33,
    "hit_cap": false
   }
  ]

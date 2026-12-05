@@ -36,6 +36,8 @@ train_every = 4       # every 4th second per epoch
 val_every = 4
 smooth_window = 31    # seconds, centred moving average
 min_segment = 15      # seconds, shorter runs get merged
+# detector for setup E and the S2 numbers (LoViT-style on the tool-aware features, picked on validation)
+use = "lovit_tools"
 
 [runs]
 # keep running on battery (set to false to stop when unplugged)

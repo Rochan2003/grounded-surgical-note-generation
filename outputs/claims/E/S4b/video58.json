@@ -1,130 +1,50 @@
 {
  "note_file": "E/S4b/video58.json",
- "input_hash": "3cd6e68580ca4ec8",
+ "input_hash": "a118df8f44c2f18b",
  "extractor_version": "x2",
  "claims": {
   "steps": [
    {
     "step": "Preparation",
-    "quote": "Insertion of trocars and establishment of pneumoperitoneum."
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": "Identification and dissection of the cystic artery and cystic duct."
-   },
-   {
-    "step": "Preparation",
-    "quote": "Preparation of the surgical instruments."
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": "Identification and ligation of the cystic artery and cystic duct."
-   },
-   {
-    "step": "Preparation",
-    "quote": "Preparation of the surgical instruments."
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": "Identification and ligation of the cystic artery and cystic duct."
-   },
-   {
-    "step": "Preparation",
-    "quote": ""
-   },
-   {
-    "step": "Gallbladder packaging",
-    "quote": "Placement of the gallbladder into a specimen bag."
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": ""
-   },
-   {
-    "step": "Preparation",
     "quote": ""
    },
    {
     "step": "Calot triangle dissection",
-    "quote": ""
-   },
-   {
-    "step": "Gallbladder dissection",
-    "quote": "Dissection of the gallbladder from the liver bed."
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": ""
-   },
-   {
-    "step": "Gallbladder dissection",
-    "quote": "Dissection of the gallbladder from the liver bed."
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": ""
-   },
-   {
-    "step": "Gallbladder dissection",
-    "quote": ""
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": ""
-   },
-   {
-    "step": "Gallbladder dissection",
-    "quote": ""
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": ""
-   },
-   {
-    "step": "Gallbladder dissection",
-    "quote": ""
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": ""
-   },
-   {
-    "step": "Cleaning and coagulation",
-    "quote": "Removal of any remaining tissue and coagulation of any bleeding points."
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": ""
-   },
-   {
-    "step": "Gallbladder dissection",
-    "quote": ""
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": ""
+    "quote": "The surgeon carefully isolates the gallbladder from the surrounding structures, including the liver and the cystic duct."
    },
    {
     "step": "Clipping and cutting",
-    "quote": "Placement of clips and cutting of the cystic artery and cystic duct."
+    "quote": "The cystic duct and artery are clipped and cut to ensure a secure ligation."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is further dissected from the liver bed, ensuring all ligaments and attachments are divided."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged and prepared for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area is cleaned and coagulated to ensure hemostasis."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure the area is clear and ready for closure."
+   },
+   {
+    "step": "other",
+    "quote": ""
    }
   ],
   "clipping": {
    "claim": "done",
-   "quote": "Identification and ligation of the cystic artery and cystic duct."
+   "quote": "The cystic duct and artery are clipped and cut to ensure a secure ligation."
   },
   "tools": [
    {
-    "said": "trocar",
+    "said": "laparoscopic instruments",
     "name": "other"
-   },
-   {
-    "said": "surgical instruments",
-    "name": "other"
-   },
-   {
-    "said": "specimen bag",
-    "name": "specimen bag"
    }
   ],
   "unobservable": {
@@ -137,14 +57,14 @@
   }
  },
  "ok": true,
- "repeated_lines_dropped": 27,
+ "repeated_lines_dropped": 10,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and establishment of pneumoperitoneum.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Preparation\", \"quote\": \"Preparation of the surgical instruments.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and ligation of the cystic artery and cystic duct.\"},\n    {\"step\": \"Preparation\", \"quote\": \"Preparation of the surgical instruments.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and ligation of the cystic artery and cystic duct.\"},\n    {\"step\": \"Preparation\", \"quote\": \"\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a specimen bag.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"\"},\n    {\"step\": \"Preparation\", \"quote\": \"\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Removal of any remaining tissue and coagulation of any bleeding points.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of clips and cutting of the cystic artery and cystic duct.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Identification and ligation of the cystic artery and cystic duct.\"\n  },\n  \"tools\": [\n    {\"said\": \"trocar\", \"name\": \"trocar_sites\"},\n    {\"said\": \"surgical instruments\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
-   "prompt_tokens": 1137,
-   "generation_tokens": 679,
-   "seconds": 27.86,
-   "peak_memory_gb": 5.33,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully isolates the gallbladder from the surrounding structures, including the liver and the cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery are clipped and cut to ensure a secure ligation.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is further dissected from the liver bed, ensuring all ligaments and attachments are divided.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged and prepared for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area is cleaned and coagulated to ensure hemostasis.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure the area is clear and ready for closure.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery are clipped and cut to ensure a secure ligation.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic instruments\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 1116,
+   "generation_tokens": 354,
+   "seconds": 14.11,
+   "peak_memory_gb": 5.29,
    "hit_cap": false
   }
  ]

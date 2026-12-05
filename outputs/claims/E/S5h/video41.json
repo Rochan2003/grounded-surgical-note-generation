@@ -1,114 +1,74 @@
 {
  "note_file": "E/S5h/video41.json",
- "input_hash": "ce28a0809d1825af",
+ "input_hash": "62fd9f63b9814843",
  "extractor_version": "x2",
  "claims": {
   "steps": [
    {
-    "step": "Preparation",
-    "quote": "Preparation (00:00 - 00:58)"
-   },
-   {
-    "step": "Gallbladder packaging",
-    "quote": "Gallbladder Packaging (00:58 - 02:09)"
-   },
-   {
     "step": "Calot triangle dissection",
-    "quote": "Calot Triangle Dissection (02:09 - 02:48)"
-   },
-   {
-    "step": "Gallbladder packaging",
-    "quote": "Gallbladder Packaging (02:48 - 03:21)"
-   },
-   {
-    "step": "Preparation",
-    "quote": "Preparation (03:21 - 04:26)"
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": "Calot Triangle Dissection (04:26 - 25:59)"
+    "quote": "00:00 - 23:26"
    },
    {
     "step": "Clipping and cutting",
-    "quote": "Clipping and Cutting (25:59 - 27:29)"
+    "quote": "23:26 - 25:07"
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "Calot Triangle Dissection (27:29 - 28:06)"
+    "quote": "25:07 - 26:04"
    },
    {
     "step": "Clipping and cutting",
-    "quote": "Clipping and Cutting (28:06 - 29:04)"
+    "quote": "26:04 - 27:26"
    },
    {
     "step": "Gallbladder dissection",
-    "quote": "Gallbladder Dissection (29:26 - 30:23)"
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": "Calot Triangle Dissection (30:23 - 30:56)"
-   },
-   {
-    "step": "Gallbladder dissection",
-    "quote": "Gallbladder Dissection (30:56 - 42:34)"
+    "quote": "27:26 - 44:22"
    },
    {
     "step": "Cleaning and coagulation",
-    "quote": "Cleaning and Coagulation (42:34 - 43:09)"
-   },
-   {
-    "step": "Gallbladder dissection",
-    "quote": "Gallbladder Dissection (43:09 - 43:55)"
-   },
-   {
-    "step": "Cleaning and coagulation",
-    "quote": "Cleaning and Coagulation (43:55 - 46:33)"
-   },
-   {
-    "step": "Gallbladder packaging",
-    "quote": "Gallbladder Packaging (46:33 - 49:44)"
+    "quote": "44:22 - 46:28"
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "Gallbladder Retraction (49:44 - 50:03)"
-   },
-   {
-    "step": "Preparation",
-    "quote": "Preparation (50:03 - 50:26)"
+    "quote": "46:28 - 47:02"
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "Gallbladder Packaging (50:26 - 50:51)"
+    "quote": "47:02 - 49:13"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "49:13 - 51:43"
    }
   ],
   "clipping": {
-   "claim": "done",
-   "quote": "Clips"
+   "claim": "silent",
+   "quote": ""
   },
   "tools": [
    {
-    "said": "Clips",
-    "name": "clipper"
+    "said": "",
+    "name": "other"
    }
   ],
   "unobservable": {
-   "blood_loss": "Estimated Blood Loss",
-   "insufflation_pressure": "missing",
-   "patient_position": "missing",
-   "trocar_sites": "missing",
-   "anesthesia": "missing",
-   "pathology": "missing"
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
   }
  },
  "ok": true,
- "repeated_lines_dropped": 2,
+ "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (00:00 - 00:58)\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Gallbladder Packaging (00:58 - 02:09)\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Calot Triangle Dissection (02:09 - 02:48)\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Gallbladder Packaging (02:48 - 03:21)\"},\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (03:21 - 04:26)\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Calot Triangle Dissection (04:26 - 25:59)\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Clipping and Cutting (25:59 - 27:29)\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Calot Triangle Dissection (27:29 - 28:06)\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Clipping and Cutting (28:06 - 29:04)\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Gallbladder Dissection (29:26 - 30:23)\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Calot Triangle Dissection (30:23 - 30:56)\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Gallbladder Dissection (30:56 - 42:34)\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Cleaning and Coagulation (42:34 - 43:09)\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Gallbladder Dissection (43:09 - 43:55)\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Cleaning and Coagulation (43:55 - 46:33)\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Gallbladder Packaging (46:33 - 49:44)\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Gallbladder Retraction (49:44 - 50:03)\"},\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (50:03 - 50:26)\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Gallbladder Packaging (50:26 - 50:51)\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Clips\"},\n  \"tools\": [\n    {\"said\": \"Clips\", \"name\": \"clipper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Estimated Blood Loss\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
-   "prompt_tokens": 829,
-   "generation_tokens": 668,
-   "seconds": 26.6,
-   "peak_memory_gb": 5.24,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"00:00 - 23:26\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"23:26 - 25:07\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"25:07 - 26:04\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"26:04 - 27:26\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"27:26 - 44:22\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"44:22 - 46:28\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"46:28 - 47:02\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"47:02 - 49:13\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"49:13 - 51:43\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 619,
+   "generation_tokens": 325,
+   "seconds": 13.15,
+   "peak_memory_gb": 5.06,
    "hit_cap": false
   }
  ]

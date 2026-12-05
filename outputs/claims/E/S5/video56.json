@@ -1,20 +1,28 @@
 {
  "note_file": "E/S5/video56.json",
- "input_hash": "e7a1e1e732f13ff0",
+ "input_hash": "46178b46cca676e6",
  "extractor_version": "x2",
  "claims": {
   "steps": [
    {
     "step": "Preparation",
-    "quote": "Preparation (00:00 - 00:54)"
-   },
-   {
-    "step": "Preparation",
-    "quote": "Preparation (05:25 - 05:49)"
+    "quote": "Preparation (00:00 - 00:41)"
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "Calot Triangle Dissection (05:49 - 11:10)"
+    "quote": "Calot Triangle Dissection (00:41 - 16:27)"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Clipping and Cutting (16:27 - 17:23)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Gallbladder Dissection (17:23 - 25:31)"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Gallbladder Retraction (29:43 - 30:34)"
    }
   ],
   "clipping": {
@@ -40,11 +48,11 @@
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (00:00 - 00:54)\"},\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (05:25 - 05:49)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot Triangle Dissection (05:49 - 11:10)\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Estimated Blood Loss\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
-   "prompt_tokens": 507,
-   "generation_tokens": 183,
-   "seconds": 7.41,
-   "peak_memory_gb": 5.13,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (00:00 - 00:41)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot Triangle Dissection (00:41 - 16:27)\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Clipping and Cutting (16:27 - 17:23)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Gallbladder Dissection (17:23 - 25:31)\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Gallbladder Retraction (29:43 - 30:34)\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Estimated Blood Loss\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 532,
+   "generation_tokens": 251,
+   "seconds": 10.23,
+   "peak_memory_gb": 5.05,
    "hit_cap": false
   }
  ]

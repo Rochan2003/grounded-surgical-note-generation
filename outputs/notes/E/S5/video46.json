@@ -7,100 +7,65 @@
   {
    "phase": "Preparation",
    "start": 0.0,
-   "end": 129.0,
+   "end": 98.0,
    "planted": false,
-   "conf": 0.622
+   "conf": 0.975
   },
   {
    "phase": "CalotTriangleDissection",
-   "start": 129.0,
-   "end": 165.0,
+   "start": 98.0,
+   "end": 581.0,
    "planted": false,
-   "conf": 0.621
-  },
-  {
-   "phase": "Preparation",
-   "start": 165.0,
-   "end": 210.0,
-   "planted": false,
-   "conf": 0.559
-  },
-  {
-   "phase": "CalotTriangleDissection",
-   "start": 210.0,
-   "end": 586.0,
-   "planted": false,
-   "conf": 0.913
+   "conf": 0.981
   },
   {
    "phase": "ClippingCutting",
-   "start": 586.0,
-   "end": 697.0,
+   "start": 581.0,
+   "end": 692.0,
    "planted": false,
-   "conf": 0.878
+   "conf": 0.941
   },
   {
    "phase": "GallbladderDissection",
-   "start": 697.0,
-   "end": 1047.0,
+   "start": 692.0,
+   "end": 1037.0,
    "planted": false,
-   "conf": 0.583
+   "conf": 0.988
   },
   {
-   "phase": "Preparation",
-   "start": 1047.0,
-   "end": 1069.0,
+   "phase": "GallbladderPackaging",
+   "start": 1037.0,
+   "end": 1088.0,
    "planted": false,
-   "conf": 0.258
-  },
-  {
-   "phase": "CalotTriangleDissection",
-   "start": 1069.0,
-   "end": 1111.0,
-   "planted": false,
-   "conf": 0.474
+   "conf": 0.941
   },
   {
    "phase": "GallbladderDissection",
-   "start": 1111.0,
+   "start": 1088.0,
    "end": 1285.0,
    "planted": false,
-   "conf": 0.811
+   "conf": 0.896
   },
   {
    "phase": "GallbladderPackaging",
    "start": 1285.0,
-   "end": 1377.0,
+   "end": 1375.0,
    "planted": false,
-   "conf": 0.704
+   "conf": 0.974
   },
   {
    "phase": "CleaningCoagulation",
-   "start": 1377.0,
-   "end": 1573.0,
+   "start": 1375.0,
+   "end": 1570.0,
    "planted": false,
-   "conf": 0.847
-  },
-  {
-   "phase": "GallbladderPackaging",
-   "start": 1573.0,
-   "end": 1596.0,
-   "planted": false,
-   "conf": 0.527
+   "conf": 0.944
   },
   {
    "phase": "GallbladderRetraction",
-   "start": 1596.0,
-   "end": 1629.0,
-   "planted": false,
-   "conf": 0.549
-  },
-  {
-   "phase": "GallbladderPackaging",
-   "start": 1629.0,
+   "start": 1570.0,
    "end": 1653.04,
    "planted": false,
-   "conf": 0.547
+   "conf": 0.94
   }
  ],
  "duration_shown": 1653.04,
@@ -147,13 +112,13 @@
  "source": "S0",
  "checks_version": "c-v1",
  "checkers": "both",
- "input_hash": "600b4df78c15a4c9",
+ "input_hash": "95d675597d794ed0",
  "calls": [
   {
    "name": "hhem",
    "calls": 1,
-   "sentences": 60,
-   "seconds": 2.52,
+   "sentences": 51,
+   "seconds": 1.09,
    "prompt_tokens": 0,
    "generation_tokens": 0,
    "hit_cap": false
@@ -161,27 +126,27 @@
   {
    "name": "judge",
    "calls": 1,
-   "seconds": 15.15,
-   "prompt_tokens": 1129,
-   "generation_tokens": 361,
+   "seconds": 14.32,
+   "prompt_tokens": 947,
+   "generation_tokens": 360,
    "hit_cap": false
   },
   {
-   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 02:09)**\n   - Insertion of trocars and establishment of pneumoperitoneum.\n   - Identification and marking of the gallbladder and surrounding structures.\n\n2. **Calot Triangle Dissection (02:09 - 02:45)**\n   - Dissection of the Calot triangle, including the cystic duct and artery.\n   - Identification and isolation of the cystic duct and artery.\n\n3. **Preparation (02:45 - 03:30)**\n   - Preparation of the surgical field and instruments.\n   - Verification of the anatomy and positioning of the instruments.\n\n4. **Calot Triangle Dissection (03:30 - 09:46)**\n   - Continued dissection of the Calot triangle, ensuring complete exposure of the cystic duct and artery.\n   - Identification and isolation of the cystic duct and artery.\n\n5. **Clipping and Cutting (09:46 - 11:37)**\n   - Placement of clips on the cystic duct and artery.\n   - Cutting of the cystic duct and artery.\n\n6. **Gallbladder Dissection (11:37 - 17:27)**\n   - Dissection of the gallbladder from the liver bed.\n   - Identification and isolation of the gallbladder from the surrounding structures.\n   - Careful dissection to avoid injury to the liver and other surrounding organs.\n\n7. **Preparation (17:27 - 17:49)**\n   - Preparation of the surgical field and instruments.\n   - Verification of the anatomy and positioning of the instruments.\n\n8. **Calot Triangle Dissection (17:49 - 18:31)**\n   - Continued dissection of the Calot triangle, ensuring complete exposure of the cystic duct and artery.\n   - Identification and isolation of the cystic duct and artery.\n\n9. **Gallbladder Dissection (18:31 - 21:25)**\n   - Dissection of the gallbladder from the liver bed.\n   - Identification and isolation of the gallbladder from the surrounding structures.\n   - Careful dissection to avoid injury to the liver and other surrounding organs.\n\n10. **Gallbladder Packaging (21:25 - 22:57)**\n    - Placement of the gallbladder into a sterile specimen bag.\n    - Ensuring the gallbladder is securely packaged and ready for removal.\n\n11. **Cleaning and Coagulation (22:57 - 26:13)**\n    - Removal of the gallbladder and cleaning of the surgical field.\n    - Coagulation of any remaining bleeding points.\n    - Verification of hemostasis and removal of any remaining debris.\n\n12. **Gallbladder Packaging (26:13 - 26:36)**\n    - Final placement of the gallbladder into a sterile specimen bag.\n    - Ensuring the gallbladder is securely packaged and ready for removal.\n\n13. **Gallbladder Retraction (26:36 - 27:09)**\n    - Retraction of the gallbladder to ensure a clear view of the surgical field.\n    - Verification of the retraction and positioning of the instruments.\n\n14. **Gallbladder Packaging (27:09 - 27:33)**\n    - Final placement of the gallbladder into a sterile specimen bag.\n    - Ensuring the gallbladder is securely packaged and ready for removal.\n\n#### 2. Instruments Used\n- Laparoscopic trocars and cannulas\n- Laparoscopic scissors and forceps\n- Clips and clip applier\n- Bipolar cautery\n- Specimen bag\n- Suction device\n- Hemostatic forceps\n- Laparoscopic camera and monitor\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and adherent to the liver bed.\n- The cystic duct and artery were clearly identified and isolated.\n- No significant adhesions were noted in the surrounding structures.\n- The gallbladder was successfully dissected and removed without any major complications.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: 50 mL\n\n#### 5. Complications\n- None observed\n\n#### 6. Specimen\n- Gallbladder successfully removed and packaged in a sterile specimen bag.",
-   "prompt_tokens": 5364,
-   "generation_tokens": 975,
-   "seconds": 44.11,
+   "text": "### Operative Note: Laparoscopic Cholecystectomy\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:38)**\n   - Insertion of trocars and establishment of pneumoperitoneum.\n   - Identification and marking of the gallbladder fossa.\n   - Preparation of the surgical field and sterile draping.\n\n2. **Calot Triangle Dissection (01:38 - 09:41)**\n   - Identification and dissection of the cystic artery and cystic duct.\n   - Careful dissection around the gallbladder to avoid injury to the common bile duct and hepatic vessels.\n   - Identification of the cystic artery and duct, and their respective ligatures.\n\n3. **Clipping and Cutting (09:41 - 11:32)**\n   - Placement of clips at the junction of the cystic duct and artery.\n   - Cutting of the cystic duct and artery after ensuring hemostasis.\n\n4. **Gallbladder Dissection (11:32 - 17:17)**\n   - Dissection of the gallbladder from the liver bed.\n   - Identification and ligation of the cystic artery and duct.\n   - Careful dissection to avoid injury to the common bile duct and hepatic vessels.\n   - Removal of the gallbladder from the abdominal cavity.\n\n5. **Gallbladder Packaging (17:17 - 18:08)**\n   - Placement of the gallbladder into a sterile specimen bag.\n   - Ensuring that all tissue and debris are removed from the abdominal cavity.\n\n6. **Gallbladder Dissection (18:08 - 21:25)**\n   - Continued dissection of the remaining gallbladder tissue from the liver bed.\n   - Identification and ligation of any remaining cystic structures.\n   - Removal of the gallbladder from the abdominal cavity.\n\n7. **Gallbladder Packaging (21:25 - 22:55)**\n   - Placement of the gallbladder into a sterile specimen bag.\n   - Ensuring that all tissue and debris are removed from the abdominal cavity.\n\n8. **Cleaning and Coagulation (22:55 - 26:10)**\n   - Removal of the specimen bag and any remaining debris.\n   - Thorough cleaning of the abdominal cavity.\n   - Coagulation of any remaining bleeding points.\n   - Verification of hemostasis.\n\n9. **Gallbladder Retraction (26:10 - 27:33)**\n   - Placement of retraction sutures to maintain retraction of the liver and other structures.\n   - Verification of the retraction and hemostasis.\n\n#### 2. Instruments Used\n- Laparoscopic trocars and cannulas\n- Laparoscopic camera and video system\n- Laparoscopic scissors and forceps\n- Clips and clip applier\n- Bipolar cautery\n- Specimen bag\n- Sutures and suturing instruments\n- Hemostatic agents\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The cystic artery and duct were clearly identified and ligated.\n- No evidence of bile leakage or perforation.\n- The liver bed was clean and free of any remaining gallbladder tissue.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: 50 mL\n\n#### 5. Complications\n- None observed during the procedure.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and placed in a sterile specimen bag. The specimen was grossly inflamed and distended, consistent with cholecystitis. The cystic artery and duct were ligated and the gallbladder was completely removed without any complications.",
+   "prompt_tokens": 5283,
+   "generation_tokens": 820,
+   "seconds": 38.57,
    "peak_memory_gb": 6.75,
    "hit_cap": false,
    "name": "note",
    "reused": true
   }
  ],
- "draft": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 02:09)**\n   - Insertion of trocars and establishment of pneumoperitoneum.\n   - Identification and marking of the gallbladder and surrounding structures.\n\n2. **Calot Triangle Dissection (02:09 - 02:45)**\n   - Dissection of the Calot triangle, including the cystic duct and artery.\n   - Identification and isolation of the cystic duct and artery.\n\n3. **Preparation (02:45 - 03:30)**\n   - Preparation of the surgical field and instruments.\n   - Verification of the anatomy and positioning of the instruments.\n\n4. **Calot Triangle Dissection (03:30 - 09:46)**\n   - Continued dissection of the Calot triangle, ensuring complete exposure of the cystic duct and artery.\n   - Identification and isolation of the cystic duct and artery.\n\n5. **Clipping and Cutting (09:46 - 11:37)**\n   - Placement of clips on the cystic duct and artery.\n   - Cutting of the cystic duct and artery.\n\n6. **Gallbladder Dissection (11:37 - 17:27)**\n   - Dissection of the gallbladder from the liver bed.\n   - Identification and isolation of the gallbladder from the surrounding structures.\n   - Careful dissection to avoid injury to the liver and other surrounding organs.\n\n7. **Preparation (17:27 - 17:49)**\n   - Preparation of the surgical field and instruments.\n   - Verification of the anatomy and positioning of the instruments.\n\n8. **Calot Triangle Dissection (17:49 - 18:31)**\n   - Continued dissection of the Calot triangle, ensuring complete exposure of the cystic duct and artery.\n   - Identification and isolation of the cystic duct and artery.\n\n9. **Gallbladder Dissection (18:31 - 21:25)**\n   - Dissection of the gallbladder from the liver bed.\n   - Identification and isolation of the gallbladder from the surrounding structures.\n   - Careful dissection to avoid injury to the liver and other surrounding organs.\n\n10. **Gallbladder Packaging (21:25 - 22:57)**\n    - Placement of the gallbladder into a sterile specimen bag.\n    - Ensuring the gallbladder is securely packaged and ready for removal.\n\n11. **Cleaning and Coagulation (22:57 - 26:13)**\n    - Removal of the gallbladder and cleaning of the surgical field.\n    - Coagulation of any remaining bleeding points.\n    - Verification of hemostasis and removal of any remaining debris.\n\n12. **Gallbladder Packaging (26:13 - 26:36)**\n    - Final placement of the gallbladder into a sterile specimen bag.\n    - Ensuring the gallbladder is securely packaged and ready for removal.\n\n13. **Gallbladder Retraction (26:36 - 27:09)**\n    - Retraction of the gallbladder to ensure a clear view of the surgical field.\n    - Verification of the retraction and positioning of the instruments.\n\n14. **Gallbladder Packaging (27:09 - 27:33)**\n    - Final placement of the gallbladder into a sterile specimen bag.\n    - Ensuring the gallbladder is securely packaged and ready for removal.\n\n#### 2. Instruments Used\n- Laparoscopic trocars and cannulas\n- Laparoscopic scissors and forceps\n- Clips and clip applier\n- Bipolar cautery\n- Specimen bag\n- Suction device\n- Hemostatic forceps\n- Laparoscopic camera and monitor\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and adherent to the liver bed.\n- The cystic duct and artery were clearly identified and isolated.\n- No significant adhesions were noted in the surrounding structures.\n- The gallbladder was successfully dissected and removed without any major complications.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: 50 mL\n\n#### 5. Complications\n- None observed\n\n#### 6. Specimen\n- Gallbladder successfully removed and packaged in a sterile specimen bag.",
+ "draft": "### Operative Note: Laparoscopic Cholecystectomy\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:38)**\n   - Insertion of trocars and establishment of pneumoperitoneum.\n   - Identification and marking of the gallbladder fossa.\n   - Preparation of the surgical field and sterile draping.\n\n2. **Calot Triangle Dissection (01:38 - 09:41)**\n   - Identification and dissection of the cystic artery and cystic duct.\n   - Careful dissection around the gallbladder to avoid injury to the common bile duct and hepatic vessels.\n   - Identification of the cystic artery and duct, and their respective ligatures.\n\n3. **Clipping and Cutting (09:41 - 11:32)**\n   - Placement of clips at the junction of the cystic duct and artery.\n   - Cutting of the cystic duct and artery after ensuring hemostasis.\n\n4. **Gallbladder Dissection (11:32 - 17:17)**\n   - Dissection of the gallbladder from the liver bed.\n   - Identification and ligation of the cystic artery and duct.\n   - Careful dissection to avoid injury to the common bile duct and hepatic vessels.\n   - Removal of the gallbladder from the abdominal cavity.\n\n5. **Gallbladder Packaging (17:17 - 18:08)**\n   - Placement of the gallbladder into a sterile specimen bag.\n   - Ensuring that all tissue and debris are removed from the abdominal cavity.\n\n6. **Gallbladder Dissection (18:08 - 21:25)**\n   - Continued dissection of the remaining gallbladder tissue from the liver bed.\n   - Identification and ligation of any remaining cystic structures.\n   - Removal of the gallbladder from the abdominal cavity.\n\n7. **Gallbladder Packaging (21:25 - 22:55)**\n   - Placement of the gallbladder into a sterile specimen bag.\n   - Ensuring that all tissue and debris are removed from the abdominal cavity.\n\n8. **Cleaning and Coagulation (22:55 - 26:10)**\n   - Removal of the specimen bag and any remaining debris.\n   - Thorough cleaning of the abdominal cavity.\n   - Coagulation of any remaining bleeding points.\n   - Verification of hemostasis.\n\n9. **Gallbladder Retraction (26:10 - 27:33)**\n   - Placement of retraction sutures to maintain retraction of the liver and other structures.\n   - Verification of the retraction and hemostasis.\n\n#### 2. Instruments Used\n- Laparoscopic trocars and cannulas\n- Laparoscopic camera and video system\n- Laparoscopic scissors and forceps\n- Clips and clip applier\n- Bipolar cautery\n- Specimen bag\n- Sutures and suturing instruments\n- Hemostatic agents\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The cystic artery and duct were clearly identified and ligated.\n- No evidence of bile leakage or perforation.\n- The liver bed was clean and free of any remaining gallbladder tissue.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: 50 mL\n\n#### 5. Complications\n- None observed during the procedure.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and placed in a sterile specimen bag. The specimen was grossly inflamed and distended, consistent with cholecystitis. The cystic artery and duct were ligated and the gallbladder was completely removed without any complications.",
  "units": [
   {
    "line": 4,
-   "text": "Preparation (00:00 - 02:09)"
+   "text": "Preparation (00:00 - 01:38)"
   },
   {
    "line": 5,
@@ -189,316 +154,266 @@
   },
   {
    "line": 6,
-   "text": "Identification and marking of the gallbladder and surrounding structures."
+   "text": "Identification and marking of the gallbladder fossa."
   },
   {
-   "line": 8,
-   "text": "Calot Triangle Dissection (02:09 - 02:45)"
+   "line": 7,
+   "text": "Preparation of the surgical field and sterile draping."
   },
   {
    "line": 9,
-   "text": "Dissection of the Calot triangle, including the cystic duct and artery."
+   "text": "Calot Triangle Dissection (01:38 - 09:41)"
   },
   {
    "line": 10,
-   "text": "Identification and isolation of the cystic duct and artery."
+   "text": "Identification and dissection of the cystic artery and cystic duct."
+  },
+  {
+   "line": 11,
+   "text": "Careful dissection around the gallbladder to avoid injury to the common bile duct and hepatic vessels."
   },
   {
    "line": 12,
-   "text": "Preparation (02:45 - 03:30)"
-  },
-  {
-   "line": 13,
-   "text": "Preparation of the surgical field and instruments."
+   "text": "Identification of the cystic artery and duct, and their respective ligatures."
   },
   {
    "line": 14,
-   "text": "Verification of the anatomy and positioning of the instruments."
+   "text": "Clipping and Cutting (09:41 - 11:32)"
+  },
+  {
+   "line": 15,
+   "text": "Placement of clips at the junction of the cystic duct and artery."
   },
   {
    "line": 16,
-   "text": "Calot Triangle Dissection (03:30 - 09:46)"
-  },
-  {
-   "line": 17,
-   "text": "Continued dissection of the Calot triangle, ensuring complete exposure of the cystic duct and artery."
+   "text": "Cutting of the cystic duct and artery after ensuring hemostasis."
   },
   {
    "line": 18,
-   "text": "Identification and isolation of the cystic duct and artery."
+   "text": "Gallbladder Dissection (11:32 - 17:17)"
+  },
+  {
+   "line": 19,
+   "text": "Dissection of the gallbladder from the liver bed."
   },
   {
    "line": 20,
-   "text": "Clipping and Cutting (09:46 - 11:37)"
+   "text": "Identification and ligation of the cystic artery and duct."
   },
   {
    "line": 21,
-   "text": "Placement of clips on the cystic duct and artery."
+   "text": "Careful dissection to avoid injury to the common bile duct and hepatic vessels."
   },
   {
    "line": 22,
-   "text": "Cutting of the cystic duct and artery."
+   "text": "Removal of the gallbladder from the abdominal cavity."
   },
   {
    "line": 24,
-   "text": "Gallbladder Dissection (11:37 - 17:27)"
+   "text": "Gallbladder Packaging (17:17 - 18:08)"
   },
   {
    "line": 25,
-   "text": "Dissection of the gallbladder from the liver bed."
-  },
-  {
-   "line": 26,
-   "text": "Identification and isolation of the gallbladder from the surrounding structures."
-  },
-  {
-   "line": 27,
-   "text": "Careful dissection to avoid injury to the liver and other surrounding organs."
-  },
-  {
-   "line": 29,
-   "text": "Preparation (17:27 - 17:49)"
-  },
-  {
-   "line": 30,
-   "text": "Preparation of the surgical field and instruments."
-  },
-  {
-   "line": 31,
-   "text": "Verification of the anatomy and positioning of the instruments."
-  },
-  {
-   "line": 33,
-   "text": "Calot Triangle Dissection (17:49 - 18:31)"
-  },
-  {
-   "line": 34,
-   "text": "Continued dissection of the Calot triangle, ensuring complete exposure of the cystic duct and artery."
-  },
-  {
-   "line": 35,
-   "text": "Identification and isolation of the cystic duct and artery."
-  },
-  {
-   "line": 37,
-   "text": "Gallbladder Dissection (18:31 - 21:25)"
-  },
-  {
-   "line": 38,
-   "text": "Dissection of the gallbladder from the liver bed."
-  },
-  {
-   "line": 39,
-   "text": "Identification and isolation of the gallbladder from the surrounding structures."
-  },
-  {
-   "line": 40,
-   "text": "Careful dissection to avoid injury to the liver and other surrounding organs."
-  },
-  {
-   "line": 42,
-   "text": "Gallbladder Packaging (21:25 - 22:57)"
-  },
-  {
-   "line": 43,
    "text": "Placement of the gallbladder into a sterile specimen bag."
   },
   {
-   "line": 44,
-   "text": "Ensuring the gallbladder is securely packaged and ready for removal."
+   "line": 26,
+   "text": "Ensuring that all tissue and debris are removed from the abdominal cavity."
   },
   {
-   "line": 46,
-   "text": "Cleaning and Coagulation (22:57 - 26:13)"
+   "line": 28,
+   "text": "Gallbladder Dissection (18:08 - 21:25)"
   },
   {
-   "line": 47,
-   "text": "Removal of the gallbladder and cleaning of the surgical field."
+   "line": 29,
+   "text": "Continued dissection of the remaining gallbladder tissue from the liver bed."
   },
   {
-   "line": 48,
+   "line": 30,
+   "text": "Identification and ligation of any remaining cystic structures."
+  },
+  {
+   "line": 31,
+   "text": "Removal of the gallbladder from the abdominal cavity."
+  },
+  {
+   "line": 33,
+   "text": "Gallbladder Packaging (21:25 - 22:55)"
+  },
+  {
+   "line": 34,
+   "text": "Placement of the gallbladder into a sterile specimen bag."
+  },
+  {
+   "line": 35,
+   "text": "Ensuring that all tissue and debris are removed from the abdominal cavity."
+  },
+  {
+   "line": 37,
+   "text": "Cleaning and Coagulation (22:55 - 26:10)"
+  },
+  {
+   "line": 38,
+   "text": "Removal of the specimen bag and any remaining debris."
+  },
+  {
+   "line": 39,
+   "text": "Thorough cleaning of the abdominal cavity."
+  },
+  {
+   "line": 40,
    "text": "Coagulation of any remaining bleeding points."
   },
   {
-   "line": 49,
-   "text": "Verification of hemostasis and removal of any remaining debris."
+   "line": 41,
+   "text": "Verification of hemostasis."
   },
   {
-   "line": 51,
-   "text": "Gallbladder Packaging (26:13 - 26:36)"
+   "line": 43,
+   "text": "Gallbladder Retraction (26:10 - 27:33)"
   },
   {
-   "line": 52,
-   "text": "Final placement of the gallbladder into a sterile specimen bag."
+   "line": 44,
+   "text": "Placement of retraction sutures to maintain retraction of the liver and other structures."
   },
   {
-   "line": 53,
-   "text": "Ensuring the gallbladder is securely packaged and ready for removal."
+   "line": 45,
+   "text": "Verification of the retraction and hemostasis."
   },
   {
-   "line": 55,
-   "text": "Gallbladder Retraction (26:36 - 27:09)"
-  },
-  {
-   "line": 56,
-   "text": "Retraction of the gallbladder to ensure a clear view of the surgical field."
-  },
-  {
-   "line": 57,
-   "text": "Verification of the retraction and positioning of the instruments."
-  },
-  {
-   "line": 59,
-   "text": "Gallbladder Packaging (27:09 - 27:33)"
-  },
-  {
-   "line": 60,
-   "text": "Final placement of the gallbladder into a sterile specimen bag."
-  },
-  {
-   "line": 61,
-   "text": "Ensuring the gallbladder is securely packaged and ready for removal."
-  },
-  {
-   "line": 64,
+   "line": 48,
    "text": "Laparoscopic trocars and cannulas"
   },
   {
-   "line": 65,
+   "line": 49,
+   "text": "Laparoscopic camera and video system"
+  },
+  {
+   "line": 50,
    "text": "Laparoscopic scissors and forceps"
   },
   {
-   "line": 66,
+   "line": 51,
    "text": "Clips and clip applier"
   },
   {
-   "line": 67,
+   "line": 52,
    "text": "Bipolar cautery"
   },
   {
-   "line": 68,
+   "line": 53,
    "text": "Specimen bag"
   },
   {
-   "line": 69,
-   "text": "Suction device"
+   "line": 54,
+   "text": "Sutures and suturing instruments"
   },
   {
-   "line": 70,
-   "text": "Hemostatic forceps"
+   "line": 55,
+   "text": "Hemostatic agents"
   },
   {
-   "line": 71,
-   "text": "Laparoscopic camera and monitor"
+   "line": 58,
+   "text": "The gallbladder was found to be inflamed and distended."
   },
   {
-   "line": 74,
-   "text": "The gallbladder was found to be inflamed and adherent to the liver bed."
+   "line": 59,
+   "text": "The cystic artery and duct were clearly identified and ligated."
   },
   {
-   "line": 75,
-   "text": "The cystic duct and artery were clearly identified and isolated."
+   "line": 60,
+   "text": "No evidence of bile leakage or perforation."
   },
   {
-   "line": 76,
-   "text": "No significant adhesions were noted in the surrounding structures."
+   "line": 61,
+   "text": "The liver bed was clean and free of any remaining gallbladder tissue."
   },
   {
-   "line": 77,
-   "text": "The gallbladder was successfully dissected and removed without any major complications."
-  },
-  {
-   "line": 80,
+   "line": 64,
    "text": "Estimated blood loss: 50 mL"
   },
   {
-   "line": 83,
-   "text": "None observed"
+   "line": 67,
+   "text": "None observed during the procedure."
   },
   {
-   "line": 86,
-   "text": "Gallbladder successfully removed and packaged in a sterile specimen bag."
+   "line": 70,
+   "text": "The gallbladder was successfully removed and placed in a sterile specimen bag."
+  },
+  {
+   "line": 70,
+   "text": "The specimen was grossly inflamed and distended, consistent with cholecystitis."
+  },
+  {
+   "line": 70,
+   "text": "The cystic artery and duct were ligated and the gallbladder was completely removed without any complications."
   }
  ],
  "flagged_hhem": [
   1,
   2,
-  4,
+  3,
   5,
+  6,
   7,
-  8,
+  9,
   10,
-  11,
+  12,
   13,
   14,
-  16,
+  15,
   17,
   18,
   20,
   21,
-  23,
+  22,
   24,
-  26,
+  25,
   27,
   28,
+  29,
   30,
-  31,
+  32,
   33,
   34,
   35,
-  37,
+  36,
   38,
+  39,
   40,
   41,
+  42,
   43,
   44,
   45,
   46,
+  47,
   48,
   49,
-  50,
-  51,
-  52,
-  53,
-  54,
-  55,
-  56,
-  57,
-  58,
-  59
+  50
  ],
  "flagged_judge": [
   1,
   2,
-  4,
-  5,
   7,
-  8,
-  10,
-  11,
   13,
-  14,
-  16,
-  17,
+  15,
   18,
   20,
   21,
-  23,
-  24,
-  26,
+  22,
+  25,
   27,
-  28,
-  30,
-  31,
+  32,
   33,
   34,
   35,
+  36,
   37,
   38,
+  39,
   40,
-  41,
-  43,
-  58
+  41
  ],
- "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 02:09)**\n\n2. **Calot Triangle Dissection (02:09 - 02:45)**\n\n3. **Preparation (02:45 - 03:30)**\n\n4. **Calot Triangle Dissection (03:30 - 09:46)**\n\n5. **Clipping and Cutting (09:46 - 11:37)**\n\n6. **Gallbladder Dissection (11:37 - 17:27)**\n\n7. **Preparation (17:27 - 17:49)**\n\n8. **Calot Triangle Dissection (17:49 - 18:31)**\n\n9. **Gallbladder Dissection (18:31 - 21:25)**\n\n10. **Gallbladder Packaging (21:25 - 22:57)**\n\n11. **Cleaning and Coagulation (22:57 - 26:13)**\n\n12. **Gallbladder Packaging (26:13 - 26:36)**\n\n13. **Gallbladder Retraction (26:36 - 27:09)**\n\n14. **Gallbladder Packaging (27:09 - 27:33)**\n\n#### 2. Instruments Used\n- Clips and clip applier\n\n#### 3. Findings\n\n#### 4. Estimated Blood Loss\n\n#### 5. Complications\n\n#### 6. Specimen"
+ "note": "### Operative Note: Laparoscopic Cholecystectomy\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:38)**\n\n2. **Calot Triangle Dissection (01:38 - 09:41)**\n\n3. **Clipping and Cutting (09:41 - 11:32)**\n\n4. **Gallbladder Dissection (11:32 - 17:17)**\n\n5. **Gallbladder Packaging (17:17 - 18:08)**\n\n6. **Gallbladder Dissection (18:08 - 21:25)**\n\n7. **Gallbladder Packaging (21:25 - 22:55)**\n\n8. **Cleaning and Coagulation (22:55 - 26:10)**\n\n9. **Gallbladder Retraction (26:10 - 27:33)**\n\n#### 2. Instruments Used\n\n#### 3. Findings\n\n#### 4. Estimated Blood Loss\n\n#### 5. Complications\n\n#### 6. Specimen"
 }

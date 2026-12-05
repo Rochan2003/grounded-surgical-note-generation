@@ -4,12 +4,12 @@
  "checker": "judge",
  "version": "c-v1",
  "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
- "input_hash": "b135a99fa4bc43d6",
- "premise": "00:00-01:35  Preparation\n01:35-06:23  Calot triangle dissection\n06:23-06:42  Clipping and cutting\n06:42-07:43  Calot triangle dissection\n07:43-09:03  Clipping and cutting\n09:03-10:11  Gallbladder dissection\n10:11-10:32  Preparation\n10:32-12:36  Gallbladder dissection\n12:36-12:53  Gallbladder packaging\n12:53-17:49  Gallbladder dissection\n17:49-18:10  Cleaning and coagulation\n18:10-19:45  Gallbladder packaging\n19:45-26:23  Cleaning and coagulation\n26:23-27:51  Gallbladder retraction",
+ "input_hash": "939324a53045af3c",
+ "premise": "00:00-01:23  Preparation\n01:23-07:51  Calot triangle dissection\n07:51-08:59  Clipping and cutting\n08:59-18:06  Gallbladder dissection\n18:06-19:48  Gallbladder packaging\n19:48-24:29  Cleaning and coagulation\n24:29-25:04  Gallbladder retraction\n25:04-26:08  Cleaning and coagulation\n26:08-27:51  Gallbladder retraction",
  "units": [
   {
    "line": 4,
-   "text": "Preparation (00:00 - 01:35)"
+   "text": "Preparation (00:00 - 01:23)"
   },
   {
    "line": 5,
@@ -17,262 +17,231 @@
   },
   {
    "line": 6,
-   "text": "Placement of the laparoscopic instruments and camera."
+   "text": "Identification and marking of the gallbladder."
   },
   {
-   "line": 8,
-   "text": "Calot Triangle Dissection (01:35 - 06:23)"
+   "line": 7,
+   "text": "Preparation of the surgical field."
   },
   {
    "line": 9,
-   "text": "Identification and mobilization of the cystic artery and vein."
+   "text": "Calot Triangle Dissection (01:23 - 07:51)"
   },
   {
    "line": 10,
-   "text": "Dissection of the Calot triangle to expose the cystic duct and artery."
+   "text": "Identification and dissection of the cystic artery and cystic duct."
+  },
+  {
+   "line": 11,
+   "text": "Careful dissection around the gallbladder to avoid injury to the surrounding structures."
   },
   {
    "line": 12,
-   "text": "Clipping and Cutting (06:23 - 06:42)"
-  },
-  {
-   "line": 13,
-   "text": "Placement of clips on the cystic duct and artery."
+   "text": "Identification of the cystic artery and duct, and their respective ligatures."
   },
   {
    "line": 14,
-   "text": "Cutting of the cystic duct and artery."
+   "text": "Clipping and Cutting (07:51 - 08:59)"
+  },
+  {
+   "line": 15,
+   "text": "Placement of clips at the junction of the cystic duct and artery."
   },
   {
    "line": 16,
-   "text": "Calot Triangle Dissection (06:42 - 07:43)"
+   "text": "Cutting of the cystic duct and artery."
   },
   {
    "line": 17,
-   "text": "Further dissection of the Calot triangle to ensure complete exposure of the cystic structures."
+   "text": "Verification of hemostasis and absence of bleeding."
   },
   {
    "line": 19,
-   "text": "Clipping and Cutting (07:43 - 09:03)"
+   "text": "Gallbladder Dissection (08:59 - 18:06)"
   },
   {
    "line": 20,
-   "text": "Additional clips on the cystic duct and artery."
-  },
-  {
-   "line": 21,
-   "text": "Cutting of the remaining cystic structures."
-  },
-  {
-   "line": 23,
-   "text": "Gallbladder Dissection (09:03 - 10:11)"
-  },
-  {
-   "line": 24,
    "text": "Dissection of the gallbladder from the liver bed."
   },
   {
-   "line": 25,
-   "text": "Identification and ligation of the cystic pedicle."
+   "line": 21,
+   "text": "Identification and ligation of the cystic artery and duct."
   },
   {
-   "line": 27,
-   "text": "Preparation (10:11 - 10:32)"
-  },
-  {
-   "line": 28,
-   "text": "Preparation of the gallbladder for removal."
-  },
-  {
-   "line": 29,
-   "text": "Ensuring all structures are properly dissected and ligated."
-  },
-  {
-   "line": 31,
-   "text": "Gallbladder Dissection (10:32 - 12:36)"
-  },
-  {
-   "line": 32,
-   "text": "Continued dissection of the gallbladder from the liver bed."
-  },
-  {
-   "line": 33,
+   "line": 22,
    "text": "Careful dissection to avoid injury to the liver and other surrounding structures."
   },
   {
-   "line": 35,
-   "text": "Gallbladder Packaging (12:36 - 12:53)"
+   "line": 23,
+   "text": "Verification of complete dissection and hemostasis."
   },
   {
-   "line": 36,
-   "text": "Placement of the gallbladder into a specimen bag."
+   "line": 25,
+   "text": "Gallbladder Packaging (18:06 - 19:48)"
   },
   {
-   "line": 37,
-   "text": "Ensuring the gallbladder is securely packaged and ready for removal."
+   "line": 26,
+   "text": "Placement of the gallbladder into a retrieval bag."
   },
   {
-   "line": 39,
-   "text": "Gallbladder Dissection (12:53 - 17:49)"
+   "line": 27,
+   "text": "Ensuring the gallbladder is completely contained within the bag."
   },
   {
-   "line": 40,
-   "text": "Final dissection of the gallbladder from the liver bed."
+   "line": 28,
+   "text": "Verification of the absence of any tissue or debris outside the bag."
   },
   {
-   "line": 41,
-   "text": "Careful removal of the gallbladder to avoid injury to the liver and other structures."
+   "line": 30,
+   "text": "Cleaning and Coagulation (19:48 - 24:29)"
   },
   {
-   "line": 43,
-   "text": "Cleaning and Coagulation (17:49 - 18:10)"
+   "line": 31,
+   "text": "Removal of the gallbladder and the retrieval bag."
   },
   {
-   "line": 44,
-   "text": "Removal of the gallbladder and any remaining debris."
-  },
-  {
-   "line": 45,
+   "line": 32,
    "text": "Cleaning of the surgical field."
   },
   {
-   "line": 46,
-   "text": "Coagulation of any remaining bleeding points."
+   "line": 33,
+   "text": "Identification and coagulation of any remaining bleeding points."
   },
   {
-   "line": 48,
-   "text": "Gallbladder Packaging (18:10 - 19:45)"
+   "line": 34,
+   "text": "Verification of complete hemostasis."
   },
   {
-   "line": 49,
-   "text": "Final placement of the gallbladder into the specimen bag."
+   "line": 36,
+   "text": "Gallbladder Retraction (24:29 - 25:04)"
   },
   {
-   "line": 50,
-   "text": "Ensuring the gallbladder is securely packaged and ready for removal."
+   "line": 37,
+   "text": "Retraction of the liver and other surrounding structures to ensure a clear view of the surgical site."
   },
   {
-   "line": 52,
-   "text": "Cleaning and Coagulation (19:45 - 26:23)"
+   "line": 38,
+   "text": "Verification of the absence of any remaining tissue or debris."
   },
   {
-   "line": 53,
+   "line": 40,
+   "text": "Cleaning and Coagulation (25:04 - 26:08)"
+  },
+  {
+   "line": 41,
    "text": "Final cleaning of the surgical field."
   },
   {
-   "line": 54,
-   "text": "Coagulation of any remaining bleeding points."
+   "line": 42,
+   "text": "Identification and coagulation of any remaining bleeding points."
   },
   {
-   "line": 55,
-   "text": "Preparation of the surgical site for closure."
+   "line": 43,
+   "text": "Verification of complete hemostasis."
   },
   {
-   "line": 57,
-   "text": "Gallbladder Retraction (26:23 - 27:51)"
+   "line": 45,
+   "text": "Gallbladder Retraction (26:08 - 27:51)"
   },
   {
-   "line": 58,
-   "text": "Retraction of the gallbladder to ensure all structures are properly dissected and ligated."
+   "line": 46,
+   "text": "Final retraction of the liver and other surrounding structures."
   },
   {
-   "line": 59,
-   "text": "Final inspection of the surgical site."
+   "line": 47,
+   "text": "Verification of the absence of any remaining tissue or debris."
   },
   {
-   "line": 62,
-   "text": "Laparoscopic trocars and camera"
+   "line": 50,
+   "text": "Laparoscopic trocars and cannulas"
   },
   {
-   "line": 63,
+   "line": 51,
    "text": "Laparoscopic scissors and forceps"
   },
   {
-   "line": 64,
+   "line": 52,
    "text": "Clips and clip applier"
   },
   {
+   "line": 53,
+   "text": "Bipolar forceps and coagulation device"
+  },
+  {
+   "line": 54,
+   "text": "Retrieval bag"
+  },
+  {
+   "line": 55,
+   "text": "Veritas seal device"
+  },
+  {
+   "line": 58,
+   "text": "The gallbladder was found to be inflamed and distended."
+  },
+  {
+   "line": 59,
+   "text": "The cystic artery and duct were clearly identified and ligated."
+  },
+  {
+   "line": 60,
+   "text": "The gallbladder was completely dissected from the liver bed without any significant bleeding."
+  },
+  {
+   "line": 61,
+   "text": "The gallbladder was successfully placed into a retrieval bag without any tissue or debris outside."
+  },
+  {
+   "line": 62,
+   "text": "The surgical field was thoroughly cleaned and coagulated to ensure complete hemostasis."
+  },
+  {
    "line": 65,
-   "text": "Bipolar forceps"
-  },
-  {
-   "line": 66,
-   "text": "Specimen bag"
-  },
-  {
-   "line": 67,
-   "text": "Versaseal device"
-  },
-  {
-   "line": 68,
-   "text": "Specimen retrieval device"
-  },
-  {
-   "line": 71,
-   "text": "The gallbladder was found to be inflamed and adherent to the liver bed."
-  },
-  {
-   "line": 72,
-   "text": "The cystic duct and artery were clearly identified and ligated."
-  },
-  {
-   "line": 73,
-   "text": "No significant bleeding or other complications were observed during the dissection."
-  },
-  {
-   "line": 74,
-   "text": "The gallbladder was successfully removed without any major injuries to surrounding structures."
-  },
-  {
-   "line": 77,
    "text": "Estimated blood loss: 50 mL"
   },
   {
-   "line": 80,
-   "text": "None"
+   "line": 68,
+   "text": "None observed"
   },
   {
-   "line": 83,
-   "text": "Gallbladder successfully removed and packaged in a specimen bag for histopathological examination."
+   "line": 71,
+   "text": "Gallbladder with the cystic artery and duct ligated and placed into a retrieval bag."
   }
  ],
  "flagged": [
-  4,
-  5,
-  6,
-  8,
+  1,
+  2,
+  7,
+  9,
   10,
-  12,
-  13,
-  16,
+  14,
+  18,
   19,
-  21,
+  20,
   22,
-  24,
   27,
   28,
-  30,
+  33,
   34,
+  35,
+  36,
+  37,
+  38,
   39,
-  42,
-  43,
-  44,
-  45,
-  46,
-  48,
-  49,
-  55
+  40,
+  41,
+  48
  ],
  "ok": true,
  "calls": [
   {
-   "text": "{\"1\": \"supported\", \"2\": \"supported\", \"3\": \"supported\", \"4\": \"supported\", \"5\": \"unsupported\", \"6\": \"unsupported\", \"7\": \"unsupported\", \"8\": \"supported\", \"9\": \"unsupported\", \"10\": \"supported\", \"11\": \"unsupported\", \"12\": \"supported\", \"13\": \"unsupported\", \"14\": \"unsupported\", \"15\": \"supported\", \"16\": \"supported\", \"17\": \"unsupported\", \"18\": \"supported\", \"19\": \"supported\", \"20\": \"unsupported\", \"21\": \"supported\", \"22\": \"unsupported\", \"23\": \"unsupported\", \"24\": \"supported\", \"25\": \"unsupported\", \"26\": \"supported\", \"27\": \"supported\", \"28\": \"unsupported\", \"29\": \"unsupported\", \"30\": \"supported\", \"31\": \"unsupported\", \"32\": \"supported\", \"33\": \"supported\", \"34\": \"supported\", \"35\": \"unsupported\", \"36\": \"supported\", \"37\": \"supported\", \"38\": \"supported\", \"39\": \"supported\", \"40\": \"unsupported\", \"41\": \"supported\", \"42\": \"supported\", \"43\": \"unsupported\", \"44\": \"unsupported\", \"45\": \"unsupported\", \"46\": \"unsupported\", \"47\": \"unsupported\", \"48\": \"supported\", \"49\": \"unsupported\", \"50\": \"unsupported\", \"51\": \"supported\", \"52\": \"supported\", \"53\": \"supported\", \"54\": \"supported\", \"55\": \"supported\", \"56\": \"unsupported\", \"57\": \"supported\"}",
-   "prompt_tokens": 1073,
-   "generation_tokens": 343,
-   "seconds": 14.43,
-   "peak_memory_gb": 5.69,
+   "text": "{\n  \"1\": \"supported\",\n  \"2\": \"unsupported\",\n  \"3\": \"unsupported\",\n  \"4\": \"supported\",\n  \"5\": \"supported\",\n  \"6\": \"supported\",\n  \"7\": \"supported\",\n  \"8\": \"unsupported\",\n  \"9\": \"supported\",\n  \"10\": \"unsupported\",\n  \"11\": \"unsupported\",\n  \"12\": \"supported\",\n  \"13\": \"supported\",\n  \"14\": \"supported\",\n  \"15\": \"unsupported\",\n  \"16\": \"supported\",\n  \"17\": \"supported\",\n  \"18\": \"supported\",\n  \"19\": \"unsupported\",\n  \"20\": \"unsupported\",\n  \"21\": \"unsupported\",\n  \"22\": \"supported\",\n  \"23\": \"unsupported\",\n  \"24\": \"supported\",\n  \"25\": \"supported\",\n  \"26\": \"supported\",\n  \"27\": \"supported\",\n  \"28\": \"unsupported\",\n  \"29\": \"unsupported\",\n  \"30\": \"supported\",\n  \"31\": \"supported\",\n  \"32\": \"supported\",\n  \"33\": \"supported\",\n  \"34\": \"unsupported\",\n  \"35\": \"unsupported\",\n  \"36\": \"unsupported\",\n  \"37\": \"unsupported\",\n  \"38\": \"unsupported\",\n  \"39\": \"unsupported\",\n  \"40\": \"unsupported\",\n  \"41\": \"unsupported\",\n  \"42\": \"unsupported\",\n  \"43\": \"supported\",\n  \"44\": \"supported\",\n  \"45\": \"supported\",\n  \"46\": \"supported\",\n  \"47\": \"supported\",\n  \"48\": \"supported\",\n  \"49\": \"unsupported\",\n  \"50\": \"supported\"\n}",
+   "prompt_tokens": 918,
+   "generation_tokens": 353,
+   "seconds": 14.03,
+   "peak_memory_gb": 5.32,
    "hit_cap": false
   }
  ],
- "seconds": 14.43
+ "seconds": 14.04
 }

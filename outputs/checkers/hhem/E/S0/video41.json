@@ -4,391 +4,171 @@
  "checker": "hhem",
  "version": "c-v1",
  "model": "vectara/hallucination_evaluation_model",
- "input_hash": "4cb867ab91ddc1a2",
- "premise": "00:00-00:58  Preparation\n00:58-02:09  Gallbladder packaging\n02:09-02:48  Calot triangle dissection\n02:48-03:21  Gallbladder packaging\n03:21-04:26  Preparation\n04:26-25:59  Calot triangle dissection\n25:59-27:29  Clipping and cutting\n27:29-28:06  Calot triangle dissection\n28:06-29:04  Clipping and cutting\n29:04-29:26  Calot triangle dissection\n29:26-30:23  Gallbladder dissection\n30:23-30:56  Calot triangle dissection\n30:56-42:34  Gallbladder dissection\n42:34-43:09  Cleaning and coagulation\n43:09-43:55  Gallbladder dissection\n43:55-46:33  Cleaning and coagulation\n46:33-49:44  Gallbladder packaging\n49:44-50:03  Gallbladder retraction\n50:03-50:26  Preparation\n50:26-50:51  Gallbladder packaging\n50:51-51:43  Gallbladder retraction",
+ "input_hash": "79c6366c078c710d",
+ "premise": "00:00-23:26  Calot triangle dissection\n23:26-25:07  Clipping and cutting\n25:07-26:04  Calot triangle dissection\n26:04-27:26  Clipping and cutting\n27:26-44:22  Gallbladder dissection\n44:22-46:28  Cleaning and coagulation\n46:28-47:02  Gallbladder retraction\n47:02-49:13  Gallbladder packaging\n49:13-51:43  Gallbladder retraction",
  "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
  "threshold": 0.5,
  "units": [
   {
    "line": 4,
-   "text": "Preparation (00:00 - 00:58)",
-   "score": 0.9837
+   "text": "Calot Triangle Dissection (00:00 - 23:26)",
+   "score": 0.9474
   },
   {
    "line": 5,
-   "text": "Insertion of trocars and placement of the laparoscope.",
-   "score": 0.0138
+   "text": "The surgeon carefully isolates the gallbladder from the surrounding structures, including the liver and the cystic duct and artery.",
+   "score": 0.0037
   },
   {
-   "line": 6,
-   "text": "Identification and marking of the gallbladder.",
-   "score": 0.1057
+   "line": 5,
+   "text": "The dissection is performed meticulously to avoid injury to the surrounding tissues and major blood vessels.",
+   "score": 0.0097
   },
   {
    "line": 7,
-   "text": "Preparation of the surgical field.",
-   "score": 0.4564
+   "text": "Clipping and Cutting (23:26 - 25:07)",
+   "score": 0.957
   },
   {
-   "line": 9,
-   "text": "Gallbladder Packaging (00:58 - 02:09)",
-   "score": 0.9236
+   "line": 8,
+   "text": "The cystic duct and artery are clipped and divided to ensure a secure ligation and prevent any potential bleeding.",
+   "score": 0.0163
   },
   {
    "line": 10,
-   "text": "Placement of the gallbladder into a retrieval bag.",
-   "score": 0.1311
+   "text": "Calot Triangle Dissection (25:07 - 26:04)",
+   "score": 0.9263
   },
   {
    "line": 11,
-   "text": "Ensuring the gallbladder is securely packed and ready for removal.",
-   "score": 0.1993
+   "text": "The surgeon continues the dissection to ensure complete separation of the gallbladder from the liver bed, including the hepatic bed and the surrounding structures.",
+   "score": 0.0372
   },
   {
    "line": 13,
-   "text": "Calot Triangle Dissection (02:09 - 02:48)",
-   "score": 0.9344
+   "text": "Clipping and Cutting (26:04 - 27:26)",
+   "score": 0.9622
   },
   {
    "line": 14,
-   "text": "Identification and dissection of the Calot triangle.",
-   "score": 0.8733
+   "text": "The remaining attachments of the gallbladder to the liver and the surrounding structures are clipped and divided to ensure a clean dissection and to prevent any potential bleeding.",
+   "score": 0.1191
   },
   {
-   "line": 15,
-   "text": "Careful dissection of the gallbladder from the liver bed.",
-   "score": 0.0337
+   "line": 16,
+   "text": "Gallbladder Dissection (27:26 - 44:22)",
+   "score": 0.9277
   },
   {
    "line": 17,
-   "text": "Gallbladder Packaging (02:48 - 03:21)",
-   "score": 0.9324
+   "text": "The gallbladder is completely dissected from the surrounding structures, including the liver bed and the hepatic bed.",
+   "score": 0.0131
   },
   {
-   "line": 18,
-   "text": "Continued packing of the gallbladder into the retrieval bag.",
-   "score": 0.1229
+   "line": 17,
+   "text": "The surgeon ensures that all attachments are completely divided to prevent any potential bleeding or injury to the surrounding tissues.",
+   "score": 0.0253
   },
   {
    "line": 19,
-   "text": "Ensuring all tissue is securely packed and ready for removal.",
-   "score": 0.0383
+   "text": "Cleaning and Coagulation (44:22 - 46:28)",
+   "score": 0.9624
   },
   {
-   "line": 21,
-   "text": "Preparation (03:21 - 04:26)",
-   "score": 0.9537
+   "line": 20,
+   "text": "The area is cleaned and any remaining bleeding points are coagulated to ensure a clean and safe surgical field.",
+   "score": 0.0694
   },
   {
    "line": 22,
-   "text": "Preparation of the surgical site for the next phase.",
-   "score": 0.0651
+   "text": "Gallbladder Retraction (46:28 - 47:02)",
+   "score": 0.9296
   },
   {
    "line": 23,
-   "text": "Ensuring all instruments and equipment are ready for the next step.",
-   "score": 0.0306
+   "text": "The gallbladder is retracted to ensure a clear view of the surgical field and to prevent any potential injury to the surrounding tissues.",
+   "score": 0.0036
   },
   {
    "line": 25,
-   "text": "Calot Triangle Dissection (04:26 - 25:59)",
-   "score": 0.9351
+   "text": "Gallbladder Packaging (47:02 - 49:13)",
+   "score": 0.7396
   },
   {
    "line": 26,
-   "text": "Continued dissection of the Calot triangle.",
-   "score": 0.5633
+   "text": "The gallbladder is carefully packaged in a sterile bag to prevent any contamination and to ensure a safe and clean removal from the body.",
+   "score": 0.049
   },
   {
-   "line": 27,
-   "text": "Identification and separation of the cystic duct and artery from the liver bed.",
-   "score": 0.0296
+   "line": 28,
+   "text": "Gallbladder Retraction (49:13 - 51:43)",
+   "score": 0.8197
   },
   {
    "line": 29,
-   "text": "Clipping and Cutting (25:59 - 27:29)",
-   "score": 0.9634
-  },
-  {
-   "line": 30,
-   "text": "Placement of clips on the cystic duct and artery.",
-   "score": 0.0669
-  },
-  {
-   "line": 31,
-   "text": "Cutting of the cystic duct and artery.",
-   "score": 0.07
+   "text": "The gallbladder is retracted to ensure a clear view of the surgical field and to prevent any potential injury to the surrounding tissues.",
+   "score": 0.0036
   },
   {
    "line": 33,
-   "text": "Calot Triangle Dissection (27:29 - 28:06)",
-   "score": 0.8929
+   "text": "Endoscopic instruments: Laparoscopic trocars, laparoscopic scissors, laparoscopic forceps, laparoscopic clips, and a laparoscopic stapler.",
+   "score": 0.0041
   },
   {
    "line": 34,
-   "text": "Continued dissection of the Calot triangle.",
-   "score": 0.5633
+   "text": "Surgical instruments: Hemostatic forceps, hemostatic clips, and a hemostatic scalpel.",
+   "score": 0.0091
   },
   {
    "line": 35,
-   "text": "Identification and separation of the cystic duct and artery from the liver bed.",
-   "score": 0.0296
+   "text": "Surgical sutures: Absorbable sutures for ligating the cystic duct and artery.",
+   "score": 0.0075
   },
   {
-   "line": 37,
-   "text": "Clipping and Cutting (28:06 - 29:04)",
-   "score": 0.9528
+   "line": 36,
+   "text": "Surgical bags: Sterile bags for packaging the gallbladder.",
+   "score": 0.0291
   },
   {
-   "line": 38,
-   "text": "Placement of clips on the cystic duct and artery.",
-   "score": 0.0669
-  },
-  {
-   "line": 39,
-   "text": "Cutting of the cystic duct and artery.",
-   "score": 0.07
+   "line": 40,
+   "text": "The gallbladder was found to be inflamed and distended, with visible stones and sludge within the lumen.",
+   "score": 0.0066
   },
   {
    "line": 41,
-   "text": "Calot Triangle Dissection (29:04 - 29:26)",
-   "score": 0.4254
+   "text": "The cystic duct and artery were clearly visible and were found to be patent and without any visible anastomotic sites.",
+   "score": 0.0042
   },
   {
    "line": 42,
-   "text": "Continued dissection of the Calot triangle.",
-   "score": 0.5633
-  },
-  {
-   "line": 43,
-   "text": "Identification and separation of the cystic duct and artery from the liver bed.",
-   "score": 0.0296
-  },
-  {
-   "line": 45,
-   "text": "Gallbladder Dissection (29:26 - 30:23)",
-   "score": 0.8872
+   "text": "The liver bed and the hepatic bed were found to be intact and without any visible signs of injury or bleeding.",
+   "score": 0.0142
   },
   {
    "line": 46,
-   "text": "Dissection of the gallbladder from the liver bed.",
-   "score": 0.0271
-  },
-  {
-   "line": 47,
-   "text": "Careful separation of the gallbladder from the surrounding structures.",
-   "score": 0.0928
-  },
-  {
-   "line": 49,
-   "text": "Calot Triangle Dissection (30:23 - 30:56)",
-   "score": 0.9079
+   "text": "The estimated blood loss during the procedure was minimal, approximately 50 mL.",
+   "score": 0.0204
   },
   {
    "line": 50,
-   "text": "Continued dissection of the Calot triangle.",
-   "score": 0.5633
+   "text": "There were no significant complications observed during the procedure.",
+   "score": 0.0344
   },
   {
-   "line": 51,
-   "text": "Identification and separation of the cystic duct and artery from the liver bed.",
-   "score": 0.0296
-  },
-  {
-   "line": 53,
-   "text": "Gallbladder Dissection (30:56 - 42:34)",
-   "score": 0.9445
+   "line": 50,
+   "text": "The dissection was performed without any major bleeding or injury to the surrounding tissues.",
+   "score": 0.0811
   },
   {
    "line": 54,
-   "text": "Continued dissection of the gallbladder from the liver bed.",
-   "score": 0.0346
+   "text": "The gallbladder was successfully removed and packaged in a sterile bag.",
+   "score": 0.071
   },
   {
-   "line": 55,
-   "text": "Careful separation of the gallbladder from the surrounding structures.",
-   "score": 0.0928
-  },
-  {
-   "line": 57,
-   "text": "Cleaning and Coagulation (42:34 - 43:09)",
-   "score": 0.9502
-  },
-  {
-   "line": 58,
-   "text": "Cleaning of the surgical site.",
-   "score": 0.3498
-  },
-  {
-   "line": 59,
-   "text": "Coagulation of any remaining bleeding points.",
-   "score": 0.0423
-  },
-  {
-   "line": 61,
-   "text": "Gallbladder Dissection (43:09 - 43:55)",
-   "score": 0.8078
-  },
-  {
-   "line": 62,
-   "text": "Continued dissection of the gallbladder from the liver bed.",
-   "score": 0.0346
-  },
-  {
-   "line": 63,
-   "text": "Careful separation of the gallbladder from the surrounding structures.",
-   "score": 0.0928
-  },
-  {
-   "line": 65,
-   "text": "Cleaning and Coagulation (43:55 - 46:33)",
-   "score": 0.9527
-  },
-  {
-   "line": 66,
-   "text": "Cleaning of the surgical site.",
-   "score": 0.3498
-  },
-  {
-   "line": 67,
-   "text": "Coagulation of any remaining bleeding points.",
-   "score": 0.0423
-  },
-  {
-   "line": 69,
-   "text": "Gallbladder Packaging (46:33 - 49:44)",
-   "score": 0.9018
-  },
-  {
-   "line": 70,
-   "text": "Placement of the gallbladder into a retrieval bag.",
-   "score": 0.1311
-  },
-  {
-   "line": 71,
-   "text": "Ensuring the gallbladder is securely packed and ready for removal.",
-   "score": 0.1993
-  },
-  {
-   "line": 73,
-   "text": "Gallbladder Retraction (49:44 - 50:03)",
-   "score": 0.8872
-  },
-  {
-   "line": 74,
-   "text": "Retraction of the gallbladder to ensure a clear view of the surgical site.",
-   "score": 0.0043
-  },
-  {
-   "line": 76,
-   "text": "Preparation (50:03 - 50:26)",
-   "score": 0.8114
-  },
-  {
-   "line": 77,
-   "text": "Preparation of the surgical site for the next phase.",
-   "score": 0.0651
-  },
-  {
-   "line": 78,
-   "text": "Ensuring all instruments and equipment are ready for the next step.",
-   "score": 0.0306
-  },
-  {
-   "line": 80,
-   "text": "Gallbladder Packaging (50:26 - 50:51)",
-   "score": 0.78
-  },
-  {
-   "line": 81,
-   "text": "Continued packing of the gallbladder into the retrieval bag.",
-   "score": 0.1229
-  },
-  {
-   "line": 82,
-   "text": "Ensuring all tissue is securely packed and ready for removal.",
-   "score": 0.0383
-  },
-  {
-   "line": 84,
-   "text": "Gallbladder Retraction (50:51 - 51:43)",
-   "score": 0.4969
-  },
-  {
-   "line": 85,
-   "text": "Retraction of the gallbladder to ensure a clear view of the surgical site.",
-   "score": 0.0043
-  },
-  {
-   "line": 88,
-   "text": "Laparoscopic trocars",
-   "score": 0.0084
-  },
-  {
-   "line": 89,
-   "text": "Laparoscope",
-   "score": 0.0158
-  },
-  {
-   "line": 90,
-   "text": "Bipolar forceps",
-   "score": 0.011
-  },
-  {
-   "line": 91,
-   "text": "Clips",
-   "score": 0.8569
-  },
-  {
-   "line": 92,
-   "text": "Suction device",
-   "score": 0.4824
-  },
-  {
-   "line": 93,
-   "text": "Retrieval bag",
-   "score": 0.2554
-  },
-  {
-   "line": 94,
-   "text": "Bipolar cautery",
-   "score": 0.028
-  },
-  {
-   "line": 95,
-   "text": "Scissors",
-   "score": 0.2535
-  },
-  {
-   "line": 96,
-   "text": "Forceps",
-   "score": 0.0267
-  },
-  {
-   "line": 97,
-   "text": "Clips",
-   "score": 0.8569
-  },
-  {
-   "line": 98,
-   "text": "Suction device",
-   "score": 0.4824
-  },
-  {
-   "line": 101,
-   "text": "The gallbladder was found to be inflamed and adherent to the liver bed.",
-   "score": 0.0046
-  },
-  {
-   "line": 102,
-   "text": "There were no significant adhesions or other pathologies noted in the surrounding structures.",
-   "score": 0.006
-  },
-  {
-   "line": 103,
-   "text": "The cystic duct and artery were clearly identified and dissected without any complications.",
-   "score": 0.0074
+   "line": 54,
+   "text": "The specimen was sent for histopathological examination to confirm the diagnosis and to rule out any potential malignancies.",
+   "score": 0.0038
   }
  ],
- "seconds": 4.48
+ "seconds": 1.36
 }

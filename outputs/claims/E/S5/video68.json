@@ -1,40 +1,28 @@
 {
  "note_file": "E/S5/video68.json",
- "input_hash": "d515f07c21b72d1a",
+ "input_hash": "1a85ffa335e31b0c",
  "extractor_version": "x2",
  "claims": {
   "steps": [
    {
     "step": "Preparation",
-    "quote": "Preparation (00:00 - 01:56)"
+    "quote": "Preparation (00:00 - 01:47)"
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "Calot Triangle Dissection (01:56 - 11:22)"
+    "quote": "Calot Triangle Dissection (01:47 - 15:22)"
    },
    {
-    "step": "Calot triangle dissection",
-    "quote": "Calot Triangle Dissection (12:37 - 14:30)"
+    "step": "Clipping and cutting",
+    "quote": "Clipping and Cutting (15:22 - 18:12)"
    },
    {
-    "step": "Gallbladder dissection",
-    "quote": "Gallbladder Dissection (14:30 - 15:14)"
+    "step": "Gallbladder packaging",
+    "quote": "Gallbladder Packaging (26:42 - 28:13)"
    },
    {
-    "step": "Gallbladder dissection",
-    "quote": "Gallbladder Dissection (18:25 - 26:44)"
-   },
-   {
-    "step": "Gallbladder retraction",
-    "quote": "Gallbladder Retraction (30:25 - 30:51)"
-   },
-   {
-    "step": "Preparation",
-    "quote": "Preparation (30:51 - 31:11)"
-   },
-   {
-    "step": "Gallbladder retraction",
-    "quote": "Gallbladder Retraction (31:11 - 32:52)"
+    "step": "other",
+    "quote": ""
    }
   ],
   "clipping": {
@@ -43,32 +31,8 @@
   },
   "tools": [
    {
-    "said": "grasper",
-    "name": "grasper"
-   },
-   {
-    "said": "bipolar",
-    "name": "bipolar"
-   },
-   {
-    "said": "hook",
-    "name": "hook"
-   },
-   {
-    "said": "scissors",
-    "name": "scissors"
-   },
-   {
-    "said": "clipper",
-    "name": "clipper"
-   },
-   {
-    "said": "irrigator",
-    "name": "irrigator"
-   },
-   {
-    "said": "specimen bag",
-    "name": "specimen bag"
+    "said": "instruments",
+    "name": "other"
    }
   ],
   "unobservable": {
@@ -84,11 +48,11 @@
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (00:00 - 01:56)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot Triangle Dissection (01:56 - 11:22)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot Triangle Dissection (12:37 - 14:30)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Gallbladder Dissection (14:30 - 15:14)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Gallbladder Dissection (18:25 - 26:44)\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Gallbladder Retraction (30:25 - 30:51)\"},\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (30:51 - 31:11)\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Gallbladder Retraction (31:11 - 32:52)\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar\", \"name\": \"bipolar\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clipper\", \"name\": \"clipper\"},\n    {\"said\": \"irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Estimated Blood Loss\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
-   "prompt_tokens": 589,
-   "generation_tokens": 439,
-   "seconds": 17.77,
-   "peak_memory_gb": 5.24,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (00:00 - 01:47)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot Triangle Dissection (01:47 - 15:22)\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Clipping and Cutting (15:22 - 18:12)\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Gallbladder Packaging (26:42 - 28:13)\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"instruments\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Estimated Blood Loss\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 511,
+   "generation_tokens": 230,
+   "seconds": 9.17,
+   "peak_memory_gb": 5.06,
    "hit_cap": false
   }
  ]

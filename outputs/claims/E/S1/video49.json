@@ -1,34 +1,50 @@
 {
  "note_file": "E/S1/video49.json",
- "input_hash": "e196e58d14d48e82",
+ "input_hash": "6b9b5d80a161f191",
  "extractor_version": "x2",
  "claims": {
   "steps": [
    {
     "step": "Preparation",
-    "quote": "The gallbladder is identified and dissected. Forceps and scissors are used to remove the gallbladder"
+    "quote": "The gallbladder is identified and dissected from the abdominal cavity."
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "The gallbladder is dissected and removed. Surgical scissors and forceps are used"
+    "quote": "The gallbladder is identified and dissected from the abdominal cavity."
    },
    {
     "step": "Clipping and cutting",
-    "quote": "The gallbladder is irrigated and dissected. Forceps and surgical scissors are used"
+    "quote": "The gallbladder is clamped and cut."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is clamped and cut."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged in a specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgical site is cleaned and coagulated."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted."
+   },
+   {
+    "step": "other",
+    "quote": "The specific instruments and actions are not discernible."
    }
   ],
   "clipping": {
-   "claim": "silent",
-   "quote": ""
+   "claim": "done",
+   "quote": "The gallbladder is clamped and cut."
   },
   "tools": [
    {
     "said": "forceps",
     "name": "grasper"
-   },
-   {
-    "said": "scissors",
-    "name": "scissors"
    },
    {
     "said": "surgical scissors",
@@ -47,16 +63,16 @@
     "name": "specimen bag"
    },
    {
-    "said": "Versaseal device",
-    "name": "other"
+    "said": "irrigator",
+    "name": "irrigator"
    },
    {
-    "said": "Trocar",
+    "said": "suction device",
     "name": "other"
    }
   ],
   "unobservable": {
-   "blood_loss": "minimal",
+   "blood_loss": "not specified",
    "insufflation_pressure": "missing",
    "patient_position": "missing",
    "trocar_sites": "missing",
@@ -68,11 +84,11 @@
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is identified and dissected. Forceps and scissors are used to remove the gallbladder\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is dissected and removed. Surgical scissors and forceps are used\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The gallbladder is irrigated and dissected. Forceps and surgical scissors are used\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Versaseal device\", \"name\": \"other\"},\n    {\"said\": \"Trocar\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
-   "prompt_tokens": 687,
-   "generation_tokens": 319,
-   "seconds": 11.96,
-   "peak_memory_gb": 5.4,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is identified and dissected from the abdominal cavity.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is identified and dissected from the abdominal cavity.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is clamped and cut.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is clamped and cut.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged in a specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgical site is cleaned and coagulated.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted.\"},\n    {\"step\": \"other\", \"quote\": \"The specific instruments and actions are not discernible.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder is clamped and cut.\"},\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"suction device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not specified\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 807,
+   "generation_tokens": 418,
+   "seconds": 15.78,
+   "peak_memory_gb": 5.32,
    "hit_cap": false
   }
  ]

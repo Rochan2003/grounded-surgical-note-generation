@@ -1,91 +1,83 @@
 {
  "note_file": "E/S3/video47.json",
- "input_hash": "cf6d12242379a28a",
+ "input_hash": "aad5d3d69cae8ed0",
  "extractor_version": "x2",
  "claims": {
   "steps": [
    {
     "step": "Preparation",
-    "quote": "The surgeon prepares the surgical site and instruments."
+    "quote": "The surgeon prepares the patient and sets up the laparoscopic instruments and camera."
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "The surgeon carefully separates the structures within the Calot triangle, including the cystic duct and artery."
-   },
-   {
-    "step": "Gallbladder packaging",
-    "quote": "The gallbladder is packaged and secured for removal."
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": "The surgeon continues to dissect the Calot triangle, ensuring all structures are properly separated."
+    "quote": "The surgeon carefully separates the structures within the Calot triangle, including the cystic duct and artery, to ensure a safe dissection."
    },
    {
     "step": "Clipping and cutting",
-    "quote": "The cystic duct and artery are clipped and cut."
+    "quote": "The cystic duct and artery are clipped and cut to isolate the gallbladder."
    },
    {
     "step": "Gallbladder dissection",
-    "quote": "The gallbladder is further dissected from the surrounding structures."
+    "quote": "The surgeon carefully detaches the gallbladder from the surrounding structures, ensuring no damage to the surrounding tissues."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Additional clips and cuts are made to ensure the gallbladder is completely isolated."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon continues to dissect the gallbladder, ensuring all attachments are removed."
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "The gallbladder is packaged and secured for removal."
+    "quote": "The gallbladder is placed into a sterile bag for removal."
    },
    {
     "step": "Cleaning and coagulation",
-    "quote": "The surgical site is cleaned and any remaining bleeding points are coagulated."
-   },
-   {
-    "step": "Gallbladder packaging",
-    "quote": "The gallbladder is packaged and secured for removal."
+    "quote": "The surgeon cleans the area and coagulates any remaining bleeding points."
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "The gallbladder is retracted to ensure a clear view of the surgical site."
+    "quote": "The gallbladder is retracted to ensure all structures are clear and no tissue is left behind."
    }
   ],
   "clipping": {
    "claim": "done",
-   "quote": "The cystic duct and artery are clipped and cut."
+   "quote": "The cystic duct and artery are clipped and cut to isolate the gallbladder."
   },
   "tools": [
    {
-    "said": "surgical scissors",
+    "said": "laparoscopic scissors",
     "name": "scissors"
-   },
-   {
-    "said": "surgical clamps",
-    "name": "clipper"
-   },
-   {
-    "said": "bipolar forceps",
-    "name": "bipolar"
-   },
-   {
-    "said": "gallbladder forceps",
-    "name": "grasper"
-   },
-   {
-    "said": "suction device",
-    "name": "irrigator"
-   },
-   {
-    "said": "lighting device",
-    "name": "other"
    },
    {
     "said": "forceps",
     "name": "grasper"
    },
    {
-    "said": "Karl Storz Instruments",
+    "said": "clamps",
+    "name": "grasper"
+   },
+   {
+    "said": "Surgical Clips",
+    "name": "clipper"
+   },
+   {
+    "said": "Surgical Suction",
+    "name": "other"
+   },
+   {
+    "said": "Sterile Gloves and Gown",
+    "name": "other"
+   },
+   {
+    "said": "Sterile Field",
     "name": "other"
    }
   ],
   "unobservable": {
-   "blood_loss": "minimal, approximately 50 mL",
-   "insufflation_pressure": "not visible",
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
    "patient_position": "missing",
    "trocar_sites": "missing",
    "anesthesia": "missing",
@@ -93,14 +85,14 @@
   }
  },
  "ok": true,
- "repeated_lines_dropped": 1,
+ "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the surgical site and instruments.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully separates the structures within the Calot triangle, including the cystic duct and artery.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged and secured for removal.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon continues to dissect the Calot triangle, ensuring all structures are properly separated.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery are clipped and cut.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is further dissected from the surrounding structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged and secured for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgical site is cleaned and any remaining bleeding points are coagulated.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged and secured for removal.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure a clear view of the surgical site.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The cystic duct and artery are clipped and cut.\"},\n  \"tools\": [\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"surgical clamps\", \"name\": \"clipper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"gallbladder forceps\", \"name\": \"grasper\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"lighting device\", \"name\": \"other\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Karl Storz Instruments\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
-   "prompt_tokens": 993,
-   "generation_tokens": 527,
-   "seconds": 20.7,
-   "peak_memory_gb": 5.4,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments and camera.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully separates the structures within the Calot triangle, including the cystic duct and artery, to ensure a safe dissection.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The cystic duct and artery are clipped and cut to isolate the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon carefully detaches the gallbladder from the surrounding structures, ensuring no damage to the surrounding tissues.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Additional clips and cuts are made to ensure the gallbladder is completely isolated.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon continues to dissect the gallbladder, ensuring all attachments are removed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile bag for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon cleans the area and coagulates any remaining bleeding points.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure all structures are clear and no tissue is left behind.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery are clipped and cut to isolate the gallbladder.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clamps\", \"name\": \"grasper\"},\n    {\"said\": \"Surgical Clips\", \"name\": \"clipper\"},\n    {\"said\": \"Surgical Suction\", \"name\": \"other\"},\n    {\"said\": \"Sterile Gloves and Gown\", \"name\": \"other\"},\n    {\"said\": \"Sterile Field\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 948,
+   "generation_tokens": 521,
+   "seconds": 20.62,
+   "peak_memory_gb": 5.33,
    "hit_cap": false
   }
  ]

@@ -1,6 +1,6 @@
 {
  "note_file": "E/S2/video42.json",
- "input_hash": "4c3fbb17946d91bb",
+ "input_hash": "16bcf21d16ed5cf3",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -14,105 +14,77 @@
    },
    {
     "step": "Clipping and cutting",
-    "quote": "The gallbladder is being dissected and the cystic artery is being clipped and cut."
+    "quote": "The cystic artery is being clipped and cut."
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "The gallbladder is being dissected and the cystic duct is being clamped and cut."
+    "quote": "The gallbladder is being dissected and the area around it is being coagulated."
    },
    {
     "step": "Clipping and cutting",
-    "quote": "The gallbladder is being dissected and the cystic artery is being clipped and cut."
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": ""
+    "quote": "The cystic duct and artery are being clipped and cut."
    },
    {
     "step": "Gallbladder dissection",
-    "quote": "The surgeon is using a cautery device to coagulate and cut the gallbladder."
+    "quote": "The gallbladder is being dissected and retracted."
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "The gallbladder is being packaged."
-   },
-   {
-    "step": "Gallbladder dissection",
-    "quote": ""
-   },
-   {
-    "step": "Gallbladder packaging",
-    "quote": "The gallbladder is being packaged."
-   },
-   {
-    "step": "Gallbladder dissection",
-    "quote": ""
-   },
-   {
-    "step": "Gallbladder packaging",
-    "quote": "The surgeon is retracting the gallbladder with a retractor."
+    "quote": "The gallbladder is being dissected and retracted."
    },
    {
     "step": "Cleaning and coagulation",
-    "quote": "The gallbladder is being retracted and the area around it is being dissected."
+    "quote": "The gallbladder is being dissected from the liver."
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "The surgeon uses a grasper to retract the gallbladder and a hook to dissect the gallbladder from the liver."
-   },
-   {
-    "step": "other",
-    "quote": ""
+    "quote": "The gallbladder and a hook to dissect the gallbladder from the liver."
    }
   ],
   "clipping": {
    "claim": "done",
-   "quote": "The cystic duct and artery were clamped and cut."
+   "quote": "The cystic duct and artery were clearly visualized and ligated."
   },
   "tools": [
    {
-    "said": "Forceps",
+    "said": "forceps",
     "name": "grasper"
    },
    {
-    "said": "Scissors",
+    "said": "scissors",
     "name": "grasper"
    },
    {
-    "said": "Cautery device",
-    "name": "bipolar"
-   },
-   {
-    "said": "Retractor",
+    "said": "grasper",
     "name": "grasper"
    },
    {
-    "said": "Grasper",
+    "said": "hook",
     "name": "grasper"
    },
    {
-    "said": "Hook",
-    "name": "hook"
+    "said": "clip applicator",
+    "name": "clipper"
    }
   ],
   "unobservable": {
-   "blood_loss": "minimal",
+   "blood_loss": "minimal, approximately 50 mL",
    "insufflation_pressure": "not visible",
-   "patient_position": "missing",
-   "trocar_sites": "missing",
-   "anesthesia": "missing",
-   "pathology": "missing"
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "sent for histopathological examination"
   }
  },
  "ok": true,
- "repeated_lines_dropped": 3,
+ "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder and surrounding structures are visualized.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is being dissected and the cystic artery is being clipped and cut.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is being dissected and the cystic artery is being clipped and cut.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon is using a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being packaged.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being packaged.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon is retracting the gallbladder with a retractor.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being retracted and the area around it is being dissected.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon uses a grasper to retract the gallbladder and a hook to dissect the gallbladder from the liver.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were clamped and cut.\"\n  },\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Scissors\", \"name\": \"grasper\"},\n    {\"said\": \"Cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Retractor\", \"name\": \"grasper\"},\n    {\"said\": \"Grasper\", \"name\": \"grasper\"},\n    {\"said\": \"Hook\", \"name\": \"hook\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
-   "prompt_tokens": 1056,
-   "generation_tokens": 602,
-   "seconds": 23.06,
-   "peak_memory_gb": 5.4,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder and surrounding structures are visualized.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The cystic artery is being clipped and cut.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being dissected and the area around it is being coagulated.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The cystic duct and artery are being clipped and cut.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being dissected from the liver.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder and a hook to dissect the gallbladder from the liver.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were clearly visualized and ligated.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"grasper\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"grasper\"},\n    {\"said\": \"clip applicator\", \"name\": \"clipper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 921,
+   "generation_tokens": 457,
+   "seconds": 17.4,
+   "peak_memory_gb": 5.33,
    "hit_cap": false
   }
  ]

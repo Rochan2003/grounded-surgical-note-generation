@@ -1,98 +1,82 @@
 {
  "note_file": "E/S0/video79.json",
- "input_hash": "96d9181a48ed602b",
+ "input_hash": "c9c62de4e0786eae",
  "extractor_version": "x2",
  "claims": {
   "steps": [
    {
     "step": "Preparation",
-    "quote": "The surgeon begins by dissecting the Calot triangle"
+    "quote": "Insertion of trocars and establishment of pneumoperitoneum."
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "The surgeon begins by dissecting the Calot triangle"
+    "quote": "Identification and dissection of the cystic artery and cystic duct."
    },
    {
     "step": "Gallbladder dissection",
-    "quote": "The gallbladder is carefully dissected from its attachments"
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": "The surgeon continues to dissect the Calot triangle"
+    "quote": "Continued dissection of the gallbladder from the liver bed."
    },
    {
     "step": "Clipping and cutting",
-    "quote": "The gallbladder is clamped and cut at the base"
-   },
-   {
-    "step": "Gallbladder packaging",
-    "quote": "The gallbladder is packaged and secured"
+    "quote": "Placement of clips at the base of the gallbladder."
    },
    {
     "step": "Gallbladder dissection",
-    "quote": "The gallbladder is further dissected from the surrounding structures"
+    "quote": "Continued dissection of the gallbladder from the liver bed."
    },
    {
     "step": "Cleaning and coagulation",
-    "quote": "The area is cleaned and any remaining bleeding points are coagulated"
-   },
-   {
-    "step": "Gallbladder dissection",
-    "quote": "The gallbladder is further dissected, ensuring that all structures are completely separated"
-   },
-   {
-    "step": "Cleaning and coagulation",
-    "quote": "The area is cleaned and any remaining bleeding points are coagulated"
+    "quote": "Removal of any remaining tissue and debris."
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "The gallbladder is packaged and secured"
+    "quote": "Placement of the gallbladder into a specimen bag."
    },
    {
     "step": "Cleaning and coagulation",
-    "quote": "The area is cleaned and any remaining bleeding points are coagulated"
+    "quote": "Removal of any remaining tissue and debris."
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "The gallbladder is retracted to ensure that the area is clear"
+    "quote": "Retraction of the gallbladder to ensure a clear view of the surgical field."
    }
   ],
   "clipping": {
    "claim": "done",
-   "quote": "The gallbladder is clamped and cut at the base"
+   "quote": "The cystic artery and duct were clearly identified and ligated."
   },
   "tools": [
    {
-    "said": "Laparoscopic scissors",
+    "said": "Laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors and forceps",
     "name": "scissors"
    },
    {
-    "said": "forceps",
-    "name": "grasper"
+    "said": "Clips and clip applier",
+    "name": "clipper"
    },
    {
-    "said": "clamps",
-    "name": "clipper"
+    "said": "Bipolar forceps and coagulation device",
+    "name": "bipolar"
    },
    {
     "said": "Specimen bag",
     "name": "specimen bag"
    },
    {
-    "said": "Coagulation device",
-    "name": "bipolar"
-   },
-   {
-    "said": "Lighting and camera",
+    "said": "Laparoscopic camera and monitor",
     "name": "other"
    }
   ],
   "unobservable": {
-   "blood_loss": "minimal, approximately 50 mL",
+   "blood_loss": "50 mL",
    "insufflation_pressure": "not visible",
-   "patient_position": "not visible",
-   "trocar_sites": "not visible",
-   "anesthesia": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
    "pathology": "sent for histopathological examination"
   }
  },
@@ -100,11 +84,11 @@
  "repeated_lines_dropped": 1,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon begins by dissecting the Calot triangle\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon begins by dissecting the Calot triangle\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is carefully dissected from its attachments\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon continues to dissect the Calot triangle\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is clamped and cut at the base\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged and secured\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is further dissected from the surrounding structures\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area is cleaned and any remaining bleeding points are coagulated\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is further dissected, ensuring that all structures are completely separated\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area is cleaned and any remaining bleeding points are coagulated\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged and secured\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area is cleaned and any remaining bleeding points are coagulated\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure that the area is clear\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is clamped and cut at the base\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clamps\", \"name\": \"clipper\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Coagulation device\", \"name\": \"bipolar\"},\n    {\"said\": \"Lighting and camera\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
-   "prompt_tokens": 1205,
-   "generation_tokens": 579,
-   "seconds": 22.24,
-   "peak_memory_gb": 5.35,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and establishment of pneumoperitoneum.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Continued dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Placement of clips at the base of the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Continued dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Removal of any remaining tissue and debris.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Placement of the gallbladder into a specimen bag.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Removal of any remaining tissue and debris.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Retraction of the gallbladder to ensure a clear view of the surgical field.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery and duct were clearly identified and ligated.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors and forceps\", \"name\": \"scissors\"},\n    {\"said\": \"Clips and clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"Bipolar forceps and coagulation device\", \"name\": \"bipolar\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Laparoscopic camera and monitor\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1103,
+   "generation_tokens": 485,
+   "seconds": 19.02,
+   "peak_memory_gb": 5.29,
    "hit_cap": false
   }
  ]

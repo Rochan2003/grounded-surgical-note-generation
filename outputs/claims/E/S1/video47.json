@@ -1,65 +1,49 @@
 {
  "note_file": "E/S1/video47.json",
- "input_hash": "892b949abe81f608",
+ "input_hash": "57d218b4b83ff17d",
  "extractor_version": "x2",
  "claims": {
   "steps": [
    {
     "step": "Preparation",
-    "quote": "Surgical scissors and forceps are used to dissect and remove the gallbladder (F2)"
+    "quote": ""
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "Karl Storz instrument in use, possibly for dissecting or grasping tissue (F3)"
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": "surgical scissors and forceps used to dissect and remove the gallbladder (F4)"
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": "sponge and forceps used to clean and manipulate the gallbladder tissue (F5)"
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": "forceps used to grasp and possibly dissect the gallbladder from the liver (F6)"
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": "bipolar and scissors used to dissect and remove the gallbladder (F7)"
+    "quote": "Surgical scissors and forceps are used to dissect and remove the gallbladder"
    },
    {
     "step": "Clipping and cutting",
-    "quote": "Bipolar forceps, scissors, and grasper used to dissect and remove the gallbladder (F8)"
+    "quote": "Bipolar and scissors are visible. They are being used to dissect and remove the gallbladder"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder"
    },
    {
     "step": "Gallbladder dissection",
-    "quote": "Bipolar forceps, scissors, and specimen bag used to dissect and remove the gallbladder (F14)"
+    "quote": "Bipolar forceps, scissors, and specimen bag. Tissue being dissected and removed"
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "Grasper and hook used to handle the gallbladder tissue (F20, F21)"
-   },
-   {
-    "step": "Gallbladder packaging",
-    "quote": "specimen bag used to contain the gallbladder (F22, F23)"
+    "quote": "The image shows a view of the gallbladder during a laparoscopic cholecystectomy. The tissue being removed is the gallbladder"
    },
    {
     "step": "Cleaning and coagulation",
-    "quote": "Grasper and specimen bag used to handle the gallbladder tissue (F24)"
-   },
-   {
-    "step": "Cleaning and coagulation",
-    "quote": "Bipolar, scissors, and grasper used to remove the gallbladder from the liver (F25, F26, F27)"
+    "quote": "Sponge, forceps, and specimen bag. Removing gallbladder"
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "Bipolar forceps, scissors, and specimen bag used to dissect and remove the gallbladder (F28, F29, F30, F31, F32)"
+    "quote": "Bipolar forceps, scissors, and specimen bag. Tissue being dissected and removed"
+   },
+   {
+    "step": "other",
+    "quote": ""
    }
   ],
   "clipping": {
    "claim": "done",
-   "quote": "Bipolar forceps, scissors, and grasper used to dissect and remove the gallbladder (F8)"
+   "quote": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder"
   },
   "tools": [
    {
@@ -71,10 +55,6 @@
     "name": "grasper"
    },
    {
-    "said": "Karl Storz instrument",
-    "name": "other"
-   },
-   {
     "said": "bipolar forceps",
     "name": "bipolar"
    },
@@ -83,12 +63,12 @@
     "name": "grasper"
    },
    {
-    "said": "hook",
-    "name": "hook"
-   },
-   {
     "said": "specimen bag",
     "name": "specimen bag"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
    },
    {
     "said": "suction device",
@@ -108,11 +88,11 @@
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Surgical scissors and forceps are used to dissect and remove the gallbladder (F2)\"}, \n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Karl Storz instrument in use, possibly for dissecting or grasping tissue (F3)\"}, \n    {\"step\": \"Calot triangle dissection\", \"quote\": \"surgical scissors and forceps used to dissect and remove the gallbladder (F4)\"}, \n    {\"step\": \"Calot triangle dissection\", \"quote\": \"sponge and forceps used to clean and manipulate the gallbladder tissue (F5)\"}, \n    {\"step\": \"Calot triangle dissection\", \"quote\": \"forceps used to grasp and possibly dissect the gallbladder from the liver (F6)\"}, \n    {\"step\": \"Calot triangle dissection\", \"quote\": \"bipolar and scissors used to dissect and remove the gallbladder (F7)\"}, \n    {\"step\": \"Clipping and cutting\", \"quote\": \"Bipolar forceps, scissors, and grasper used to dissect and remove the gallbladder (F8)\"}, \n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Bipolar forceps, scissors, and specimen bag used to dissect and remove the gallbladder (F14)\"}, \n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Grasper and hook used to handle the gallbladder tissue (F20, F21)\"}, \n    {\"step\": \"Gallbladder packaging\", \"quote\": \"specimen bag used to contain the gallbladder (F22, F23)\"}, \n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Grasper and specimen bag used to handle the gallbladder tissue (F24)\"}, \n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Bipolar, scissors, and grasper used to remove the gallbladder from the liver (F25, F26, F27)\"}, \n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Bipolar forceps, scissors, and specimen bag used to dissect and remove the gallbladder (F28, F29, F30, F31, F32)\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Bipolar forceps, scissors, and grasper used to dissect and remove the gallbladder (F8)\"},\n  \"tools\": [\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"}, \n    {\"said\": \"forceps\", \"name\": \"grasper\"}, \n    {\"said\": \"Karl Storz instrument\", \"name\": \"other\"}, \n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"}, \n    {\"said\": \"grasper\", \"name\": \"grasper\"}, \n    {\"said\": \"hook\", \"name\": \"hook\"}, \n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}, \n    {\"said\": \"suction device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
-   "prompt_tokens": 995,
-   "generation_tokens": 749,
-   "seconds": 30.51,
-   "peak_memory_gb": 5.3,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Surgical scissors and forceps are used to dissect and remove the gallbladder\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Bipolar and scissors are visible. They are being used to dissect and remove the gallbladder\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Bipolar forceps, scissors, and specimen bag. Tissue being dissected and removed\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The image shows a view of the gallbladder during a laparoscopic cholecystectomy. The tissue being removed is the gallbladder\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Sponge, forceps, and specimen bag. Removing gallbladder\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Bipolar forceps, scissors, and specimen bag. Tissue being dissected and removed\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder\"\n  },\n  \"tools\": [\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"suction device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 923,
+   "generation_tokens": 502,
+   "seconds": 19.78,
+   "peak_memory_gb": 5.32,
    "hit_cap": false
   }
  ]

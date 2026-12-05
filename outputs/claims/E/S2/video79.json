@@ -1,23 +1,19 @@
 {
  "note_file": "E/S2/video79.json",
- "input_hash": "0935da2d6cd87d69",
+ "input_hash": "e2339b162093e754",
  "extractor_version": "x2",
  "claims": {
   "steps": [
    {
     "step": "Preparation",
-    "quote": ""
+    "quote": "The gallbladder is being dissected and retracted."
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "The gallbladder is being dissected and retracted."
+    "quote": "The gallbladder is being dissected and the cystic duct is being clamped and cut."
    },
    {
     "step": "Gallbladder dissection",
-    "quote": "The gallbladder is being dissected and retracted."
-   },
-   {
-    "step": "Calot triangle dissection",
     "quote": "The gallbladder is being retracted, exposing the liver bed."
    },
    {
@@ -25,37 +21,29 @@
     "quote": "The surgeon uses a forceps to retract the gallbladder and scissors to cut the gallbladder."
    },
    {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being retracted and the area around it is being prepared for dissection."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being dissected and clamped. The gallbladder is being retracted."
+   },
+   {
     "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being retracted and the area around it is being prepared for dissection."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being dissected and clamped. The gallbladder is being retracted."
+   },
+   {
+    "step": "Gallbladder retraction",
     "quote": "The gallbladder is being retracted, exposing the liver bed."
-   },
-   {
-    "step": "Gallbladder dissection",
-    "quote": ""
-   },
-   {
-    "step": "Cleaning and coagulation",
-    "quote": "The gallbladder is being retracted and the area around it is being prepared for dissection."
-   },
-   {
-    "step": "Gallbladder dissection",
-    "quote": ""
-   },
-   {
-    "step": "Cleaning and coagulation",
-    "quote": "The gallbladder is being retracted and the area around it is being prepared for dissection."
-   },
-   {
-    "step": "Gallbladder packaging",
-    "quote": "The gallbladder is being retracted and the area around it is being prepared for dissection."
-   },
-   {
-    "step": "Cleaning and coagulation",
-    "quote": ""
    }
   ],
   "clipping": {
    "claim": "done",
-   "quote": "The image shows a surgical instrument, likely a clip applier, being used to apply clips to the gallbladder."
+   "quote": "The cystic duct and artery were identified and clamped and cut."
   },
   "tools": [
    {
@@ -63,40 +51,36 @@
     "name": "grasper"
    },
    {
-    "said": "scalpel",
-    "name": "other"
-   },
-   {
     "said": "scissors",
     "name": "scissors"
    },
    {
-    "said": "forceps with clips",
+    "said": "clips",
     "name": "clipper"
    },
    {
-    "said": "forceps with scissors",
-    "name": "grasper"
+    "said": "bipolar cautery",
+    "name": "bipolar"
    }
   ],
   "unobservable": {
-   "blood_loss": "not visible",
+   "blood_loss": "Minimal blood loss, approximately 50 mL.",
    "insufflation_pressure": "not visible",
-   "patient_position": "not visible",
-   "trocar_sites": "not visible",
-   "anesthesia": "not visible",
-   "pathology": "not visible"
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
   }
  },
  "ok": true,
- "repeated_lines_dropped": 3,
+ "repeated_lines_dropped": 1,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being retracted, exposing the liver bed.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon uses a forceps to retract the gallbladder and scissors to cut the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being retracted, exposing the liver bed.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being retracted and the area around it is being prepared for dissection.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being retracted and the area around it is being prepared for dissection.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being retracted and the area around it is being prepared for dissection.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The image shows a surgical instrument, likely a clip applier, being used to apply clips to the gallbladder.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scalpel\", \"name\": \"scalpel\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps with clips\", \"name\": \"clipper\"},\n    {\"said\": \"forceps with scissors\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
-   "prompt_tokens": 1308,
-   "generation_tokens": 517,
-   "seconds": 20.08,
-   "peak_memory_gb": 5.4,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is being retracted, exposing the liver bed.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon uses a forceps to retract the gallbladder and scissors to cut the gallbladder.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is being retracted and the area around it is being prepared for dissection.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and clamped. The gallbladder is being retracted.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being retracted and the area around it is being prepared for dissection.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and clamped. The gallbladder is being retracted.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is being retracted, exposing the liver bed.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were identified and clamped and cut.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"bipolar cautery\", \"name\": \"bipolar\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal blood loss, approximately 50 mL.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 893,
+   "generation_tokens": 480,
+   "seconds": 17.97,
+   "peak_memory_gb": 5.33,
    "hit_cap": false
   }
  ]

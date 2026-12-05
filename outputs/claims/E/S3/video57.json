@@ -1,98 +1,102 @@
 {
  "note_file": "E/S3/video57.json",
- "input_hash": "ff65b00b50fcbeb0",
+ "input_hash": "34a59105dd32818c",
  "extractor_version": "x2",
  "claims": {
   "steps": [
    {
     "step": "Preparation",
-    "quote": "The surgeon prepares the patient and the surgical field."
-   },
-   {
-    "step": "Gallbladder packaging",
-    "quote": "The gallbladder is placed into a specimen bag."
-   },
-   {
-    "step": "Preparation",
-    "quote": "The surgeon prepares the surgical instruments and the area around the gallbladder."
+    "quote": "The surgeon prepares the patient and sets up the laparoscopic instruments and camera."
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "The surgeon carefully separates the gallbladder from the surrounding structures, including the liver and the cystic duct and artery."
+    "quote": "The surgeon carefully separates the structures within the Calot triangle, including the cystic duct and artery, to ensure a safe dissection path."
    },
    {
-    "step": "Preparation",
-    "quote": "The surgeon prepares the area for further dissection."
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct and artery are clipped and cut to isolate the gallbladder from the liver."
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "The surgeon continues to dissect the gallbladder from the liver and surrounding structures, ensuring all necessary structures are isolated."
+    "quote": "The surgeon continues to dissect the Calot triangle, ensuring all structures are safely isolated."
    },
    {
     "step": "Clipping and cutting",
-    "quote": "The cystic duct and artery are clipped and cut to ensure a clean separation from the liver."
+    "quote": "The cystic duct and artery are clipped and cut again, confirming the isolation of the gallbladder."
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "The surgeon continues to dissect the gallbladder from the liver and surrounding structures, ensuring all necessary structures are isolated."
-   },
-   {
-    "step": "Clipping and cutting",
-    "quote": "The cystic duct and artery are clipped and cut to ensure a clean separation from the liver."
-   },
-   {
-    "step": "Clipping and cutting",
-    "quote": "The cystic duct and artery are clipped and cut to ensure a clean separation from the liver."
+    "quote": "The surgeon further dissects the Calot triangle, ensuring all structures are safely isolated."
    },
    {
     "step": "Gallbladder dissection",
-    "quote": "The surgeon carefully separates the gallbladder from the surrounding structures, ensuring all necessary structures are isolated."
+    "quote": "The surgeon carefully separates the gallbladder from the liver bed, ensuring all structures are safely isolated."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon continues to dissect the Calot triangle, ensuring all structures are safely isolated."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct and artery are clipped and cut, confirming the isolation of the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon carefully separates the gallbladder from the liver bed, ensuring all structures are safely isolated."
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "The gallbladder is placed into a specimen bag."
+    "quote": "The gallbladder is placed into a sterile specimen bag."
    },
    {
     "step": "Cleaning and coagulation",
-    "quote": "The surgeon cleans the surgical site and coagulates any remaining bleeding points."
+    "quote": "The surgeon cleans the area and coagulates any remaining bleeding points."
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "The gallbladder is placed into a specimen bag."
+    "quote": "The gallbladder is placed into a sterile specimen bag."
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "The gallbladder is retracted to ensure a clear view of the surgical site."
+    "quote": "The gallbladder is retracted to ensure all structures are safely isolated and the area is clean."
    },
    {
-    "step": "Gallbladder packaging",
-    "quote": "The gallbladder is placed into a specimen bag."
+    "step": "other",
+    "quote": ""
    }
   ],
   "clipping": {
    "claim": "done",
-   "quote": "The cystic duct and artery are clipped and cut to ensure a clean separation from the liver."
+   "quote": "The cystic duct and artery are clipped and cut to isolate the gallbladder from the liver."
   },
   "tools": [
    {
-    "said": "Laparoscopic instruments",
+    "said": "laparoscopic camera",
     "name": "other"
    },
    {
-    "said": "Specimen bag",
-    "name": "specimen bag"
-   },
-   {
-    "said": "Clips and forceps",
+    "said": "laparoscopic trocars",
     "name": "other"
    },
    {
-    "said": "Bipolar cautery",
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "laparoscopic cautery",
     "name": "bipolar"
    },
    {
-    "said": "Suction device",
-    "name": "other"
+    "said": "sterile specimen bag",
+    "name": "specimen bag"
    }
   ],
   "unobservable": {
@@ -105,14 +109,14 @@
   }
  },
  "ok": true,
- "repeated_lines_dropped": 4,
+ "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is placed into a specimen bag.\"},\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the surgical instruments and the area around the gallbladder.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully separates the gallbladder from the surrounding structures, including the liver and the cystic duct and artery.\"},\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the area for further dissection.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon continues to dissect the gallbladder from the liver and surrounding structures, ensuring all necessary structures are isolated.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery are clipped and cut to ensure a clean separation from the liver.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon continues to dissect the gallbladder from the liver and surrounding structures, ensuring all necessary structures are isolated.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery are clipped and cut to ensure a clean separation from the liver.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery are clipped and cut to ensure a clean separation from the liver.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon carefully separates the gallbladder from the surrounding structures, ensuring all necessary structures are isolated.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is placed into a specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon cleans the surgical site and coagulates any remaining bleeding points.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is placed into a specimen bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure a clear view of the surgical site.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is placed into a specimen bag.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery are clipped and cut to ensure a clean separation from the liver.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic instruments\", \"name\": \"other\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Clips and forceps\", \"name\": \"other\"},\n    {\"said\": \"Bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"Suction device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
-   "prompt_tokens": 1060,
-   "generation_tokens": 690,
-   "seconds": 26.93,
-   "peak_memory_gb": 5.42,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments and camera.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully separates the structures within the Calot triangle, including the cystic duct and artery, to ensure a safe dissection path.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery are clipped and cut to isolate the gallbladder from the liver.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon continues to dissect the Calot triangle, ensuring all structures are safely isolated.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery are clipped and cut again, confirming the isolation of the gallbladder.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon further dissects the Calot triangle, ensuring all structures are safely isolated.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon carefully separates the gallbladder from the liver bed, ensuring all structures are safely isolated.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon continues to dissect the Calot triangle, ensuring all structures are safely isolated.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery are clipped and cut, confirming the isolation of the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon carefully separates the gallbladder from the liver bed, ensuring all structures are safely isolated.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon cleans the area and coagulates any remaining bleeding points.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure all structures are safely isolated and the area is clean.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery are clipped and cut to isolate the gallbladder from the liver.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic clips\", \"name\": \"clipper\"},\n    {\"said\": \"laparoscopic cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"sterile specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 1082,
+   "generation_tokens": 711,
+   "seconds": 28.1,
+   "peak_memory_gb": 5.33,
    "hit_cap": false
   }
  ]

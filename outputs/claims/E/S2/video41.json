@@ -1,32 +1,40 @@
 {
  "note_file": "E/S2/video41.json",
- "input_hash": "de26af36e67087bd",
+ "input_hash": "ec8f1391d373fce7",
  "extractor_version": "x2",
  "claims": {
   "steps": [
    {
-    "step": "Preparation",
-    "quote": "The surgeon uses a forceps to retract the gallbladder and a cautery device to coagulate the tissue."
-   },
-   {
-    "step": "Gallbladder packaging",
-    "quote": "A surgeon's gloved hand holds a surgical instrument, but it is uncertain what specific step this represents."
-   },
-   {
     "step": "Calot triangle dissection",
-    "quote": "The gallbladder is being retracted by a retractor, exposing the liver and other organs."
+    "quote": "The surgeon uses a scalpel to cut the gallbladder."
    },
    {
-    "step": "Gallbladder packaging",
-    "quote": "The gallbladder is being retracted and the dissection area is being coagulated."
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder."
    },
    {
-    "step": "Preparation",
-    "quote": "The surgeon uses a forceps to grasp the gallbladder and a scalpel to cut it."
-   },
-   {
-    "step": "Calot triangle dissection",
+    "step": "Clipping and cutting",
     "quote": "The gallbladder is being dissected and clamped."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being dissected and clamped."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Clip and suture the gallbladder stump, retraction of the gallbladder."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": ""
+   },
+   {
+    "step": "Preparation",
+    "quote": ""
    }
   ],
   "clipping": {
@@ -35,28 +43,32 @@
   },
   "tools": [
    {
-    "said": "forceps",
-    "name": "grasper"
+    "said": "scalpel",
+    "name": "scissors"
    },
    {
     "said": "cautery device",
     "name": "bipolar"
    },
    {
-    "said": "surgical instrument",
-    "name": "other"
+    "said": "forceps",
+    "name": "grasper"
    },
    {
     "said": "retractor",
     "name": "grasper"
    },
    {
-    "said": "scalpel",
-    "name": "scissors"
+    "said": "suture",
+    "name": "other"
+   },
+   {
+    "said": "packing material",
+    "name": "specimen bag"
    }
   ],
   "unobservable": {
-   "blood_loss": "not visible",
+   "blood_loss": "minimal, approximately 50 mL",
    "insufflation_pressure": "not visible",
    "patient_position": "not visible",
    "trocar_sites": "not visible",
@@ -65,14 +77,14 @@
   }
  },
  "ok": true,
- "repeated_lines_dropped": 48,
+ "repeated_lines_dropped": 2,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses a forceps to retract the gallbladder and a cautery device to coagulate the tissue.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"A surgeon's gloved hand holds a surgical instrument, but it is uncertain what specific step this represents.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being retracted by a retractor, exposing the liver and other organs.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being retracted and the dissection area is being coagulated.\"},\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses a forceps to grasp the gallbladder and a scalpel to cut it.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being dissected and clamped.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is being dissected and clamped.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"surgical instrument\", \"name\": \"other\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"scalpel\", \"name\": \"scissors\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
-   "prompt_tokens": 811,
-   "generation_tokens": 393,
-   "seconds": 14.87,
-   "peak_memory_gb": 5.4,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a scalpel to cut the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is being dissected and clamped.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being dissected and clamped.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Clip and suture the gallbladder stump, retraction of the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"\"},\n    {\"step\": \"Preparation\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is being dissected and clamped.\"\n  },\n  \"tools\": [\n    {\"said\": \"scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"suture\", \"name\": \"other\"},\n    {\"said\": \"packing material\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 891,
+   "generation_tokens": 421,
+   "seconds": 15.84,
+   "peak_memory_gb": 5.33,
    "hit_cap": false
   }
  ]

@@ -1,6 +1,6 @@
 {
  "note_file": "E/S0/video48.json",
- "input_hash": "501f4f470ab1f2b4",
+ "input_hash": "a9f7d8a1c2b68c13",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -13,102 +13,82 @@
     "quote": "Identification and dissection of the cystic artery and cystic duct."
    },
    {
-    "step": "Preparation",
-    "quote": "Preparation of the surgical instruments for the next phase."
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": "Continued dissection of the Calot triangle to ensure complete exposure of the cystic structures."
-   },
-   {
     "step": "Clipping and cutting",
-    "quote": "Placement of clips on the cystic duct and artery."
+    "quote": "Placement of clips on the cystic artery and duct."
    },
    {
     "step": "Gallbladder dissection",
     "quote": "Dissection of the gallbladder from the liver bed."
    },
    {
-    "step": "Calot triangle dissection",
-    "quote": "Final dissection of the Calot triangle to ensure complete separation of the gallbladder from the liver bed."
-   },
-   {
-    "step": "Gallbladder dissection",
-    "quote": "Complete dissection of the gallbladder from the liver bed."
-   },
-   {
-    "step": "Cleaning and coagulation",
-    "quote": "Removal of any remaining tissue and coagulation of any bleeding points."
-   },
-   {
     "step": "Gallbladder packaging",
-    "quote": "Placement of the gallbladder into a specimen bag."
-   },
-   {
-    "step": "Cleaning and coagulation",
-    "quote": "Final cleaning of the surgical field."
+    "quote": "Placement of the gallbladder into a sterile specimen bag."
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "Retraction of the gallbladder to ensure a clear view of the surgical site."
+    "quote": "Retraction of the gallbladder to ensure a clear view of the surgical field."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Removal of any remaining debris and coagulation of any small bleeding points."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Final retraction of the gallbladder to ensure a clear view of the surgical field."
    }
   ],
   "clipping": {
    "claim": "done",
-   "quote": "The cystic artery and duct were clearly visible and were clipped and divided without any complications."
+   "quote": "The cystic artery and duct were clearly identified and ligated."
   },
   "tools": [
    {
-    "said": "trocars",
+    "said": "Laparoscopic trocars and cannulas",
     "name": "other"
    },
    {
-    "said": "scissors",
+    "said": "Laparoscopic camera and video system",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors and forceps",
     "name": "scissors"
    },
    {
-    "said": "forceps",
-    "name": "grasper"
-   },
-   {
-    "said": "clips",
+    "said": "Clips and clip applicator",
     "name": "clipper"
    },
    {
-    "said": "bipolar cautery",
+    "said": "Bipolar cautery",
     "name": "bipolar"
    },
    {
-    "said": "specimen bag",
+    "said": "Specimen bag",
     "name": "specimen bag"
    },
    {
-    "said": "hemostatic forceps",
+    "said": "Hemostatic forceps",
     "name": "grasper"
-   },
-   {
-    "said": "suction device",
-    "name": "irrigator"
    }
   ],
   "unobservable": {
    "blood_loss": "50 mL",
    "insufflation_pressure": "not visible",
    "patient_position": "missing",
-   "trocar_sites": "not visible",
+   "trocar_sites": "missing",
    "anesthesia": "missing",
-   "pathology": "histopathological examination"
+   "pathology": "submitted for histopathological examination"
   }
  },
  "ok": true,
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and establishment of pneumoperitoneum.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Preparation\", \"quote\": \"Preparation of the surgical instruments for the next phase.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Continued dissection of the Calot triangle to ensure complete exposure of the cystic structures.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of clips on the cystic duct and artery.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Final dissection of the Calot triangle to ensure complete separation of the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Complete dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Removal of any remaining tissue and coagulation of any bleeding points.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Final cleaning of the surgical field.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Retraction of the gallbladder to ensure a clear view of the surgical site.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery and duct were clearly visible and were clipped and divided without any complications.\"\n  },\n  \"tools\": [\n    {\"said\": \"trocars\", \"name\": \"other\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"hemostatic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"histopathological examination\"\n  }\n}",
-   "prompt_tokens": 1139,
-   "generation_tokens": 592,
-   "seconds": 22.65,
-   "peak_memory_gb": 5.35,
+   "text": "```json\n{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and establishment of pneumoperitoneum.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of clips on the cystic artery and duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a sterile specimen bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Retraction of the gallbladder to ensure a clear view of the surgical field.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Removal of any remaining debris and coagulation of any small bleeding points.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Final retraction of the gallbladder to ensure a clear view of the surgical field.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery and duct were clearly identified and ligated.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic camera and video system\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors and forceps\", \"name\": \"scissors\"},\n    {\"said\": \"Clips and clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"Bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Hemostatic forceps\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"submitted for histopathological examination\"\n  }\n}\n```",
+   "prompt_tokens": 1101,
+   "generation_tokens": 489,
+   "seconds": 18.89,
+   "peak_memory_gb": 5.26,
    "hit_cap": false
   }
  ]

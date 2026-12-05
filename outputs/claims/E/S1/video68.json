@@ -1,42 +1,54 @@
 {
  "note_file": "E/S1/video68.json",
- "input_hash": "af59535da7242584",
+ "input_hash": "975eed979bdbd0de",
  "extractor_version": "x2",
  "claims": {
   "steps": [
    {
     "step": "Preparation",
-    "quote": "The gallbladder is dissected and removed using surgical scissors and forceps."
+    "quote": "The gallbladder is dissected and removed using forceps and scissors (F1, F2, F3, F4)."
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "The gallbladder is dissected and ligated using bipolar forceps and scissors."
+    "quote": "The gallbladder is dissected and ligated using bipolar forceps and scissors (F5, F6, F7, F8, F9, F10)."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is dissected and cut using surgical scissors and forceps, with suction used to aspirate fluid (F11, F12, F13, F14)."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is irrigated and dissected using an irrigator and laparoscopic forceps (F15, F16, F17, F18, F19)."
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "The gallbladder is packaged in a specimen bag."
+    "quote": "The gallbladder tissue is handled using forceps and a specimen bag, with suction used to aspirate fluid (F20, F21, F22, F23)."
    },
    {
     "step": "Cleaning and coagulation",
-    "quote": "The area is cleaned and coagulated using bipolar forceps, scissors, and a grasper."
+    "quote": "The gallbladder is dissected and coagulated using bipolar forceps, scissors, and a grasper (F24, F25)."
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "The gallbladder is retracted using forceps and scissors."
+    "quote": "The gallbladder is retracted using forceps and scissors, with the tissue being dissected and removed (F26, F27, F29, F30, F31, F32)."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was successfully removed laparoscopically. The gallbladder was dissected and ligated, and the tissue was handled and dissected using various instruments. The gallbladder was irrigated and coagulated, and the tissue was retracted and removed."
    }
   ],
   "clipping": {
    "claim": "done",
-   "quote": "The gallbladder is dissected and ligated using bipolar forceps and scissors."
+   "quote": "The gallbladder was dissected and ligated, and the tissue was handled and dissected using various instruments."
   },
   "tools": [
    {
-    "said": "surgical scissors",
-    "name": "scissors"
-   },
-   {
     "said": "forceps",
     "name": "grasper"
+   },
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
    },
    {
     "said": "bipolar forceps",
@@ -48,7 +60,7 @@
    },
    {
     "said": "suction device",
-    "name": "other"
+    "name": "irrigator"
    },
    {
     "said": "grasper",
@@ -56,11 +68,15 @@
    },
    {
     "said": "laparoscopic forceps",
-    "name": "other"
+    "name": "grasper"
    },
    {
-    "said": "specimen bag",
-    "name": "specimen bag"
+    "said": "irrigator",
+    "name": "irrigator"
+   },
+   {
+    "said": "other",
+    "name": "other"
    }
   ],
   "unobservable": {
@@ -76,11 +92,11 @@
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is dissected and removed using surgical scissors and forceps.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is dissected and ligated using bipolar forceps and scissors.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is packaged in a specimen bag.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The area is cleaned and coagulated using bipolar forceps, scissors, and a grasper.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is retracted using forceps and scissors.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder is dissected and ligated using bipolar forceps and scissors.\"},\n  \"tools\": [\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"suction device\", \"name\": \"other\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
-   "prompt_tokens": 783,
-   "generation_tokens": 391,
-   "seconds": 14.87,
-   "peak_memory_gb": 5.4,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is dissected and removed using forceps and scissors (F1, F2, F3, F4).\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is dissected and ligated using bipolar forceps and scissors (F5, F6, F7, F8, F9, F10).\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The gallbladder is dissected and cut using surgical scissors and forceps, with suction used to aspirate fluid (F11, F12, F13, F14).\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is irrigated and dissected using an irrigator and laparoscopic forceps (F15, F16, F17, F18, F19).\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder tissue is handled using forceps and a specimen bag, with suction used to aspirate fluid (F20, F21, F22, F23).\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is dissected and coagulated using bipolar forceps, scissors, and a grasper (F24, F25).\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is retracted using forceps and scissors, with the tissue being dissected and removed (F26, F27, F29, F30, F31, F32).\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was successfully removed laparoscopically. The gallbladder was dissected and ligated, and the tissue was handled and dissected using various instruments. The gallbladder was irrigated and coagulated, and the tissue was retracted and removed.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder was dissected and ligated, and the tissue was handled and dissected using various instruments.\"},\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"other\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 952,
+   "generation_tokens": 679,
+   "seconds": 25.14,
+   "peak_memory_gb": 5.33,
    "hit_cap": false
   }
  ]

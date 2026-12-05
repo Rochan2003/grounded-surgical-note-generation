@@ -1,16 +1,20 @@
 {
  "note_file": "E/S2/video58.json",
- "input_hash": "24336eeaa49a22a7",
+ "input_hash": "86c0fb189c3721d6",
  "extractor_version": "x2",
  "claims": {
   "steps": [
    {
     "step": "Preparation",
-    "quote": "The gallbladder is being dissected and retracted."
+    "quote": ""
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected and retracted. The surgeon uses forceps and scissors to manipulate the gallbladder and surrounding tissues."
    },
    {
     "step": "Gallbladder dissection",
-    "quote": "The gallbladder is being dissected and retracted."
+    "quote": "The gallbladder is being dissected and retracted. The surgeon uses forceps and scissors to manipulate the gallbladder and surrounding tissues."
    },
    {
     "step": "Gallbladder retraction",
@@ -18,27 +22,19 @@
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "The gallbladder is being retracted, exposing the liver bed."
+    "quote": "Forceps retracting the gallbladder."
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "The gallbladder is being retracted, exposing the underlying structures."
+    "quote": "Forceps retracting the gallbladder."
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "The gallbladder is being retracted, exposing the liver and other structures."
+    "quote": "Forceps retracting the gallbladder."
    },
    {
-    "step": "Gallbladder retraction",
-    "quote": "The gallbladder is being retracted, exposing the liver bed."
-   },
-   {
-    "step": "Gallbladder retraction",
-    "quote": "The gallbladder is being retracted, exposing the underlying structures."
-   },
-   {
-    "step": "Gallbladder retraction",
-    "quote": "The gallbladder is being retracted, exposing the liver and other structures."
+    "step": "other",
+    "quote": ""
    }
   ],
   "clipping": {
@@ -53,6 +49,10 @@
    {
     "said": "scissors",
     "name": "scissors"
+   },
+   {
+    "said": "",
+    "name": "other"
    }
   ],
   "unobservable": {
@@ -65,14 +65,14 @@
   }
  },
  "ok": true,
- "repeated_lines_dropped": 61,
+ "repeated_lines_dropped": 98,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted, exposing the liver and other organs.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted, exposing the liver bed.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted, exposing the underlying structures.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted, exposing the liver and other structures.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted, exposing the liver bed.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted, exposing the underlying structures.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted, exposing the liver and other structures.\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
-   "prompt_tokens": 566,
-   "generation_tokens": 396,
-   "seconds": 14.48,
-   "peak_memory_gb": 5.4,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses forceps and scissors to manipulate the gallbladder and surrounding tissues.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses forceps and scissors to manipulate the gallbladder and surrounding tissues.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted, exposing the liver and other organs.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Forceps retracting the gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Forceps retracting the gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Forceps retracting the gallbladder.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 504,
+   "generation_tokens": 357,
+   "seconds": 12.99,
+   "peak_memory_gb": 5.33,
    "hit_cap": false
   }
  ]

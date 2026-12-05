@@ -2,40 +2,31 @@
  "calls": [
   {
    "name": "check_lines",
-   "calls": 18,
-   "seconds": 43.94,
-   "prompt_tokens": 14065,
-   "generation_tokens": 644,
+   "calls": 12,
+   "seconds": 38.22,
+   "prompt_tokens": 12821,
+   "generation_tokens": 528,
    "hit_cap": false
   },
   {
-   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-00:16)**\n   - The gallbladder is being retracted and the cystic artery is being dissected.\n   \n2. **Calot Triangle Dissection (00:16-01:41)**\n   - The gallbladder is being retracted and the Calot triangle is being dissected.\n   \n3. **Preparation (01:41-02:05)**\n   - No frames inside this line, so it could not be checked.\n   \n4. **Calot Triangle Dissection (02:05-08:06)**\n   - The gallbladder is being dissected and the cystic duct is being clamped and cut.\n   \n5. **Clipping and Cutting (08:06-09:30)**\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a cautery device is used to coagulate any bleeding.\n   \n6. **Gallbladder Dissection (09:30-14:01)**\n   - The gallbladder is being dissected and the surgeon uses a hook to retract the gallbladder.\n   \n7. **Cleaning and Coagulation (14:01-14:41)**\n   - The image shows a surgical instrument, likely a clip applier, being used to clip a blood vessel in the Calot triangle.\n   \n8. **Gallbladder Packaging (14:41-15:43)**\n   - The gallbladder is being dissected and clamped. The gallbladder is being packaged in a bag.\n   \n9. **Cleaning and Coagulation (15:43-16:41)**\n   - The gallbladder is being dissected and coagulated. The surgeon uses a cautery device to stop bleeding and a forceps to retract the gallbladder.\n   \n10. **Gallbladder Retraction (16:41-17:17)**\n    - The video shows a close-up view of the surgical field, likely during a laparoscopic cholecystectomy. The first frame appears to be a blurred view, possibly due to motion or a transition. The second frame shows a surgical instrument, possibly a retractor, in the process of retracting the gallbladder. The third frame shows a close-up of the gallbladder, which appears to be partially retracted and possibly being prepared for further dissection.\n\n#### 2. Instruments Used\n- Laparoscopic instruments\n- Forceps\n- Cautery device\n- Retractor\n- Forceps\n- Clip applier\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The cystic duct and artery were identified and dissected.\n- The gallbladder was successfully retracted and dissected from the liver bed.\n- No significant adhesions were noted.\n\n#### 4. Estimated Blood Loss\n- Minimal blood loss, estimated at less than 50 mL.\n\n#### 5. Complications\n- None noted.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and packaged in a sterile bag.",
-   "prompt_tokens": 6181,
-   "generation_tokens": 725,
-   "seconds": 36.48,
-   "peak_memory_gb": 6.81,
+   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Calot Triangle Dissection (00:00 - 08:14)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and dissected from the surrounding structures.\n\n2. **Clipping and Cutting (08:14 - 09:28)**\n   - The gallbladder is being dissected and the cystic duct is being clamped and cut.\n\n3. **Gallbladder Dissection (09:28 - 14:43)**\n   - The surgeon continues the dissection, using a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.\n\n4. **Gallbladder Packaging (14:43 - 15:39)**\n   - Forceps and scissors are used to handle the gallbladder, preparing it for removal.\n\n5. **Cleaning and Coagulation (15:39 - 16:35)**\n   - The gallbladder is being dissected and coagulated. The surgeon uses a cautery device to stop bleeding and a forceps to retract the gallbladder.\n\n6. **Gallbladder Retraction (16:35 - 17:17)**\n   - The gallbladder is retracted using a forceps and a retractor, and the surgical field is inspected for any remaining tissue or bleeding.\n\n#### 2. Instruments Used\n- **Cautery Device**\n- **Forceps**\n- **Scissors**\n- **Surgical Clips**\n- **Retractor**\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and contained stones.\n- The cystic duct and artery were clearly visualized and dissected.\n- No significant adhesions were noted in the surrounding structures.\n\n#### 4. Estimated Blood Loss\n- The estimated blood loss was minimal, approximately 50 mL.\n\n#### 5. Complications\n- No significant complications were observed during the procedure.\n- The surgical site was stable, and there was no evidence of bleeding or perforation.\n\n#### 6. Specimen\n- The gallbladder was successfully removed intact, along with the gallbladder wall and surrounding tissues. The specimen was packaged and sent for histopathological examination.",
+   "prompt_tokens": 5920,
+   "generation_tokens": 523,
+   "seconds": 28.38,
+   "peak_memory_gb": 6.8,
    "hit_cap": false,
    "name": "write"
   }
  ],
  "checks": [
   {
-   "seen": "The gallbladder is being retracted and the cystic artery is being dissected.",
-   "step_seen": "GallbladderRetraction",
+   "seen": "The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and dissected from the surrounding structures.",
+   "step_seen": "GallbladderDissection",
    "verdict": "supported",
    "pick_matches": false,
-   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted and the cystic artery is being dissected.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
-   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+   "look": "```json\n[\n\t{\"seen\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and dissected from the surrounding structures.\", \"step\": \"Gallbladder dissection\"},\n\t{\"seen\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and dissected from the surrounding structures.\", \"step\": \"Gallbladder dissection\"}\n]\n```",
+   "judge": "```json\n{\n\t\"verdict\": \"supported\"\n}\n```"
   },
-  {
-   "seen": "The gallbladder is being retracted and the Calot triangle is being dissected.",
-   "step_seen": "GallbladderRetraction",
-   "verdict": "supported",
-   "pick_matches": false,
-   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted and the Calot triangle is being dissected.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
-   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
-  },
-  null,
   {
    "seen": "The gallbladder is being dissected and the cystic duct is being clamped and cut.",
    "step_seen": "GallbladderDissection",
@@ -45,35 +36,19 @@
    "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
   },
   {
-   "seen": "The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a cautery device is used to coagulate any bleeding.",
-   "step_seen": "GallbladderDissection",
-   "verdict": "supported",
-   "pick_matches": false,
-   "look": "```json\n{\n  \"seen\": \"The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a cautery device is used to coagulate any bleeding.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
-   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
-  },
-  {
-   "seen": "The gallbladder is being dissected and the surgeon uses a hook to retract the gallbladder.",
+   "seen": "The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.",
    "step_seen": "GallbladderDissection",
    "verdict": "supported",
    "pick_matches": true,
-   "look": "```json\n{\n  \"seen\": \"The gallbladder is being dissected and the surgeon uses a hook to retract the gallbladder.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "look": "```json\n{\n  \"seen\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
    "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
   },
   {
-   "seen": "The image shows a surgical instrument, likely a clip applier, being used to clip a blood vessel in the Calot triangle.",
-   "step_seen": "ClippingCutting",
-   "verdict": "supported",
-   "pick_matches": false,
-   "look": "```json\n{\n  \"seen\": \"The image shows a surgical instrument, likely a clip applier, being used to clip a blood vessel in the Calot triangle.\",\n  \"step\": \"Clipping and cutting\"\n}\n```",
-   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
-  },
-  {
-   "seen": "The gallbladder is being dissected and clamped. The gallbladder is being packaged in a bag.",
+   "seen": "Frame 21: Instrument in the surgical field. Frame 22: Forceps and scissors used to handle the gallbladder. Frame 23: Forceps and scissors used to handle the gallbladder. Frame 24: Forceps and scissors used to handle the gallbladder.",
    "step_seen": "GallbladderDissection",
    "verdict": "supported",
    "pick_matches": false,
-   "look": "```json\n{\n  \"seen\": \"The gallbladder is being dissected and clamped. The gallbladder is being packaged in a bag.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "look": "```json\n{\n  \"seen\": \"Frame 21: Instrument in the surgical field. Frame 22: Forceps and scissors used to handle the gallbladder. Frame 23: Forceps and scissors used to handle the gallbladder. Frame 24: Forceps and scissors used to handle the gallbladder.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
    "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
   },
   {
@@ -85,19 +60,15 @@
    "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
   },
   {
-   "seen": "The video shows a close-up view of the surgical field, likely during a laparoscopic cholecystectomy. The first frame appears to be a blurred view, possibly due to motion or a transition. The second frame shows a surgical instrument, possibly a retractor, in the process of retracting the gallbladder. The third frame shows a close-up of the gallbladder, which appears to be partially retracted and possibly being prepared for further dissection.",
-   "step_seen": "GallbladderRetraction",
+   "seen": "Frame 30: Close-up of a surgical instrument, possibly a forceps. Frame 31: View of the surgical field with a light source and a red object, possibly a blood clot. Frame 32: View of the surgical field with a white instrument, possibly a retractor, and a glimpse of the gallbladder.",
+   "step_seen": null,
    "verdict": "supported",
-   "pick_matches": true,
-   "look": "```json\n{\n  \"seen\": \"The video shows a close-up view of the surgical field, likely during a laparoscopic cholecystectomy. The first frame appears to be a blurred view, possibly due to motion or a transition. The second frame shows a surgical instrument, possibly a retractor, in the process of retracting the gallbladder. The third frame shows a close-up of the gallbladder, which appears to be partially retracted and possibly being prepared for further dissection.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"Frame 30: Close-up of a surgical instrument, possibly a forceps. Frame 31: View of the surgical field with a light source and a red object, possibly a blood clot. Frame 32: View of the surgical field with a white instrument, possibly a retractor, and a glimpse of the gallbladder.\",\n  \"step\": \"cannot tell\"\n}\n```",
    "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
   }
  ],
  "verdicts": [
-  "supported",
-  "supported",
-  null,
-  "supported",
   "supported",
   "supported",
   "supported",
@@ -106,94 +77,62 @@
   "supported"
  ],
  "confidences": [
-  0.712,
-  0.815,
-  0.733,
-  0.851,
-  0.644,
-  0.896,
-  0.623,
-  0.703,
-  0.803,
-  0.482
+  0.953,
+  0.952,
+  0.997,
+  0.908,
+  0.924,
+  0.894
  ],
- "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-00:16)**\n   - The gallbladder is being retracted and the cystic artery is being dissected.\n   \n2. **Calot Triangle Dissection (00:16-01:41)**\n   - The gallbladder is being retracted and the Calot triangle is being dissected.\n   \n3. **Preparation (01:41-02:05)**\n   - No frames inside this line, so it could not be checked.\n   \n4. **Calot Triangle Dissection (02:05-08:06)**\n   - The gallbladder is being dissected and the cystic duct is being clamped and cut.\n   \n5. **Clipping and Cutting (08:06-09:30)**\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a cautery device is used to coagulate any bleeding.\n   \n6. **Gallbladder Dissection (09:30-14:01)**\n   - The gallbladder is being dissected and the surgeon uses a hook to retract the gallbladder.\n   \n7. **Cleaning and Coagulation (14:01-14:41)**\n   - The image shows a surgical instrument, likely a clip applier, being used to clip a blood vessel in the Calot triangle.\n   \n8. **Gallbladder Packaging (14:41-15:43)**\n   - The gallbladder is being dissected and clamped. The gallbladder is being packaged in a bag.\n   \n9. **Cleaning and Coagulation (15:43-16:41)**\n   - The gallbladder is being dissected and coagulated. The surgeon uses a cautery device to stop bleeding and a forceps to retract the gallbladder.\n   \n10. **Gallbladder Retraction (16:41-17:17)**\n    - The video shows a close-up view of the surgical field, likely during a laparoscopic cholecystectomy. The first frame appears to be a blurred view, possibly due to motion or a transition. The second frame shows a surgical instrument, possibly a retractor, in the process of retracting the gallbladder. The third frame shows a close-up of the gallbladder, which appears to be partially retracted and possibly being prepared for further dissection.\n\n#### 2. Instruments Used\n- Laparoscopic instruments\n- Forceps\n- Cautery device\n- Retractor\n- Forceps\n- Clip applier\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The cystic duct and artery were identified and dissected.\n- The gallbladder was successfully retracted and dissected from the liver bed.\n- No significant adhesions were noted.\n\n#### 4. Estimated Blood Loss\n- Minimal blood loss, estimated at less than 50 mL.\n\n#### 5. Complications\n- None noted.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and packaged in a sterile bag.",
+ "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Calot Triangle Dissection (00:00 - 08:14)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and dissected from the surrounding structures.\n\n2. **Clipping and Cutting (08:14 - 09:28)**\n   - The gallbladder is being dissected and the cystic duct is being clamped and cut.\n\n3. **Gallbladder Dissection (09:28 - 14:43)**\n   - The surgeon continues the dissection, using a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.\n\n4. **Gallbladder Packaging (14:43 - 15:39)**\n   - Forceps and scissors are used to handle the gallbladder, preparing it for removal.\n\n5. **Cleaning and Coagulation (15:39 - 16:35)**\n   - The gallbladder is being dissected and coagulated. The surgeon uses a cautery device to stop bleeding and a forceps to retract the gallbladder.\n\n6. **Gallbladder Retraction (16:35 - 17:17)**\n   - The gallbladder is retracted using a forceps and a retractor, and the surgical field is inspected for any remaining tissue or bleeding.\n\n#### 2. Instruments Used\n- **Cautery Device**\n- **Forceps**\n- **Scissors**\n- **Surgical Clips**\n- **Retractor**\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and contained stones.\n- The cystic duct and artery were clearly visualized and dissected.\n- No significant adhesions were noted in the surrounding structures.\n\n#### 4. Estimated Blood Loss\n- The estimated blood loss was minimal, approximately 50 mL.\n\n#### 5. Complications\n- No significant complications were observed during the procedure.\n- The surgical site was stable, and there was no evidence of bleeding or perforation.\n\n#### 6. Specimen\n- The gallbladder was successfully removed intact, along with the gallbladder wall and surrounding tissues. The specimen was packaged and sent for histopathological examination.",
  "video": "video55",
  "setup": "E",
  "sample": "phase",
  "safeguard": "S2",
  "prompt_version": "v1",
- "input_hash": "897bfca5abc68b16",
+ "input_hash": "be564c7c8ba18cca",
  "timeline": [
   {
-   "phase": "Preparation",
+   "phase": "CalotTriangleDissection",
    "start": 0.0,
-   "end": 16.0,
+   "end": 494.0,
    "planted": false,
-   "conf": 0.712
-  },
-  {
-   "phase": "CalotTriangleDissection",
-   "start": 16.0,
-   "end": 101.0,
-   "planted": false,
-   "conf": 0.815
-  },
-  {
-   "phase": "Preparation",
-   "start": 101.0,
-   "end": 125.0,
-   "planted": false,
-   "conf": 0.733
-  },
-  {
-   "phase": "CalotTriangleDissection",
-   "start": 125.0,
-   "end": 486.0,
-   "planted": false,
-   "conf": 0.851
+   "conf": 0.953
   },
   {
    "phase": "ClippingCutting",
-   "start": 486.0,
-   "end": 570.0,
+   "start": 494.0,
+   "end": 568.0,
    "planted": false,
-   "conf": 0.644
+   "conf": 0.952
   },
   {
    "phase": "GallbladderDissection",
-   "start": 570.0,
-   "end": 841.0,
+   "start": 568.0,
+   "end": 883.0,
    "planted": false,
-   "conf": 0.896
-  },
-  {
-   "phase": "CleaningCoagulation",
-   "start": 841.0,
-   "end": 881.0,
-   "planted": false,
-   "conf": 0.623
+   "conf": 0.997
   },
   {
    "phase": "GallbladderPackaging",
-   "start": 881.0,
-   "end": 943.0,
+   "start": 883.0,
+   "end": 939.0,
    "planted": false,
-   "conf": 0.703
+   "conf": 0.908
   },
   {
    "phase": "CleaningCoagulation",
-   "start": 943.0,
-   "end": 1001.0,
+   "start": 939.0,
+   "end": 995.0,
    "planted": false,
-   "conf": 0.803
+   "conf": 0.924
   },
   {
    "phase": "GallbladderRetraction",
-   "start": 1001.0,
+   "start": 995.0,
    "end": 1037.04,
    "planted": false,
-   "conf": 0.482
+   "conf": 0.894
   }
  ],
  "duration_shown": 1037.04,
@@ -236,5 +175,5 @@
    1030.88
   ]
  },
- "seconds_total": 80.43
+ "seconds_total": 66.61
 }

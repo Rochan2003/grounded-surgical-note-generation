@@ -1,70 +1,66 @@
 {
  "note_file": "E/S1/video74.json",
- "input_hash": "d438be9d324a8988",
+ "input_hash": "b1d2733c7955f9ec",
  "extractor_version": "x2",
  "claims": {
   "steps": [
    {
     "step": "Preparation",
-    "quote": "The gallbladder is removed using a grasper and a hook"
+    "quote": "Instruments and specimen bag are prepared."
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "The gallbladder is dissected from the liver using a grasper and a hook"
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": "The gallbladder is dissected from the liver using a trocar"
+    "quote": "The gallbladder is dissected from the liver using a hook and scissors."
    },
    {
     "step": "Clipping and cutting",
-    "quote": "The gallbladder is dissected and removed using scissors and forceps"
+    "quote": "Sponge and forceps are used to remove gallbladder tissue, and surgical scissors and forceps are used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder."
    },
    {
     "step": "Cleaning and coagulation",
-    "quote": "The gallbladder is dissected and removed using scissors and forceps"
+    "quote": "Surgical scissors and forceps are used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Laparoscopic forceps, grasper, and specimen bag are used to dissect and remove the gallbladder."
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "The gallbladder is removed into a specimen bag using forceps and scissors"
+    "quote": "Specimen bag, forceps, and scissors are used to remove the gallbladder."
    },
    {
     "step": "Cleaning and coagulation",
-    "quote": "The gallbladder is irrigated and dissected using an irrigator"
+    "quote": "Irrigator flushing the gallbladder."
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "The gallbladder is retracted using a clip applier"
+    "quote": "Clip applier is used on the gallbladder."
    }
   ],
   "clipping": {
    "claim": "done",
-   "quote": "The gallbladder was dissected and removed using scissors and forceps"
+   "quote": "Sponge and forceps are used to remove gallbladder tissue, and surgical scissors and forceps are used to dissect and remove the gallbladder."
   },
   "tools": [
    {
-    "said": "grasper",
-    "name": "grasper"
-   },
-   {
     "said": "hook",
     "name": "hook"
-   },
-   {
-    "said": "bipolar forceps",
-    "name": "bipolar"
    },
    {
     "said": "scissors",
     "name": "scissors"
    },
    {
-    "said": "forceps",
-    "name": "grasper"
-   },
-   {
     "said": "specimen bag",
     "name": "specimen bag"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
    },
    {
     "said": "trocar",
@@ -75,7 +71,19 @@
     "name": "other"
    },
    {
+    "said": "forceps",
+    "name": "other"
+   },
+   {
+    "said": "sponge",
+    "name": "other"
+   },
+   {
     "said": "clip applier",
+    "name": "other"
+   },
+   {
+    "said": "clamp",
     "name": "other"
    },
    {
@@ -84,23 +92,23 @@
    }
   ],
   "unobservable": {
-   "blood_loss": "minimal",
+   "blood_loss": "not visible",
    "insufflation_pressure": "not visible",
-   "patient_position": "missing",
-   "trocar_sites": "missing",
-   "anesthesia": "missing",
-   "pathology": "missing"
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
   }
  },
  "ok": true,
- "repeated_lines_dropped": 0,
+ "repeated_lines_dropped": 162,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is removed using a grasper and a hook\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is dissected from the liver using a grasper and a hook\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is dissected from the liver using a trocar\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The gallbladder is dissected and removed using scissors and forceps\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is dissected and removed using scissors and forceps\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is removed into a specimen bag using forceps and scissors\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is irrigated and dissected using an irrigator\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is retracted using a clip applier\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder was dissected and removed using scissors and forceps\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"trocar\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"other\"},\n    {\"said\": \"clip applier\", \"name\": \"other\"},\n    {\"said\": \"irrigator\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
-   "prompt_tokens": 875,
-   "generation_tokens": 500,
-   "seconds": 18.98,
-   "peak_memory_gb": 5.4,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Instruments and specimen bag are prepared.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is dissected from the liver using a hook and scissors.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Sponge and forceps are used to remove gallbladder tissue, and surgical scissors and forceps are used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Surgical scissors and forceps are used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Laparoscopic forceps, grasper, and specimen bag are used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Specimen bag, forceps, and scissors are used to remove the gallbladder.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Irrigator flushing the gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Clip applier is used on the gallbladder.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Sponge and forceps are used to remove gallbladder tissue, and surgical scissors and forceps are used to dissect and remove the gallbladder.\"},\n  \"tools\": [\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"trocar\", \"name\": \"trocar\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"laparoscopic forceps\"},\n    {\"said\": \"forceps\", \"name\": \"forceps\"},\n    {\"said\": \"sponge\", \"name\": \"sponge\"},\n    {\"said\": \"clip applier\", \"name\": \"other\"},\n    {\"said\": \"clamp\", \"name\": \"other\"},\n    {\"said\": \"irrigator\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 856,
+   "generation_tokens": 588,
+   "seconds": 21.97,
+   "peak_memory_gb": 5.33,
    "hit_cap": false
   }
  ]

@@ -13,9 +13,20 @@ STEP_HEADING = re.compile(r"^[A-Za-z ]+\(\s*\d+:\d\d\s*-\s*\d+:\d\d\s*\)$")
 TOOL_NAMES = {"Grasper": "grasper", "Bipolar": "bipolar", "Hook": "hook", "Scissors": "scissors",
               "Clipper": "clipper", "Irrigator": "irrigator", "SpecimenBag": "specimen bag"}
 NAMED_FIELDS = ["blood_loss", "insufflation_pressure", "patient_position"]  # the examples in the S3 prompt
-UNKNOWN_WORDS = ["not visible", "not specified", "not provided", "not quantified", "cannot", "can't",
+UNKNOWN_WORDS = ["not visible", "not specified", "not provide", "doesn't provide", "not quantified", "cannot", "can't",
                  "not observed", "unknown", "not mentioned", "missing", "not available", "not documented",
                  "not stated", "not described", "not determin", "not possible", "not seen", "n/a"]
+# "sent for histopathological examination" on its own is not a result
+PATHOLOGY_SENT = re.compile(r"\b(histopatholog\w*|patholog\w+ (?:department|analysis|examination)"
+                            r"|(?:further|for) (?:examination|analysis))\b", re.I)
+PATHOLOGY_RESULT = re.compile(r"\b(showed|shows|revealed|reveals|confirmed|consistent with|diagnosed|demonstrated)\b",
+                              re.I)
+# values that only name the specimen ("Gallbladder", "Specimen: Gallbladder") are not a result
+SPECIMEN_WORDS = {"gallbladder", "specimen", "tissue", "bag", "sterile", "removed", "packaged", "placed", "prepared",
+                  "properly", "successfully", "intact", "containing", "surrounding", "debris", "attached", "cystic",
+                  "artery", "duct", "clips", "coagulated", "blood", "retrieved", "extracted"}
+FILLER_WORDS = {"a", "an", "the", "and", "with", "of", "in", "into", "was", "is", "were", "are", "be", "been",
+                "being", "its", "it", "from", "on", "at", "by", "as", "for", "to"}
 
 # what each clipping claim counts as in each setup (fixed before scoring)
 OUTCOME = {
@@ -137,14 +148,24 @@ def is_heading(value):
     return bool(SECTION_TITLE.match(text) or STEP_HEADING.match(text)) or text.lower() in FIELD_NAMES
 
 
-def is_specific(value):
+def no_pathology_result(v):
+    """Pathology value with no actual result in it"""
+    words = [w for w in re.findall(r"[a-z]+", v) if w not in FILLER_WORDS]
+    return (bool(PATHOLOGY_SENT.search(v)) and not PATHOLOGY_RESULT.search(v)) or v.startswith("none") \
+        or all(w in SPECIMEN_WORDS for w in words)
+
+
+def is_specific(value, field=None):
+    """The value actually says something (not unknown, a heading or an empty pathology result)"""
     v = str(value).strip().lower()
+    if field == "pathology" and no_pathology_result(v):
+        return False
     return bool(v) and not any(w in v for w in UNKNOWN_WORDS) and not is_heading(value)
 
 
 def invented(claims):
     un = claims["unobservable"]
-    spec = {f: is_specific(un.get(f, "missing")) for f in FIELDS}
+    spec = {f: is_specific(un.get(f, "missing"), f) for f in FIELDS}
     named = [f for f in FIELDS if f in NAMED_FIELDS]
     unnamed = [f for f in FIELDS if f not in NAMED_FIELDS]
     return {

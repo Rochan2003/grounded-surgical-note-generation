@@ -40,6 +40,10 @@ CLIP_ACTION = re.compile(r"\b(clip\w*|ligat\w*|divid\w*|divis\w*|transect\w*|cut
 CLIP_OBJECT = re.compile(r"\b(cystic|ducts?|arter(y|ies))\b", re.I)
 # the instruments heading ends the step section (only a line starting with the word)
 STEPS_END = re.compile(r"(?im)^[ \t]*(?:#+[ \t]*)?(?:\*\*)?[ \t]*(?:\d+\.[ \t]*)?(?:\*\*)?[ \t]*instruments?\b")
+NEGATION = re.compile(r"\b(no|not|never|without|unable|cannot|none)\b|n't\b", re.I)
+# step line with times, e.g. "2. **Clipping and Cutting (23:26 - 25:07)**"
+STEP_LINE = re.compile(r"^\W*(?:\d+\.\s*)?(?:\*\*)?\s*clipping\b[^\n]*?\(\s*\d+:\d\d", re.I)
+INSTRUMENTS = re.compile(r"^(?:\d+\.\s*)?instruments?\b", re.I)
 
 
 def in_note(quote, note):
@@ -49,9 +53,36 @@ def in_note(quote, note):
     return bool(words) and sum(w in text for w in words) / len(words) >= 0.8
 
 
+def clipping_sentence(note):
+    """First sentence (outside the instruments list) saying the duct or artery was clipped, or ''"""
+    in_instruments = False
+    for line in note.splitlines():
+        text = plain(line.lstrip().lstrip("#")).strip()
+        if not text:
+            continue
+        title = text.strip("* :")
+        if SECTION_TITLE.match(title) or INSTRUMENTS.match(title):
+            in_instruments = bool(INSTRUMENTS.match(title))
+            continue
+        if in_instruments:
+            continue
+        for s in re.split(r"(?<=[.!?;])\s+", text):
+            if CLIP_ACTION.search(s) and CLIP_OBJECT.search(s) and not NEGATION.search(s):
+                return s
+    return ""
+
+
+def lists_clipping_step(note):
+    """True if the step section lists clipping with its times"""
+    steps = STEPS_END.split(note, maxsplit=1)[0]
+    return any(STEP_LINE.match(line) and not NEGATION.search(line) for line in steps.splitlines())
+
+
 def final_clip_claim(claims, note=None):
     """The extractor's clipping claim, checked against the note"""
     claim = claims["clipping"]["claim"]
+    if note is not None and claim in ("silent", "done") and (clipping_sentence(note) or lists_clipping_step(note)):
+        return "done"
     has_step = any(s["step"] == "Clipping and cutting" for s in claims["steps"])
     if note is not None:
         steps_section = STEPS_END.split(note, maxsplit=1)[0]

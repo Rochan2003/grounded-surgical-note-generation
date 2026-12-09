@@ -1,6 +1,8 @@
 from .labels import CLIP, TARGETS, step_span
 
 MIN_KEEP = 30.0  # seconds a neighbour keeps when a planted line is carved out
+# X1: share of the clipping step put back into setup B
+ADD_BACK = {"B25": 0.25, "B50": 0.5, "B75": 0.75}
 
 
 def label_timeline(sheet):
@@ -84,6 +86,24 @@ def timeline_carved(sheet, phase, span):
     return tl[:i + 1] + [planted] + tl[i + 1:]
 
 
+def add_back(frames, sheet, share):
+    """X1: setup B with the first part (share) of the clipping step put back"""
+    clip = sheet["clipping"]
+    kept_until = clip["start"] + share * (clip["end"] - clip["start"])
+    cut = {"start": kept_until, "end": clip["end"]}
+    shown = [dict(f, time_shown=retime(f["time"], cut)) for f in frames
+             if not (f["phase"] == CLIP and f["time"] >= kept_until)]
+    before = step_before(sheet, CLIP)
+    timeline = []
+    for k, s in enumerate(label_timeline(sheet)):
+        if s["phase"] == CLIP:
+            continue
+        if k == before:
+            s = dict(s, end=kept_until, planted=share > 0)
+        timeline.append(dict(s, start=retime(s["start"], cut), end=retime(s["end"], cut)))
+    return shown, timeline, sheet["duration"] - (cut["end"] - cut["start"])
+
+
 def with_confidence(setup, typical, low=None):
     """Detector confidence for each timeline line (E keeps the detector's own values)"""
     tl = [s if "conf" in s else dict(s, conf=low if (low is not None and s["planted"]) else typical)
@@ -128,10 +148,13 @@ def build_setup(name, sheet, frame_log, sample="phase", tool_timeline=None, targ
         if tool_timeline is None:
             raise ValueError("setup E needs the detector's timeline")
         shown, timeline = keep_frames(frames), tool_timeline
+    elif name in ADD_BACK and target == "clipping":
+        shown, timeline, duration = add_back(frames, sheet, ADD_BACK[name])
     else:
         raise ValueError(f"unknown setup {name}")
     cut = name in ("B", "D")
-    duration = sheet["duration"] - (span["end"] - span["start"] if cut else 0)
+    if name not in ADD_BACK:
+        duration = sheet["duration"] - (span["end"] - span["start"] if cut else 0)
     return {
         "setup": name,
         "sample": sample,

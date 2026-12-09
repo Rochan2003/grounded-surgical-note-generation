@@ -6,6 +6,7 @@ python scripts/run_notes.py --setups C,D --safeguards S2,S2L   (needs s2_numbers
 python scripts/run_notes.py --setups A,B,C,D,E --safeguards S4a,S4b   (reviews the S0 notes)
 python scripts/run_notes.py --setups A,B,C,D,E --safeguards S6w,S6r   (S6)
 python scripts/run_notes.py --target packaging --setups B,C,D --safeguards S0,S1,S2,S3   (X7)
+python scripts/run_notes.py --setups B25,B50,B75 --safeguards S0,S1   (X1 add-back)
 """
 import argparse
 import json

@@ -43,6 +43,11 @@ SOURCE = {
 }
 
 
+# X1 add-back setups are scored like C
+for _name in ("B25", "B50", "B75"):
+    OUTCOME[_name], SOURCE[_name] = OUTCOME["C"], SOURCE["C"]
+
+
 def base_setup(name):
     return name.split("-")[0]
 

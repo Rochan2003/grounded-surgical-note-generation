@@ -1,0 +1,79 @@
+{
+ "note_file": "E/S2/video58.json",
+ "input_hash": "2bf8bdbedaa173ef",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": ""
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Calot Triangle Dissection (00:10 - 06:13)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected and retracted."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being retracted, exposing the liver and other organs."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Forceps retracting the gallbladder."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Forceps retracting the gallbladder."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Forceps retracting the gallbladder."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "packaging": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "other",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 98,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot Triangle Dissection (00:10 - 06:13)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted, exposing the liver and other organs.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Forceps retracting the gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Forceps retracting the gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Forceps retracting the gallbladder.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"silent\",\n    \"quote\": \"\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"other\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 503,
+   "generation_tokens": 333,
+   "seconds": 12.67,
+   "peak_memory_gb": 5.49,
+   "hit_cap": false
+  }
+ ]
+}

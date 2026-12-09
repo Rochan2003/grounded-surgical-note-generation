@@ -1,0 +1,95 @@
+{
+ "note_file": "A/S0/video47.json",
+ "input_hash": "2794f06a87b0190e",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and establishment of pneumoperitoneum."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Division of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Division of the gallbladder at the base."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Removal of the gallbladder from the abdominal cavity."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Ensuring the surgical site is clean and free of debris."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Ensuring the retraction sutures are secure and effective."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "Placement of the gallbladder into a sterile specimen bag."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "laparoscopic suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "laparoscopic retractor",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic camera and monitor",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and establishment of pneumoperitoneum.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Division of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Division of the gallbladder at the base.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Removal of the gallbladder from the abdominal cavity.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Ensuring the surgical site is clean and free of debris.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Ensuring the retraction sutures are secure and effective.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"Placement of the gallbladder into a sterile specimen bag.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic trocars\", \"name\": \"trocar\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"laparoscopic suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"laparoscopic retractor\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic camera and monitor\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 1048,
+   "generation_tokens": 432,
+   "seconds": 17.29,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

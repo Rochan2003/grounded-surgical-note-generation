@@ -1,0 +1,87 @@
+{
+ "note_file": "A/S0/video57.json",
+ "input_hash": "df340521b82348bf",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and establishment of pneumoperitoneum."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of clips on the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Dissection of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Coagulation of any remaining bleeding points."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a sterile specimen bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Removal of the specimen bag and retraction of the gallbladder."
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "Placement of the gallbladder into a sterile specimen bag."
+  },
+  "tools": [
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "clips",
+    "name": "clipper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "hemostatic forceps",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and establishment of pneumoperitoneum.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of clips on the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Coagulation of any remaining bleeding points.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a sterile specimen bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Removal of the specimen bag and retraction of the gallbladder.\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"Placement of the gallbladder into a sterile specimen bag.\"\n  },\n  \"tools\": [\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"hemostatic forceps\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 1005,
+   "generation_tokens": 400,
+   "seconds": 15.87,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

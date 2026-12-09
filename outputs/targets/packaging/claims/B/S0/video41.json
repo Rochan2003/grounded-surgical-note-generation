@@ -1,0 +1,107 @@
+{
+ "note_file": "B/S0/video41.json",
+ "input_hash": "a37fccbaddd92bae",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and placement of the laparoscope."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the Calot triangle."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of clips on the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Dissection of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The specimen was carefully packaged and labeled for further analysis."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Removal of any remaining tissue and debris."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Retraction of the gallbladder to ensure complete dissection."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The specimen was carefully packaged and labeled for further analysis."
+  },
+  "tools": [
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "clips and clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "scissors and cautery",
+    "name": "scissors"
+   },
+   {
+    "said": "hemostatic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "laparoscopic trocars and trocar cannulae",
+    "name": "other"
+   },
+   {
+    "said": "laparoscope and video camera",
+    "name": "other"
+   },
+   {
+    "said": "surgical drapes and sterile field",
+    "name": "other"
+   },
+   {
+    "said": "sterile gloves and gown",
+    "name": "other"
+   },
+   {
+    "said": "surgical lights and magnification devices",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and placement of the laparoscope.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the Calot triangle.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of clips on the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The specimen was carefully packaged and labeled for further analysis.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Removal of any remaining tissue and debris.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Retraction of the gallbladder to ensure complete dissection.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The specimen was carefully packaged and labeled for further analysis.\"\n  },\n  \"tools\": [\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"clips and clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"scissors and cautery\", \"name\": \"scissors\"},\n    {\"said\": \"hemostatic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"laparoscopic trocars and trocar cannulae\", \"name\": \"other\"},\n    {\"said\": \"laparoscope and video camera\", \"name\": \"other\"},\n    {\"said\": \"surgical drapes and sterile field\", \"name\": \"other\"},\n    {\"said\": \"sterile gloves and gown\", \"name\": \"other\"},\n    {\"said\": \"surgical lights and magnification devices\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 1046,
+   "generation_tokens": 499,
+   "seconds": 19.8,
+   "peak_memory_gb": 5.2,
+   "hit_cap": false
+  }
+ ]
+}

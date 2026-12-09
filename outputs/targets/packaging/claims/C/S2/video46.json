@@ -1,0 +1,95 @@
+{
+ "note_file": "C/S2/video46.json",
+ "input_hash": "f5f400585f4923ba",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and sets up the laparoscopic instruments."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the Calot triangle, isolating the cystic duct and artery."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon clips and cuts the cystic duct and artery to ensure hemostasis."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected from the surrounding structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder was successfully removed intact and was sent for histopathological examination."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area around the gallbladder is cleaned and coagulated to ensure hemostasis."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted using a retractor."
+   },
+   {
+    "step": "other",
+    "quote": "Bleeding points are coagulated using a cautery device."
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed intact and was sent for histopathological examination."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic camera",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic clamps",
+    "name": "clipper"
+   },
+   {
+    "said": "retractors",
+    "name": "other"
+   },
+   {
+    "said": "hemostatic forceps",
+    "name": "grasper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "controlled conditions",
+   "pathology": "histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, isolating the cystic duct and artery.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon clips and cuts the cystic duct and artery to ensure hemostasis.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected from the surrounding structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder was successfully removed intact and was sent for histopathological examination.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area around the gallbladder is cleaned and coagulated to ensure hemostasis.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted using a retractor.\"},\n    {\"step\": \"other\", \"quote\": \"Bleeding points are coagulated using a cautery device.\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was successfully removed intact and was sent for histopathological examination.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic clamps\", \"name\": \"clipper\"},\n    {\"said\": \"retractors\", \"name\": \"other\"},\n    {\"said\": \"hemostatic forceps\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"controlled conditions\",\n    \"pathology\": \"histopathological examination\"\n  }\n}",
+   "prompt_tokens": 912,
+   "generation_tokens": 480,
+   "seconds": 18.89,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

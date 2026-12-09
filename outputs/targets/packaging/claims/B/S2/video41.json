@@ -1,0 +1,79 @@
+{
+ "note_file": "B/S2/video41.json",
+ "input_hash": "a577825ab5905b5f",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field, ensuring all necessary instruments and equipment are ready."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the Calot triangle, which is the area surrounding the gallbladder and its connections to the liver and bile ducts."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon uses a cautery device to coagulate and resect the gallbladder, ensuring all connections are severed."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon clips and cuts the remaining gallbladder stump, ensuring all tissue is removed."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the remaining stump and cleans the area, ensuring no tissue is left behind."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon uses a cautery device to coagulate and resect the gallbladder, ensuring all connections are severed."
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed, and the stump was clipped and sutured."
+  },
+  "tools": [
+   {
+    "said": "scalpel",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "suture material",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field, ensuring all necessary instruments and equipment are ready.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, which is the area surrounding the gallbladder and its connections to the liver and bile ducts.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and resect the gallbladder, ensuring all connections are severed.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon clips and cuts the remaining gallbladder stump, ensuring all tissue is removed.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The surgeon retracts the remaining stump and cleans the area, ensuring no tissue is left behind.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and resect the gallbladder, ensuring all connections are severed.\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was successfully removed, and the stump was clipped and sutured.\"\n  },\n  \"tools\": [\n    {\"said\": \"scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"suture material\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 807,
+   "generation_tokens": 430,
+   "seconds": 16.18,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

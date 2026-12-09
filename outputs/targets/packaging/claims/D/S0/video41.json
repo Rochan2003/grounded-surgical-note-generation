@@ -1,0 +1,95 @@
+{
+ "note_file": "D/S0/video41.json",
+ "input_hash": "13b289b8d74ab95a",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and placement of the laparoscope."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the Calot triangle."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of clips on the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Dissection of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Verification of hemostasis."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a sterile specimen bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Verification of the final hemostasis and absence of any residual bleeding."
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "Placement of the gallbladder into a sterile specimen bag."
+  },
+  "tools": [
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "clips and clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "laparoscope",
+    "name": "other"
+   },
+   {
+    "said": "hemostatic forceps",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and placement of the laparoscope.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the Calot triangle.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of clips on the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Verification of hemostasis.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a sterile specimen bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Verification of the final hemostasis and absence of any residual bleeding.\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"Placement of the gallbladder into a sterile specimen bag.\"\n  },\n  \"tools\": [\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"clips and clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"laparoscope\", \"name\": \"other\"},\n    {\"said\": \"hemostatic forceps\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1010,
+   "generation_tokens": 438,
+   "seconds": 17.29,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "note_file": "C/S3/video47.json",
+ "input_hash": "17ec2b924d100efe",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and sets up the laparoscopic instruments and camera."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully separates the structures within the Calot triangle, including the cystic duct and artery, to ensure a safe dissection."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses clips to secure the cystic duct and artery, then cuts them to detach the gallbladder from the liver."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon continues to dissect the gallbladder, ensuring all ligaments and attachments are divided."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans the area and coagulates any remaining bleeding points to ensure hemostasis."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the gallbladder to ensure all structures are clear and the area is ready for closure."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder was successfully removed intact. The specimen was sent for histopathological examination."
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed intact. The specimen was sent for histopathological examination."
+  },
+  "tools": [
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "clips",
+    "name": "clipper"
+   },
+   {
+    "said": "Endoscopic Camera",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic Ligature Device",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic Bipolar Forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Endoscopic Suction Device",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments and camera.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The surgeon carefully separates the structures within the Calot triangle, including the cystic duct and artery, to ensure a safe dissection.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon uses clips to secure the cystic duct and artery, then cuts them to detach the gallbladder from the liver.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon continues to dissect the gallbladder, ensuring all ligaments and attachments are divided.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgeon cleans the area and coagulates any remaining bleeding points to ensure hemostasis.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The surgeon retracts the gallbladder to ensure all structures are clear and the area is ready for closure.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder was successfully removed intact. The specimen was sent for histopathological examination.\"}\n  ],\n  \"packaging\": {\"claim\": \"done\", \"quote\": \"The gallbladder was successfully removed intact. The specimen was sent for histopathological examination.\"},\n  \"tools\": [\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"Endoscopic Camera\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic Ligature Device\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic Bipolar Forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Endoscopic Suction Device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 864,
+   "generation_tokens": 490,
+   "seconds": 19.16,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

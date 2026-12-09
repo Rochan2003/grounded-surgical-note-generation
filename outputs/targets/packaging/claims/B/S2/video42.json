@@ -1,0 +1,91 @@
+{
+ "note_file": "B/S2/video42.json",
+ "input_hash": "aa87bfba72de7d83",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder and surrounding structures are visualized."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected and the cystic duct is being clamped and cut."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon is retracting the gallbladder with a retractor."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder was removed intact and sent for histopathological examination."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being dissected and clamped."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon uses a grasper to retract the gallbladder and a hook to dissect the gallbladder from the liver."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was removed intact and sent for histopathological examination."
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "hooks",
+    "name": "hook"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder and surrounding structures are visualized.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon is retracting the gallbladder with a retractor.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder was removed intact and sent for histopathological examination.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and clamped.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The surgeon uses a grasper to retract the gallbladder and a hook to dissect the gallbladder from the liver.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was removed intact and sent for histopathological examination.\"\n  },\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"hooks\", \"name\": \"hook\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 843,
+   "generation_tokens": 433,
+   "seconds": 16.41,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

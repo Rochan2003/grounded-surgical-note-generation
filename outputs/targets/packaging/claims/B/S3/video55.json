@@ -1,0 +1,95 @@
+{
+ "note_file": "B/S3/video55.json",
+ "input_hash": "6b4e758b701e746c",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and sets up the laparoscopic instruments and camera."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the Calot triangle, which involves separating the gallbladder from the liver and the surrounding structures."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon clips and cuts the cystic artery and cystic duct to ensure a safe dissection."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon continues to dissect the gallbladder, ensuring all structures are safely separated."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans the area and coagulates any remaining bleeding points."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the gallbladder to ensure all structures are safely separated and to prepare for the final steps."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder was successfully removed and placed in a specimen bag."
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed and placed in a specimen bag."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic camera",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "bipolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments and camera.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, which involves separating the gallbladder from the liver and the surrounding structures.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon clips and cuts the cystic artery and cystic duct to ensure a safe dissection.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon continues to dissect the gallbladder, ensuring all structures are safely separated.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgeon cleans the area and coagulates any remaining bleeding points.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The surgeon retracts the gallbladder to ensure all structures are safely separated and to prepare for the final steps.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder was successfully removed and placed in a specimen bag.\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was successfully removed and placed in a specimen bag.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic clips\", \"name\": \"clipper\"},\n    {\"said\": \"bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 772,
+   "generation_tokens": 482,
+   "seconds": 18.72,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

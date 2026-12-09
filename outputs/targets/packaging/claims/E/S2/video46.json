@@ -1,0 +1,103 @@
+{
+ "note_file": "E/S2/video46.json",
+ "input_hash": "57519f360eb2e0fb",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and sets up the laparoscopic instruments."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the gallbladder from the liver and the surrounding structures."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct and artery are clipped and cut."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is further dissected from the liver and surrounding tissues."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged in a sterile bag for removal."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is further dissected and retracted."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged in a sterile bag for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area around the gallbladder is cleaned and any remaining tissue is coagulated."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted and the area is inspected for any remaining tissue."
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed and packaged in a sterile bag."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic instruments",
+    "name": "other"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "clamps",
+    "name": "clipper"
+   },
+   {
+    "said": "sterile gloves and gown",
+    "name": "other"
+   },
+   {
+    "said": "sterile field",
+    "name": "other"
+   },
+   {
+    "said": "sterile instruments and sponges",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the gallbladder from the liver and the surrounding structures.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery are clipped and cut.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is further dissected from the liver and surrounding tissues.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged in a sterile bag for removal.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is further dissected and retracted.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged in a sterile bag for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area around the gallbladder is cleaned and any remaining tissue is coagulated.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted and the area is inspected for any remaining tissue.\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was successfully removed and packaged in a sterile bag.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic instruments\", \"name\": \"other\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"clamps\", \"name\": \"clipper\"},\n    {\"said\": \"sterile gloves and gown\", \"name\": \"other\"},\n    {\"said\": \"sterile field\", \"name\": \"other\"},\n    {\"said\": \"sterile instruments and sponges\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 994,
+   "generation_tokens": 511,
+   "seconds": 20.17,
+   "peak_memory_gb": 5.49,
+   "hit_cap": false
+  }
+ ]
+}

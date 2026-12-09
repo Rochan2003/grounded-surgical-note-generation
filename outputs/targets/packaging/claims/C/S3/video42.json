@@ -1,0 +1,95 @@
+{
+ "note_file": "C/S3/video42.json",
+ "input_hash": "05f1511b2b60d405",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and sets up the laparoscopic instruments and camera."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully isolates the gallbladder from the surrounding structures, including the liver and the cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses a clip to occlude the cystic duct and artery, then cuts them to detach the gallbladder from the liver."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon continues to dissect the gallbladder from the liver, ensuring all ligaments and attachments are divided."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans the area and coagulates any remaining bleeding points to ensure hemostasis."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the gallbladder to ensure all structures are clear and no tissue remains attached."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was successfully removed intact, with no significant complications."
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed intact, with no significant complications."
+  },
+  "tools": [
+   {
+    "said": "camera",
+    "name": "other"
+   },
+   {
+    "said": "trocars",
+    "name": "other"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "bipolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments and camera.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The surgeon carefully isolates the gallbladder from the surrounding structures, including the liver and the cystic duct.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon uses a clip to occlude the cystic duct and artery, then cuts them to detach the gallbladder from the liver.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon continues to dissect the gallbladder from the liver, ensuring all ligaments and attachments are divided.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgeon cleans the area and coagulates any remaining bleeding points to ensure hemostasis.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The surgeon retracts the gallbladder to ensure all structures are clear and no tissue remains attached.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was successfully removed intact, with no significant complications.\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was successfully removed intact, with no significant complications.\"\n  },\n  \"tools\": [\n    {\"said\": \"camera\", \"name\": \"other\"},\n    {\"said\": \"trocars\", \"name\": \"other\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 794,
+   "generation_tokens": 479,
+   "seconds": 18.63,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

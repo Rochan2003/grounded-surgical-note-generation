@@ -1,0 +1,87 @@
+{
+ "note_file": "D/S2/video49.json",
+ "input_hash": "c18d46151c8e5764",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Forceps retracting the gallbladder."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is retracted and the area is cleaned."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is retracted and the area is cleaned."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": ""
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being retracted, exposing the liver bed."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area is cleaned and coagulated."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being retracted, exposing the liver bed."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed and packaged for histopathological examination."
+  },
+  "tools": [
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Versaseal device",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic instruments",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 2,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Forceps retracting the gallbladder.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is retracted and the area is cleaned.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The gallbladder is retracted and the area is cleaned.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being retracted, exposing the liver bed.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area is cleaned and coagulated.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted, exposing the liver bed.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was successfully removed and packaged for histopathological examination.\"\n  },\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Versaseal device\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic instruments\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 837,
+   "generation_tokens": 387,
+   "seconds": 15.36,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

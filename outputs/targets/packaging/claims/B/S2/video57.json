@@ -1,0 +1,91 @@
+{
+ "note_file": "B/S2/video57.json",
+ "input_hash": "1fff29a6d2e4b98b",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being dissected and retracted."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is retracted to expose the area."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Dissection of the gallbladder from the liver bed, with the use of a cautery device."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is retracted and the surgeon is working on the gallbladder bed."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is retracted and the area is cleaned."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being retracted and the area is being cleaned and coagulated."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder was successfully removed intact and was sent for histopathological examination."
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed intact and was sent for histopathological examination."
+  },
+  "tools": [
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "scalpel",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is retracted to expose the area.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Dissection of the gallbladder from the liver bed, with the use of a cautery device.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is retracted and the surgeon is working on the gallbladder bed.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is retracted and the area is cleaned.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is being retracted and the area is being cleaned and coagulated.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder was successfully removed intact and was sent for histopathological examination.\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was successfully removed intact and was sent for histopathological examination.\"\n  },\n  \"tools\": [\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 864,
+   "generation_tokens": 457,
+   "seconds": 17.91,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "note_file": "D/S3/video47.json",
+ "input_hash": "919acaf0db04bf9b",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field, ensuring all necessary instruments and equipment are ready."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the Calot triangle, which involves separating the gallbladder from the liver and the surrounding structures."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses clips to secure the blood vessels and then cuts the remaining attachments of the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon continues to dissect the gallbladder, ensuring all tissue attachments are removed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon packs the gallbladder into a sterile bag, preparing it for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans the surgical site and coagulates any remaining bleeding points."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the remaining tissue to ensure a clear view of the surgical site and to prepare for the final steps."
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The surgeon packs the gallbladder into a sterile bag, preparing it for removal."
+  },
+  "tools": [
+   {
+    "said": "Karl Storz instruments",
+    "name": "other"
+   },
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Surgical clips",
+    "name": "clipper"
+   },
+   {
+    "said": "Surgical suction",
+    "name": "irrigator"
+   },
+   {
+    "said": "Surgical light",
+    "name": "other"
+   },
+   {
+    "said": "Surgical retractors",
+    "name": "other"
+   },
+   {
+    "said": "Surgical sutures",
+    "name": "other"
+   },
+   {
+    "said": "Surgical stapler",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 58,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field, ensuring all necessary instruments and equipment are ready.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, which involves separating the gallbladder from the liver and the surrounding structures.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon uses clips to secure the blood vessels and then cuts the remaining attachments of the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon continues to dissect the gallbladder, ensuring all tissue attachments are removed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon packs the gallbladder into a sterile bag, preparing it for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon cleans the surgical site and coagulates any remaining bleeding points.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon retracts the remaining tissue to ensure a clear view of the surgical site and to prepare for the final steps.\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon packs the gallbladder into a sterile bag, preparing it for removal.\"\n  },\n  \"tools\": [\n    {\"said\": \"Karl Storz instruments\", \"name\": \"other\"},\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Surgical clips\", \"name\": \"clipper\"},\n    {\"said\": \"Surgical suction\", \"name\": \"irrigator\"},\n    {\"said\": \"Surgical light\", \"name\": \"other\"},\n    {\"said\": \"Surgical retractors\", \"name\": \"other\"},\n    {\"said\": \"Surgical sutures\", \"name\": \"other\"},\n    {\"said\": \"Surgical stapler\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 803,
+   "generation_tokens": 505,
+   "seconds": 19.57,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "note_file": "D/S3/video80.json",
+ "input_hash": "ca046ba270c9e1c9",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical site."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the structures within the Calot triangle, which includes the cystic duct, cystic artery, and the gallbladder."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon clips the cystic duct and artery to control bleeding."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon continues to dissect the gallbladder from the surrounding structures, ensuring that all ligaments and attachments are divided."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon packs the gallbladder into a retrieval bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans the surgical site and coagulates any remaining bleeding points."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the gallbladder to ensure that all structures have been adequately dissected and that the surgical site is clear."
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The surgeon packs the gallbladder into a retrieval bag."
+  },
+  "tools": [
+   {
+    "said": "Hemostatic Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Bipolar Forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Monopolar Scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Bovie Electrocautery",
+    "name": "other"
+   },
+   {
+    "said": "Clip Applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "Gallbladder Retrieval Bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Surgical Sponges",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not mentioned",
+   "patient_position": "not mentioned",
+   "trocar_sites": "not mentioned",
+   "anesthesia": "not mentioned",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical site.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the structures within the Calot triangle, which includes the cystic duct, cystic artery, and the gallbladder.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon clips the cystic duct and artery to control bleeding.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon continues to dissect the gallbladder from the surrounding structures, ensuring that all ligaments and attachments are divided.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon packs the gallbladder into a retrieval bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon cleans the surgical site and coagulates any remaining bleeding points.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon retracts the gallbladder to ensure that all structures have been adequately dissected and that the surgical site is clear.\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon packs the gallbladder into a retrieval bag.\"\n  },\n  \"tools\": [\n    {\"said\": \"Hemostatic Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Bipolar Forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Monopolar Scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Bovie Electrocautery\", \"name\": \"other\"},\n    {\"said\": \"Clip Applicator\", \"name\": \"clipper\"},\n    {\"said\": \"Gallbladder Retrieval Bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Surgical Sponges\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not mentioned\",\n    \"patient_position\": \"not mentioned\",\n    \"trocar_sites\": \"not mentioned\",\n    \"anesthesia\": \"not mentioned\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1110,
+   "generation_tokens": 485,
+   "seconds": 19.37,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

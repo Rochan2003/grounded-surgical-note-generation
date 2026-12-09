@@ -1,0 +1,99 @@
+{
+ "note_file": "B/S0/video80.json",
+ "input_hash": "49253d63be633f39",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The patient is positioned and the abdomen is prepared for surgery."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully isolates the gallbladder from the surrounding structures."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct and artery are clipped and divided."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder was successfully removed intact."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Any remaining bleeding points are coagulated to ensure hemostasis."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure the area is clear and ready for closure."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed intact."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Laparoscopic cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Laparoscopic stapler",
+    "name": "clipper"
+   },
+   {
+    "said": "Laparoscopic suturing device",
+    "name": "other"
+   },
+   {
+    "said": "Hemostatic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "Suture material",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic trocars and cannulas",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The patient is positioned and the abdomen is prepared for surgery.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully isolates the gallbladder from the surrounding structures.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery are clipped and divided.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder was successfully removed intact.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Any remaining bleeding points are coagulated to ensure hemostasis.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure the area is clear and ready for closure.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was successfully removed intact.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Laparoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Laparoscopic stapler\", \"name\": \"clipper\"},\n    {\"said\": \"Laparoscopic suturing device\", \"name\": \"suture material\"},\n    {\"said\": \"Hemostatic clips\", \"name\": \"clipper\"},\n    {\"said\": \"Suture material\", \"name\": \"suture material\"},\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1025,
+   "generation_tokens": 477,
+   "seconds": 17.98,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

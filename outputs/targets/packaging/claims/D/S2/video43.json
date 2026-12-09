@@ -1,0 +1,99 @@
+{
+ "note_file": "D/S2/video43.json",
+ "input_hash": "d55665232b631934",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon uses a retractor to expose the gallbladder and a cautery device to coagulate blood vessels."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon uses a forceps to grasp it."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Dissection and retraction of the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon uses a cautery device to coagulate and cut the gallbladder. The surgeon uses a cautery device to coagulate and cut the gallbladder. The surgeon uses a cautery device to coagulate and cut the gallbladder. The surgeon uses a cautery device to coagulate and cut the gallbladder."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being dissected, with the surgeon using a scalpel to cut through the tissue."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Clip and suture the cystic artery and duct, retraction of the gallbladder."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The video shows the insertion of a cholecystoscope into the abdominal cavity, followed by the insertion of a gallbladder retractor and the use of a forceps to grasp the gallbladder."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was removed intact and sent for histopathological examination."
+  },
+  "tools": [
+   {
+    "said": "retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "sutures",
+    "name": "other"
+   },
+   {
+    "said": "cholecystoscope",
+    "name": "other"
+   },
+   {
+    "said": "scalpel",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic instruments",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses a retractor to expose the gallbladder and a cautery device to coagulate blood vessels.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon uses a forceps to grasp it.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Dissection and retraction of the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon uses a cautery device to coagulate and cut the gallbladder. The surgeon uses a cautery device to coagulate and cut the gallbladder. The surgeon uses a cautery device to coagulate and cut the gallbladder. The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being dissected, with the surgeon using a scalpel to cut through the tissue.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Clip and suture the cystic artery and duct, retraction of the gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The video shows the insertion of a cholecystoscope into the abdominal cavity, followed by the insertion of a gallbladder retractor and the use of a forceps to grasp the gallbladder.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was removed intact and sent for histopathological examination.\"\n  },\n  \"tools\": [\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"sutures\", \"name\": \"other\"},\n    {\"said\": \"cholecystoscope\", \"name\": \"other\"},\n    {\"said\": \"scalpel\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic instruments\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 946,
+   "generation_tokens": 606,
+   "seconds": 23.42,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

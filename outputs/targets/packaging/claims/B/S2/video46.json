@@ -1,0 +1,91 @@
+{
+ "note_file": "B/S2/video46.json",
+ "input_hash": "298ddb711a490861",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and sets up the laparoscopic instruments."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the Calot triangle, isolating the cystic duct and artery."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon clips and cuts the cystic duct and artery to ensure hemostasis."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected from the surrounding structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder was removed intact and sent for histopathological examination."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area around the gallbladder is cleaned and coagulated to ensure hemostasis."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted using a retractor."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was removed intact and sent for histopathological examination."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic camera",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "laparoscopic retractor",
+    "name": "grasper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, isolating the cystic duct and artery.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon clips and cuts the cystic duct and artery to ensure hemostasis.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected from the surrounding structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder was removed intact and sent for histopathological examination.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area around the gallbladder is cleaned and coagulated to ensure hemostasis.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted using a retractor.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was removed intact and sent for histopathological examination.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"laparoscopic retractor\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 896,
+   "generation_tokens": 448,
+   "seconds": 16.84,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

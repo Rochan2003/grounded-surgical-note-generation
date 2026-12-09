@@ -1,0 +1,79 @@
+{
+ "note_file": "C/S2/video80.json",
+ "input_hash": "a63d4fa0838fabad",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "exposing the gallbladder neck"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "coagulate and cut the gallbladder"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "grasp and cut the gallbladder"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "grasp and reposition it"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "cut through the gallbladder wall"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "being retracted"
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "sent for histopathological examination"
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Karl Storz instrument",
+    "name": "other"
+   },
+   {
+    "said": "trocar",
+    "name": "other"
+   },
+   {
+    "said": "scalpel",
+    "name": "scissors"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"exposing the gallbladder neck\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"coagulate and cut the gallbladder\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"grasp and cut the gallbladder\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"grasp and reposition it\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"cut through the gallbladder wall\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"being retracted\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"sent for histopathological examination\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Karl Storz instrument\", \"name\": \"other\"},\n    {\"said\": \"trocar\", \"name\": \"other\"},\n    {\"said\": \"scalpel\", \"name\": \"scissors\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 803,
+   "generation_tokens": 327,
+   "seconds": 12.95,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "note_file": "E/S1/video56.json",
+ "input_hash": "9703e0d6ea26d794",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The setup for the laparoscopic cholecystectomy is underway, with a specimen bag visible but no specific instruments identified"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected from the liver using a grasper and a hook"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is being dissected and removed using bipolar forceps, scissors, and a specimen bag"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected and removed using a grasper and scissors"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being handled and placed into a specimen bag using forceps and scissors"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being irrigated and dissected, with bipolar forceps, scissors, and a suction device visible"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being retracted using sponges and forceps"
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was placed into a specimen bag"
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "irrigator",
+    "name": "irrigator"
+   },
+   {
+    "said": "suction device",
+    "name": "other"
+   },
+   {
+    "said": "sponges",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "free of any visible pathology"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The setup for the laparoscopic cholecystectomy is underway, with a specimen bag visible but no specific instruments identified\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected from the liver using a grasper and a hook\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is being dissected and removed using bipolar forceps, scissors, and a specimen bag\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and removed using a grasper and scissors\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being handled and placed into a specimen bag using forceps and scissors\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being irrigated and dissected, with bipolar forceps, scissors, and a suction device visible\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted using sponges and forceps\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was placed into a specimen bag\"\n  },\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"suction device\", \"name\": \"other\"},\n    {\"said\": \"sponges\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"free of any visible pathology\"\n  }\n}",
+   "prompt_tokens": 928,
+   "generation_tokens": 510,
+   "seconds": 19.92,
+   "peak_memory_gb": 5.49,
+   "hit_cap": false
+  }
+ ]
+}

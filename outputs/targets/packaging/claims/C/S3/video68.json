@@ -1,0 +1,103 @@
+{
+ "note_file": "C/S3/video68.json",
+ "input_hash": "dca151bc12c1a48f",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon identifies and isolates the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic artery and duct are clipped and divided."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is completely separated from the liver."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area is inspected for any residual bleeding or damage."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted and the incisions are closed."
+   },
+   {
+    "step": "other",
+    "quote": "The surgeon inspects the surgical site for any complications and ensures all structures are intact."
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was removed intact and sent for histopathological examination."
+  },
+  "tools": [
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "clips",
+    "name": "clipper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "camera and monitor",
+    "name": "other"
+   },
+   {
+    "said": "gloves and gown",
+    "name": "other"
+   },
+   {
+    "said": "trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic clips and clip applier",
+    "name": "other"
+   },
+   {
+    "said": "bipolar forceps and coagulation device",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon identifies and isolates the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic artery and duct are clipped and divided.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is completely separated from the liver.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area is inspected for any residual bleeding or damage.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted and the incisions are closed.\"},\n    {\"step\": \"other\", \"quote\": \"The surgeon inspects the surgical site for any complications and ensures all structures are intact.\"}\n  ],\n  \"packaging\": {\"claim\": \"done\", \"quote\": \"The gallbladder was removed intact and sent for histopathological examination.\"},\n  \"tools\": [\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"camera and monitor\", \"name\": \"other\"},\n    {\"said\": \"gloves and gown\", \"name\": \"other\"},\n    {\"said\": \"trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic clips and clip applier\", \"name\": \"other\"},\n    {\"said\": \"bipolar forceps and coagulation device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 889,
+   "generation_tokens": 468,
+   "seconds": 18.27,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

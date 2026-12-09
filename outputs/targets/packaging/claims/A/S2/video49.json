@@ -1,0 +1,87 @@
+{
+ "note_file": "A/S2/video49.json",
+ "input_hash": "9b3eb86df56c5282",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Forceps retracting the gallbladder."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is retracted and the area is cleaned."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being retracted and dissected."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being dissected and retracted."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being dissected and retracted."
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed intact and was sent for histopathological examination."
+  },
+  "tools": [
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Versaseal device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Scalpel",
+    "name": "other"
+   },
+   {
+    "said": "Forceps for retraction and grasping",
+    "name": "grasper"
+   },
+   {
+    "said": "Suction device",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 1,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Forceps retracting the gallbladder.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is retracted and the area is cleaned.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being retracted and dissected.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being dissected and retracted.\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was successfully removed intact and was sent for histopathological examination.\"\n  },\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Versaseal device\", \"name\": \"bipolar\"},\n    {\"said\": \"Scalpel\", \"name\": \"other\"},\n    {\"said\": \"Forceps for retraction and grasping\", \"name\": \"grasper\"},\n    {\"said\": \"Suction device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 926,
+   "generation_tokens": 424,
+   "seconds": 16.82,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

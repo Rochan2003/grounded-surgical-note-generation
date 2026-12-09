@@ -1,0 +1,99 @@
+{
+ "note_file": "B/S0/video48.json",
+ "input_hash": "3f6dc1597da76009",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and mobilization of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of clips on the cystic duct and artery."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Identification of the gallbladder and its attachments."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Removal of the gallbladder and its contents."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Placement of retraction sutures to maintain retraction of the liver and other structures."
+   },
+   {
+    "step": "other",
+    "quote": "Verification of the final hemostasis and absence of bleeding."
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was removed intact and sent for histopathological examination."
+  },
+  "tools": [
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "clips",
+    "name": "clipper"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "suturing device",
+    "name": "other"
+   },
+   {
+    "said": "retraction sutures",
+    "name": "other"
+   },
+   {
+    "said": "camera and monitor",
+    "name": "other"
+   },
+   {
+    "said": "surgical lights",
+    "name": "other"
+   },
+   {
+    "said": "surgical drapes and gowns",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and mobilization of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of clips on the cystic duct and artery.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Identification of the gallbladder and its attachments.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Removal of the gallbladder and its contents.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Placement of retraction sutures to maintain retraction of the liver and other structures.\"},\n    {\"step\": \"other\", \"quote\": \"Verification of the final hemostasis and absence of bleeding.\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was removed intact and sent for histopathological examination.\"\n  },\n  \"tools\": [\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"suturing device\", \"name\": \"other\"},\n    {\"said\": \"retraction sutures\", \"name\": \"other\"},\n    {\"said\": \"camera and monitor\", \"name\": \"other\"},\n    {\"said\": \"surgical lights\", \"name\": \"other\"},\n    {\"said\": \"surgical drapes and gowns\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 970,
+   "generation_tokens": 441,
+   "seconds": 16.92,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

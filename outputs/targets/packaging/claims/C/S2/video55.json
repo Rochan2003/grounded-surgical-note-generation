@@ -1,0 +1,91 @@
+{
+ "note_file": "C/S2/video55.json",
+ "input_hash": "109340fc48189521",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being retracted and dissected."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected and the Calot triangle is being prepared."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is being dissected and retracted."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is retracted and clamped."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged in a sterile bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Forceps holding a gallbladder;"
+   },
+   {
+    "step": "other",
+    "quote": "Dark screen; Blurred view; Endoscopic view of the abdominal cavity."
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was packaged in a sterile bag."
+  },
+  "tools": [
+   {
+    "said": "Endoscopic camera",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Retractor",
+    "name": "other"
+   },
+   {
+    "said": "Sterile bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Minimal blood loss, approximately 50 mL.",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being retracted and dissected.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and the Calot triangle is being prepared.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is retracted and clamped.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged in a sterile bag.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Forceps holding a gallbladder;\"},\n    {\"step\": \"other\", \"quote\": \"Dark screen; Blurred view; Endoscopic view of the abdominal cavity.\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was packaged in a sterile bag.\"\n  },\n  \"tools\": [\n    {\"said\": \"Endoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Retractor\", \"name\": \"other\"},\n    {\"said\": \"Sterile bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal blood loss, approximately 50 mL.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 875,
+   "generation_tokens": 435,
+   "seconds": 17.09,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

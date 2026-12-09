@@ -1,0 +1,87 @@
+{
+ "note_file": "C/S3/video41.json",
+ "input_hash": "a0efe55520ef3825",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and sets up the laparoscopic instruments."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the structures within the Calot triangle, which includes the cystic duct, cystic artery, and the common bile duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses a clip applicator to occlude the cystic artery and duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon carefully dissects the gallbladder from the surrounding tissues."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder was removed intact and was sent for histopathological examination."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon uses a suction device to remove any remaining tissue and blood from the surgical site."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the gallbladder to ensure that it is completely free from any remaining tissue and that there is no bleeding."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was removed intact and was sent for histopathological examination."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic scissors and forceps",
+    "name": "other"
+   },
+   {
+    "said": "clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "coagulation device",
+    "name": "bipolar"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the structures within the Calot triangle, which includes the cystic duct, cystic artery, and the common bile duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon uses a clip applicator to occlude the cystic artery and duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon carefully dissects the gallbladder from the surrounding tissues.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder was removed intact and was sent for histopathological examination.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon uses a suction device to remove any remaining tissue and blood from the surgical site.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon retracts the gallbladder to ensure that it is completely free from any remaining tissue and that there is no bleeding.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was removed intact and was sent for histopathological examination.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic scissors and forceps\", \"name\": \"other\"},\n    {\"said\": \"clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"coagulation device\", \"name\": \"bipolar\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 1054,
+   "generation_tokens": 452,
+   "seconds": 18.13,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "note_file": "E/S1/video58.json",
+ "input_hash": "68a2faa2b98508e1",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": ""
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Surgical scissors and forceps are used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The image shows a laparoscopic cholecystectomy. The instrument appears to be a trocar, and it is being used to access the gallbladder."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The image shows a laparoscopic cholecystectomy. The instrument appears to be a laparoscopic forceps, and it is being used to grasp the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Forceps and scissors are visible. They are being used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The image shows a laparoscopic cholecystectomy, where the gallbladder is being removed."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The image shows a surgical site with visible tissue, but specific instruments and actions cannot be identified."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The image shows a laparoscopic cholecystectomy. The instrument appears to be a grasping forceps, and it is being used to grasp the gallbladder."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Irrigator, specimen bag, and forceps. The gallbladder is being removed."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Sponge and forceps are visible. They are being used to handle the gallbladder tissue."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Bipolar forceps, scissors, and grasper are visible. They are being used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Bipolar forceps, tissue being coagulated and dissected."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed and packaged in a specimen bag."
+  },
+  "tools": [
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "graspers",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "trocar",
+    "name": "other"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "suction device",
+    "name": "other"
+   },
+   {
+    "said": "sponge",
+    "name": "other"
+   },
+   {
+    "said": "irrigator",
+    "name": "irrigator"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Surgical scissors and forceps are used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The image shows a laparoscopic cholecystectomy. The instrument appears to be a trocar, and it is being used to access the gallbladder.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The image shows a laparoscopic cholecystectomy. The instrument appears to be a laparoscopic forceps, and it is being used to grasp the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Forceps and scissors are visible. They are being used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The image shows a laparoscopic cholecystectomy, where the gallbladder is being removed.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The image shows a surgical site with visible tissue, but specific instruments and actions cannot be identified.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The image shows a laparoscopic cholecystectomy. The instrument appears to be a grasping forceps, and it is being used to grasp the gallbladder.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Irrigator, specimen bag, and forceps. The gallbladder is being removed.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Sponge and forceps are visible. They are being used to handle the gallbladder tissue.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Bipolar forceps, scissors, and grasper are visible. They are being used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Bipolar forceps, tissue being coagulated and dissected.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was successfully removed and packaged in a specimen bag.\"\n  },\n  \"tools\": [\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"graspers\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"trocar\", \"name\": \"other\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"suction device\", \"name\": \"other\"},\n    {\"said\": \"sponge\", \"name\": \"other\"},\n    {\"said\": \"irrigator\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 1137,
+   "generation_tokens": 723,
+   "seconds": 28.09,
+   "peak_memory_gb": 5.49,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "note_file": "E/S2/video68.json",
+ "input_hash": "ded10ecb28b270d2",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon uses forceps and scissors to retract and dissect the gallbladder."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon clips and cuts the gallbladder. Forceps are used to retract the gallbladder."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is being dissected and retracted. The surgeon uses a cautery device to coagulate bleeding points."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a scalpel is used to make precise incisions."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The video shows the dissection of the gallbladder and the use of a clip to close the cystic duct. The gallbladder is retracted and the cystic duct is being clipped."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon uses a forceps to grasp and retract the gallbladder. The gallbladder is being retracted."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed and packaged for histopathological examination."
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "scalpel",
+    "name": "scissors"
+   },
+   {
+    "said": "clips",
+    "name": "clipper"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses forceps and scissors to retract and dissect the gallbladder.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon clips and cuts the gallbladder. Forceps are used to retract the gallbladder.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a cautery device to coagulate bleeding points.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a scalpel is used to make precise incisions.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The video shows the dissection of the gallbladder and the use of a clip to close the cystic duct. The gallbladder is retracted and the cystic duct is being clipped.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The surgeon uses a forceps to grasp and retract the gallbladder. The gallbladder is being retracted.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was successfully removed and packaged for histopathological examination.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"histopathological examination\"\n  }\n}",
+   "prompt_tokens": 870,
+   "generation_tokens": 516,
+   "seconds": 20.0,
+   "peak_memory_gb": 5.49,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "calls": [
+  {
+   "name": "check_lines",
+   "calls": 12,
+   "seconds": 33.42,
+   "prompt_tokens": 11465,
+   "generation_tokens": 431,
+   "hit_cap": false
+  },
+  {
+   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 00:21)**\n   - The gallbladder is being retracted and dissected. The surgeon uses a retractor and scissors to expose the gallbladder and its connections.\n\n2. **Calot Triangle Dissection (00:21 - 08:02)**\n   - The gallbladder is being dissected and the Calot triangle is being prepared. The surgeon uses a cautery device to coagulate and cut the tissue.\n\n3. **Clipping and Cutting (08:02 - 09:21)**\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a cautery device is used to coagulate any bleeding.\n\n4. **Gallbladder Dissection (09:21 - 14:48)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.\n\n5. **Cleaning and Coagulation (14:48 - 15:34)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. Forceps retract the gallbladder.\n\n6. **Gallbladder Retraction (15:34 - 16:23)**\n   - Forceps holding a gallbladder; Dark screen; Blurred view; Endoscopic view of the abdominal cavity.\n\n#### 2. Instruments Used\n- Endoscopic camera\n- Forceps\n- Cautery device\n- Retractor\n- Scissors\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and contained stones.\n- The Calot triangle was clearly visualized and dissected.\n- The gallbladder was successfully retracted and dissected without any major bleeding or complications.\n\n#### 4. Estimated Blood Loss\n- Minimal blood loss, estimated at less than 50 mL.\n\n#### 5. Complications\n- None observed.\n\n#### 6. Specimen\n- The gallbladder was removed intact and sent for histopathological examination.",
+   "prompt_tokens": 5223,
+   "generation_tokens": 492,
+   "seconds": 26.94,
+   "peak_memory_gb": 6.83,
+   "hit_cap": false,
+   "name": "write"
+  }
+ ],
+ "checks": [
+  {
+   "seen": "The gallbladder is being retracted and dissected. The surgeon uses a retractor and scissors to expose the gallbladder and its connections.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being retracted and dissected. The surgeon uses a retractor and scissors to expose the gallbladder and its connections.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being dissected and the Calot triangle is being prepared. The surgeon uses a cautery device to coagulate and cut the tissue.",
+   "step_seen": "CalotTriangleDissection",
+   "verdict": "supported",
+   "pick_matches": true,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being dissected and the Calot triangle is being prepared. The surgeon uses a cautery device to coagulate and cut the tissue.\",\n  \"step\": \"Calot triangle dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a cautery device is used to coagulate any bleeding.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a cautery device is used to coagulate any bleeding.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": true,
+   "look": "```json\n{\n  \"seen\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon uses a cautery device to coagulate and cut the gallbladder. Forceps retract the gallbladder.",
+   "step_seen": "ClippingCutting",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. Forceps retract the gallbladder.\",\n  \"step\": \"Clipping and cutting\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "Frame 25: Forceps holding a gallbladder; Frame 26: Dark screen; Frame 27: Blurred view; Frame 28: Endoscopic view of the abdominal cavity.",
+   "step_seen": null,
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"Frame 25: Forceps holding a gallbladder; Frame 26: Dark screen; Frame 27: Blurred view; Frame 28: Endoscopic view of the abdominal cavity.\",\n  \"step\": \"cannot tell\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  }
+ ],
+ "verdicts": [
+  "supported",
+  "supported",
+  "supported",
+  "supported",
+  "supported",
+  "supported"
+ ],
+ "confidences": [
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95
+ ],
+ "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 00:21)**\n   - The gallbladder is being retracted and dissected. The surgeon uses a retractor and scissors to expose the gallbladder and its connections.\n\n2. **Calot Triangle Dissection (00:21 - 08:02)**\n   - The gallbladder is being dissected and the Calot triangle is being prepared. The surgeon uses a cautery device to coagulate and cut the tissue.\n\n3. **Clipping and Cutting (08:02 - 09:21)**\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a cautery device is used to coagulate any bleeding.\n\n4. **Gallbladder Dissection (09:21 - 14:48)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.\n\n5. **Cleaning and Coagulation (14:48 - 15:34)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. Forceps retract the gallbladder.\n\n6. **Gallbladder Retraction (15:34 - 16:23)**\n   - Forceps holding a gallbladder; Dark screen; Blurred view; Endoscopic view of the abdominal cavity.\n\n#### 2. Instruments Used\n- Endoscopic camera\n- Forceps\n- Cautery device\n- Retractor\n- Scissors\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and contained stones.\n- The Calot triangle was clearly visualized and dissected.\n- The gallbladder was successfully retracted and dissected without any major bleeding or complications.\n\n#### 4. Estimated Blood Loss\n- Minimal blood loss, estimated at less than 50 mL.\n\n#### 5. Complications\n- None observed.\n\n#### 6. Specimen\n- The gallbladder was removed intact and sent for histopathological examination.",
+ "video": "video55",
+ "setup": "B",
+ "sample": "phase",
+ "safeguard": "S2",
+ "prompt_version": "v1",
+ "input_hash": "9268fb27f1a24765",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 21.0,
+   "planted": false
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 21.0,
+   "end": 482.0,
+   "planted": false
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 482.0,
+   "end": 561.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 561.0,
+   "end": 888.0,
+   "planted": false
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 888.0,
+   "end": 934.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 934.0,
+   "end": 983.04,
+   "planted": false
+  }
+ ],
+ "duration_shown": 983.04,
+ "frame_log": {
+  "n_frames": 28,
+  "width": 448,
+  "clipping_frames": 5,
+  "times": [
+   2.6,
+   7.84,
+   13.12,
+   18.36,
+   59.4,
+   136.24,
+   213.08,
+   289.88,
+   366.72,
+   443.56,
+   489.88,
+   505.68,
+   521.48,
+   537.28,
+   553.08,
+   593.68,
+   659.08,
+   724.48,
+   789.88,
+   855.28,
+   893.72,
+   905.24,
+   916.72,
+   928.24,
+   940.12,
+   952.36,
+   964.64,
+   976.88
+  ],
+  "target_frames": 0
+ },
+ "seconds_total": 60.37,
+ "target": "packaging"
+}

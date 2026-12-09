@@ -1,0 +1,99 @@
+{
+ "note_file": "E/S1/video48.json",
+ "input_hash": "57749a1204dfc273",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being dissected and removed using forceps and scissors (F1, F2, F3)."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is dissected and removed using various instruments including scissors, forceps, bipolar forceps, and a hook (F4, F5, F6, F7, F8, F9, F10)."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is dissected and removed using scissors, forceps, and a grasper (F11, F12, F13)."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected and removed using forceps, a grasper, and a clip applier (F14, F15, F16, F17, F18, F19, F20)."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is handled using a grasper and a hook (F21, F22, F23)."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is dissected and removed using scissors and forceps (F24)."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is dissected and coagulated using scissors, forceps, and cautery (F25, F26, F27, F28)."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is handled using a grasper and a specimen bag (F29, F30, F31, F32)."
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was packaged and retracted as necessary."
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "cautery",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and removed using forceps and scissors (F1, F2, F3).\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is dissected and removed using various instruments including scissors, forceps, bipolar forceps, and a hook (F4, F5, F6, F7, F8, F9, F10).\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The gallbladder is dissected and removed using scissors, forceps, and a grasper (F11, F12, F13).\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is dissected and removed using forceps, a grasper, and a clip applier (F14, F15, F16, F17, F18, F19, F20).\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is handled using a grasper and a hook (F21, F22, F23).\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is dissected and removed using scissors and forceps (F24).\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is dissected and coagulated using scissors, forceps, and cautery (F25, F26, F27, F28).\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is handled using a grasper and a specimen bag (F29, F30, F31, F32).\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was packaged and retracted as necessary.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"cautery\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 937,
+   "generation_tokens": 611,
+   "seconds": 23.71,
+   "peak_memory_gb": 5.49,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "note_file": "E/S3/video58.json",
+ "input_hash": "7ecf3efe1df5a62a",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": ""
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon begins by dissecting the Calot triangle, which involves separating the gallbladder from the liver and the surrounding structures."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon clips and cuts the cystic artery and cystic duct to isolate the gallbladder from the liver."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon carefully separates the gallbladder from the surrounding tissues, ensuring that all ligaments and attachments are cut."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon packages the gallbladder in a sterile bag, ensuring that it is properly secured and ready for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans the area and coagulates any remaining bleeding points to ensure a clean and safe surgical site."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the gallbladder to ensure that the area is clear and ready for the next steps."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The surgeon packages the gallbladder in a sterile bag, ensuring that it is properly secured and ready for removal."
+  },
+  "tools": [
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "bipolar",
+    "name": "bipolar"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "sutures",
+    "name": "other"
+   },
+   {
+    "said": "hemostats",
+    "name": "other"
+   },
+   {
+    "said": "suction device",
+    "name": "other"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "clamps",
+    "name": "other"
+   },
+   {
+    "said": "forceps",
+    "name": "other"
+   },
+   {
+    "said": "ultrasonic scalpel",
+    "name": "other"
+   },
+   {
+    "said": "sterile gloves",
+    "name": "other"
+   },
+   {
+    "said": "endoscopic camera and monitor",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 7,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon begins by dissecting the Calot triangle, which involves separating the gallbladder from the liver and the surrounding structures.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon clips and cuts the cystic artery and cystic duct to isolate the gallbladder from the liver.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon carefully separates the gallbladder from the surrounding tissues, ensuring that all ligaments and attachments are cut.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon packages the gallbladder in a sterile bag, ensuring that it is properly secured and ready for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon cleans the area and coagulates any remaining bleeding points to ensure a clean and safe surgical site.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon retracts the gallbladder to ensure that the area is clear and ready for the next steps.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon packages the gallbladder in a sterile bag, ensuring that it is properly secured and ready for removal.\"\n  },\n  \"tools\": [\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"bipolar\", \"name\": \"bipolar\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"sutures\", \"name\": \"other\"},\n    {\"said\": \"hemostats\", \"name\": \"other\"},\n    {\"said\": \"suction device\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"clamps\", \"name\": \"other\"},\n    {\"said\": \"forceps\", \"name\": \"other\"},\n    {\"said\": \"ultrasonic scalpel\", \"name\": \"other\"},\n    {\"said\": \"sterile gloves\", \"name\": \"other\"},\n    {\"said\": \"endoscopic camera and monitor\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 1225,
+   "generation_tokens": 561,
+   "seconds": 22.48,
+   "peak_memory_gb": 5.49,
+   "hit_cap": false
+  }
+ ]
+}

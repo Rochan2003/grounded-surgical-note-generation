@@ -1,0 +1,119 @@
+{
+ "note_file": "E/S0/video41.json",
+ "input_hash": "b97be51ee07a2b0c",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": ""
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully isolates the gallbladder from the surrounding structures, including the liver and the cystic duct and artery."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct and artery are clipped and divided to ensure a secure ligation and prevent any potential bleeding."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon continues the dissection to ensure complete separation of the gallbladder from the liver bed, including the hepatic bed and the surrounding structures."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The remaining attachments of the gallbladder to the liver and the surrounding structures are clipped and divided to ensure a clean dissection and to prevent any potential bleeding."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is completely dissected from the surrounding structures, including the liver bed and the hepatic bed."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area is cleaned and any remaining bleeding points are coagulated to ensure a clean and safe surgical field."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure a clear view of the surgical field and to prevent any potential injury to the surrounding tissues."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is carefully packaged in a sterile bag to prevent any contamination and to ensure a safe and clean removal from the body."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure a clear view of the surgical field and to prevent any potential injury to the surrounding tissues."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder is carefully packaged in a sterile bag to prevent any contamination and to ensure a safe and clean removal from the body."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "laparoscopic stapler",
+    "name": "other"
+   },
+   {
+    "said": "hemostatic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "hemostatic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "hemostatic scalpel",
+    "name": "scissors"
+   },
+   {
+    "said": "absorbable sutures",
+    "name": "other"
+   },
+   {
+    "said": "sterile bags",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully isolates the gallbladder from the surrounding structures, including the liver and the cystic duct and artery.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery are clipped and divided to ensure a secure ligation and prevent any potential bleeding.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon continues the dissection to ensure complete separation of the gallbladder from the liver bed, including the hepatic bed and the surrounding structures.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The remaining attachments of the gallbladder to the liver and the surrounding structures are clipped and divided to ensure a clean dissection and to prevent any potential bleeding.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is completely dissected from the surrounding structures, including the liver bed and the hepatic bed.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area is cleaned and any remaining bleeding points are coagulated to ensure a clean and safe surgical field.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure a clear view of the surgical field and to prevent any potential injury to the surrounding tissues.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is carefully packaged in a sterile bag to prevent any contamination and to ensure a safe and clean removal from the body.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure a clear view of the surgical field and to prevent any potential injury to the surrounding tissues.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is carefully packaged in a sterile bag to prevent any contamination and to ensure a safe and clean removal from the body.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic clips\", \"name\": \"clipper\"},\n    {\"said\": \"laparoscopic stapler\", \"name\": \"other\"},\n    {\"said\": \"hemostatic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"hemostatic clips\", \"name\": \"clipper\"},\n    {\"said\": \"hemostatic scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"absorbable sutures\", \"name\": \"other\"},\n    {\"said\": \"sterile bags\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1166,
+   "generation_tokens": 704,
+   "seconds": 27.78,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

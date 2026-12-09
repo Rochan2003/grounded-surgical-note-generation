@@ -1,0 +1,95 @@
+{
+ "note_file": "B/S1/video56.json",
+ "input_hash": "92ae12769991f0a6",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is visible, and initial dissection begins."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is dissected from the liver and Calot's triangle."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is completely dissected and removed."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area is cleaned, and coagulation is performed."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted and removed."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was successfully removed without any visible complications."
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed and contained in a specimen bag."
+  },
+  "tools": [
+   {
+    "said": "grasper and hook",
+    "name": "grasper"
+   },
+   {
+    "said": "grasper and hook",
+    "name": "grasper"
+   },
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "sponge and forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "sponge and forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "sponge and forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "irrigator",
+    "name": "irrigator"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is visible, and initial dissection begins.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is dissected from the liver and Calot's triangle.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is completely dissected and removed.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The area is cleaned, and coagulation is performed.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is retracted and removed.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was successfully removed without any visible complications.\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was successfully removed and contained in a specimen bag.\"\n  },\n  \"tools\": [\n    {\"said\": \"grasper and hook\", \"name\": \"grasper\"},\n    {\"said\": \"grasper and hook\", \"name\": \"grasper\"},\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"sponge and forceps\", \"name\": \"grasper\"},\n    {\"said\": \"sponge and forceps\", \"name\": \"grasper\"},\n    {\"said\": \"sponge and forceps\", \"name\": \"grasper\"},\n    {\"said\": \"irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 892,
+   "generation_tokens": 428,
+   "seconds": 16.1,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

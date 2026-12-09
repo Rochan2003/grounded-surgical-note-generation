@@ -1,0 +1,83 @@
+{
+ "note_file": "D/S0/video56.json",
+ "input_hash": "4504a6aec9adddab",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and isolation of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Verification of hemostasis and absence of bleeding."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Verification of complete dissection and absence of residual tissue."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Verification of the bag's secure closure."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Verification of hemostasis and absence of active bleeding."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Verification of the retraction and absence of any residual tissue or bleeding."
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "Placement of the gallbladder into a specimen bag."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "Laparoscopic specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Hemostatic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Bipolar cautery",
+    "name": "bipolar"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "submitted for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and isolation of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Verification of hemostasis and absence of bleeding.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Verification of complete dissection and absence of residual tissue.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Verification of the bag's secure closure.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Verification of hemostasis and absence of active bleeding.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Verification of the retraction and absence of any residual tissue or bleeding.\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"Placement of the gallbladder into a specimen bag.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic clips\", \"name\": \"clipper\"},\n    {\"said\": \"Laparoscopic specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Hemostatic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Bipolar cautery\", \"name\": \"bipolar\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"submitted for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1128,
+   "generation_tokens": 388,
+   "seconds": 15.66,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

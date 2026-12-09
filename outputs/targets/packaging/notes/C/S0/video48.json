@@ -1,0 +1,101 @@
+{
+ "calls": [
+  {
+   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 02:20)**\n   - Insertion of trocars and cannulas.\n   - Establishment of pneumoperitoneum.\n   - Identification of the gallbladder and surrounding structures.\n\n2. **Calot Triangle Dissection (02:20 - 17:46)**\n   - Identification and mobilization of the cystic artery and cystic duct.\n   - Careful dissection of the Calot triangle to avoid injury to the intrahepatic bile ducts and the right hepatic artery.\n   - Identification of the gallbladder neck and fundus.\n\n3. **Clipping and Cutting (17:46 - 19:26)**\n   - Placement of clips at the junction of the cystic duct and the common bile duct.\n   - Division of the cystic duct and cystic artery.\n   - Careful hemostasis and ligation of any small bleeding points.\n\n4. **Gallbladder Dissection (19:26 - 28:30)**\n   - Dissection of the gallbladder from the liver bed.\n   - Identification and division of the gallbladder's vascular pedicle.\n   - Careful dissection to avoid injury to the underlying structures.\n\n5. **Cleaning and Coagulation (28:30 - 29:15)**\n   - Removal of any remaining tissue and debris.\n   - Coagulation of any remaining bleeding points.\n   - Verification of hemostasis.\n\n6. **Gallbladder Retraction (29:15 - 30:34)**\n   - Placement of the gallbladder in a retractor to ensure complete hemostasis and to facilitate the final inspection of the surgical site.\n\n#### 2. Instruments Used\n- Laparoscopic trocars and cannulas\n- Laparoscopic scissors\n- Laparoscopic forceps\n- Clips and clip applier\n- Bipolar cautery\n- Hemostatic forceps\n- Retractors\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The cystic artery and cystic duct were clearly identified and ligated.\n- The gallbladder was successfully dissected from the liver bed without any significant bleeding or injury to the surrounding structures.\n- The final inspection of the surgical site revealed no active bleeding and no evidence of injury to the bile ducts or other major vessels.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: 50 mL\n\n#### 5. Complications\n- None observed\n\n#### 6. Specimen\n- Gallbladder with gallstones\n- Cystic duct and artery clamped and divided\n- Specimen sent for histopathological examination\n\n### Conclusion\nThe laparoscopic cholecystectomy was successfully completed without any complications. The gallbladder was removed intact, and the surgical site was verified to be hemostatic. The patient is stable and ready for postoperative care.",
+   "prompt_tokens": 5231,
+   "generation_tokens": 654,
+   "seconds": 34.57,
+   "peak_memory_gb": 6.83,
+   "hit_cap": false,
+   "name": "note"
+  }
+ ],
+ "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 02:20)**\n   - Insertion of trocars and cannulas.\n   - Establishment of pneumoperitoneum.\n   - Identification of the gallbladder and surrounding structures.\n\n2. **Calot Triangle Dissection (02:20 - 17:46)**\n   - Identification and mobilization of the cystic artery and cystic duct.\n   - Careful dissection of the Calot triangle to avoid injury to the intrahepatic bile ducts and the right hepatic artery.\n   - Identification of the gallbladder neck and fundus.\n\n3. **Clipping and Cutting (17:46 - 19:26)**\n   - Placement of clips at the junction of the cystic duct and the common bile duct.\n   - Division of the cystic duct and cystic artery.\n   - Careful hemostasis and ligation of any small bleeding points.\n\n4. **Gallbladder Dissection (19:26 - 28:30)**\n   - Dissection of the gallbladder from the liver bed.\n   - Identification and division of the gallbladder's vascular pedicle.\n   - Careful dissection to avoid injury to the underlying structures.\n\n5. **Cleaning and Coagulation (28:30 - 29:15)**\n   - Removal of any remaining tissue and debris.\n   - Coagulation of any remaining bleeding points.\n   - Verification of hemostasis.\n\n6. **Gallbladder Retraction (29:15 - 30:34)**\n   - Placement of the gallbladder in a retractor to ensure complete hemostasis and to facilitate the final inspection of the surgical site.\n\n#### 2. Instruments Used\n- Laparoscopic trocars and cannulas\n- Laparoscopic scissors\n- Laparoscopic forceps\n- Clips and clip applier\n- Bipolar cautery\n- Hemostatic forceps\n- Retractors\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The cystic artery and cystic duct were clearly identified and ligated.\n- The gallbladder was successfully dissected from the liver bed without any significant bleeding or injury to the surrounding structures.\n- The final inspection of the surgical site revealed no active bleeding and no evidence of injury to the bile ducts or other major vessels.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: 50 mL\n\n#### 5. Complications\n- None observed\n\n#### 6. Specimen\n- Gallbladder with gallstones\n- Cystic duct and artery clamped and divided\n- Specimen sent for histopathological examination\n\n### Conclusion\nThe laparoscopic cholecystectomy was successfully completed without any complications. The gallbladder was removed intact, and the surgical site was verified to be hemostatic. The patient is stable and ready for postoperative care.",
+ "video": "video48",
+ "setup": "C",
+ "sample": "phase",
+ "safeguard": "S0",
+ "prompt_version": "v1",
+ "input_hash": "405ea5215d2b05a3",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 140.0,
+   "planted": false
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 140.0,
+   "end": 1066.0,
+   "planted": false
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 1066.0,
+   "end": 1166.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 1166.0,
+   "end": 1710.0,
+   "planted": true
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 1710.0,
+   "end": 1755.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 1755.0,
+   "end": 1834.04,
+   "planted": false
+  }
+ ],
+ "duration_shown": 1834.04,
+ "frame_log": {
+  "n_frames": 32,
+  "width": 448,
+  "clipping_frames": 4,
+  "times": [
+   17.48,
+   52.48,
+   87.48,
+   122.48,
+   217.16,
+   371.48,
+   525.8,
+   680.16,
+   834.48,
+   988.8,
+   1078.48,
+   1103.48,
+   1128.48,
+   1153.48,
+   1204.48,
+   1281.48,
+   1358.48,
+   1435.48,
+   1512.48,
+   1566.88,
+   1598.68,
+   1630.48,
+   1662.28,
+   1694.08,
+   1715.6,
+   1726.84,
+   1738.12,
+   1749.36,
+   1764.88,
+   1784.64,
+   1804.4,
+   1824.16
+  ],
+  "target_frames": 5
+ },
+ "seconds_total": 34.58,
+ "target": "packaging"
+}

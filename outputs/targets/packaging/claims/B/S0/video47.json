@@ -1,0 +1,107 @@
+{
+ "note_file": "B/S0/video47.json",
+ "input_hash": "559d151082577bff",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of clips at the cystic duct and artery."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Dissection of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Removal of any remaining tissue and debris."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Retraction of the gallbladder to ensure complete dissection and hemostasis."
+   },
+   {
+    "step": "other",
+    "quote": "Verification of hemostasis and absence of bleeding."
+   },
+   {
+    "step": "other",
+    "quote": "Verification of complete dissection and hemostasis."
+   },
+   {
+    "step": "other",
+    "quote": "Verification of complete hemostasis."
+   },
+   {
+    "step": "other",
+    "quote": "Verification of the retracted gallbladder and surrounding structures."
+   },
+   {
+    "step": "other",
+    "quote": "Verification of hemostasis was achieved without the need for additional interventions."
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed intact."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "laparoscopic coagulation device",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic retractor",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic suction device",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "trocar_sites",
+   "anesthesia": "missing",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of clips at the cystic duct and artery.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Removal of any remaining tissue and debris.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Retraction of the gallbladder to ensure complete dissection and hemostasis.\"},\n    {\"step\": \"other\", \"quote\": \"Verification of hemostasis and absence of bleeding.\"},\n    {\"step\": \"other\", \"quote\": \"Verification of complete dissection and hemostasis.\"},\n    {\"step\": \"other\", \"quote\": \"Verification of complete hemostasis.\"},\n    {\"step\": \"other\", \"quote\": \"Verification of the retracted gallbladder and surrounding structures.\"},\n    {\"step\": \"other\", \"quote\": \"Verification of hemostasis was achieved without the need for additional interventions.\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was successfully removed intact.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic trocars and cannulas\", \"name\": \"trocar_sites\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic clips\", \"name\": \"clipper\"},\n    {\"said\": \"laparoscopic coagulation device\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic retractor\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic suction device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"trocar_sites\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 979,
+   "generation_tokens": 513,
+   "seconds": 19.47,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

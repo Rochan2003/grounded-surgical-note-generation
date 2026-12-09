@@ -1,0 +1,70 @@
+{
+ "note_file": "E/S5h/video41.json",
+ "input_hash": "592bb2431f92c3e5",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Calot triangle dissection",
+    "quote": "00:00 - 23:26"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "23:26 - 25:07"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "25:07 - 26:04"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "26:04 - 27:26"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "27:26 - 44:22"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "44:22 - 46:28"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "46:28 - 47:02"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "47:02 - 49:13"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "49:13 - 51:43"
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "47:02 - 49:13"
+  },
+  "tools": [],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"00:00 - 23:26\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"23:26 - 25:07\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"25:07 - 26:04\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"26:04 - 27:26\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"27:26 - 44:22\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"44:22 - 46:28\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"46:28 - 47:02\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"47:02 - 49:13\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"49:13 - 51:43\"}\n  ],\n  \"packaging\": {\"claim\": \"done\", \"quote\": \"47:02 - 49:13\"},\n  \"tools\": [],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 618,
+   "generation_tokens": 320,
+   "seconds": 12.38,
+   "peak_memory_gb": 5.49,
+   "hit_cap": false
+  }
+ ]
+}

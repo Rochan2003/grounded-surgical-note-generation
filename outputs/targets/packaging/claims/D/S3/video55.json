@@ -1,0 +1,103 @@
+{
+ "note_file": "D/S3/video55.json",
+ "input_hash": "0e1c422654e376c3",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field, ensuring all necessary instruments and equipment are ready."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the Calot triangle, which involves separating the gallbladder from the liver and the surrounding structures."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses clips to secure the gallbladder and then cuts the remaining tissue, ensuring a clean and controlled dissection."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon continues to dissect the gallbladder, ensuring all tissue and ligaments are removed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon packs the gallbladder into a sterile bag, ensuring it is securely contained and ready for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans the surgical site and coagulates any remaining bleeding points to ensure a clean and safe closure."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the remaining tissue and ensures the surgical site is ready for the final steps of the procedure."
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The surgeon packs the gallbladder into a sterile bag, ensuring it is securely contained and ready for removal."
+  },
+  "tools": [
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "clamps",
+    "name": "grasper"
+   },
+   {
+    "said": "endoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "endoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "endoscopic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "endoscopic cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "endoscopic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "sterile bags",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field, ensuring all necessary instruments and equipment are ready.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, which involves separating the gallbladder from the liver and the surrounding structures.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon uses clips to secure the gallbladder and then cuts the remaining tissue, ensuring a clean and controlled dissection.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon continues to dissect the gallbladder, ensuring all tissue and ligaments are removed.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The surgeon packs the gallbladder into a sterile bag, ensuring it is securely contained and ready for removal.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgeon cleans the surgical site and coagulates any remaining bleeding points to ensure a clean and safe closure.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The surgeon retracts the remaining tissue and ensures the surgical site is ready for the final steps of the procedure.\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon packs the gallbladder into a sterile bag, ensuring it is securely contained and ready for removal.\"\n  },\n  \"tools\": [\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clamps\", \"name\": \"grasper\"},\n    {\"said\": \"endoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"endoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"endoscopic clips\", \"name\": \"clipper\"},\n    {\"said\": \"endoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"endoscopic clips\", \"name\": \"clipper\"},\n    {\"said\": \"sterile bags\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 956,
+   "generation_tokens": 549,
+   "seconds": 21.32,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

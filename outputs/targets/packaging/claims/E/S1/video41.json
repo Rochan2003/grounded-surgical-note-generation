@@ -1,0 +1,123 @@
+{
+ "note_file": "E/S1/video41.json",
+ "input_hash": "529454909c7fd8c8",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": ""
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is clamped and cut using a laparoscopic forceps and scissors."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area is cleaned and coagulated using bipolar forceps, scissors, and a specimen bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted using forceps and a sponge."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged using a specimen bag, forceps, and scissors."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted using a laparoscope and a grasping forceps."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was dissected from the liver and removed step-by-step, with the tissue being handled and dissected using various instruments."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was successfully removed laparoscopically."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was successfully removed and packaged in a specimen bag."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was retracted and repositioned using a laparoscope and a grasping forceps."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was removed and packaged in a specimen bag, ready for further examination."
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed and packaged in a specimen bag."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscope",
+    "name": "other"
+   },
+   {
+    "said": "grasping forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "sponge",
+    "name": "other"
+   },
+   {
+    "said": "needle driver",
+    "name": "other"
+   },
+   {
+    "said": "clip applier",
+    "name": "other"
+   },
+   {
+    "said": "syringe",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The gallbladder is clamped and cut using a laparoscopic forceps and scissors.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The area is cleaned and coagulated using bipolar forceps, scissors, and a specimen bag.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is retracted using forceps and a sponge.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is packaged using a specimen bag, forceps, and scissors.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is retracted using a laparoscope and a grasping forceps.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was dissected from the liver and removed step-by-step, with the tissue being handled and dissected using various instruments.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was successfully removed laparoscopically.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was successfully removed and packaged in a specimen bag.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was retracted and repositioned using a laparoscope and a grasping forceps.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was removed and packaged in a specimen bag, ready for further examination.\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was successfully removed and packaged in a specimen bag.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscope\", \"name\": \"other\"},\n    {\"said\": \"grasping forceps\", \"name\": \"grasper\"},\n    {\"said\": \"sponge\", \"name\": \"other\"},\n    {\"said\": \"needle driver\", \"name\": \"other\"},\n    {\"said\": \"clip applier\", \"name\": \"other\"},\n    {\"said\": \"syringe\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 949,
+   "generation_tokens": 615,
+   "seconds": 23.73,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

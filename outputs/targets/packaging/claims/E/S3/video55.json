@@ -1,0 +1,127 @@
+{
+ "note_file": "E/S3/video55.json",
+ "input_hash": "1dad53074df34990",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "This step is crucial for safely isolating the gallbladder and preparing it for removal."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "This step is crucial for safely isolating the gallbladder and preparing it for removal."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "This step is followed by cutting the cystic artery and duct, which allows for the gallbladder to be separated from the liver."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "This involves meticulous dissection to avoid injury to the surrounding organs and blood vessels."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Once the gallbladder is completely dissected, it is placed into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Any remaining bleeding points are coagulated to prevent postoperative bleeding."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "This step is crucial for ensuring that the remaining tissue is properly prepared for suturing."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "Once the gallbladder is completely dissected, it is placed into a sterile specimen bag."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "endoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "endoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "endoscopic cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "endoscopic clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "endoscopic stapler",
+    "name": "clipper"
+   },
+   {
+    "said": "endoscopic suturing device",
+    "name": "other"
+   },
+   {
+    "said": "surgical sponges",
+    "name": "other"
+   },
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "surgical forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "surgical cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "surgical clips",
+    "name": "clipper"
+   },
+   {
+    "said": "surgical stapler",
+    "name": "clipper"
+   },
+   {
+    "said": "surgical sutures",
+    "name": "other"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "intact and free of any gross abnormalities"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"This step is crucial for safely isolating the gallbladder and preparing it for removal.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"This step is crucial for safely isolating the gallbladder and preparing it for removal.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"This step is followed by cutting the cystic artery and duct, which allows for the gallbladder to be separated from the liver.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"This involves meticulous dissection to avoid injury to the surrounding organs and blood vessels.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Once the gallbladder is completely dissected, it is placed into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Any remaining bleeding points are coagulated to prevent postoperative bleeding.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"This step is crucial for ensuring that the remaining tissue is properly prepared for suturing.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"Once the gallbladder is completely dissected, it is placed into a sterile specimen bag.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"endoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"endoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"endoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"endoscopic clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"endoscopic stapler\", \"name\": \"clipper\"},\n    {\"said\": \"endoscopic suturing device\", \"name\": \"other\"},\n    {\"said\": \"surgical sponges\", \"name\": \"other\"},\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"surgical forceps\", \"name\": \"grasper\"},\n    {\"said\": \"surgical cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"surgical clips\", \"name\": \"clipper\"},\n    {\"said\": \"surgical stapler\", \"name\": \"clipper\"},\n    {\"said\": \"surgical sutures\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"intact and free of any gross abnormalities\"\n  }\n}",
+   "prompt_tokens": 1121,
+   "generation_tokens": 629,
+   "seconds": 24.8,
+   "peak_memory_gb": 5.49,
+   "hit_cap": false
+  }
+ ]
+}

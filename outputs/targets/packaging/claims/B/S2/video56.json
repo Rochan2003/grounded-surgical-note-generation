@@ -1,0 +1,87 @@
+{
+ "note_file": "B/S2/video56.json",
+ "input_hash": "ca65e335a9e98506",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field, ensuring all necessary instruments and equipment are ready."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon uses a scalpel to dissect the gallbladder from the liver."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon clips and cuts the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon is using a scalpel to cut the gallbladder."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder was successfully removed intact and without any complications. The specimen was sent for histopathological examination."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans and coagulates the area around the gallbladder."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Forceps hold and retract the gallbladder."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder is being manipulated and retracted by the surgeon."
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed intact and without any complications. The specimen was sent for histopathological examination."
+  },
+  "tools": [
+   {
+    "said": "scalpel",
+    "name": "hook"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "clip",
+    "name": "clipper"
+   },
+   {
+    "said": "coagulation device",
+    "name": "bipolar"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field, ensuring all necessary instruments and equipment are ready.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a scalpel to dissect the gallbladder from the liver.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon clips and cuts the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon is using a scalpel to cut the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder was successfully removed intact and without any complications. The specimen was sent for histopathological examination.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon cleans and coagulates the area around the gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Forceps hold and retract the gallbladder.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder is being manipulated and retracted by the surgeon.\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was successfully removed intact and without any complications. The specimen was sent for histopathological examination.\"\n  },\n  \"tools\": [\n    {\"said\": \"scalpel\", \"name\": \"hook\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"clip\", \"name\": \"clipper\"},\n    {\"said\": \"coagulation device\", \"name\": \"bipolar\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 897,
+   "generation_tokens": 438,
+   "seconds": 16.6,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

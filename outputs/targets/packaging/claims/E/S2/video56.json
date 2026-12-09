@@ -1,0 +1,83 @@
+{
+ "note_file": "E/S2/video56.json",
+ "input_hash": "5e042102f7ce43d1",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder wall is visualized."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is dissected from the liver."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is being cut and clamped."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon is using a scalpel to cut the gallbladder."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder was successfully removed intact."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being dissected and the area around it is being coagulated."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Gallbladder being retracted."
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed intact."
+  },
+  "tools": [
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Scalpel",
+    "name": "hook"
+   },
+   {
+    "said": "Retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "Clips",
+    "name": "clipper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Approximately 50 mL of blood loss was estimated.",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 1,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder wall is visualized.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is dissected from the liver.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is being cut and clamped.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon is using a scalpel to cut the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder was successfully removed intact.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being dissected and the area around it is being coagulated.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Gallbladder being retracted.\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was successfully removed intact.\"\n  },\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Scalpel\", \"name\": \"hook\"},\n    {\"said\": \"Retractor\", \"name\": \"grasper\"},\n    {\"said\": \"Clips\", \"name\": \"clipper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Approximately 50 mL of blood loss was estimated.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 921,
+   "generation_tokens": 376,
+   "seconds": 15.1,
+   "peak_memory_gb": 5.49,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "note_file": "A/S1/video79.json",
+ "input_hash": "0b06cefb4619cfb6",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is dissected and removed using bipolar forceps, scissors, and a grasper"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is dissected and removed using a hook, scissors, and a specimen bag"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is dissected and removed using bipolar forceps, scissors, and a specimen bag"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected and removed using a trocar, bipolar forceps, and a grasping forceps"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is dissected and removed using an irrigator, forceps, and bipolar forceps"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is removed using a specimen bag and forceps"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted using a trocar and possibly a grasping instrument"
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed and packaged in a specimen bag"
+  },
+  "tools": [
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "trocar",
+    "name": "other"
+   },
+   {
+    "said": "irrigator",
+    "name": "irrigator"
+   },
+   {
+    "said": "forceps",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is dissected and removed using bipolar forceps, scissors, and a grasper\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is dissected and removed using a hook, scissors, and a specimen bag\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is dissected and removed using bipolar forceps, scissors, and a specimen bag\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected and removed using a trocar, bipolar forceps, and a grasping forceps\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is dissected and removed using an irrigator, forceps, and bipolar forceps\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is removed using a specimen bag and forceps\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted using a trocar and possibly a grasping instrument\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was successfully removed and packaged in a specimen bag\"\n  },\n  \"tools\": [\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"trocar\", \"name\": \"other\"},\n    {\"said\": \"irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"forceps\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 856,
+   "generation_tokens": 490,
+   "seconds": 19.13,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

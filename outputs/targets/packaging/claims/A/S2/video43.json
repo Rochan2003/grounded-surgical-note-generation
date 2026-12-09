@@ -1,0 +1,103 @@
+{
+ "note_file": "A/S2/video43.json",
+ "input_hash": "b0863c2eb562f0b4",
+ "extractor_version": "x2-packaging",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon uses a retractor to expose the gallbladder and a cautery device to coagulate blood vessels."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon uses a forceps to grasp it."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Dissection and retraction of the gallbladder. The surgeon uses a cautery device to coagulate and cut the tissue. The gallbladder is being retracted and dissected."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The video shows the dissection of the gallbladder and its surrounding structures. The surgeon uses a cautery device to coagulate and cut the tissue. The gallbladder is being retracted and dissected."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being packaged in a bag, and the surgeon is using forceps to handle the gallbladder."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon is using a forceps to retract the gallbladder and liver. The gallbladder appears to be partially dissected and the liver is visible. The surgeon is also using a cautery device to coagulate the blood."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The video shows the insertion of a cholecystoscope into the abdominal cavity, followed by the insertion of a gallbladder retractor and the use of a forceps to grasp the gallbladder. The final frame shows the inside of the cholecystoscope."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "packaging": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed and packaged in a sterile bag."
+  },
+  "tools": [
+   {
+    "said": "retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "forceps with a hook",
+    "name": "grasper"
+   },
+   {
+    "said": "forceps with a cutting blade",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps with a grasping blade",
+    "name": "grasper"
+   },
+   {
+    "said": "cholecystoscope",
+    "name": "other"
+   },
+   {
+    "said": "suction device",
+    "name": "other"
+   },
+   {
+    "said": "forceps with a cutting blade and a hook",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses a retractor to expose the gallbladder and a cautery device to coagulate blood vessels.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon uses a forceps to grasp it.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Dissection and retraction of the gallbladder. The surgeon uses a cautery device to coagulate and cut the tissue. The gallbladder is being retracted and dissected.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The video shows the dissection of the gallbladder and its surrounding structures. The surgeon uses a cautery device to coagulate and cut the tissue. The gallbladder is being retracted and dissected.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being packaged in a bag, and the surgeon is using forceps to handle the gallbladder.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon is using a forceps to retract the gallbladder and liver. The gallbladder appears to be partially dissected and the liver is visible. The surgeon is also using a cautery device to coagulate the blood.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The video shows the insertion of a cholecystoscope into the abdominal cavity, followed by the insertion of a gallbladder retractor and the use of a forceps to grasp the gallbladder. The final frame shows the inside of the cholecystoscope.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"packaging\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was successfully removed and packaged in a sterile bag.\"\n  },\n  \"tools\": [\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"forceps with a hook\", \"name\": \"grasper\"},\n    {\"said\": \"forceps with a cutting blade\", \"name\": \"scissors\"},\n    {\"said\": \"forceps with a grasping blade\", \"name\": \"grasper\"},\n    {\"said\": \"cholecystoscope\", \"name\": \"other\"},\n    {\"said\": \"suction device\", \"name\": \"other\"},\n    {\"said\": \"forceps with a cutting blade and a hook\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1011,
+   "generation_tokens": 665,
+   "seconds": 25.79,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

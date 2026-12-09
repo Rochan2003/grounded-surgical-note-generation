@@ -1,0 +1,97 @@
+{
+ "calls": [
+  {
+   "text": "### Operative Note: Laparoscopic Cholecystectomy\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 03:15)**\n   - Insertion of trocars and establishment of pneumoperitoneum.\n   - Identification and marking of the gallbladder.\n   - Preparation of the surgical field and sterile draping.\n\n2. **Calot Triangle Dissection (03:15 - 31:47)**\n   - Identification and dissection of the cystic artery and cystic duct.\n   - Careful dissection around the gallbladder to avoid injury to the surrounding structures.\n   - Identification and ligation of the cystic artery and cystic duct.\n   - Dissection of the gallbladder from the liver bed.\n\n3. **Gallbladder Dissection (31:47 - 54:38)**\n   - Continued dissection of the gallbladder from the liver bed.\n   - Identification and ligation of the cystic artery and cystic duct.\n   - Careful dissection to avoid injury to the surrounding structures.\n   - Complete separation of the gallbladder from the liver bed.\n\n4. **Gallbladder Packaging (54:38 - 55:43)**\n   - Placement of the gallbladder into a sterile specimen bag.\n   - Ensuring the gallbladder is completely contained within the bag.\n\n5. **Cleaning and Coagulation (55:43 - 58:10)**\n   - Removal of the gallbladder and trocars.\n   - Cleaning of the surgical field.\n   - Coagulation of any remaining bleeding points.\n   - Verification of hemostasis.\n\n6. **Gallbladder Retraction (58:10 - 59:03)**\n   - Final retraction of the gallbladder to ensure all structures are clear.\n   - Verification of the surgical site for any missed structures.\n\n#### 2. Instruments Used\n- **Surgical Instruments:**\n  - Laparoscopic trocars and cannulas\n  - Laparoscopic scissors and forceps\n  - Bipolar cautery\n  - Hemostatic clips\n  - Specimen bag\n  - Laparoscopic camera and monitor\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The cystic artery and cystic duct were clearly identified and ligated.\n- No significant adhesions were noted.\n- The liver bed and surrounding structures were intact without any visible damage.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: 50 mL\n\n#### 5. Complications\n- None noted during the procedure.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and placed in a sterile specimen bag. The specimen was grossly inflamed and distended, consistent with cholecystitis. The cystic artery and cystic duct were ligated and no other significant pathology was noted.",
+   "prompt_tokens": 4917,
+   "generation_tokens": 640,
+   "seconds": 31.41,
+   "peak_memory_gb": 6.72,
+   "hit_cap": false,
+   "name": "note"
+  }
+ ],
+ "note": "### Operative Note: Laparoscopic Cholecystectomy\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 03:15)**\n   - Insertion of trocars and establishment of pneumoperitoneum.\n   - Identification and marking of the gallbladder.\n   - Preparation of the surgical field and sterile draping.\n\n2. **Calot Triangle Dissection (03:15 - 31:47)**\n   - Identification and dissection of the cystic artery and cystic duct.\n   - Careful dissection around the gallbladder to avoid injury to the surrounding structures.\n   - Identification and ligation of the cystic artery and cystic duct.\n   - Dissection of the gallbladder from the liver bed.\n\n3. **Gallbladder Dissection (31:47 - 54:38)**\n   - Continued dissection of the gallbladder from the liver bed.\n   - Identification and ligation of the cystic artery and cystic duct.\n   - Careful dissection to avoid injury to the surrounding structures.\n   - Complete separation of the gallbladder from the liver bed.\n\n4. **Gallbladder Packaging (54:38 - 55:43)**\n   - Placement of the gallbladder into a sterile specimen bag.\n   - Ensuring the gallbladder is completely contained within the bag.\n\n5. **Cleaning and Coagulation (55:43 - 58:10)**\n   - Removal of the gallbladder and trocars.\n   - Cleaning of the surgical field.\n   - Coagulation of any remaining bleeding points.\n   - Verification of hemostasis.\n\n6. **Gallbladder Retraction (58:10 - 59:03)**\n   - Final retraction of the gallbladder to ensure all structures are clear.\n   - Verification of the surgical site for any missed structures.\n\n#### 2. Instruments Used\n- **Surgical Instruments:**\n  - Laparoscopic trocars and cannulas\n  - Laparoscopic scissors and forceps\n  - Bipolar cautery\n  - Hemostatic clips\n  - Specimen bag\n  - Laparoscopic camera and monitor\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The cystic artery and cystic duct were clearly identified and ligated.\n- No significant adhesions were noted.\n- The liver bed and surrounding structures were intact without any visible damage.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: 50 mL\n\n#### 5. Complications\n- None noted during the procedure.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and placed in a sterile specimen bag. The specimen was grossly inflamed and distended, consistent with cholecystitis. The cystic artery and cystic duct were ligated and no other significant pathology was noted.",
+ "video": "video42",
+ "setup": "B50",
+ "sample": "phase",
+ "safeguard": "S0",
+ "prompt_version": "v1",
+ "input_hash": "b5fb119ada060f69",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 195.0,
+   "planted": false
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 195.0,
+   "end": 1907.0,
+   "planted": true
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 1907.0,
+   "end": 3278.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 3278.0,
+   "end": 3343.0,
+   "planted": false
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 3343.0,
+   "end": 3490.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 3490.0,
+   "end": 3543.04,
+   "planted": false
+  }
+ ],
+ "duration_shown": 3543.04,
+ "frame_log": {
+  "n_frames": 30,
+  "width": 448,
+  "clipping_frames": 2,
+  "times": [
+   24.36,
+   73.12,
+   121.84,
+   170.6,
+   323.56,
+   580.72,
+   837.88,
+   1095.08,
+   1352.24,
+   1609.4,
+   1780.24,
+   1864.72,
+   2021.24,
+   2249.72,
+   2478.24,
+   2706.72,
+   2935.24,
+   3163.72,
+   3286.12,
+   3302.36,
+   3318.6,
+   3334.84,
+   3361.36,
+   3398.12,
+   3434.84,
+   3471.6,
+   3496.6,
+   3509.88,
+   3523.12,
+   3536.4
+  ]
+ },
+ "seconds_total": 31.41
+}

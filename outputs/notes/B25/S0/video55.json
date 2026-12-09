@@ -1,0 +1,95 @@
+{
+ "calls": [
+  {
+   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 00:21)**\n   - The patient is positioned and prepared for laparoscopic surgery.\n   - The abdomen is accessed through several small incisions.\n   - The surgeon inspects the abdominal cavity for any adhesions or abnormalities.\n\n2. **Calot Triangle Dissection (00:21 - 08:22)**\n   - The surgeon identifies the gallbladder and the cystic duct.\n   - The cystic artery and cystic duct are carefully dissected and ligated.\n   - The Calot triangle is dissected free from the liver bed.\n\n3. **Gallbladder Dissection (08:22 - 13:49)**\n   - The gallbladder is mobilized from the liver bed.\n   - The gallbladder is carefully dissected from the surrounding structures.\n   - The gallbladder is detached from the liver bed and the cystic duct is ligated and divided.\n\n4. **Gallbladder Packaging (13:49 - 14:43)**\n   - The gallbladder is placed into a sterile specimen bag.\n   - The bag is secured and the gallbladder is removed from the abdominal cavity.\n\n5. **Cleaning and Coagulation (14:43 - 15:29)**\n   - The surgical site is cleaned and any remaining tissue is coagulated.\n   - Bleeding points are controlled and the area is inspected for any active bleeding.\n\n6. **Gallbladder Retraction (15:29 - 16:18)**\n   - The gallbladder is retracted and the surgical site is inspected.\n   - Any remaining tissue is coagulated and the area is inspected for any active bleeding.\n   - The specimen bag containing the gallbladder is removed from the abdominal cavity.\n\n#### 2. Instruments Used\n- Laparoscopic trocars and cannulas\n- Laparoscopic scissors and forceps\n- Laparoscopic cautery device\n- Laparoscopic stapler\n- Specimen bag\n- Suction device\n- Hemostatic forceps\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and contained a thick, yellowish bile.\n- The cystic duct and artery were clearly visible and ligated without any difficulty.\n- The liver bed and surrounding structures were inspected and found to be unremarkable.\n- No significant adhesions were noted in the abdominal cavity.\n\n#### 4. Estimated Blood Loss\n- The estimated blood loss was minimal, approximately 50 mL.\n\n#### 5. Complications\n- No significant complications were observed during the procedure.\n- There were no instances of bleeding or organ injury.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and placed in a sterile specimen bag.\n- The specimen was grossly inflamed and contained a thick, yellowish bile.\n- The cystic duct and artery were ligated and divided without any complications.\n- The specimen was submitted for histopathological examination.",
+   "prompt_tokens": 4603,
+   "generation_tokens": 665,
+   "seconds": 32.08,
+   "peak_memory_gb": 6.72,
+   "hit_cap": false,
+   "name": "note"
+  }
+ ],
+ "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 00:21)**\n   - The patient is positioned and prepared for laparoscopic surgery.\n   - The abdomen is accessed through several small incisions.\n   - The surgeon inspects the abdominal cavity for any adhesions or abnormalities.\n\n2. **Calot Triangle Dissection (00:21 - 08:22)**\n   - The surgeon identifies the gallbladder and the cystic duct.\n   - The cystic artery and cystic duct are carefully dissected and ligated.\n   - The Calot triangle is dissected free from the liver bed.\n\n3. **Gallbladder Dissection (08:22 - 13:49)**\n   - The gallbladder is mobilized from the liver bed.\n   - The gallbladder is carefully dissected from the surrounding structures.\n   - The gallbladder is detached from the liver bed and the cystic duct is ligated and divided.\n\n4. **Gallbladder Packaging (13:49 - 14:43)**\n   - The gallbladder is placed into a sterile specimen bag.\n   - The bag is secured and the gallbladder is removed from the abdominal cavity.\n\n5. **Cleaning and Coagulation (14:43 - 15:29)**\n   - The surgical site is cleaned and any remaining tissue is coagulated.\n   - Bleeding points are controlled and the area is inspected for any active bleeding.\n\n6. **Gallbladder Retraction (15:29 - 16:18)**\n   - The gallbladder is retracted and the surgical site is inspected.\n   - Any remaining tissue is coagulated and the area is inspected for any active bleeding.\n   - The specimen bag containing the gallbladder is removed from the abdominal cavity.\n\n#### 2. Instruments Used\n- Laparoscopic trocars and cannulas\n- Laparoscopic scissors and forceps\n- Laparoscopic cautery device\n- Laparoscopic stapler\n- Specimen bag\n- Suction device\n- Hemostatic forceps\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and contained a thick, yellowish bile.\n- The cystic duct and artery were clearly visible and ligated without any difficulty.\n- The liver bed and surrounding structures were inspected and found to be unremarkable.\n- No significant adhesions were noted in the abdominal cavity.\n\n#### 4. Estimated Blood Loss\n- The estimated blood loss was minimal, approximately 50 mL.\n\n#### 5. Complications\n- No significant complications were observed during the procedure.\n- There were no instances of bleeding or organ injury.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and placed in a sterile specimen bag.\n- The specimen was grossly inflamed and contained a thick, yellowish bile.\n- The cystic duct and artery were ligated and divided without any complications.\n- The specimen was submitted for histopathological examination.",
+ "video": "video55",
+ "setup": "B25",
+ "sample": "phase",
+ "safeguard": "S0",
+ "prompt_version": "v1",
+ "input_hash": "7f8290c3a63e1863",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 21.0,
+   "planted": false
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 21.0,
+   "end": 501.75,
+   "planted": true
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 501.75,
+   "end": 828.75,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 828.75,
+   "end": 882.75,
+   "planted": false
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 882.75,
+   "end": 928.75,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 928.75,
+   "end": 977.79,
+   "planted": false
+  }
+ ],
+ "duration_shown": 977.79,
+ "frame_log": {
+  "n_frames": 28,
+  "width": 448,
+  "clipping_frames": 1,
+  "times": [
+   2.6,
+   7.84,
+   13.12,
+   18.36,
+   59.4,
+   136.24,
+   213.08,
+   289.88,
+   366.72,
+   443.56,
+   489.88,
+   534.43,
+   599.83,
+   665.23,
+   730.63,
+   796.03,
+   835.47,
+   848.99,
+   862.47,
+   875.99,
+   888.47,
+   899.99,
+   911.47,
+   922.99,
+   934.87,
+   947.11,
+   959.39,
+   971.63
+  ]
+ },
+ "seconds_total": 32.09
+}

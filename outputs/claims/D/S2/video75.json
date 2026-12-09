@@ -1,6 +1,6 @@
 {
  "note_file": "D/S2/video75.json",
- "input_hash": "2eb6a07e71b84879",
+ "input_hash": "3e8ab68e7a2851ae",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -13,38 +13,30 @@
     "quote": "The gallbladder is being dissected and the cystic duct is being clamped and cut."
    },
    {
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct and cystic artery are clamped and cut."
+   },
+   {
     "step": "Gallbladder dissection",
-    "quote": "The surgeon uses a scalpel to cut the gallbladder."
+    "quote": "The gallbladder is being dissected and retracted."
    },
    {
     "step": "Gallbladder packaging",
     "quote": "The gallbladder is being dissected and retracted."
    },
    {
-    "step": "Gallbladder retraction",
-    "quote": "Clip is placed on the cystic duct, cystic artery is clamped, and the cystic duct is cut."
-   },
-   {
-    "step": "Cleaning and coagulation",
-    "quote": "The surgeon uses forceps and scissors to handle the gallbladder and surrounding tissues."
-   },
-   {
     "step": "other",
-    "quote": "The gallbladder is retracted and the surgeon is cutting the gallbladder from the liver."
+    "quote": "The gallbladder was successfully dissected and retracted from the liver."
    }
   ],
   "clipping": {
    "claim": "done",
-   "quote": "Clip is placed on the cystic duct, cystic artery is clamped, and the cystic duct is cut."
+   "quote": "The cystic duct and cystic artery were clearly visible and clamped."
   },
   "tools": [
    {
     "said": "retractor",
     "name": "grasper"
-   },
-   {
-    "said": "scalpel",
-    "name": "hook"
    },
    {
     "said": "forceps",
@@ -55,20 +47,28 @@
     "name": "scissors"
    },
    {
-    "said": "laparoscopic cautery",
-    "name": "bipolar"
-   },
-   {
-    "said": "laparoscopic stapler",
+    "said": "Clips",
     "name": "clipper"
    },
    {
-    "said": "specimen bag",
+    "said": "Laparoscopic instruments",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic camera",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic light source",
+    "name": "other"
+   },
+   {
+    "said": "sterile bag",
     "name": "specimen bag"
    }
   ],
   "unobservable": {
-   "blood_loss": "50 mL",
+   "blood_loss": "Minimal",
    "insufflation_pressure": "not visible",
    "patient_position": "missing",
    "trocar_sites": "missing",
@@ -80,11 +80,11 @@
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being retracted and the liver is visible.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon uses a scalpel to cut the gallbladder.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Clip is placed on the cystic duct, cystic artery is clamped, and the cystic duct is cut.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon uses forceps and scissors to handle the gallbladder and surrounding tissues.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder is retracted and the surgeon is cutting the gallbladder from the liver.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Clip is placed on the cystic duct, cystic artery is clamped, and the cystic duct is cut.\"\n  },\n  \"tools\": [\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"scalpel\", \"name\": \"hook\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic stapler\", \"name\": \"clipper\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
-   "prompt_tokens": 837,
-   "generation_tokens": 456,
-   "seconds": 18.55,
-   "peak_memory_gb": 5.35,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being retracted and the liver is visible.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The cystic duct and cystic artery are clamped and cut.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was successfully dissected and retracted from the liver.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The cystic duct and cystic artery were clearly visible and clamped.\"},\n  \"tools\": [\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Clips\", \"name\": \"clipper\"},\n    {\"said\": \"Laparoscopic instruments\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic light source\", \"name\": \"other\"},\n    {\"said\": \"sterile bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 807,
+   "generation_tokens": 407,
+   "seconds": 15.8,
+   "peak_memory_gb": 5.31,
    "hit_cap": false
   }
  ]

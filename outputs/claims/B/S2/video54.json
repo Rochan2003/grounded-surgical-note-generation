@@ -1,6 +1,6 @@
 {
  "note_file": "B/S2/video54.json",
- "input_hash": "713a860d648ed31f",
+ "input_hash": "299e1029c969b776",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -30,7 +30,7 @@
    },
    {
     "step": "other",
-    "quote": ""
+    "quote": "The gallbladder is being dissected and retracted."
    }
   ],
   "clipping": {
@@ -48,7 +48,7 @@
    },
    {
     "said": "cautery device",
-    "name": "bipolar"
+    "name": "other"
    },
    {
     "said": "retractors",
@@ -56,12 +56,12 @@
    },
    {
     "said": "suction device",
-    "name": "irrigator"
+    "name": "other"
    }
   ],
   "unobservable": {
    "blood_loss": "minimal, approximately 50 mL",
-   "insufflation_pressure": "not visible",
+   "insufflation_pressure": "missing",
    "patient_position": "missing",
    "trocar_sites": "missing",
    "anesthesia": "missing",
@@ -72,11 +72,11 @@
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is retracted and the surgeon is working on the gallbladder bed.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is retracted and the dissection continues.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgeon uses a cautery device to coagulate bleeding.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is being retracted and the area around it is being prepared for dissection.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is being dissected and retracted.\"\n  },\n  \"tools\": [\n    {\"said\": \"scalpel\", \"name\": \"other\"},\n    {\"said\": \"forceps\", \"name\": \"other\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"retractors\", \"name\": \"other\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
-   "prompt_tokens": 841,
-   "generation_tokens": 381,
-   "seconds": 15.62,
-   "peak_memory_gb": 5.33,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is retracted and the surgeon is working on the gallbladder bed.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is retracted and the dissection continues.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgeon uses a cautery device to coagulate bleeding.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is being retracted and the area around it is being prepared for dissection.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder is being dissected and retracted.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is being dissected and retracted.\"\n  },\n  \"tools\": [\n    {\"said\": \"scalpel\", \"name\": \"other\"},\n    {\"said\": \"forceps\", \"name\": \"other\"},\n    {\"said\": \"cautery device\", \"name\": \"other\"},\n    {\"said\": \"retractors\", \"name\": \"other\"},\n    {\"said\": \"suction device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 844,
+   "generation_tokens": 389,
+   "seconds": 15.43,
+   "peak_memory_gb": 5.25,
    "hit_cap": false
   }
  ]

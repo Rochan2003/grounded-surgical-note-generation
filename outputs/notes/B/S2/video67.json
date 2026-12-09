@@ -3,7 +3,7 @@
   {
    "name": "check_lines",
    "calls": 12,
-   "seconds": 39.28,
+   "seconds": 38.37,
    "prompt_tokens": 11622,
    "generation_tokens": 584,
    "hit_cap": true
@@ -12,8 +12,8 @@
    "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 03:13)**\n   - The gallbladder is retracted and the cystic duct is being dissected.\n   \n2. **Calot Triangle Dissection (03:13 - 17:24)**\n   - The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder from the liver.\n   \n3. **Gallbladder Dissection (17:24 - 33:54)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder wall.\n   \n4. **Gallbladder Packaging (33:54 - 35:13)**\n   - The surgeon uses a forceps to grasp and manipulate a tissue sample, possibly for examination or removal.\n   \n5. **Cleaning and Coagulation (35:13 - 35:56)**\n   - The surgeon uses a forceps to retract the gallbladder and a cautery device to coagulate blood vessels.\n   \n6. **Gallbladder Retraction (35:56 - 37:24)**\n   - The surgeon uses a trocar to retract the gallbladder and a laparoscope to visualize the area.\n\n#### 2. Instruments Used\n- Forceps\n- Scalpel\n- Cautery device\n- Trocar\n- Laparoscope\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The cystic duct and artery were clearly visualized and dissected.\n- No significant adhesions were noted in the area.\n- The gallbladder was successfully removed without any major complications.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss was minimal, approximately 50 mL.\n\n#### 5. Complications\n- None observed.\n\n#### 6. Specimen\n- The gallbladder was removed intact and sent for histopathological examination.",
    "prompt_tokens": 5165,
    "generation_tokens": 448,
-   "seconds": 25.91,
-   "peak_memory_gb": 6.83,
+   "seconds": 24.8,
+   "peak_memory_gb": 6.79,
    "hit_cap": false,
    "name": "write"
   }
@@ -77,12 +77,12 @@
   "supported"
  ],
  "confidences": [
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95
  ],
  "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 03:13)**\n   - The gallbladder is retracted and the cystic duct is being dissected.\n   \n2. **Calot Triangle Dissection (03:13 - 17:24)**\n   - The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder from the liver.\n   \n3. **Gallbladder Dissection (17:24 - 33:54)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder wall.\n   \n4. **Gallbladder Packaging (33:54 - 35:13)**\n   - The surgeon uses a forceps to grasp and manipulate a tissue sample, possibly for examination or removal.\n   \n5. **Cleaning and Coagulation (35:13 - 35:56)**\n   - The surgeon uses a forceps to retract the gallbladder and a cautery device to coagulate blood vessels.\n   \n6. **Gallbladder Retraction (35:56 - 37:24)**\n   - The surgeon uses a trocar to retract the gallbladder and a laparoscope to visualize the area.\n\n#### 2. Instruments Used\n- Forceps\n- Scalpel\n- Cautery device\n- Trocar\n- Laparoscope\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The cystic duct and artery were clearly visualized and dissected.\n- No significant adhesions were noted in the area.\n- The gallbladder was successfully removed without any major complications.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss was minimal, approximately 50 mL.\n\n#### 5. Complications\n- None observed.\n\n#### 6. Specimen\n- The gallbladder was removed intact and sent for histopathological examination.",
  "video": "video67",
@@ -90,7 +90,7 @@
  "sample": "phase",
  "safeguard": "S2",
  "prompt_version": "v1",
- "input_hash": "17c46b5ab4a4c605",
+ "input_hash": "7bbe9ffb70d39e4a",
  "timeline": [
   {
    "phase": "Preparation",
@@ -165,5 +165,5 @@
    2233.0
   ]
  },
- "seconds_total": 65.22
+ "seconds_total": 63.18
 }

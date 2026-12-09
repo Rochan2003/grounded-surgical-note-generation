@@ -1,6 +1,6 @@
 {
  "note_file": "D/S2L/video60.json",
- "input_hash": "cc4e6b3988aa5ee4",
+ "input_hash": "2cbe3c02b520a9ef",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -21,16 +21,20 @@
     "quote": "The gallbladder is being dissected and the cystic duct is being clamped and cut."
    },
    {
-    "step": "Cleaning and coagulation",
-    "quote": "The gallbladder is being dissected and the cystic duct is being clamped and cut."
-   },
-   {
     "step": "Gallbladder packaging",
     "quote": "The gallbladder is being packaged."
    },
    {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being dissected and the cystic duct is being clamped and cut."
+   },
+   {
     "step": "Gallbladder retraction",
     "quote": "The gallbladder is being retracted and the area around it is being cleaned and coagulated."
+   },
+   {
+    "step": "other",
+    "quote": "The video also shows the use of a scalpel and forceps to make precise incisions and retraction of the gallbladder."
    }
   ],
   "clipping": {
@@ -69,18 +73,18 @@
    "patient_position": "missing",
    "trocar_sites": "missing",
    "anesthesia": "missing",
-   "pathology": "missing"
+   "pathology": "histopathological examination"
   }
  },
  "ok": true,
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The video shows the dissection of the gallbladder and its surrounding structures.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The gallbladder is being retracted by a retractor. The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being packaged.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is being retracted and the area around it is being cleaned and coagulated.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were clearly visible and were clamped and cut.\"\n  },\n  \"tools\": [\n    {\"said\": \"scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"forceps for retraction\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
-   "prompt_tokens": 1000,
-   "generation_tokens": 456,
-   "seconds": 18.75,
-   "peak_memory_gb": 5.35,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The video shows the dissection of the gallbladder and its surrounding structures.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The gallbladder is being retracted by a retractor. The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being packaged.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted and the area around it is being cleaned and coagulated.\"},\n    {\"step\": \"other\", \"quote\": \"The video also shows the use of a scalpel and forceps to make precise incisions and retraction of the gallbladder.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The cystic duct and artery were clearly visible and were clamped and cut.\"},\n  \"tools\": [\n    {\"said\": \"scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"forceps for retraction\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1008,
+   "generation_tokens": 492,
+   "seconds": 19.69,
+   "peak_memory_gb": 5.31,
    "hit_cap": false
   }
  ]

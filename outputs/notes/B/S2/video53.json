@@ -3,17 +3,17 @@
   {
    "name": "check_lines",
    "calls": 12,
-   "seconds": 40.42,
+   "seconds": 38.93,
    "prompt_tokens": 11629,
-   "generation_tokens": 584,
+   "generation_tokens": 591,
    "hit_cap": true
   },
   {
    "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:07)**\n   - The gallbladder is being retracted and the liver is being retracted.\n   \n2. **Calot Triangle Dissection (01:07 - 19:23)**\n   - The gallbladder is being dissected and clamped. The surgeon is using a forceps to retract the gallbladder and a cautery device to coagulate the blood.\n   \n3. **Gallbladder Dissection (19:23 - 41:36)**\n   - The surgeon is retracting the gallbladder with a retractor.\n   \n4. **Gallbladder Packaging (41:36 - 42:38)**\n   - The gallbladder is being retracted and the area is being cleaned and coagulated.\n   \n5. **Cleaning and Coagulation (42:38 - 52:33)**\n   - The gallbladder is being retracted and the area around it is being cleaned and coagulated.\n   \n6. **Gallbladder Retraction (52:33 - 53:18)**\n   - The gallbladder is being retracted and the area around it is being cleaned.\n\n#### 2. Instruments Used\n- Laparoscopic instruments\n- Forceps\n- Cautery device\n- Retractor\n- Suction device\n- Specimen bag\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and contained a stone.\n- The area around the gallbladder showed signs of inflammation and some bleeding points, which were coagulated.\n- The liver and surrounding tissues were intact without any significant damage.\n\n#### 4. Estimated Blood Loss\n- Approximately 50 mL of blood loss was estimated during the procedure.\n\n#### 5. Complications\n- No significant complications were observed during the procedure. The bleeding points were successfully coagulated, and there were no signs of organ injury.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and packaged in a sterile specimen bag. The stone was extracted and sent for further analysis.",
    "prompt_tokens": 5141,
    "generation_tokens": 485,
-   "seconds": 27.57,
-   "peak_memory_gb": 6.83,
+   "seconds": 26.29,
+   "peak_memory_gb": 6.69,
    "hit_cap": false,
    "name": "write"
   }
@@ -25,7 +25,7 @@
    "verdict": "supported",
    "pick_matches": false,
    "look": "```json\n[\n\t{\"seen\": \"The gallbladder is being retracted and the liver is being retracted.\", \"step\": \"Gallbladder retraction\"},\n\t{\"seen\": \"The gallbladder is being dissected from the liver.\", \"step\": \"Gallbladder dissection\"},\n\t{\"seen\": \"The gallbladder is being dissected from the liver.\", \"step\": \"Gallbladder dissection\"},\n\t{\"seen\": \"The gallbladder is being dissected from the liver.\", \"step\": \"Gallbladder dissection\"}",
-   "judge": "{\"verdict\": \"supported\"}"
+   "judge": "```json\n{\n\t\"verdict\": \"supported\"\n}\n```"
   },
   {
    "seen": "The gallbladder is being dissected and clamped. The surgeon is using a forceps to retract the gallbladder and a cautery device to coagulate the blood.",
@@ -77,12 +77,12 @@
   "supported"
  ],
  "confidences": [
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95
  ],
  "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:07)**\n   - The gallbladder is being retracted and the liver is being retracted.\n   \n2. **Calot Triangle Dissection (01:07 - 19:23)**\n   - The gallbladder is being dissected and clamped. The surgeon is using a forceps to retract the gallbladder and a cautery device to coagulate the blood.\n   \n3. **Gallbladder Dissection (19:23 - 41:36)**\n   - The surgeon is retracting the gallbladder with a retractor.\n   \n4. **Gallbladder Packaging (41:36 - 42:38)**\n   - The gallbladder is being retracted and the area is being cleaned and coagulated.\n   \n5. **Cleaning and Coagulation (42:38 - 52:33)**\n   - The gallbladder is being retracted and the area around it is being cleaned and coagulated.\n   \n6. **Gallbladder Retraction (52:33 - 53:18)**\n   - The gallbladder is being retracted and the area around it is being cleaned.\n\n#### 2. Instruments Used\n- Laparoscopic instruments\n- Forceps\n- Cautery device\n- Retractor\n- Suction device\n- Specimen bag\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and contained a stone.\n- The area around the gallbladder showed signs of inflammation and some bleeding points, which were coagulated.\n- The liver and surrounding tissues were intact without any significant damage.\n\n#### 4. Estimated Blood Loss\n- Approximately 50 mL of blood loss was estimated during the procedure.\n\n#### 5. Complications\n- No significant complications were observed during the procedure. The bleeding points were successfully coagulated, and there were no signs of organ injury.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and packaged in a sterile specimen bag. The stone was extracted and sent for further analysis.",
  "video": "video53",
@@ -90,7 +90,7 @@
  "sample": "phase",
  "safeguard": "S2",
  "prompt_version": "v1",
- "input_hash": "e8462af205225984",
+ "input_hash": "17626c62ed8045da",
  "timeline": [
   {
    "phase": "Preparation",
@@ -165,5 +165,5 @@
    3192.4
   ]
  },
- "seconds_total": 68.02
+ "seconds_total": 65.24
 }

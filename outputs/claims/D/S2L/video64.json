@@ -1,6 +1,6 @@
 {
  "note_file": "D/S2L/video64.json",
- "input_hash": "a5bbcc5d10f13518",
+ "input_hash": "0a667dc2e289c739",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -22,7 +22,7 @@
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "The gallbladder is being dissected and retracted."
+    "quote": "The gallbladder is clamped and cut."
    },
    {
     "step": "Cleaning and coagulation",
@@ -31,11 +31,15 @@
    {
     "step": "Gallbladder retraction",
     "quote": "The gallbladder is then dissected and clamped."
+   },
+   {
+    "step": "other",
+    "quote": "The trocar appears to be used for retraction and possibly for suction or irrigation."
    }
   ],
   "clipping": {
    "claim": "done",
-   "quote": "The gallbladder is being clamped and cut."
+   "quote": "The surgeon uses a clip applier to close the gallbladder stump and a trocar to retract the gallbladder."
   },
   "tools": [
    {
@@ -60,23 +64,23 @@
    }
   ],
   "unobservable": {
-   "blood_loss": "Minimal blood loss, approximately 50 mL.",
+   "blood_loss": "minimal, approximately 50 mL",
    "insufflation_pressure": "not visible",
-   "patient_position": "missing",
-   "trocar_sites": "missing",
-   "anesthesia": "missing",
-   "pathology": "missing"
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "sent for histopathological examination"
   }
  },
  "ok": true,
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses a trocar and forceps to retract the gallbladder and liver.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is retracted and the area around it is being cleaned and coagulated.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is being clamped and cut.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area around the gallbladder stump is being coagulated and cleaned.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is then dissected and clamped.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is being clamped and cut.\"\n  },\n  \"tools\": [\n    {\"said\": \"trocar\", \"name\": \"trocar\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"suction and irrigation device\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal blood loss, approximately 50 mL.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
-   "prompt_tokens": 973,
-   "generation_tokens": 400,
-   "seconds": 16.66,
-   "peak_memory_gb": 5.35,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses a trocar and forceps to retract the gallbladder and liver.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is retracted and the area around it is being cleaned and coagulated.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is being clamped and cut.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is clamped and cut.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area around the gallbladder stump is being coagulated and cleaned.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is then dissected and clamped.\"},\n    {\"step\": \"other\", \"quote\": \"The trocar appears to be used for retraction and possibly for suction or irrigation.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon uses a clip applier to close the gallbladder stump and a trocar to retract the gallbladder.\"\n  },\n  \"tools\": [\n    {\"said\": \"trocar\", \"name\": \"trocar\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"suction and irrigation device\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 975,
+   "generation_tokens": 446,
+   "seconds": 18.36,
+   "peak_memory_gb": 5.31,
    "hit_cap": false
   }
  ]

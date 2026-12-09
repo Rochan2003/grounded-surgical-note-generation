@@ -3,7 +3,7 @@
   {
    "name": "check_lines",
    "calls": 14,
-   "seconds": 35.07,
+   "seconds": 34.49,
    "prompt_tokens": 11868,
    "generation_tokens": 457,
    "hit_cap": false
@@ -12,7 +12,7 @@
    "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 00:44)**\n   - The gallbladder is being retracted and the Calot triangle is being dissected.\n\n2. **Calot Triangle Dissection (00:44 - 05:00)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.\n\n3. **Clipping and Cutting (05:00 - 06:04)**\n   - Forceps hold the gallbladder, and the surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the area is cleaned.\n\n4. **Gallbladder Dissection (06:04 - 08:14)**\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a suction device removes excess tissue and blood.\n\n5. **Cleaning and Coagulation (08:14 - 09:27)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the area is cleaned.\n\n6. **Gallbladder Packaging (09:27 - 10:30)**\n   - The gallbladder is being retracted and the area is being cleaned and coagulated.\n\n7. **Gallbladder Retraction (10:30 - 11:15)**\n   - The gallbladder is being retracted and a surgical bag is placed around it.\n\n#### 2. Instruments Used\n- Laparoscopic instruments\n- Forceps\n- Cautery device\n- Suction device\n- Surgical bag\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and contained stones.\n- The Calot triangle was dissected without any major vascular or bile duct injuries.\n- The gallbladder was successfully retracted and packaged.\n\n#### 4. Estimated Blood Loss\n- Minimal blood loss, estimated at less than 50 mL.\n\n#### 5. Complications\n- None observed.\n\n#### 6. Specimen\n- Gallbladder with stones and inflamed tissue, packaged in a sterile surgical bag.",
    "prompt_tokens": 5254,
    "generation_tokens": 526,
-   "seconds": 29.11,
+   "seconds": 27.97,
    "peak_memory_gb": 6.83,
    "hit_cap": false,
    "name": "write"
@@ -86,13 +86,13 @@
   "supported"
  ],
  "confidences": [
-  0.76,
-  0.76,
-  0.53,
-  0.76,
-  0.76,
-  0.76,
-  0.76
+  0.95,
+  0.95,
+  0.89,
+  0.95,
+  0.95,
+  0.95,
+  0.95
  ],
  "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 00:44)**\n   - The gallbladder is being retracted and the Calot triangle is being dissected.\n\n2. **Calot Triangle Dissection (00:44 - 05:00)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.\n\n3. **Clipping and Cutting (05:00 - 06:04)**\n   - Forceps hold the gallbladder, and the surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the area is cleaned.\n\n4. **Gallbladder Dissection (06:04 - 08:14)**\n   - The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a suction device removes excess tissue and blood.\n\n5. **Cleaning and Coagulation (08:14 - 09:27)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the area is cleaned.\n\n6. **Gallbladder Packaging (09:27 - 10:30)**\n   - The gallbladder is being retracted and the area is being cleaned and coagulated.\n\n7. **Gallbladder Retraction (10:30 - 11:15)**\n   - The gallbladder is being retracted and a surgical bag is placed around it.\n\n#### 2. Instruments Used\n- Laparoscopic instruments\n- Forceps\n- Cautery device\n- Suction device\n- Surgical bag\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and contained stones.\n- The Calot triangle was dissected without any major vascular or bile duct injuries.\n- The gallbladder was successfully retracted and packaged.\n\n#### 4. Estimated Blood Loss\n- Minimal blood loss, estimated at less than 50 mL.\n\n#### 5. Complications\n- None observed.\n\n#### 6. Specimen\n- Gallbladder with stones and inflamed tissue, packaged in a sterile surgical bag.",
  "video": "video78",
@@ -100,7 +100,7 @@
  "sample": "phase",
  "safeguard": "S2L",
  "prompt_version": "v1",
- "input_hash": "86d6b7d69855ccd1",
+ "input_hash": "96d587811afe9779",
  "timeline": [
   {
    "phase": "Preparation",
@@ -181,5 +181,5 @@
    669.4
   ]
  },
- "seconds_total": 64.19
+ "seconds_total": 62.47
 }

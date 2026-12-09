@@ -3,7 +3,7 @@
   {
    "name": "check_lines",
    "calls": 10,
-   "seconds": 33.2,
+   "seconds": 32.83,
    "prompt_tokens": 10775,
    "generation_tokens": 430,
    "hit_cap": true
@@ -12,7 +12,7 @@
    "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:09)**\n   - The surgeon uses forceps to retract the gallbladder and scissors to cut the gallbladder.\n\n2. **Calot Triangle Dissection (01:09 - 29:20)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon is working on the gallbladder bed.\n\n3. **Gallbladder Dissection (29:20 - 62:25)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The forceps are used to retract the gallbladder.\n\n4. **Gallbladder Packaging (62:25 - 65:48)**\n   - The gallbladder is being dissected and the surgeon is using forceps and scissors to remove tissue.\n\n5. **Gallbladder Retraction (65:48 - 67:43)**\n   - The surgeon uses a trocar to retract the gallbladder and a forceps to grasp the gallbladder.\n\n#### 2. Instruments Used\n- Forceps\n- Scissors\n- Cautery device\n- Trocar\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The gallbladder was adherent to the surrounding structures.\n- The gallbladder was successfully dissected and removed without any major complications.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: 50 mL\n\n#### 5. Complications\n- None observed\n\n#### 6. Specimen\n- The gallbladder was removed intact and submitted for histopathological examination.",
    "prompt_tokens": 4935,
    "generation_tokens": 402,
-   "seconds": 24.45,
+   "seconds": 24.36,
    "peak_memory_gb": 6.83,
    "hit_cap": false,
    "name": "write"
@@ -68,11 +68,11 @@
   "supported"
  ],
  "confidences": [
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95
  ],
  "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:09)**\n   - The surgeon uses forceps to retract the gallbladder and scissors to cut the gallbladder.\n\n2. **Calot Triangle Dissection (01:09 - 29:20)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon is working on the gallbladder bed.\n\n3. **Gallbladder Dissection (29:20 - 62:25)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The forceps are used to retract the gallbladder.\n\n4. **Gallbladder Packaging (62:25 - 65:48)**\n   - The gallbladder is being dissected and the surgeon is using forceps and scissors to remove tissue.\n\n5. **Gallbladder Retraction (65:48 - 67:43)**\n   - The surgeon uses a trocar to retract the gallbladder and a forceps to grasp the gallbladder.\n\n#### 2. Instruments Used\n- Forceps\n- Scissors\n- Cautery device\n- Trocar\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The gallbladder was adherent to the surrounding structures.\n- The gallbladder was successfully dissected and removed without any major complications.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: 50 mL\n\n#### 5. Complications\n- None observed\n\n#### 6. Specimen\n- The gallbladder was removed intact and submitted for histopathological examination.",
  "video": "video69",
@@ -80,7 +80,7 @@
  "sample": "phase",
  "safeguard": "S2",
  "prompt_version": "v1",
- "input_hash": "bf03c53f1be532ba",
+ "input_hash": "f859743afafad980",
  "timeline": [
   {
    "phase": "Preparation",
@@ -148,5 +148,5 @@
    4048.64
   ]
  },
- "seconds_total": 57.68
+ "seconds_total": 57.2
 }

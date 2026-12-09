@@ -1,6 +1,6 @@
 {
  "note_file": "D/S2L/video70.json",
- "input_hash": "7d975f66f958b483",
+ "input_hash": "de087c0692156679",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -22,7 +22,7 @@
    },
    {
     "step": "Cleaning and coagulation",
-    "quote": "The gallbladder is being dissected and the area is being cleaned. The surgeon uses a cautery device to coagulate and cut the gallbladder."
+    "quote": "The gallbladder is being dissected and the area is being cleaned. The surgeon uses a cautery device to coagulate and clean the area."
    },
    {
     "step": "Gallbladder packaging",
@@ -34,7 +34,7 @@
    },
    {
     "step": "other",
-    "quote": "The video shows the retraction of the gallbladder."
+    "quote": ""
    }
   ],
   "clipping": {
@@ -64,11 +64,11 @@
    }
   ],
   "unobservable": {
-   "blood_loss": "50 mL",
+   "blood_loss": "minimal, approximately 50 mL",
    "insufflation_pressure": "not visible",
-   "patient_position": "missing",
-   "trocar_sites": "missing",
-   "anesthesia": "missing",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
    "pathology": "histopathological examination"
   }
  },
@@ -76,11 +76,11 @@
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses a forceps to grasp and retract the gallbladder, exposing the underlying structures.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon works on the gallbladder bed.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon clips and sutures the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Forceps retract the gallbladder. Bipolar cautery coagulates the gallbladder. Forceps retract the gallbladder.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and the area is being cleaned. The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being retracted and the area is being cleaned and coagulated. Surgical instruments are used to manipulate the gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Surgical instruments are used to manipulate the gallbladder. The video shows the retraction of the gallbladder.\"},\n    {\"step\": \"other\", \"quote\": \"The video shows the retraction of the gallbladder.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The surgeon clips and sutures the gallbladder.\"},\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"suturing device\", \"name\": \"other\"},\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"retractors\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"histopathological examination\"\n  }\n}",
-   "prompt_tokens": 869,
-   "generation_tokens": 498,
-   "seconds": 20.09,
-   "peak_memory_gb": 5.35,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses a forceps to grasp and retract the gallbladder, exposing the underlying structures.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon works on the gallbladder bed.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon clips and sutures the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Forceps retract the gallbladder. Bipolar cautery coagulates the gallbladder. Forceps retract the gallbladder.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and the area is being cleaned. The surgeon uses a cautery device to coagulate and clean the area.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being retracted and the area is being cleaned and coagulated. Surgical instruments are used to manipulate the gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Surgical instruments are used to manipulate the gallbladder. The video shows the retraction of the gallbladder.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon clips and sutures the gallbladder.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"suturing device\", \"name\": \"other\"},\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"retractors\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"histopathological examination\"\n  }\n}",
+   "prompt_tokens": 876,
+   "generation_tokens": 495,
+   "seconds": 20.35,
+   "peak_memory_gb": 5.31,
    "hit_cap": false
   }
  ]

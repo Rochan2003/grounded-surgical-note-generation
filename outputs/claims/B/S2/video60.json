@@ -1,6 +1,6 @@
 {
  "note_file": "B/S2/video60.json",
- "input_hash": "9f320498114fc6a9",
+ "input_hash": "f246cfae7b1798a4",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -14,7 +14,7 @@
    },
    {
     "step": "Gallbladder dissection",
-    "quote": "The video shows the precise dissection of the gallbladder, including the cystic duct and artery, and the careful separation of the gallbladder from the liver."
+    "quote": "The video shows the precise dissection of the gallbladder, including the cystic duct and artery, and the careful separation of the gallbladder from the surrounding structures."
    },
    {
     "step": "Cleaning and coagulation",
@@ -48,31 +48,31 @@
    },
    {
     "said": "retractor",
-    "name": "grasper"
+    "name": "hook"
    },
    {
-    "said": "suturing instruments",
-    "name": "other"
+    "said": "suction device",
+    "name": "irrigator"
    }
   ],
   "unobservable": {
    "blood_loss": "minimal, approximately 50 mL",
-   "insufflation_pressure": "missing",
+   "insufflation_pressure": "not visible",
    "patient_position": "missing",
    "trocar_sites": "missing",
    "anesthesia": "missing",
-   "pathology": "sent for histopathological analysis"
+   "pathology": "histopathological examination"
   }
  },
  "ok": true,
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The video shows the dissection of the gallbladder and its surrounding structures.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The video shows the careful dissection of the gallbladder from the surrounding structures, including the cystic duct and artery.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The video shows the precise dissection of the gallbladder, including the cystic duct and artery, and the careful separation of the gallbladder from the liver.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being retracted and the area around it is being cleaned and coagulated.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted and the area is cleaned.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were clearly visible and were clamped and cut during the dissection.\"\n  },\n  \"tools\": [\n    {\"said\": \"scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"suturing instruments\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological analysis\"\n  }\n}",
-   "prompt_tokens": 1029,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The video shows the dissection of the gallbladder and its surrounding structures.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The video shows the careful dissection of the gallbladder from the surrounding structures, including the cystic duct and artery.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The video shows the precise dissection of the gallbladder, including the cystic duct and artery, and the careful separation of the gallbladder from the surrounding structures.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being retracted and the area around it is being cleaned and coagulated.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted and the area is cleaned.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were clearly visible and were clamped and cut during the dissection.\"\n  },\n  \"tools\": [\n    {\"said\": \"scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"retractor\", \"name\": \"hook\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"histopathological examination\"\n  }\n}",
+   "prompt_tokens": 995,
    "generation_tokens": 424,
-   "seconds": 17.74,
-   "peak_memory_gb": 5.33,
+   "seconds": 16.57,
+   "peak_memory_gb": 5.25,
    "hit_cap": false
   }
  ]

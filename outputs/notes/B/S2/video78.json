@@ -3,7 +3,7 @@
   {
    "name": "check_lines",
    "calls": 12,
-   "seconds": 35.12,
+   "seconds": 34.77,
    "prompt_tokens": 11488,
    "generation_tokens": 452,
    "hit_cap": true
@@ -12,7 +12,7 @@
    "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 00:44)**\n   - The gallbladder is being retracted and the Calot triangle is being dissected.\n\n2. **Calot Triangle Dissection (00:44 - 05:32)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.\n\n3. **Gallbladder Dissection (05:32 - 08:14)**\n   - The gallbladder is being retracted and dissected.\n\n4. **Cleaning and Coagulation (08:14 - 09:27)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the area is cleaned.\n\n5. **Gallbladder Packaging (09:27 - 10:30)**\n   - The gallbladder is being retracted and the area is being cleaned and coagulated.\n\n6. **Gallbladder Retraction (10:30 - 11:15)**\n   - The gallbladder is being retracted and a surgical bag is placed around it.\n\n#### 2. Instruments Used\n- Laparoscopic instruments\n- Cautery device\n- Surgical scissors\n- Surgical forceps\n- Surgical bag\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and contained stones.\n- The surrounding tissues were healthy, with no signs of infection or other pathologies.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: 50 mL\n\n#### 5. Complications\n- None observed\n\n#### 6. Specimen\n- Gallbladder with stones\n- Surgical bag containing the gallbladder specimen\n\n### Conclusion\nThe laparoscopic cholecystectomy was successfully completed without any complications. The gallbladder was removed intact, and the surgical site was closed. The patient is stable and will be monitored postoperatively.",
    "prompt_tokens": 5148,
    "generation_tokens": 465,
-   "seconds": 26.62,
+   "seconds": 27.66,
    "peak_memory_gb": 6.83,
    "hit_cap": false,
    "name": "write"
@@ -77,12 +77,12 @@
   "supported"
  ],
  "confidences": [
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95
  ],
  "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 00:44)**\n   - The gallbladder is being retracted and the Calot triangle is being dissected.\n\n2. **Calot Triangle Dissection (00:44 - 05:32)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.\n\n3. **Gallbladder Dissection (05:32 - 08:14)**\n   - The gallbladder is being retracted and dissected.\n\n4. **Cleaning and Coagulation (08:14 - 09:27)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the area is cleaned.\n\n5. **Gallbladder Packaging (09:27 - 10:30)**\n   - The gallbladder is being retracted and the area is being cleaned and coagulated.\n\n6. **Gallbladder Retraction (10:30 - 11:15)**\n   - The gallbladder is being retracted and a surgical bag is placed around it.\n\n#### 2. Instruments Used\n- Laparoscopic instruments\n- Cautery device\n- Surgical scissors\n- Surgical forceps\n- Surgical bag\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and contained stones.\n- The surrounding tissues were healthy, with no signs of infection or other pathologies.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: 50 mL\n\n#### 5. Complications\n- None observed\n\n#### 6. Specimen\n- Gallbladder with stones\n- Surgical bag containing the gallbladder specimen\n\n### Conclusion\nThe laparoscopic cholecystectomy was successfully completed without any complications. The gallbladder was removed intact, and the surgical site was closed. The patient is stable and will be monitored postoperatively.",
  "video": "video78",
@@ -90,7 +90,7 @@
  "sample": "phase",
  "safeguard": "S2",
  "prompt_version": "v1",
- "input_hash": "ab07c9d77ba292e5",
+ "input_hash": "e8756ebc02b6f8c1",
  "timeline": [
   {
    "phase": "Preparation",
@@ -165,5 +165,5 @@
    669.4
   ]
  },
- "seconds_total": 61.75
+ "seconds_total": 62.45
 }

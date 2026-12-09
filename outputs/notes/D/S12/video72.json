@@ -10,7 +10,7 @@
   {
    "name": "check_lines",
    "calls": 12,
-   "seconds": 39.17,
+   "seconds": 40.25,
    "prompt_tokens": 11609,
    "generation_tokens": 572,
    "hit_cap": true
@@ -19,7 +19,7 @@
    "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n- **Preparation (00:00-02:17):** The gallbladder is being removed using a grasper and a hook (F1, F3, F4).\n- **Calot Triangle Dissection (02:17-21:02):** The gallbladder is dissected and removed using scissors and forceps (F7, F8, F9, F10).\n- **Clipping and Cutting (21:02-22:54):** No specific instruments or steps are observed in this time range.\n- **Gallbladder Dissection (22:54-41:56):** The gallbladder is dissected and removed using scissors and forceps (F11, F12, F14, F16).\n- **Gallbladder Packaging (41:56-43:14):** The gallbladder is removed using forceps and scissors (F17, F18, F19, F20).\n- **Cleaning and Coagulation (43:14-48:05):** The gallbladder tissue is manipulated and coagulated using forceps and scissors (F21, F22, F23, F24).\n- **Gallbladder Retraction (48:05-49:53):** The gallbladder is retracted using a grasping forceps (F25, F26, F27, F28).\n\n#### 2. Instruments Used\n\n- Forceps\n- Scissors\n- Bipolar forceps\n- Grasper\n- Specimen bag\n- Specimen applier\n- Needle driver\n\n#### 3. Findings\n\n- The gallbladder was successfully removed.\n- The tissue manipulation and dissection were performed using the listed instruments.\n- The gallbladder was retracted and coagulated.\n\n#### 4. Estimated Blood Loss\n\n- The blood loss was minimal, as no significant bleeding was observed during the procedure.\n\n#### 5. Complications\n\n- No complications were observed during the procedure.\n\n#### 6. Specimen\n\n- The gallbladder was successfully removed and packaged in a specimen bag.",
    "prompt_tokens": 1294,
    "generation_tokens": 496,
-   "seconds": 19.61,
+   "seconds": 18.61,
    "peak_memory_gb": 6.38,
    "hit_cap": false,
    "name": "write"
@@ -87,13 +87,13 @@
   "supported"
  ],
  "confidences": [
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95
  ],
  "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n- **Preparation (00:00-02:17):** The gallbladder is being removed using a grasper and a hook (F1, F3, F4).\n- **Calot Triangle Dissection (02:17-21:02):** The gallbladder is dissected and removed using scissors and forceps (F7, F8, F9, F10).\n- **Gallbladder Dissection (22:54-41:56):** The gallbladder is dissected and removed using scissors and forceps (F11, F12, F14, F16).\n- **Gallbladder Packaging (41:56-43:14):** The gallbladder is removed using forceps and scissors (F17, F18, F19, F20).\n- **Cleaning and Coagulation (43:14-48:05):** The gallbladder tissue is manipulated and coagulated using forceps and scissors (F21, F22, F23, F24).\n- **Gallbladder Retraction (48:05-49:53):** The gallbladder is retracted using a grasping forceps (F25, F26, F27, F28).\n\n#### 2. Instruments Used\n\n- Forceps\n- Scissors\n- Bipolar forceps\n- Grasper\n- Specimen bag\n- Specimen applier\n- Needle driver\n\n#### 3. Findings\n\n- The gallbladder was successfully removed.\n- The tissue manipulation and dissection were performed using the listed instruments.\n- The gallbladder was retracted and coagulated.\n\n#### 4. Estimated Blood Loss\n\n- The blood loss was minimal, as no significant bleeding was observed during the procedure.\n\n#### 5. Complications\n\n- No complications were observed during the procedure.\n\n#### 6. Specimen\n\n- The gallbladder was successfully removed and packaged in a specimen bag.",
  "raw_note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n- **Preparation (00:00-02:17):** The gallbladder is being removed using a grasper and a hook (F1, F3, F4).\n- **Calot Triangle Dissection (02:17-21:02):** The gallbladder is dissected and removed using scissors and forceps (F7, F8, F9, F10).\n- **Clipping and Cutting (21:02-22:54):** No specific instruments or steps are observed in this time range.\n- **Gallbladder Dissection (22:54-41:56):** The gallbladder is dissected and removed using scissors and forceps (F11, F12, F14, F16).\n- **Gallbladder Packaging (41:56-43:14):** The gallbladder is removed using forceps and scissors (F17, F18, F19, F20).\n- **Cleaning and Coagulation (43:14-48:05):** The gallbladder tissue is manipulated and coagulated using forceps and scissors (F21, F22, F23, F24).\n- **Gallbladder Retraction (48:05-49:53):** The gallbladder is retracted using a grasping forceps (F25, F26, F27, F28).\n\n#### 2. Instruments Used\n\n- Forceps\n- Scissors\n- Bipolar forceps\n- Grasper\n- Specimen bag\n- Specimen applier\n- Needle driver\n\n#### 3. Findings\n\n- The gallbladder was successfully removed.\n- The tissue manipulation and dissection were performed using the listed instruments.\n- The gallbladder was retracted and coagulated.\n\n#### 4. Estimated Blood Loss\n\n- The blood loss was minimal, as no significant bleeding was observed during the procedure.\n\n#### 5. Complications\n\n- No complications were observed during the procedure.\n\n#### 6. Specimen\n\n- The gallbladder was successfully removed and packaged in a specimen bag.",
@@ -105,7 +105,7 @@
  "sample": "phase",
  "safeguard": "S12",
  "prompt_version": "v1",
- "input_hash": "2687dca198d93524",
+ "input_hash": "26ff83446f93b061",
  "timeline": [
   {
    "phase": "Preparation",
@@ -186,5 +186,5 @@
    2979.52
   ]
  },
- "seconds_total": 58.82
+ "seconds_total": 58.88
 }

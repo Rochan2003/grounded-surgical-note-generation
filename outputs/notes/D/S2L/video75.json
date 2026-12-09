@@ -3,7 +3,7 @@
   {
    "name": "check_lines",
    "calls": 10,
-   "seconds": 32.77,
+   "seconds": 32.73,
    "prompt_tokens": 11061,
    "generation_tokens": 402,
    "hit_cap": true
@@ -12,7 +12,7 @@
    "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 02:02)**\n   - The gallbladder is being retracted and the liver is visible.\n   - The surgeon is using a retractor to pull the gallbladder away from the liver.\n\n2. **Calot Triangle Dissection (02:02 - 07:56)**\n   - The gallbladder is being dissected and the cystic duct is being clamped and cut.\n\n3. **Gallbladder Dissection (08:52 - 28:16)**\n   - The surgeon uses a scalpel to cut the gallbladder.\n   - The gallbladder is retracted and the surgeon is cutting the gallbladder from the liver.\n\n4. **Gallbladder Packaging (28:16 - 30:34)**\n   - The gallbladder is being dissected and retracted.\n   - The surgeon uses forceps and scissors to handle the gallbladder and surrounding tissues.\n\n5. **Gallbladder Retraction (30:34 - 31:07)**\n   - Clip is placed on the cystic duct, cystic artery is clamped, and the cystic duct is cut.\n   - The gallbladder is retracted.\n\n#### 2. Instruments Used\n- Laparoscopic instruments\n- Laparoscopic retractor\n- Laparoscopic scissors\n- Laparoscopic forceps\n- Laparoscopic cautery\n- Laparoscopic stapler\n- Laparoscopic trocars\n- Laparoscopic camera\n- Laparoscopic light source\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The cystic duct and artery were clearly visible and clamped before cutting.\n- The liver and surrounding tissues were intact without any visible damage.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: 50 mL\n\n#### 5. Complications\n- No significant complications were observed during the procedure.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and packaged in a sterile specimen bag.",
    "prompt_tokens": 5162,
    "generation_tokens": 473,
-   "seconds": 27.19,
+   "seconds": 28.52,
    "peak_memory_gb": 6.83,
    "hit_cap": false,
    "name": "write"
@@ -70,12 +70,12 @@
   "supported"
  ],
  "confidences": [
-  0.76,
-  0.76,
-  0.53,
-  0.76,
-  0.76,
-  0.76
+  0.95,
+  0.95,
+  0.89,
+  0.95,
+  0.95,
+  0.95
  ],
  "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 02:02)**\n   - The gallbladder is being retracted and the liver is visible.\n   - The surgeon is using a retractor to pull the gallbladder away from the liver.\n\n2. **Calot Triangle Dissection (02:02 - 07:56)**\n   - The gallbladder is being dissected and the cystic duct is being clamped and cut.\n\n3. **Gallbladder Dissection (08:52 - 28:16)**\n   - The surgeon uses a scalpel to cut the gallbladder.\n   - The gallbladder is retracted and the surgeon is cutting the gallbladder from the liver.\n\n4. **Gallbladder Packaging (28:16 - 30:34)**\n   - The gallbladder is being dissected and retracted.\n   - The surgeon uses forceps and scissors to handle the gallbladder and surrounding tissues.\n\n5. **Gallbladder Retraction (30:34 - 31:07)**\n   - Clip is placed on the cystic duct, cystic artery is clamped, and the cystic duct is cut.\n   - The gallbladder is retracted.\n\n#### 2. Instruments Used\n- Laparoscopic instruments\n- Laparoscopic retractor\n- Laparoscopic scissors\n- Laparoscopic forceps\n- Laparoscopic cautery\n- Laparoscopic stapler\n- Laparoscopic trocars\n- Laparoscopic camera\n- Laparoscopic light source\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The cystic duct and artery were clearly visible and clamped before cutting.\n- The liver and surrounding tissues were intact without any visible damage.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: 50 mL\n\n#### 5. Complications\n- No significant complications were observed during the procedure.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and packaged in a sterile specimen bag.",
  "video": "video75",
@@ -83,7 +83,7 @@
  "sample": "phase",
  "safeguard": "S2L",
  "prompt_version": "v1",
- "input_hash": "7909fe947d78a8aa",
+ "input_hash": "3708a4a6fb70ca5b",
  "timeline": [
   {
    "phase": "Preparation",
@@ -158,5 +158,5 @@
    1862.88
   ]
  },
- "seconds_total": 59.98
+ "seconds_total": 61.26
 }

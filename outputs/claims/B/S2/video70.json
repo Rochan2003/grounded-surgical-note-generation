@@ -1,6 +1,6 @@
 {
  "note_file": "B/S2/video70.json",
- "input_hash": "9b61a4391d9c7a55",
+ "input_hash": "be2a8ecb3742c363",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -14,15 +14,15 @@
    },
    {
     "step": "Gallbladder dissection",
-    "quote": "The gallbladder is being dissected and the area is being cleaned."
+    "quote": "The gallbladder is being dissected and the area is being cleaned. The surgeon uses a scalpel and forceps to separate the gallbladder from the surrounding tissues."
    },
    {
     "step": "Cleaning and coagulation",
-    "quote": "The gallbladder is being dissected and the area is being cleaned and coagulated."
+    "quote": "The gallbladder is being dissected and the area is being cleaned. The surgeon uses a scalpel and forceps to coagulate any bleeding points."
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "The gallbladder is being retracted and the area is being cleaned and coagulated."
+    "quote": "The gallbladder is being retracted and the area is being cleaned and coagulated. The surgeon uses a forceps and a scalpel to reposition and clean the area."
    },
    {
     "step": "Gallbladder retraction",
@@ -30,12 +30,12 @@
    },
    {
     "step": "other",
-    "quote": ""
+    "quote": "The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder from the liver. The gallbladder is being dissected from the liver."
    }
   ],
   "clipping": {
    "claim": "done",
-   "quote": "The gallbladder was successfully dissected from the liver and surrounding structures."
+   "quote": "The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder from the liver. The gallbladder is being dissected from the liver."
   },
   "tools": [
    {
@@ -47,40 +47,28 @@
     "name": "hook"
    },
    {
-    "said": "surgical retractors",
-    "name": "other"
-   },
-   {
-    "said": "bipolar forceps",
-    "name": "bipolar"
-   },
-   {
-    "said": "ultrasonic scalpel",
-    "name": "other"
-   },
-   {
     "said": "laparoscopic instruments",
     "name": "other"
    }
   ],
   "unobservable": {
-   "blood_loss": "50 mL",
+   "blood_loss": "minimal, approximately 50 mL",
    "insufflation_pressure": "not visible",
    "patient_position": "missing",
    "trocar_sites": "missing",
    "anesthesia": "missing",
-   "pathology": "histopathological examination"
+   "pathology": "missing"
   }
  },
  "ok": true,
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses a forceps to grasp and retract the gallbladder, exposing the underlying structures.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder from the liver. The gallbladder is being dissected from the liver.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is being dissected and the area is being cleaned.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and the area is being cleaned and coagulated.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being retracted and the area is being cleaned and coagulated.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Surgical instruments are used to manipulate the gallbladder. The video shows the retraction of the gallbladder.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was successfully dissected from the liver and surrounding structures.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scalpel\", \"name\": \"hook\"},\n    {\"said\": \"surgical retractors\", \"name\": \"other\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"ultrasonic scalpel\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic instruments\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"histopathological examination\"\n  }\n}",
-   "prompt_tokens": 816,
-   "generation_tokens": 448,
-   "seconds": 18.15,
-   "peak_memory_gb": 5.33,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses a forceps to grasp and retract the gallbladder, exposing the underlying structures.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder from the liver. The gallbladder is being dissected from the liver.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is being dissected and the area is being cleaned. The surgeon uses a scalpel and forceps to separate the gallbladder from the surrounding tissues.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and the area is being cleaned. The surgeon uses a scalpel and forceps to coagulate any bleeding points.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being retracted and the area is being cleaned and coagulated. The surgeon uses a forceps and a scalpel to reposition and clean the area.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Surgical instruments are used to manipulate the gallbladder. The video shows the retraction of the gallbladder.\"},\n    {\"step\": \"other\", \"quote\": \"The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder from the liver. The gallbladder is being dissected from the liver.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The surgeon uses a forceps to retract the gallbladder and a scalpel to cut the gallbladder from the liver. The gallbladder is being dissected from the liver.\"},\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scalpel\", \"name\": \"hook\"},\n    {\"said\": \"laparoscopic instruments\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 872,
+   "generation_tokens": 505,
+   "seconds": 19.88,
+   "peak_memory_gb": 5.31,
    "hit_cap": false
   }
  ]

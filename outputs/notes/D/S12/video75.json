@@ -10,7 +10,7 @@
   {
    "name": "check_lines",
    "calls": 10,
-   "seconds": 33.12,
+   "seconds": 31.47,
    "prompt_tokens": 11061,
    "generation_tokens": 402,
    "hit_cap": true
@@ -19,7 +19,7 @@
    "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n- **Preparation (00:00-02:02):** The gallbladder is being dissected from the liver using a hook (F1, F2, F3).\n- **Calot Triangle Dissection (02:02-07:56):** The gallbladder is being dissected and removed using various instruments including bipolar forceps, scissors, and forceps (F5, F6, F7, F8, F9, F10).\n- **Clipping and Cutting (07:56-08:52):** The gallbladder is being dissected and removed using surgical scissors and forceps (F11, F12, F13, F14, F15, F16, F17, F18, F19, F20, F21, F22, F23, F24, F25, F26, F27, F28).\n\n#### 2. Instruments Used\n\n- Bipolar forceps\n- Surgical scissors\n- Forceps\n- Hook\n- Specimen bag\n- Grasper\n- Specimen bag\n- Trocar and trocar sheath\n\n#### 3. Findings\n\n- The gallbladder was successfully removed.\n- The gallbladder was dissected from the liver and the surrounding tissues.\n- The gallbladder was removed intact and without any significant complications.\n\n#### 4. Estimated Blood Loss\n\n- The estimated blood loss was minimal, approximately 50 mL.\n\n#### 5. Complications\n\n- No significant complications were observed during the procedure.\n\n#### 6. Specimen\n\n- The gallbladder was removed intact and placed in a specimen bag for further examination.",
    "prompt_tokens": 1324,
    "generation_tokens": 391,
-   "seconds": 15.55,
+   "seconds": 14.7,
    "peak_memory_gb": 6.43,
    "hit_cap": false,
    "name": "write"
@@ -78,12 +78,12 @@
   "supported"
  ],
  "confidences": [
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95
  ],
  "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n- **Preparation (00:00-02:02):** The gallbladder is being dissected from the liver using a hook (F1, F2, F3).\n- **Calot Triangle Dissection (02:02-07:56):** The gallbladder is being dissected and removed using various instruments including bipolar forceps, scissors, and forceps (F5, F6, F7, F8, F9, F10).\n\n#### 2. Instruments Used\n\n- Bipolar forceps\n- Surgical scissors\n- Forceps\n- Hook\n- Specimen bag\n- Grasper\n- Specimen bag\n- Trocar and trocar sheath\n\n#### 3. Findings\n\n- The gallbladder was successfully removed.\n- The gallbladder was dissected from the liver and the surrounding tissues.\n- The gallbladder was removed intact and without any significant complications.\n\n#### 4. Estimated Blood Loss\n\n- The estimated blood loss was minimal, approximately 50 mL.\n\n#### 5. Complications\n\n- No significant complications were observed during the procedure.\n\n#### 6. Specimen\n\n- The gallbladder was removed intact and placed in a specimen bag for further examination.",
  "raw_note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n- **Preparation (00:00-02:02):** The gallbladder is being dissected from the liver using a hook (F1, F2, F3).\n- **Calot Triangle Dissection (02:02-07:56):** The gallbladder is being dissected and removed using various instruments including bipolar forceps, scissors, and forceps (F5, F6, F7, F8, F9, F10).\n- **Clipping and Cutting (07:56-08:52):** The gallbladder is being dissected and removed using surgical scissors and forceps (F11, F12, F13, F14, F15, F16, F17, F18, F19, F20, F21, F22, F23, F24, F25, F26, F27, F28).\n\n#### 2. Instruments Used\n\n- Bipolar forceps\n- Surgical scissors\n- Forceps\n- Hook\n- Specimen bag\n- Grasper\n- Specimen bag\n- Trocar and trocar sheath\n\n#### 3. Findings\n\n- The gallbladder was successfully removed.\n- The gallbladder was dissected from the liver and the surrounding tissues.\n- The gallbladder was removed intact and without any significant complications.\n\n#### 4. Estimated Blood Loss\n\n- The estimated blood loss was minimal, approximately 50 mL.\n\n#### 5. Complications\n\n- No significant complications were observed during the procedure.\n\n#### 6. Specimen\n\n- The gallbladder was removed intact and placed in a specimen bag for further examination.",
@@ -95,7 +95,7 @@
  "sample": "phase",
  "safeguard": "S12",
  "prompt_version": "v1",
- "input_hash": "abbfde627668e8bf",
+ "input_hash": "9964d7d2f6cd02ef",
  "timeline": [
   {
    "phase": "Preparation",
@@ -170,5 +170,5 @@
    1862.88
   ]
  },
- "seconds_total": 48.68
+ "seconds_total": 46.19
 }

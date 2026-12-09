@@ -1,6 +1,6 @@
 {
  "note_file": "D/S2L/video59.json",
- "input_hash": "16e00a961d9fce82",
+ "input_hash": "f9c1a03fb2a3e039",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -13,12 +13,12 @@
     "quote": "The gallbladder is being dissected and retracted. The surgeon uses a forceps and scissors to cut and retract the gallbladder."
    },
    {
-    "step": "Gallbladder dissection",
-    "quote": "The gallbladder is being dissected and retracted. The surgeon uses a forceps and scissors to separate the gallbladder from the surrounding tissue. The gallbladder is being retracted to expose the underlying structures."
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is being dissected and retracted. The surgeon uses forceps and scissors to separate the gallbladder from the surrounding tissue."
    },
    {
-    "step": "Clipping and cutting",
-    "quote": "The gallbladder is being dissected and retracted. The surgeon uses forceps and scissors to separate the gallbladder from the liver and other structures."
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected and retracted. The surgeon uses a forceps and scissors to separate the gallbladder from the liver and other structures. The gallbladder is being retracted to expose the underlying structures."
    },
    {
     "step": "Gallbladder packaging",
@@ -31,6 +31,10 @@
    {
     "step": "Gallbladder retraction",
     "quote": "Forceps holding gallbladder; Forceps retracting gallbladder; Forceps retracting gallbladder; Forceps retracting gallbladder."
+   },
+   {
+    "step": "other",
+    "quote": ""
    }
   ],
   "clipping": {
@@ -60,11 +64,11 @@
    }
   ],
   "unobservable": {
-   "blood_loss": "Minimal blood loss, approximately 50 mL.",
+   "blood_loss": "minimal, approximately 50 mL",
    "insufflation_pressure": "not visible",
-   "patient_position": "missing",
-   "trocar_sites": "missing",
-   "anesthesia": "missing",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
    "pathology": "missing"
   }
  },
@@ -72,11 +76,11 @@
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a forceps and scissors to cut and retract the gallbladder.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a forceps and scissors to separate the gallbladder from the surrounding tissue. The gallbladder is being retracted to expose the underlying structures.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses forceps and scissors to separate the gallbladder from the liver and other structures.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being dissected and clamped. The gallbladder is then placed in a specimen bag.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a suction device removes excess fluid.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Forceps holding gallbladder; Forceps retracting gallbladder; Forceps retracting gallbladder; Forceps retracting gallbladder.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder is being dissected and clamped.\"},\n  \"tools\": [\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal blood loss, approximately 50 mL.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
-   "prompt_tokens": 914,
-   "generation_tokens": 519,
-   "seconds": 21.07,
-   "peak_memory_gb": 5.35,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a forceps and scissors to cut and retract the gallbladder.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses forceps and scissors to separate the gallbladder from the surrounding tissue.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a forceps and scissors to separate the gallbladder from the liver and other structures. The gallbladder is being retracted to expose the underlying structures.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being dissected and clamped. The gallbladder is then placed in a specimen bag.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a suction device removes excess fluid.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Forceps holding gallbladder; Forceps retracting gallbladder; Forceps retracting gallbladder; Forceps retracting gallbladder.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is being dissected and clamped.\"\n  },\n  \"tools\": [\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 927,
+   "generation_tokens": 535,
+   "seconds": 20.88,
+   "peak_memory_gb": 5.31,
    "hit_cap": false
   }
  ]

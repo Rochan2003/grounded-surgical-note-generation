@@ -10,7 +10,7 @@
   {
    "name": "check_lines",
    "calls": 12,
-   "seconds": 34.26,
+   "seconds": 33.13,
    "prompt_tokens": 11175,
    "generation_tokens": 454,
    "hit_cap": true
@@ -19,7 +19,7 @@
    "text": "### 1. Procedure steps in order (with approximate times)\n\n- Preparation (00:00-01:09): Forceps and scissors are used to dissect the gallbladder from the liver (F1, F2, F3, F4).\n- Calot triangle dissection (01:09-25:04): Surgical scissors and forceps are used to dissect and remove the gallbladder (F5, F10).\n- Clipping and cutting (25:04-33:36): Sponge and forceps manage bleeding and handle the gallbladder tissue (F11, F12).\n- Gallbladder dissection (33:36-62:25): Hook and surgical scissors and forceps are used to dissect and remove the gallbladder (F14, F18, F19, F20, F21, F22, F23, F24, F25, F26, F27).\n- Gallbladder packaging (62:25-65:48): Sponge and forceps handle the gallbladder tissue (F20, F21, F22, F23).\n- Gallbladder retraction (65:48-67:43): Grasping forceps and a grasper are used to grasp the gallbladder (F25, F26, F27).\n\n### 2. Instruments used\n\n- Forceps\n- Surgical scissors\n- Hook\n- Bipolar forceps\n- Grasping forceps\n- Specimen bag\n- Laparoscope\n\n### 3. Findings\n\n- The gallbladder was successfully dissected and removed.\n- The gallbladder was handled using various instruments to manage bleeding and retraction.\n- The gallbladder was packaged and retracted using forceps and a grasper.\n\n### 4. Estimated blood loss\n\n- The blood loss was minimal, as the bleeding was managed using sponges and forceps.\n\n### 5. Complications\n\n- No complications were observed during the procedure.\n\n### 6. Specimen\n\n- The gallbladder was successfully removed and packaged for further examination.",
    "prompt_tokens": 1287,
    "generation_tokens": 474,
-   "seconds": 18.65,
+   "seconds": 17.82,
    "peak_memory_gb": 6.38,
    "hit_cap": false,
    "name": "write"
@@ -85,12 +85,12 @@
   "supported"
  ],
  "confidences": [
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95
  ],
  "note": "### 1. Procedure steps in order (with approximate times)\n\n- Preparation (00:00-01:09): Forceps and scissors are used to dissect the gallbladder from the liver (F1, F2, F3, F4).\n- Calot triangle dissection (01:09-25:04): Surgical scissors and forceps are used to dissect and remove the gallbladder (F5, F10).\n- Clipping and cutting (25:04-33:36): Sponge and forceps manage bleeding and handle the gallbladder tissue (F11, F12).\n- Gallbladder packaging (62:25-65:48): Sponge and forceps handle the gallbladder tissue (F20, F21, F22, F23).\n- Gallbladder retraction (65:48-67:43): Grasping forceps and a grasper are used to grasp the gallbladder (F25, F26, F27).\n\n### 2. Instruments used\n\n- Forceps\n- Surgical scissors\n- Hook\n- Bipolar forceps\n- Grasping forceps\n- Specimen bag\n- Laparoscope\n\n### 3. Findings\n\n- The gallbladder was successfully dissected and removed.\n- The gallbladder was handled using various instruments to manage bleeding and retraction.\n- The gallbladder was packaged and retracted using forceps and a grasper.\n\n### 4. Estimated blood loss\n\n- The blood loss was minimal, as the bleeding was managed using sponges and forceps.\n\n### 5. Complications\n\n- No complications were observed during the procedure.\n\n### 6. Specimen\n\n- The gallbladder was successfully removed and packaged for further examination.",
  "raw_note": "### 1. Procedure steps in order (with approximate times)\n\n- Preparation (00:00-01:09): Forceps and scissors are used to dissect the gallbladder from the liver (F1, F2, F3, F4).\n- Calot triangle dissection (01:09-25:04): Surgical scissors and forceps are used to dissect and remove the gallbladder (F5, F10).\n- Clipping and cutting (25:04-33:36): Sponge and forceps manage bleeding and handle the gallbladder tissue (F11, F12).\n- Gallbladder dissection (33:36-62:25): Hook and surgical scissors and forceps are used to dissect and remove the gallbladder (F14, F18, F19, F20, F21, F22, F23, F24, F25, F26, F27).\n- Gallbladder packaging (62:25-65:48): Sponge and forceps handle the gallbladder tissue (F20, F21, F22, F23).\n- Gallbladder retraction (65:48-67:43): Grasping forceps and a grasper are used to grasp the gallbladder (F25, F26, F27).\n\n### 2. Instruments used\n\n- Forceps\n- Surgical scissors\n- Hook\n- Bipolar forceps\n- Grasping forceps\n- Specimen bag\n- Laparoscope\n\n### 3. Findings\n\n- The gallbladder was successfully dissected and removed.\n- The gallbladder was handled using various instruments to manage bleeding and retraction.\n- The gallbladder was packaged and retracted using forceps and a grasper.\n\n### 4. Estimated blood loss\n\n- The blood loss was minimal, as the bleeding was managed using sponges and forceps.\n\n### 5. Complications\n\n- No complications were observed during the procedure.\n\n### 6. Specimen\n\n- The gallbladder was successfully removed and packaged for further examination.",
@@ -102,7 +102,7 @@
  "sample": "phase",
  "safeguard": "S12",
  "prompt_version": "v1",
- "input_hash": "0819c588209c186d",
+ "input_hash": "5d886501eb61ce6a",
  "timeline": [
   {
    "phase": "Preparation",
@@ -176,5 +176,5 @@
    4048.64
   ]
  },
- "seconds_total": 52.92
+ "seconds_total": 50.96
 }

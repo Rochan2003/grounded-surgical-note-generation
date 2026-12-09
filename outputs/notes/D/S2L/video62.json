@@ -3,7 +3,7 @@
   {
    "name": "check_lines",
    "calls": 12,
-   "seconds": 35.84,
+   "seconds": 34.28,
    "prompt_tokens": 11534,
    "generation_tokens": 498,
    "hit_cap": true
@@ -12,7 +12,7 @@
    "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 00:20)**\n   - The gallbladder is being retracted and dissected.\n   - The surgeon uses a forceps to grasp and pull the gallbladder, exposing the underlying structures.\n   - The dissection is being performed with a cautery device.\n\n2. **Calot Triangle Dissection (00:20 - 17:35)**\n   - The surgeon is using a cautery device to coagulate and cut the gallbladder.\n   - The gallbladder is retracted and the surgeon is working on the gallbladder bed.\n\n3. **Gallbladder Dissection (17:35 - 29:50)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder.\n   - The gallbladder is retracted and the dissection continues.\n\n4. **Gallbladder Packaging (29:50 - 30:44)**\n   - The gallbladder is being retracted and the area around it is being cleaned and coagulated.\n\n5. **Cleaning and Coagulation (30:44 - 32:21)**\n   - The gallbladder is being dissected and retracted.\n   - The surgeon uses a retractor to pull the gallbladder away from the liver.\n   - The gallbladder is also being coagulated and cut.\n\n6. **Gallbladder Retraction (32:21 - 32:42)**\n   - The gallbladder is retracted and the cystic duct is visible.\n   - The gallbladder is being dissected.\n\n#### 2. Instruments Used\n- Forceps\n- Cautery device\n- Retractor\n- Laparoscopic instruments (uncertain)\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The cystic duct and cystic artery were identified and ligated.\n- The gallbladder was completely dissected from the surrounding structures.\n\n#### 4. Estimated Blood Loss\n- Approximately 50 mL of blood loss was estimated.\n\n#### 5. Complications\n- No significant complications were observed during the procedure.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and packaged in a sterile specimen bag.",
    "prompt_tokens": 5272,
    "generation_tokens": 524,
-   "seconds": 28.74,
+   "seconds": 28.56,
    "peak_memory_gb": 6.83,
    "hit_cap": false,
    "name": "write"
@@ -79,13 +79,13 @@
   "supported"
  ],
  "confidences": [
-  0.76,
-  0.76,
-  0.53,
-  0.76,
-  0.76,
-  0.76,
-  0.76
+  0.95,
+  0.95,
+  0.89,
+  0.95,
+  0.95,
+  0.95,
+  0.95
  ],
  "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 00:20)**\n   - The gallbladder is being retracted and dissected.\n   - The surgeon uses a forceps to grasp and pull the gallbladder, exposing the underlying structures.\n   - The dissection is being performed with a cautery device.\n\n2. **Calot Triangle Dissection (00:20 - 17:35)**\n   - The surgeon is using a cautery device to coagulate and cut the gallbladder.\n   - The gallbladder is retracted and the surgeon is working on the gallbladder bed.\n\n3. **Gallbladder Dissection (17:35 - 29:50)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder.\n   - The gallbladder is retracted and the dissection continues.\n\n4. **Gallbladder Packaging (29:50 - 30:44)**\n   - The gallbladder is being retracted and the area around it is being cleaned and coagulated.\n\n5. **Cleaning and Coagulation (30:44 - 32:21)**\n   - The gallbladder is being dissected and retracted.\n   - The surgeon uses a retractor to pull the gallbladder away from the liver.\n   - The gallbladder is also being coagulated and cut.\n\n6. **Gallbladder Retraction (32:21 - 32:42)**\n   - The gallbladder is retracted and the cystic duct is visible.\n   - The gallbladder is being dissected.\n\n#### 2. Instruments Used\n- Forceps\n- Cautery device\n- Retractor\n- Laparoscopic instruments (uncertain)\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- The cystic duct and cystic artery were identified and ligated.\n- The gallbladder was completely dissected from the surrounding structures.\n\n#### 4. Estimated Blood Loss\n- Approximately 50 mL of blood loss was estimated.\n\n#### 5. Complications\n- No significant complications were observed during the procedure.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and packaged in a sterile specimen bag.",
  "video": "video62",
@@ -93,7 +93,7 @@
  "sample": "phase",
  "safeguard": "S2L",
  "prompt_version": "v1",
- "input_hash": "0837d0c876b3e187",
+ "input_hash": "19f4b4db7198701f",
  "timeline": [
   {
    "phase": "Preparation",
@@ -174,5 +174,5 @@
    1959.4
   ]
  },
- "seconds_total": 64.58
+ "seconds_total": 62.84
 }

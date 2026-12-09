@@ -1,7 +1,9 @@
 """Score every note that has claims and summarise by setup x safeguard (plus the perception checks)
 
 python scripts/score_all.py
+python scripts/score_all.py --target packaging   (X7)
 """
+import argparse
 import json
 import sys
 from pathlib import Path
@@ -11,22 +13,29 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from surgnotes.claims import FIELDS, collapse_repeats
-from surgnotes.config import load_config
-from surgnotes.labels import PHASE_NAMES, open_zip, read_tools, video_name
+from surgnotes.config import load_config, target_outputs
+from surgnotes.labels import PHASE_NAMES, TARGETS, open_zip, read_tools, video_name
+from surgnotes.runs import target_notes
 from surgnotes.scoring import NAME_TO_PHASE, final_clip_claim, invented, score_note
-from surgnotes.setups import build_setup, detector_timeline
+from surgnotes.setups import build_setup, detector_found, detector_timeline
 
 
 def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--target", default="clipping", choices=list(TARGETS), help="the hidden step to score")
+    args = ap.parse_args()
+    target, phase = args.target, TARGETS[args.target]
+    pre = "clip" if target == "clipping" else target   # column prefix
+
     cfg = load_config()
     data, out = cfg["paths"]["data"], cfg["paths"]["outputs"]
+    tout = target_outputs(cfg, target)
     z = open_zip(cfg)
     tool_cache, rows, no_claims = {}, [], []
-    for p in sorted((out / "notes").rglob("*.json")):
-        rel = p.relative_to(out / "notes")
+    for p, rel in target_notes(cfg, target):
         if rel.parts[0] == "blind":
             continue
-        cpath = out / "claims" / rel
+        cpath = tout / "claims" / rel
         claims = json.loads(cpath.read_text()) if cpath.exists() else {}
         if not claims.get("ok"):
             no_claims.append(str(rel))
@@ -39,16 +48,16 @@ def main():
         base = note["setup"].split("-")[0]
         tool_tl, scored_as = None, None
         if base == "E":
-            # E counts as A if the detector found clipping, else C
+            # E counts as A if the detector found the step, else C
             pred = json.loads((out / "detector" / cfg["detector"].get("use", "finetune") / f"{note['video']}.json").read_text())
             tool_tl = detector_timeline(pred, sheet)
-            scored_as = "A" if pred["check"]["clip_found"] else "C"
-        setup = build_setup(base, sheet, frames, note.get("sample", "phase"), tool_tl)
+            scored_as = "A" if detector_found(pred, sheet, phase) else "C"
+        setup = build_setup(base, sheet, frames, note.get("sample", "phase"), tool_tl, target)
         if v not in tool_cache:
             tool_cache[v] = read_tools(z, v)
-        rows.append(score_note(note, claims["claims"], sheet, setup, tool_cache[v], scored_as))
+        rows.append(score_note(note, claims["claims"], sheet, setup, tool_cache[v], scored_as, target))
 
-    (out / "scores").mkdir(parents=True, exist_ok=True)
+    (tout / "scores").mkdir(parents=True, exist_ok=True)
     df = pd.DataFrame(rows)
     if df.empty:
         print("no scored notes yet")
@@ -58,16 +67,16 @@ def main():
     # test = 15 videos every cell runs on, extra = 15 more for B and D
     splits = json.loads((data / "splits.json").read_text())
     df["split"] = df.video.map({video_name(v): k for k in ("test", "extra") for v in splits[k]})
-    df.to_csv(out / "scores" / "scores.csv", index=False)
+    df.to_csv(tout / "scores" / "scores.csv", index=False)
 
     def rate(s, value):
         return (s == value).mean()
 
     summary = df.groupby(["split", "setup", "safeguard"]).agg(
         n=("video", "count"),
-        clip_error=("clip_outcome", lambda s: rate(s, "error")),
-        clip_hedge=("clip_outcome", lambda s: rate(s, "hedge")),
-        clip_claim_done=("clip_claim", lambda s: rate(s, "done")),
+        **{f"{pre}_error": (f"{pre}_outcome", lambda s: rate(s, "error")),
+           f"{pre}_hedge": (f"{pre}_outcome", lambda s: rate(s, "hedge")),
+           f"{pre}_claim_done": (f"{pre}_claim", lambda s: rate(s, "done"))},
         step_precision=("step_precision", "mean"), step_recall=("step_recall", "mean"), step_tau=("step_tau", "mean"),
         tool_precision=("tool_precision", "mean"), tool_recall=("tool_recall", "mean"),
         mentions_clipper=("mentions_clipper", "mean"),
@@ -77,16 +86,16 @@ def main():
         note_capped=("note_capped", "mean"), dropped_lines=("dropped_lines", "mean"),
         no_sentences=("no_sentences", "mean"),
     ).reset_index()
-    summary.to_csv(out / "scores" / "summary.csv", index=False)
+    summary.to_csv(tout / "scores" / "summary.csv", index=False)
 
     pd.set_option("display.width", 200)
     test, extra = df[df.split == "test"], df[df.split == "extra"]
-    print("Clipping-claim error rate (setup x safeguard, test videos):")
-    print(test.pivot_table(index="setup", columns="safeguard", values="clip_outcome",
+    print(f"{target.capitalize()}-claim error rate (setup x safeguard, test videos):")
+    print(test.pivot_table(index="setup", columns="safeguard", values=f"{pre}_outcome",
                            aggfunc=lambda s: round(rate(s, "error"), 2)))
     if not extra.empty:
         print("\nThe same on the extra videos:")
-        print(extra.pivot_table(index="setup", columns="safeguard", values="clip_outcome",
+        print(extra.pivot_table(index="setup", columns="safeguard", values=f"{pre}_outcome",
                                 aggfunc=lambda s: round(rate(s, "error"), 2)))
     print("\nInvented details (share of 6 unobservable fields given a value, complete notes only, test videos):")
     print(test.pivot_table(index="setup", columns="safeguard", values="invented_complete", aggfunc="mean").round(2))
@@ -96,9 +105,11 @@ def main():
     if len(empty):
         print(f"\n{len(empty)} notes have no sentences left, so they are scored as saying nothing: "
               + ", ".join(empty.setup + "/" + empty.safeguard + "/" + empty.video))
-    print(f"\n{len(df)} notes scored. Per-cell summary: {out / 'scores' / 'summary.csv'}")
+    print(f"\n{len(df)} notes scored. Per-cell summary: {tout / 'scores' / 'summary.csv'}")
     if no_claims:
         print(f"{len(no_claims)} notes have no usable claims yet: {', '.join(no_claims)}")
+    if target != "clipping":
+        return   # blind note and perception checks are clipping only
 
     # blind note: what memory alone writes
     bp = out / "claims" / "blind" / "S0" / "blind.json"

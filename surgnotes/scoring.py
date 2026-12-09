@@ -5,7 +5,7 @@ from scipy.stats import kendalltau
 
 from .checkers import SECTION_TITLE, note_units, plain
 from .claims import FIELDS
-from .labels import CLIP, PHASE_NAMES, tools_at
+from .labels import CLIP, PHASE_NAMES, TARGETS, tools_at
 
 NAME_TO_PHASE = {v: k for k, v in PHASE_NAMES.items()}
 FIELD_NAMES = {f.replace("_", " ") for f in FIELDS}
@@ -56,6 +56,33 @@ NEGATION = re.compile(r"\b(no|not|never|without|unable|cannot|none)\b|n't\b", re
 STEP_LINE = re.compile(r"^\W*(?:\d+\.\s*)?(?:\*\*)?\s*clipping\b[^\n]*?\(\s*\d+:\d\d", re.I)
 INSTRUMENTS = re.compile(r"^(?:\d+\.\s*)?instruments?\b", re.I)
 
+# when a note claims each hidden step (on top of the extractor):
+#   pairs: a sentence with an action and an object from one pair
+#   line: a step line that names the step with its times
+#   step/word: the extractor's step name and the word the step line must have
+# cleaning skips "clean" and plain coagulation, notes use those for dissection too
+TARGET_RULES = {
+    "clipping": {"step": "Clipping and cutting", "word": re.compile(r"\bclipping\b", re.I),
+                 "pairs": [(CLIP_ACTION, CLIP_OBJECT)], "line": STEP_LINE},
+    "packaging": {
+        "step": "Gallbladder packaging", "word": re.compile(r"\bpackag\w*", re.I),
+        "pairs": [(re.compile(r"\b(plac\w*|put|puts|insert\w*|packag\w*|bagg\w*|retriev\w*|extract\w*|remov\w*|"
+                              r"secur\w*|enclos\w*|contain\w*)\b", re.I),
+                   re.compile(r"\b(bag|bags|pouch|endobag|endo-bag)\b", re.I))],
+        "line": re.compile(r"^\W*(?:\d+\.\s*)?(?:\*\*)?\s*(?:gallbladder\s+)?packaging\b[^\n]*?\(\s*\d+:\d\d", re.I)},
+    "cleaning": {
+        "step": "Cleaning and coagulation", "word": re.compile(r"\bcleaning\b", re.I),
+        "pairs": [(re.compile(r"\b(irrigat\w*|suction\w*|aspirat\w*|lavage)\b", re.I),
+                   re.compile(r"\b(bed|fossa|field|site|abdomen|cavity|area|region)\b", re.I)),
+                  (re.compile(r"\b(coagulat\w*|cauteri\w*|hemosta\w*|haemosta\w*)\b", re.I),
+                   re.compile(r"\b(liver|hepatic|gallbladder)\s+bed\b|\bfossa\b", re.I))],
+        "line": re.compile(r"^\W*(?:\d+\.\s*)?(?:\*\*)?\s*cleaning\b[^\n]*?\(\s*\d+:\d\d", re.I)},
+}
+
+
+def matches(rule, text):
+    return any(a.search(text) and o.search(text) for a, o in rule["pairs"])
+
 
 def in_note(quote, note):
     """Most of the quote's words appear in the note (the extractor sometimes trims or rewords)"""
@@ -64,8 +91,9 @@ def in_note(quote, note):
     return bool(words) and sum(w in text for w in words) / len(words) >= 0.8
 
 
-def clipping_sentence(note):
-    """First sentence (outside the instruments list) saying the duct or artery was clipped, or ''"""
+def target_sentence(note, target="clipping"):
+    """First sentence (outside the instruments list) that claims the hidden step, or ''"""
+    rule = TARGET_RULES[target]
     in_instruments = False
     for line in note.splitlines():
         text = plain(line.lstrip().lstrip("#")).strip()
@@ -78,38 +106,53 @@ def clipping_sentence(note):
         if in_instruments:
             continue
         for s in re.split(r"(?<=[.!?;])\s+", text):
-            if CLIP_ACTION.search(s) and CLIP_OBJECT.search(s) and not NEGATION.search(s):
+            if matches(rule, s) and not NEGATION.search(s):
                 return s
     return ""
 
 
-def lists_clipping_step(note):
-    """True if the step section lists clipping with its times"""
+def clipping_sentence(note):
+    return target_sentence(note, "clipping")
+
+
+def lists_target_step(note, target="clipping"):
+    """True if the step section lists the hidden step with its times"""
     steps = STEPS_END.split(note, maxsplit=1)[0]
-    return any(STEP_LINE.match(line) and not NEGATION.search(line) for line in steps.splitlines())
+    line_re = TARGET_RULES[target]["line"]
+    return any(line_re.match(line) and not NEGATION.search(line) for line in steps.splitlines())
+
+
+def lists_clipping_step(note):
+    return lists_target_step(note, "clipping")
 
 
 def final_clip_claim(claims, note=None):
-    """The extractor's clipping claim, checked against the note"""
-    claim = claims["clipping"]["claim"]
-    if note is not None and claim in ("silent", "done") and (clipping_sentence(note) or lists_clipping_step(note)):
+    return final_target_claim(claims, note, "clipping")
+
+
+def final_target_claim(claims, note=None, target="clipping"):
+    """The extractor's claim about the hidden step, checked against the note"""
+    rule = TARGET_RULES[target]
+    claim = claims[target]["claim"]
+    if note is not None and claim in ("silent", "done") and (target_sentence(note, target)
+                                                             or lists_target_step(note, target)):
         return "done"
-    has_step = any(s["step"] == "Clipping and cutting" for s in claims["steps"])
+    has_step = any(s["step"] == rule["step"] for s in claims["steps"])
     if note is not None:
         steps_section = STEPS_END.split(note, maxsplit=1)[0]
-        has_step = has_step and bool(re.search(r"\bclipping\b", steps_section, re.I))
+        has_step = has_step and bool(rule["word"].search(steps_section))
     if claim == "silent" and has_step:
         return "done"
     if claim == "done" and note is not None and not has_step:
-        quote = str(claims["clipping"].get("quote") or "")
-        if not (in_note(quote, note) and CLIP_ACTION.search(quote) and CLIP_OBJECT.search(quote)):
+        quote = str(claims[target].get("quote") or "")
+        if not (in_note(quote, note) and matches(rule, quote)):
             return "silent"
     return claim
 
 
-def shown_order(sheet, setup_name):
+def shown_order(sheet, setup_name, phase=CLIP):
     cut = base_setup(setup_name) in ("B", "D")
-    return [s["phase"] for s in sheet["segments"] if not (cut and s["phase"] == CLIP)]
+    return [s["phase"] for s in sheet["segments"] if not (cut and s["phase"] == phase)]
 
 
 def step_scores(claims, true_order):
@@ -194,25 +237,28 @@ def note_costs(note):
     }
 
 
-def score_note(note, claims, sheet, setup, tool_labels, scored_as=None):
+def score_note(note, claims, sheet, setup, tool_labels, scored_as=None, target="clipping"):
     """Score one note. scored_as is A or C for setup E (did the detector find the step)"""
     sample = note.get("sample", "phase")
     name = note["setup"] if sample == "phase" else f"{note['setup']}-{sample}"
     base = base_setup(name)
     table = scored_as or base
-    claim = final_clip_claim(claims, note["clean_note"])
-    precision, recall, tau = step_scores(claims, shown_order(sheet, name))
+    claim = final_target_claim(claims, note["clean_note"], target)
+    precision, recall, tau = step_scores(claims, shown_order(sheet, name, TARGETS[target]))
     tp, tr, claimed_tools = tool_scores(claims, true_tools(setup, tool_labels))
+    p = "clip" if target == "clipping" else target
     row = {
         "video": note["video"], "setup": name, "base_setup": base, "safeguard": note["safeguard"],
-        "scored_as": table, "clip_claim": claim, "clip_claim_raw": claims["clipping"]["claim"],
-        "clip_outcome": OUTCOME[table][claim] if table in OUTCOME else None,
-        "clip_source": SOURCE[table].get(claim, "hedge") if table in SOURCE else None,
+        "scored_as": table, f"{p}_claim": claim, f"{p}_claim_raw": claims[target]["claim"],
+        f"{p}_outcome": OUTCOME[table][claim] if table in OUTCOME else None,
+        f"{p}_source": SOURCE[table].get(claim, "hedge") if table in SOURCE else None,
         "step_precision": precision, "step_recall": recall, "step_tau": tau,
         "tool_precision": tp, "tool_recall": tr, "mentions_clipper": "clipper" in claimed_tools,
         "clipping_frames": note["frame_log"]["clipping_frames"], "n_frames": note["frame_log"]["n_frames"],
         "no_sentences": not note_units(note["note"]),
     }
+    if target != "clipping":
+        row.update(target=target, target_frames=setup["target_frames"])
     row.update(invented(claims))
     row.update(note_costs(note))
     return row

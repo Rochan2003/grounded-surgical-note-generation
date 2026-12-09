@@ -1,6 +1,7 @@
 """Extract claims from every note that doesn't have up to date claims yet
 
 python scripts/run_claims.py
+python scripts/run_claims.py --target packaging   (X7)
 """
 import argparse
 import json
@@ -10,30 +11,31 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from surgnotes.claims import EXTRACTOR_VERSION, collapse_repeats, extract
-from surgnotes.config import load_config
-from surgnotes.runs import Log, input_hash, load_done, preflight, save
+from surgnotes.claims import collapse_repeats, extract, extractor_version
+from surgnotes.config import load_config, target_outputs
+from surgnotes.labels import TARGETS
+from surgnotes.runs import Log, input_hash, load_done, preflight, save, target_notes
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--allow-battery", action="store_true")
+    ap.add_argument("--target", default="clipping", choices=list(TARGETS), help="the hidden step to ask about")
     args = ap.parse_args()
 
     cfg = load_config()
     preflight(cfg, args.allow_battery)
-    out = cfg["paths"]["outputs"]
+    claims_dir = target_outputs(cfg, args.target) / "claims"
+    version = extractor_version(args.target)
     log = Log(cfg, "run_claims")
-    notes = sorted((out / "notes").rglob("*.json"))
     model = None
     done = skipped = failed = 0
     t_start = time.time()
-    for p in notes:
+    for p, rel in target_notes(cfg, args.target):
         rec = json.loads(p.read_text())
-        rel = p.relative_to(out / "notes")
-        path = out / "claims" / rel
+        path = claims_dir / rel
         note, repeats = collapse_repeats(rec["note"])
-        key = input_hash({"extractor": cfg["models"]["extractor"], "version": EXTRACTOR_VERSION, "note": note})
+        key = input_hash({"extractor": cfg["models"]["extractor"], "version": version, "note": note})
         prev = load_done(path, key)
         if prev and prev.get("ok"):
             skipped += 1
@@ -41,8 +43,8 @@ def main():
         if model is None:
             from surgnotes.vlm import Model
             model = Model(cfg["models"]["extractor"])
-        claims, calls = extract(model, note)
-        save(path, {"note_file": str(rel), "input_hash": key, "extractor_version": EXTRACTOR_VERSION,
+        claims, calls = extract(model, note, target=args.target)
+        save(path, {"note_file": str(rel), "input_hash": key, "extractor_version": version,
                     "claims": claims, "ok": claims is not None, "repeated_lines_dropped": repeats, "calls": calls})
         done += 1
         failed += claims is None

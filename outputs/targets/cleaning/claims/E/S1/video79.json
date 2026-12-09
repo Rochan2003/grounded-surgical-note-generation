@@ -1,0 +1,111 @@
+{
+ "note_file": "E/S1/video79.json",
+ "input_hash": "0329005b10c6bb89",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Forceps, scissors, and grasper are used to dissect and remove the gallbladder"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": ""
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": ""
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Forceps, scissors, and grasper are used to dissect and remove the gallbladder"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder was successfully removed and placed in a specimen bag"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "coagulation used while dissecting does not count, but no specific mention of cleaning"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": ""
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "cleaning": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "grasper"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "Bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Suction device",
+    "name": "other"
+   },
+   {
+    "said": "Trocar",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic camera",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": {
+    "quote": "minimal, approximately 50 mL"
+   },
+   "insufflation_pressure": {
+    "quote": "not visible"
+   },
+   "patient_position": {
+    "quote": "not visible"
+   },
+   "trocar_sites": {
+    "quote": "not visible"
+   },
+   "anesthesia": {
+    "quote": "not visible"
+   },
+   "pathology": {
+    "quote": "not visible"
+   }
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Forceps, scissors, and grasper are used to dissect and remove the gallbladder\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Forceps, scissors, and grasper are used to dissect and remove the gallbladder\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder was successfully removed and placed in a specimen bag\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"coagulation used while dissecting does not count, but no specific mention of cleaning\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"cleaning\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"grasper\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Suction device\", \"name\": \"other\"},\n    {\"said\": \"Trocar\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic camera\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": {\"quote\": \"minimal, approximately 50 mL\"},\n    \"insufflation_pressure\": {\"quote\": \"not visible\"},\n    \"patient_position\": {\"quote\": \"not visible\"},\n    \"trocar_sites\": {\"quote\": \"not visible\"},\n    \"anesthesia\": {\"quote\": \"not visible\"},\n    \"pathology\": {\"quote\": \"not visible\"}\n  }\n}",
+   "prompt_tokens": 627,
+   "generation_tokens": 428,
+   "seconds": 16.04,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

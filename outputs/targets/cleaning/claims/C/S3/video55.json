@@ -1,0 +1,87 @@
+{
+ "note_file": "C/S3/video55.json",
+ "input_hash": "74be259919c7adf0",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully separates the structures, ensuring no damage to the bile ducts and arteries."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic artery and cystic duct are clipped and divided."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is freed from the liver bed and the remaining ligaments are divided."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a sterile specimen bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon inspects the area to ensure there are no bleeding points or other complications."
+   },
+   {
+    "step": "other",
+    "quote": "The abdomen is insufflated with carbon dioxide to create a pneumoperitoneum."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The gallbladder was completely separated from the liver and the surrounding structures."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors and forceps",
+    "name": "other"
+   },
+   {
+    "said": "Clips and clip applier",
+    "name": "other"
+   },
+   {
+    "said": "Bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Laparoscopic camera and monitor",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "The abdomen is insufflated with carbon dioxide to create a pneumoperitoneum.",
+   "patient_position": "The patient is positioned in a supine position with slight rightward tilt.",
+   "trocar_sites": "The surgeon makes the initial incisions and places the trocars.",
+   "anesthesia": "silent",
+   "pathology": "silent"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully separates the structures, ensuring no damage to the bile ducts and arteries.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic artery and cystic duct are clipped and divided.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is freed from the liver bed and the remaining ligaments are divided.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon inspects the area to ensure there are no bleeding points or other complications.\"},\n    {\"step\": \"other\", \"quote\": \"The abdomen is insufflated with carbon dioxide to create a pneumoperitoneum.\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was completely separated from the liver and the surrounding structures.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors and forceps\", \"name\": \"other\"},\n    {\"said\": \"Clips and clip applier\", \"name\": \"other\"},\n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Laparoscopic camera and monitor\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"The abdomen is insufflated with carbon dioxide to create a pneumoperitoneum.\",\n    \"patient_position\": \"The patient is positioned in a supine position with slight rightward tilt.\",\n    \"trocar_sites\": \"The surgeon makes the initial incisions and places the trocars.\",\n    \"anesthesia\": \"silent\",\n    \"pathology\": \"silent\"\n  }\n}",
+   "prompt_tokens": 991,
+   "generation_tokens": 470,
+   "seconds": 18.38,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

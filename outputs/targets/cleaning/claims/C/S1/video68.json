@@ -1,0 +1,91 @@
+{
+ "note_file": "C/S1/video68.json",
+ "input_hash": "4aa2987e35b02ec5",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is dissected and removed using surgical scissors and forceps (F1, F2, F3, F4)."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is dissected and ligated using bipolar forceps and scissors (F5, F6, F7, F8, F9, F10)."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is irrigated and dissected using an irrigator and laparoscopic forceps (F16, F17, F18, F19)."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder tissue is handled using forceps, scissors, and a specimen bag, with the use of a suction device (F20, F21, F22, F23, F24, F25, F26, F27, F28)."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted, and the tissue being removed is the gallbladder (F29, F30, F31, F32)."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was successfully removed during the procedure. The gallbladder tissue was handled and dissected using various instruments, and the gallbladder was retracted at the end of the procedure."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The gallbladder was irrigated and dissected using an irrigator and laparoscopic forceps (F16, F17, F18, F19)."
+  },
+  "tools": [
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "irrigator",
+    "name": "irrigator"
+   },
+   {
+    "said": "other",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is dissected and removed using surgical scissors and forceps (F1, F2, F3, F4).\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is dissected and ligated using bipolar forceps and scissors (F5, F6, F7, F8, F9, F10).\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is irrigated and dissected using an irrigator and laparoscopic forceps (F16, F17, F18, F19).\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder tissue is handled using forceps, scissors, and a specimen bag, with the use of a suction device (F20, F21, F22, F23, F24, F25, F26, F27, F28).\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is retracted, and the tissue being removed is the gallbladder (F29, F30, F31, F32).\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was successfully removed during the procedure. The gallbladder tissue was handled and dissected using various instruments, and the gallbladder was retracted at the end of the procedure.\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was irrigated and dissected using an irrigator and laparoscopic forceps (F16, F17, F18, F19).\"\n  },\n  \"tools\": [\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"other\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 873,
+   "generation_tokens": 574,
+   "seconds": 22.1,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

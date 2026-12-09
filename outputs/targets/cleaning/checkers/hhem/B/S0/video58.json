@@ -1,0 +1,199 @@
+{
+ "video": "video58",
+ "setup": "B",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "76085c17202cd8df",
+ "premise": "00:00-01:20  Preparation\n01:20-57:47  Calot triangle dissection\n57:47-69:01  Clipping and cutting\n69:01-91:07  Gallbladder dissection\n91:07-92:06  Gallbladder packaging\n92:06-95:22  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 4,
+   "text": "Preparation (00:00 - 01:20)",
+   "score": 0.9681
+  },
+  {
+   "line": 5,
+   "text": "The patient is positioned in a supine position with a slight Trendelenburg tilt.",
+   "score": 0.0075
+  },
+  {
+   "line": 6,
+   "text": "The abdomen is prepared and draped in a sterile manner.",
+   "score": 0.0682
+  },
+  {
+   "line": 7,
+   "text": "The surgeon makes the incisions and places the trocars.",
+   "score": 0.0345
+  },
+  {
+   "line": 9,
+   "text": "Calot Triangle Dissection (01:20 - 57:47)",
+   "score": 0.9442
+  },
+  {
+   "line": 10,
+   "text": "The surgeon identifies the cystic artery and duct.",
+   "score": 0.0071
+  },
+  {
+   "line": 11,
+   "text": "The cystic artery and duct are clamped and divided.",
+   "score": 0.0279
+  },
+  {
+   "line": 12,
+   "text": "The dissection proceeds around the gallbladder, carefully separating it from the surrounding structures.",
+   "score": 0.3179
+  },
+  {
+   "line": 13,
+   "text": "The cystic duct and artery are ligated and divided.",
+   "score": 0.0178
+  },
+  {
+   "line": 15,
+   "text": "Clipping and Cutting (57:47 - 69:01)",
+   "score": 0.9417
+  },
+  {
+   "line": 16,
+   "text": "The cystic duct and artery are clipped and divided.",
+   "score": 0.0614
+  },
+  {
+   "line": 17,
+   "text": "The cystic duct stump is oversewn with a suture.",
+   "score": 0.0089
+  },
+  {
+   "line": 19,
+   "text": "Gallbladder Dissection (69:01 - 91:07)",
+   "score": 0.9435
+  },
+  {
+   "line": 20,
+   "text": "The gallbladder is dissected from the liver bed.",
+   "score": 0.0125
+  },
+  {
+   "line": 21,
+   "text": "The gallbladder is carefully detached from the liver and the surrounding structures.",
+   "score": 0.0153
+  },
+  {
+   "line": 22,
+   "text": "The gallbladder is completely separated from the liver bed.",
+   "score": 0.0126
+  },
+  {
+   "line": 24,
+   "text": "Gallbladder Packaging (91:07 - 92:06)",
+   "score": 0.8705
+  },
+  {
+   "line": 25,
+   "text": "The gallbladder is placed into a sterile specimen bag.",
+   "score": 0.0421
+  },
+  {
+   "line": 27,
+   "text": "Gallbladder Retraction (92:06 - 95:22)",
+   "score": 0.9565
+  },
+  {
+   "line": 28,
+   "text": "The gallbladder is retracted and the incisions are closed.",
+   "score": 0.491
+  },
+  {
+   "line": 31,
+   "text": "Surgical Instruments:",
+   "score": 0.3323
+  },
+  {
+   "line": 32,
+   "text": "Laparoscopic trocars and ports",
+   "score": 0.0082
+  },
+  {
+   "line": 33,
+   "text": "Laparoscopic scissors",
+   "score": 0.0674
+  },
+  {
+   "line": 34,
+   "text": "Laparoscopic forceps",
+   "score": 0.0097
+  },
+  {
+   "line": 35,
+   "text": "Laparoscopic clips",
+   "score": 0.1534
+  },
+  {
+   "line": 36,
+   "text": "Laparoscopic sutures",
+   "score": 0.0129
+  },
+  {
+   "line": 37,
+   "text": "Laparoscopic stapler",
+   "score": 0.0166
+  },
+  {
+   "line": 38,
+   "text": "Laparoscopic suction device",
+   "score": 0.0427
+  },
+  {
+   "line": 41,
+   "text": "The gallbladder was found to be inflamed and distended.",
+   "score": 0.0439
+  },
+  {
+   "line": 42,
+   "text": "There were no visible stones or calculi in the gallbladder.",
+   "score": 0.0092
+  },
+  {
+   "line": 43,
+   "text": "The cystic duct and artery were clearly identified and ligated without any difficulty.",
+   "score": 0.0053
+  },
+  {
+   "line": 44,
+   "text": "The liver bed was clean and there were no adhesions.",
+   "score": 0.0056
+  },
+  {
+   "line": 47,
+   "text": "The estimated blood loss was minimal, approximately 50 mL.",
+   "score": 0.0259
+  },
+  {
+   "line": 50,
+   "text": "There were no significant complications observed during the procedure.",
+   "score": 0.0346
+  },
+  {
+   "line": 51,
+   "text": "The dissection was smooth and there were no injuries to the surrounding structures.",
+   "score": 0.0229
+  },
+  {
+   "line": 54,
+   "text": "The gallbladder was successfully removed and placed in a sterile specimen bag.",
+   "score": 0.0729
+  },
+  {
+   "line": 55,
+   "text": "The specimen was sent for histopathological examination.",
+   "score": 0.0115
+  }
+ ],
+ "seconds": 0.62
+}

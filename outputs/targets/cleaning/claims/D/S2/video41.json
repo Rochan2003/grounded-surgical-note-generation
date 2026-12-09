@@ -1,0 +1,95 @@
+{
+ "note_file": "D/S2/video41.json",
+ "input_hash": "7f70389d98d45fea",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the surgical field and instruments."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon dissects the Calot triangle, retracting the gallbladder and using a cautery device to coagulate bleeding points."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon retracts the gallbladder and uses a cautery device to coagulate and resect the gallbladder."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon clips and cuts the gallbladder stump, ensuring hemostasis."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans the surgical field and coagulates any remaining bleeding points."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged in a sterile bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the gallbladder stump and sutures the remaining stump."
+   },
+   {
+    "step": "other",
+    "quote": "The surgeon prepares the surgical field and instruments."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The surgeon cleans the surgical field and coagulates any remaining bleeding points."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic instruments",
+    "name": "other"
+   },
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Suturing material",
+    "name": "other"
+   },
+   {
+    "said": "Sterile gloves and gown",
+    "name": "other"
+   },
+   {
+    "said": "Sterile field",
+    "name": "other"
+   },
+   {
+    "said": "Sterile surgical drapes",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Minimal blood loss, estimated at less than 50 mL.",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "The specimen was sent for histopathological examination."
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the surgical field and instruments.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon dissects the Calot triangle, retracting the gallbladder and using a cautery device to coagulate bleeding points.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon retracts the gallbladder and uses a cautery device to coagulate and resect the gallbladder.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon clips and cuts the gallbladder stump, ensuring hemostasis.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgeon cleans the surgical field and coagulates any remaining bleeding points.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged in a sterile bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon retracts the gallbladder stump and sutures the remaining stump.\"},\n    {\"step\": \"other\", \"quote\": \"The surgeon prepares the surgical field and instruments.\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon cleans the surgical field and coagulates any remaining bleeding points.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic instruments\", \"name\": \"other\"},\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Suturing material\", \"name\": \"other\"},\n    {\"said\": \"Sterile gloves and gown\", \"name\": \"other\"},\n    {\"said\": \"Sterile field\", \"name\": \"other\"},\n    {\"said\": \"Sterile surgical drapes\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal blood loss, estimated at less than 50 mL.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"The specimen was sent for histopathological examination.\"\n  }\n}",
+   "prompt_tokens": 878,
+   "generation_tokens": 490,
+   "seconds": 18.99,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

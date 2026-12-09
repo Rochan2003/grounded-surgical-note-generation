@@ -1,0 +1,115 @@
+{
+ "note_file": "C/S1/video58.json",
+ "input_hash": "885f15ee2476474c",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Surgical scissors and forceps are used to dissect and remove the gallbladder"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected and removed using various instruments including a grasper, hook, and trocar"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Forceps and scissors are used to dissect and remove the gallbladder"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected and removed using a grasper, hook, scissors, and bipolar forceps"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being removed using an irrigator, forceps, and specimen bag"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being dissected and removed using surgical scissors and forceps"
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The use of bipolar forceps and other hemostatic techniques helped in minimizing blood loss"
+  },
+  "tools": [
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "trocar",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "suction device",
+    "name": "other"
+   },
+   {
+    "said": "irrigator",
+    "name": "irrigator"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "sponge",
+    "name": "other"
+   },
+   {
+    "said": "bipolar",
+    "name": "bipolar"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Surgical scissors and forceps are used to dissect and remove the gallbladder\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and removed using various instruments including a grasper, hook, and trocar\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Forceps and scissors are used to dissect and remove the gallbladder\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and removed using a grasper, hook, scissors, and bipolar forceps\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being removed using an irrigator, forceps, and specimen bag\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being dissected and removed using surgical scissors and forceps\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The use of bipolar forceps and other hemostatic techniques helped in minimizing blood loss\"\n  },\n  \"tools\": [\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"trocar\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"suction device\", \"name\": \"other\"},\n    {\"said\": \"irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"sponge\", \"name\": \"other\"},\n    {\"said\": \"bipolar\", \"name\": \"bipolar\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 978,
+   "generation_tokens": 535,
+   "seconds": 20.93,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

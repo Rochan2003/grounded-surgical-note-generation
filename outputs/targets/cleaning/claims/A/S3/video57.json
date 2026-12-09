@@ -1,0 +1,91 @@
+{
+ "note_file": "A/S3/video57.json",
+ "input_hash": "ddb728dec4eefe6b",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and sets up the laparoscopic instruments."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the structures within the Calot triangle, including the cystic duct and artery."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses clips to occlude the cystic artery and duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon continues to dissect the gallbladder from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon packs the gallbladder into a sterile bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the gallbladder to ensure a clear view of the surgical site."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans the area to remove any remaining tissue and blood."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The surgeon cleans the area to remove any remaining tissue and blood."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "clips",
+    "name": "clipper"
+   },
+   {
+    "said": "Bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "monopolar scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "cautery devices",
+    "name": "other"
+   },
+   {
+    "said": "Clips and clip appliers",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 48,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the structures within the Calot triangle, including the cystic duct and artery.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon uses clips to occlude the cystic artery and duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon continues to dissect the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon packs the gallbladder into a sterile bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon retracts the gallbladder to ensure a clear view of the surgical site.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon cleans the area to remove any remaining tissue and blood.\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon cleans the area to remove any remaining tissue and blood.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"monopolar scissors\", \"name\": \"scissors\"},\n    {\"said\": \"cautery devices\", \"name\": \"other\"},\n    {\"said\": \"Clips and clip appliers\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 969,
+   "generation_tokens": 443,
+   "seconds": 17.45,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

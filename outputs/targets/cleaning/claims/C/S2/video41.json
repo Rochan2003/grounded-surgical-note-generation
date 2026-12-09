@@ -1,0 +1,91 @@
+{
+ "note_file": "C/S2/video41.json",
+ "input_hash": "e5581489374462dd",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field, ensuring all necessary instruments and equipment are ready."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the gallbladder from the surrounding structures, including the liver and the cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses a clip to secure the gallbladder and then cuts it, ensuring all bleeding points are coagulated."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon continues to dissect the gallbladder, ensuring all structures are separated and the gallbladder is completely free from the surrounding tissues."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon packages the gallbladder in a sterile bag, ensuring it is securely contained."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the gallbladder stump and cleans the area, preparing it for final suturing or hemostasis."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The surgeon retracts the gallbladder stump and cleans the area, preparing it for final suturing or hemostasis."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors and forceps",
+    "name": "other"
+   },
+   {
+    "said": "Bipolar cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Clips and clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "Suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "Sterile gloves and surgical drapes",
+    "name": "other"
+   },
+   {
+    "said": "Sterile surgical towels and sponges",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field, ensuring all necessary instruments and equipment are ready.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the gallbladder from the surrounding structures, including the liver and the cystic duct.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon uses a clip to secure the gallbladder and then cuts it, ensuring all bleeding points are coagulated.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon continues to dissect the gallbladder, ensuring all structures are separated and the gallbladder is completely free from the surrounding tissues.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon packages the gallbladder in a sterile bag, ensuring it is securely contained.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon retracts the gallbladder stump and cleans the area, preparing it for final suturing or hemostasis.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon retracts the gallbladder stump and cleans the area, preparing it for final suturing or hemostasis.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors and forceps\", \"name\": \"other\"},\n    {\"said\": \"Bipolar cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Clips and clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"Suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"Sterile gloves and surgical drapes\", \"name\": \"other\"},\n    {\"said\": \"Sterile surgical towels and sponges\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 952,
+   "generation_tokens": 505,
+   "seconds": 19.67,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

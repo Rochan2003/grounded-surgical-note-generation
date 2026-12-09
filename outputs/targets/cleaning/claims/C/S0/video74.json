@@ -1,0 +1,97 @@
+{
+ "note_file": "C/S0/video74.json",
+ "input_hash": "27987d67792d4205",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and establishment of pneumoperitoneum."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Cutting of the cystic duct and artery to detach the gallbladder from the liver bed."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Careful dissection to avoid injury to the liver and other surrounding structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Ensuring the gallbladder is securely packaged and ready for removal."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Careful retraction of the abdominal wall to ensure all structures are clear and no tissue is left behind."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was successfully removed and packaged in a sterile specimen bag."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The liver bed appeared healthy with no signs of bleeding or injury."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic camera",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Clips and clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "Bipolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Suction device",
+    "name": "irrigator"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": {
+    "quote": "Minimal blood loss, estimated at less than 50 mL."
+   },
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and establishment of pneumoperitoneum.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Cutting of the cystic duct and artery to detach the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Careful dissection to avoid injury to the liver and other surrounding structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Ensuring the gallbladder is securely packaged and ready for removal.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Careful retraction of the abdominal wall to ensure all structures are clear and no tissue is left behind.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was successfully removed and packaged in a sterile specimen bag.\"}\n  ],\n  \"cleaning\": {\"claim\": \"done\", \"quote\": \"The liver bed appeared healthy with no signs of bleeding or injury.\"},\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Clips and clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"Bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Suction device\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": {\"quote\": \"Minimal blood loss, estimated at less than 50 mL.\"},\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 994,
+   "generation_tokens": 476,
+   "seconds": 18.68,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

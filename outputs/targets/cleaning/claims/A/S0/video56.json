@@ -1,0 +1,99 @@
+{
+ "note_file": "A/S0/video56.json",
+ "input_hash": "50d607f99afb7119",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of clips at the base of the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Dissection of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Removal of any remaining debris and blood from the operative field."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Retraction of the gallbladder to ensure a clear view of the operative field."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "Removal of any remaining debris and blood from the operative field."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Clips and clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "Bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Hemostatic forceps",
+    "name": "other"
+   },
+   {
+    "said": "Specimen retractor",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "submitted for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of clips at the base of the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Removal of any remaining debris and blood from the operative field.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Retraction of the gallbladder to ensure a clear view of the operative field.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"Removal of any remaining debris and blood from the operative field.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Clips and clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Hemostatic forceps\", \"name\": \"other\"},\n    {\"said\": \"Specimen retractor\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"submitted for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1137,
+   "generation_tokens": 472,
+   "seconds": 18.77,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

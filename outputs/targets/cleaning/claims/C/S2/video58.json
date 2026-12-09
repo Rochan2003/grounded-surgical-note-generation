@@ -1,0 +1,87 @@
+{
+ "note_file": "C/S2/video58.json",
+ "input_hash": "3ce065f6b5e32a14",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being dissected and retracted."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon is retracting the gallbladder with a retractor."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses a forceps to retract the gallbladder and a clip to ligate the cystic artery."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon is retracting the gallbladder with a retractor."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon is using a forceps to retract the gallbladder and a brush to clean the area."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Forceps holding gallbladder; Forceps retracting gallbladder; Forceps and scissors cutting gallbladder; Forceps retracting gallbladder."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon is using a forceps to retract the gallbladder and a brush to clean the area."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The surgeon is using a forceps to retract the gallbladder and a brush to clean the area."
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "clip",
+    "name": "clipper"
+   },
+   {
+    "said": "brush",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Minimal blood loss, approximately 50 mL.",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "The gallbladder was removed intact and placed in a specimen bag for histopathological examination."
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon is retracting the gallbladder with a retractor.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon uses a forceps to retract the gallbladder and a clip to ligate the cystic artery.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon is retracting the gallbladder with a retractor.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon is using a forceps to retract the gallbladder and a brush to clean the area.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Forceps holding gallbladder; Forceps retracting gallbladder; Forceps and scissors cutting gallbladder; Forceps retracting gallbladder.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon is using a forceps to retract the gallbladder and a brush to clean the area.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon is using a forceps to retract the gallbladder and a brush to clean the area.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"clip\", \"name\": \"clipper\"},\n    {\"said\": \"brush\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal blood loss, approximately 50 mL.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"The gallbladder was removed intact and placed in a specimen bag for histopathological examination.\"\n  }\n}",
+   "prompt_tokens": 830,
+   "generation_tokens": 465,
+   "seconds": 17.75,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

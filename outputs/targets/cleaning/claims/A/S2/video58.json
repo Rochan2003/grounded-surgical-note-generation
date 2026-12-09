@@ -1,0 +1,91 @@
+{
+ "note_file": "A/S2/video58.json",
+ "input_hash": "48e3ef6a771abb5a",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being dissected and retracted."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon is retracting the gallbladder with a retractor."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses a forceps to retract the gallbladder and a clip to ligate the cystic artery."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon is retracting the gallbladder with a retractor."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being retracted and the area is being cleaned and coagulated."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon uses a forceps to grasp and retract the gallbladder, while a cautery device is used to coagulate any bleeding."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Forceps holding gallbladder; Forceps retracting gallbladder; Forceps and scissors cutting gallbladder; Forceps retracting gallbladder."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The area is being cleaned and coagulated."
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "clip",
+    "name": "clipper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Minimal blood loss, estimated at less than 50 mL.",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon is retracting the gallbladder with a retractor.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon uses a forceps to retract the gallbladder and a clip to ligate the cystic artery.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon is retracting the gallbladder with a retractor.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being retracted and the area is being cleaned and coagulated.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgeon uses a forceps to grasp and retract the gallbladder, while a cautery device is used to coagulate any bleeding.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Forceps holding gallbladder; Forceps retracting gallbladder; Forceps and scissors cutting gallbladder; Forceps retracting gallbladder.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The area is being cleaned and coagulated.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"clip\", \"name\": \"clipper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal blood loss, estimated at less than 50 mL.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 892,
+   "generation_tokens": 469,
+   "seconds": 18.4,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

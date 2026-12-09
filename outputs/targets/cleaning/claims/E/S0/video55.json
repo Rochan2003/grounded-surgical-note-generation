@@ -1,0 +1,99 @@
+{
+ "note_file": "E/S0/video55.json",
+ "input_hash": "45186fa8648631b3",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": ""
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully isolates the gallbladder from the surrounding structures, including the liver and the cystic duct and artery."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct and artery are clipped and divided."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected from the surrounding structures, including the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgical site is cleaned and any remaining blood or tissue is coagulated using cautery."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure a clear view of the surgical site."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The surgical site is cleaned and any remaining blood or tissue is coagulated using cautery."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Laparoscopic clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "Laparoscopic cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Sterile specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Trocar",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully isolates the gallbladder from the surrounding structures, including the liver and the cystic duct and artery.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery are clipped and divided.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected from the surrounding structures, including the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgical site is cleaned and any remaining blood or tissue is coagulated using cautery.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure a clear view of the surgical site.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgical site is cleaned and any remaining blood or tissue is coagulated using cautery.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Laparoscopic clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"Laparoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Sterile specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Trocar\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1089,
+   "generation_tokens": 484,
+   "seconds": 18.86,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

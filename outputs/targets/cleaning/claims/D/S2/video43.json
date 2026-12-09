@@ -1,0 +1,89 @@
+{
+ "note_file": "D/S2/video43.json",
+ "input_hash": "55cfd49018b9e632",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon uses a retractor to expose the gallbladder and a cautery device to coagulate blood vessels."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon uses a forceps to grasp it."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Dissection and retraction of the gallbladder. The surgeon uses a cautery device to coagulate and cut the tissue."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The video shows the dissection of the gallbladder and its surrounding structures. The surgeon uses a cautery device to coagulate and cut the tissue. The gallbladder is being retracted and dissected."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being retracted and the Calot triangle is being dissected."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being retracted and the area is being cleaned and coagulated."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "A surgical instrument, possibly a clip applier, is positioned within the gallbladder lumen."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The gallbladder is being retracted and the area is being cleaned and coagulated."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": {
+    "quote": "Estimated blood loss was minimal, approximately 50 mL."
+   },
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses a retractor to expose the gallbladder and a cautery device to coagulate blood vessels.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon uses a forceps to grasp it.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Dissection and retraction of the gallbladder. The surgeon uses a cautery device to coagulate and cut the tissue.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The video shows the dissection of the gallbladder and its surrounding structures. The surgeon uses a cautery device to coagulate and cut the tissue. The gallbladder is being retracted and dissected.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being retracted and the Calot triangle is being dissected.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being retracted and the area is being cleaned and coagulated.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"A surgical instrument, possibly a clip applier, is positioned within the gallbladder lumen.\"}\n  ],\n  \"cleaning\": {\"claim\": \"done\", \"quote\": \"The gallbladder is being retracted and the area is being cleaned and coagulated.\"},\n  \"tools\": [\n    {\"said\": \"laparoscopic retractor\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": {\"quote\": \"Estimated blood loss was minimal, approximately 50 mL.\"},\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 915,
+   "generation_tokens": 516,
+   "seconds": 20.15,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "note_file": "A/S1/video56.json",
+ "input_hash": "426caba98ccf6aee",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being dissected from the liver using a grasper and a hook"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected and removed using surgical scissors and forceps"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected and removed using a grasper and scissors"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being dissected and removed using forceps, scissors, and a specimen bag"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being dissected and removed using bipolar forceps, scissors, and a suction device"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being retracted using a grasper and a hook"
+   },
+   {
+    "step": "other",
+    "quote": "There were no visible complications during the procedure"
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The gallbladder was cleaned and the gallbladder bed was irrigated or suctioned"
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "suction device",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "free of any visible pathology"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected from the liver using a grasper and a hook\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being dissected and removed using surgical scissors and forceps\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is being dissected and removed using a grasper and scissors\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being dissected and removed using forceps, scissors, and a specimen bag\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and removed using bipolar forceps, scissors, and a suction device\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is being retracted using a grasper and a hook\"},\n    {\"step\": \"other\", \"quote\": \"There were no visible complications during the procedure\"}\n  ],\n  \"cleaning\": {\"claim\": \"done\", \"quote\": \"The gallbladder was cleaned and the gallbladder bed was irrigated or suctioned\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"suction device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"free of any visible pathology\"\n  }\n}",
+   "prompt_tokens": 893,
+   "generation_tokens": 463,
+   "seconds": 18.04,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

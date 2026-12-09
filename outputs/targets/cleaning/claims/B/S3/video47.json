@@ -1,0 +1,119 @@
+{
+ "note_file": "B/S3/video47.json",
+ "input_hash": "3499c1fe951858c5",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and sets up the laparoscopic instruments and camera."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the Calot triangle, which involves separating the gallbladder from the liver and the surrounding structures."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses clips to secure the blood vessels and then cuts the remaining attachments to the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon continues to dissect the gallbladder, ensuring all attachments are removed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon packs the gallbladder into a sterile bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the gallbladder to ensure all structures are clear and no tissue remains attached."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The surgeon uses surgical suction to clear the field of blood and tissue."
+  },
+  "tools": [
+   {
+    "said": "Karl Storz instruments",
+    "name": "other"
+   },
+   {
+    "said": "Surgical clips",
+    "name": "clipper"
+   },
+   {
+    "said": "Surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Surgical forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Surgical suction",
+    "name": "irrigator"
+   },
+   {
+    "said": "Sterile laparoscopic camera",
+    "name": "other"
+   },
+   {
+    "said": "Sterile laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "Sterile laparoscopic sutures",
+    "name": "other"
+   },
+   {
+    "said": "Sterile laparoscopic stapler",
+    "name": "other"
+   },
+   {
+    "said": "Sterile laparoscopic stapler cartridge",
+    "name": "other"
+   },
+   {
+    "said": "Sterile laparoscopic stapler handle",
+    "name": "other"
+   },
+   {
+    "said": "Sterile laparoscopic stapler firing device",
+    "name": "other"
+   },
+   {
+    "said": "Sterile laparoscopic stapler firing device handle",
+    "name": "other"
+   },
+   {
+    "said": "Sterile laparoscopic stapler firing device cartridge",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 35,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments and camera.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, which involves separating the gallbladder from the liver and the surrounding structures.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon uses clips to secure the blood vessels and then cuts the remaining attachments to the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon continues to dissect the gallbladder, ensuring all attachments are removed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon packs the gallbladder into a sterile bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon retracts the gallbladder to ensure all structures are clear and no tissue remains attached.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon uses surgical suction to clear the field of blood and tissue.\"\n  },\n  \"tools\": [\n    {\"said\": \"Karl Storz instruments\", \"name\": \"other\"},\n    {\"said\": \"Surgical clips\", \"name\": \"clipper\"},\n    {\"said\": \"Surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Surgical forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Surgical suction\", \"name\": \"irrigator\"},\n    {\"said\": \"Sterile laparoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"Sterile laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"Sterile laparoscopic sutures\", \"name\": \"other\"},\n    {\"said\": \"Sterile laparoscopic stapler\", \"name\": \"other\"},\n    {\"said\": \"Sterile laparoscopic stapler cartridge\", \"name\": \"other\"},\n    {\"said\": \"Sterile laparoscopic stapler handle\", \"name\": \"other\"},\n    {\"said\": \"Sterile laparoscopic stapler firing device\", \"name\": \"other\"},\n    {\"said\": \"Sterile laparoscopic stapler firing device handle\", \"name\": \"other\"},\n    {\"said\": \"Sterile laparoscopic stapler firing device cartridge\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 932,
+   "generation_tokens": 588,
+   "seconds": 22.46,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "note_file": "C/S5h/video48.json",
+ "input_hash": "b7546093fbd28a41",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "00:00 - 02:20"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "02:20 - 17:46"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "17:46 - 19:26"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "19:26 - 25:51"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "25:51 - 29:15"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "29:15 - 30:34"
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "the gallbladder was freed"
+  },
+  "tools": [
+   {
+    "said": "clips",
+    "name": "clipper"
+   },
+   {
+    "said": "clip applier",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"00:00 - 02:20\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"02:20 - 17:46\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"17:46 - 19:26\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"19:26 - 25:51\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"25:51 - 29:15\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"29:15 - 30:34\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"cleaning\": {\"claim\": \"done\", \"quote\": \"the gallbladder was freed\"},\n  \"tools\": [\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"clip applier\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 615,
+   "generation_tokens": 282,
+   "seconds": 10.84,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

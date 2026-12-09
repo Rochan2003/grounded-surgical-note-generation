@@ -1,0 +1,83 @@
+{
+ "note_file": "B/S3/video56.json",
+ "input_hash": "02f1d9cae9401ff7",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon identifies the structures within the Calot triangle, including the cystic duct, cystic artery, and the common bile duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses clips to occlude the cystic artery and duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is completely separated from the liver."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder was successfully removed and packed into a sterile specimen bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The abdominal cavity is checked for any bleeding or other complications."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": ""
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "laparoscopic stapler",
+    "name": "other"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon identifies the structures within the Calot triangle, including the cystic duct, cystic artery, and the common bile duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon uses clips to occlude the cystic artery and duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is completely separated from the liver.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder was successfully removed and packed into a sterile specimen bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The abdominal cavity is checked for any bleeding or other complications.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"\"}\n  ],\n  \"cleaning\": {\"claim\": \"done\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic clips\", \"name\": \"clipper\"},\n    {\"said\": \"laparoscopic stapler\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 968,
+   "generation_tokens": 370,
+   "seconds": 14.77,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

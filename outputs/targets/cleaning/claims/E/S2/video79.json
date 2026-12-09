@@ -1,0 +1,95 @@
+{
+ "note_file": "E/S2/video79.json",
+ "input_hash": "2fa5ab4a79c6558a",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being dissected and retracted."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected and the cystic duct is being clamped and cut."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being retracted, exposing the liver bed."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses a forceps to retract the gallbladder and scissors to cut the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being retracted and the area around it is being prepared for dissection."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being dissected and clamped. The gallbladder is being retracted."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being retracted and the area around it is being prepared for dissection."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being dissected and clamped."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being retracted, exposing the liver bed."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The gallbladder is being dissected and clamped. The gallbladder is being retracted."
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "clips",
+    "name": "clipper"
+   },
+   {
+    "said": "bipolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "retractors",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic instruments",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Minimal blood loss, approximately 50 mL.",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 1,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being retracted, exposing the liver bed.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon uses a forceps to retract the gallbladder and scissors to cut the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being retracted and the area around it is being prepared for dissection.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and clamped. The gallbladder is being retracted.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being retracted and the area around it is being prepared for dissection.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and clamped.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted, exposing the liver bed.\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is being dissected and clamped. The gallbladder is being retracted.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"retractors\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic instruments\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal blood loss, approximately 50 mL.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 928,
+   "generation_tokens": 510,
+   "seconds": 19.68,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

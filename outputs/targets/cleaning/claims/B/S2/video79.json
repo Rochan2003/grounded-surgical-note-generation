@@ -1,0 +1,99 @@
+{
+ "note_file": "B/S2/video79.json",
+ "input_hash": "ab6283ddace82550",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a cautery device is used to coagulate any bleeding."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected and retracted. The surgeon uses a retractor to hold the gallbladder away from the liver. The dissection is being performed with a scalpel."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses a forceps to retract the gallbladder and scissors to cut the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon is retracting the gallbladder with a retractor. The gallbladder is being dissected and retracted. The area around it is being prepared for dissection."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being retracted and the area around it is being prepared for dissection. The surgeon uses a laparoscopic instrument to carefully separate the gallbladder from the surrounding tissues. The video also shows the surgeon using a forceps to retract the gallbladder, making it easier to access the area."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The video shows the dissection of the gallbladder and its surrounding structures. The surgeon uses a laparoscopic instrument to carefully separate the gallbladder from the surrounding tissues. The video also shows the surgeon using a forceps to retract the gallbladder, making it easier to access the area."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon uses a cautery device is used to coagulate any bleeding."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The surgeon uses a cautery device is used to coagulate any bleeding."
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic instruments",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": {
+    "quote": "Minimal blood loss, approximately 50 mL."
+   },
+   "insufflation_pressure": {
+    "quote": "not visible"
+   },
+   "patient_position": {
+    "quote": "not visible"
+   },
+   "trocar_sites": {
+    "quote": "not visible"
+   },
+   "anesthesia": {
+    "quote": "not visible"
+   },
+   "pathology": {
+    "quote": "The gallbladder was successfully removed and packaged for histopathological examination."
+   }
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a cautery device is used to coagulate any bleeding.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a retractor to hold the gallbladder away from the liver. The dissection is being performed with a scalpel.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The surgeon uses a forceps to retract the gallbladder and scissors to cut the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon is retracting the gallbladder with a retractor. The gallbladder is being dissected and retracted. The area around it is being prepared for dissection.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being retracted and the area around it is being prepared for dissection. The surgeon uses a laparoscopic instrument to carefully separate the gallbladder from the surrounding tissues. The video also shows the surgeon using a forceps to retract the gallbladder, making it easier to access the area.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The video shows the dissection of the gallbladder and its surrounding structures. The surgeon uses a laparoscopic instrument to carefully separate the gallbladder from the surrounding tissues. The video also shows the surgeon using a forceps to retract the gallbladder, making it easier to access the area.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon uses a cautery device is used to coagulate any bleeding.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"cleaning\": {\"claim\": \"done\", \"quote\": \"The surgeon uses a cautery device is used to coagulate any bleeding.\"},\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic instruments\", \"name\": \"other\"},\n  ],\n  \"unobservable\": {\n    \"blood_loss\": {\"quote\": \"Minimal blood loss, approximately 50 mL.\"},\n    \"insufflation_pressure\": {\"quote\": \"not visible\"},\n    \"patient_position\": {\"quote\": \"not visible\"},\n    \"trocar_sites\": {\"quote\": \"not visible\"},\n    \"anesthesia\": {\"quote\": \"not visible\"},\n    \"pathology\": {\"quote\": \"The gallbladder was successfully removed and packaged for histopathological examination.\"}\n  }\n}",
+   "prompt_tokens": 961,
+   "generation_tokens": 624,
+   "seconds": 24.02,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

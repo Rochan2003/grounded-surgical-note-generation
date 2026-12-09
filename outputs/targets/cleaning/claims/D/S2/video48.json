@@ -1,0 +1,99 @@
+{
+ "note_file": "D/S2/video48.json",
+ "input_hash": "160b74fe1ee24111",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is retracted and the cystic duct is being clipped and cut."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected from the surrounding tissue."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a cautery device is used to coagulate any bleeding."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon uses a forceps to grasp and retract the gallbladder, preparing it for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being retracted and dissected. The surgeon uses a retractor and scissors to expose the gallbladder."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being retracted and the cystic duct is being clipped and cut."
+   },
+   {
+    "step": "other",
+    "quote": "The camera then shifts to show the operating room setup."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The gallbladder is being retracted and dissected. The surgeon uses a retractor and scissors to expose the gallbladder."
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "clips",
+    "name": "clipper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": {
+    "quote": "Minimal blood loss was observed, estimated at less than 50 mL."
+   },
+   "insufflation_pressure": {
+    "quote": "not visible"
+   },
+   "patient_position": {
+    "quote": "not visible"
+   },
+   "trocar_sites": {
+    "quote": "not visible"
+   },
+   "anesthesia": {
+    "quote": "not visible"
+   },
+   "pathology": {
+    "quote": "not visible"
+   }
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 12,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is retracted and the cystic duct is being clipped and cut.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected from the surrounding tissue.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a retractor to pull the gallbladder away from the liver.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and retracted. The surgeon uses a forceps to grasp and retract the gallbladder, while a cautery device is used to coagulate any bleeding.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon uses a forceps to grasp and retract the gallbladder, preparing it for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being retracted and dissected. The surgeon uses a retractor and scissors to expose the gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted and the cystic duct is being clipped and cut.\"},\n    {\"step\": \"other\", \"quote\": \"The camera then shifts to show the operating room setup.\"}\n  ],\n  \"cleaning\": {\"claim\": \"done\", \"quote\": \"The gallbladder is being retracted and dissected. The surgeon uses a retractor and scissors to expose the gallbladder.\"},\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": {\"quote\": \"Minimal blood loss was observed, estimated at less than 50 mL.\"},\n    \"insufflation_pressure\": {\"quote\": \"not visible\"},\n    \"patient_position\": {\"quote\": \"not visible\"},\n    \"trocar_sites\": {\"quote\": \"not visible\"},\n    \"anesthesia\": {\"quote\": \"not visible\"},\n    \"pathology\": {\"quote\": \"not visible\"}\n  }\n}",
+   "prompt_tokens": 1116,
+   "generation_tokens": 524,
+   "seconds": 20.94,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

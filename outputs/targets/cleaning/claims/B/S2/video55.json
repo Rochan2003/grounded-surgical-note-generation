@@ -1,0 +1,91 @@
+{
+ "note_file": "B/S2/video55.json",
+ "input_hash": "320e4f8ed103925d",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being retracted and dissected."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is being dissected and the Calot triangle is being prepared."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is being dissected and retracted."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being dissected and clamped."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Forceps holding a gallbladder; Dark screen; Blurred view; Endoscopic view of the abdominal cavity."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon uses a cautery device to coagulate any bleeding."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The surgeon uses a cautery device to coagulate any bleeding."
+  },
+  "tools": [
+   {
+    "said": "Endoscopic camera",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Retractor",
+    "name": "other"
+   },
+   {
+    "said": "Forceps for clamping and retraction",
+    "name": "grasper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Minimal blood loss, approximately 50 mL.",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "The specimen was sent for histopathological examination."
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being retracted and dissected.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected and the Calot triangle is being prepared.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The gallbladder is being dissected and retracted.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being dissected and clamped.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Forceps holding a gallbladder; Dark screen; Blurred view; Endoscopic view of the abdominal cavity.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon uses a cautery device to coagulate any bleeding.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon uses a cautery device to coagulate any bleeding.\"\n  },\n  \"tools\": [\n    {\"said\": \"Endoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Retractor\", \"name\": \"other\"},\n    {\"said\": \"Forceps for clamping and retraction\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal blood loss, approximately 50 mL.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"The specimen was sent for histopathological examination.\"\n  }\n}",
+   "prompt_tokens": 899,
+   "generation_tokens": 448,
+   "seconds": 17.49,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

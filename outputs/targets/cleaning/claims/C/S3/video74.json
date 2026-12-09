@@ -1,0 +1,91 @@
+{
+ "note_file": "C/S3/video74.json",
+ "input_hash": "011b15f7d7120130",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and sets up the laparoscopic instruments."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the structures within the Calot triangle, which includes the cystic duct, cystic artery, and the common bile duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon clips the cystic duct and cystic artery to stop bleeding."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon carefully dissects the gallbladder from the surrounding structures, including the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon packs the gallbladder into a sterile specimen bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the remaining structures in the area to ensure that the gallbladder has been completely removed."
+   },
+   {
+    "step": "other",
+    "quote": "The surgeon makes the initial incisions and inserts the laparoscopic instruments."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The surgeon inspects the area to ensure that all structures have been removed and that there is no residual tissue."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Laparoscopic clips and clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "Bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Insufflation device",
+    "name": "irrigator"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the structures within the Calot triangle, which includes the cystic duct, cystic artery, and the common bile duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon clips the cystic duct and cystic artery to stop bleeding.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon carefully dissects the gallbladder from the surrounding structures, including the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon packs the gallbladder into a sterile specimen bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon retracts the remaining structures in the area to ensure that the gallbladder has been completely removed.\"},\n    {\"step\": \"other\", \"quote\": \"The surgeon makes the initial incisions and inserts the laparoscopic instruments.\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon inspects the area to ensure that all structures have been removed and that there is no residual tissue.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Laparoscopic clips and clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Insufflation device\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 1063,
+   "generation_tokens": 481,
+   "seconds": 18.83,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

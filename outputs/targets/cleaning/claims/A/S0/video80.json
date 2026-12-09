@@ -1,0 +1,89 @@
+{
+ "note_file": "A/S0/video80.json",
+ "input_hash": "1c9831965ec0c977",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The patient is positioned and the abdomen is prepared for surgery."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully isolates the gallbladder from the surrounding structures."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic artery and cystic duct are clipped and cut."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgical site is cleaned and any remaining blood clots are removed."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure the surgical site is clear and the area is visually inspected."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The surgical site is cleaned and any remaining blood clots are removed."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic scissors and forceps",
+    "name": "scissors"
+   },
+   {
+    "said": "Bipolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "Clips and clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Sutures and suture needle",
+    "name": "other"
+   },
+   {
+    "said": "Hemostatic forceps",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": {
+    "quote": "The estimated blood loss during the procedure was minimal, approximately 50 mL."
+   },
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The patient is positioned and the abdomen is prepared for surgery.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully isolates the gallbladder from the surrounding structures.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic artery and cystic duct are clipped and cut.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgical site is cleaned and any remaining blood clots are removed.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure the surgical site is clear and the area is visually inspected.\"}\n  ],\n  \"cleaning\": {\"claim\": \"done\", \"quote\": \"The surgical site is cleaned and any remaining blood clots are removed.\"},\n  \"tools\": [\n    {\"said\": \"Laparoscopic scissors and forceps\", \"name\": \"scissors\"},\n    {\"said\": \"Bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"Clips and clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Sutures and suture needle\", \"name\": \"other\"},\n    {\"said\": \"Hemostatic forceps\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": {\"quote\": \"The estimated blood loss during the procedure was minimal, approximately 50 mL.\"},\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 1121,
+   "generation_tokens": 435,
+   "seconds": 17.58,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

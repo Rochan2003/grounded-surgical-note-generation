@@ -1,0 +1,115 @@
+{
+ "note_file": "C/S1/video41.json",
+ "input_hash": "97f170eea7feedd5",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is dissected and removed using surgical scissors and forceps"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is dissected and ligated using bipolar forceps and scissors"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is clamped and cut using a laparoscopic forceps and needle driver"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected and removed using a grasper and specimen bag"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged using a specimen bag, forceps, and scissors"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted using a laparoscope and grasping forceps"
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The gallbladder bed was cleaned, irrigated, and suctioned"
+  },
+  "tools": [
+   {
+    "said": "surgical scissors and forceps",
+    "name": "scissors"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "laparoscopic trocar",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "needle driver",
+    "name": "other"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 179,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is dissected and removed using surgical scissors and forceps\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is dissected and ligated using bipolar forceps and scissors\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is clamped and cut using a laparoscopic forceps and needle driver\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected and removed using a grasper and specimen bag\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged using a specimen bag, forceps, and scissors\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted using a laparoscope and grasping forceps\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"cleaning\": {\"claim\": \"done\", \"quote\": \"The gallbladder bed was cleaned, irrigated, and suctioned\"},\n  \"tools\": [\n    {\"said\": \"surgical scissors and forceps\", \"name\": \"scissors\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"laparoscopic trocar\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"needle driver\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 796,
+   "generation_tokens": 525,
+   "seconds": 20.21,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

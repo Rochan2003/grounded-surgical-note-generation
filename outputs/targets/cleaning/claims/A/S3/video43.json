@@ -1,0 +1,111 @@
+{
+ "note_file": "A/S3/video43.json",
+ "input_hash": "976d7f56481e497f",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of clips at the site of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Dissection of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning of the operative field."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Retraction of the liver and other structures to ensure a clear view of the operative field."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "Cleaning of the operative field."
+  },
+  "tools": [
+   {
+    "said": "trocar and cannula",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "laparoscopic suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "laparoscopic specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "laparoscopic coagulation device",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic liver retractor",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic liver hook",
+    "name": "hook"
+   },
+   {
+    "said": "laparoscopic liver needle driver",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic liver forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic liver scissors",
+    "name": "scissors"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 62,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of clips at the site of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Cleaning of the operative field.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Retraction of the liver and other structures to ensure a clear view of the operative field.\"}\n  ],\n  \"cleaning\": {\"claim\": \"done\", \"quote\": \"Cleaning of the operative field.\"},\n  \"tools\": [\n    {\"said\": \"trocar and cannula\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic clips\", \"name\": \"clipper\"},\n    {\"said\": \"laparoscopic suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"laparoscopic specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"laparoscopic coagulation device\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic liver retractor\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic liver hook\", \"name\": \"hook\"},\n    {\"said\": \"laparoscopic liver needle driver\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic liver forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic liver scissors\", \"name\": \"scissors\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 1054,
+   "generation_tokens": 511,
+   "seconds": 19.99,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

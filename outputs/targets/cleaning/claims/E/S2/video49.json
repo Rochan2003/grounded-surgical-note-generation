@@ -1,0 +1,75 @@
+{
+ "note_file": "E/S2/video49.json",
+ "input_hash": "df74a05fbbff14b5",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Forceps retracting the gallbladder."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Forceps"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": ""
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": ""
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": ""
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted and the dissection continues."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 97,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Forceps retracting the gallbladder.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Forceps\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted and the dissection continues.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"cleaning\": {\"claim\": \"done\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 542,
+   "generation_tokens": 287,
+   "seconds": 11.04,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

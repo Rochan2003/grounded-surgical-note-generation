@@ -1,0 +1,87 @@
+{
+ "note_file": "A/S3/video56.json",
+ "input_hash": "89a03f3114184ac3",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon identifies the structures within the Calot triangle, including the cystic duct, cystic artery, and the common bile duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct and artery are then cut, ensuring that the clips are secure and the structures are completely divided."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is freed from the liver bed and the remaining ligaments."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is removed from the abdominal cavity."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area is cleaned to ensure there is no residual tissue or blood."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The area is inspected one last time to ensure there are no complications."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The area is cleaned to ensure there is no residual tissue or blood."
+  },
+  "tools": [
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "laparoscope",
+    "name": "other"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "trocars",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon identifies the structures within the Calot triangle, including the cystic duct, cystic artery, and the common bile duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery are then cut, ensuring that the clips are secure and the structures are completely divided.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is freed from the liver bed and the remaining ligaments.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is removed from the abdominal cavity.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The area is cleaned to ensure there is no residual tissue or blood.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The area is inspected one last time to ensure there are no complications.\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The area is cleaned to ensure there is no residual tissue or blood.\"\n  },\n  \"tools\": [\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"laparoscope\", \"name\": \"other\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"trocars\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 1079,
+   "generation_tokens": 435,
+   "seconds": 17.0,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

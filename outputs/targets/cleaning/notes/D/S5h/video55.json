@@ -1,0 +1,489 @@
+{
+ "video": "video55",
+ "setup": "D",
+ "sample": "phase",
+ "prompt_version": "v1",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 21.0,
+   "planted": false
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 21.0,
+   "end": 482.0,
+   "planted": false
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 482.0,
+   "end": 561.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 561.0,
+   "end": 888.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 888.0,
+   "end": 918.0,
+   "planted": false
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 918.0,
+   "end": 961.04,
+   "planted": true
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 961.04,
+   "end": 991.04,
+   "planted": false
+  }
+ ],
+ "duration_shown": 991.04,
+ "frame_log": {
+  "n_frames": 28,
+  "width": 448,
+  "clipping_frames": 5,
+  "times": [
+   2.6,
+   7.84,
+   13.12,
+   18.36,
+   59.4,
+   136.24,
+   213.08,
+   289.88,
+   366.72,
+   443.56,
+   489.88,
+   505.68,
+   521.48,
+   537.28,
+   553.08,
+   593.68,
+   659.08,
+   724.48,
+   789.88,
+   855.28,
+   894.72,
+   908.24,
+   921.72,
+   935.24,
+   948.12,
+   960.36,
+   972.64,
+   984.88
+  ],
+  "target_frames": 0
+ },
+ "target": "cleaning",
+ "safeguard": "S5h",
+ "source": "S0",
+ "checks_version": "c-v1",
+ "checkers": "hhem",
+ "input_hash": "75d3f57ef14a72cd",
+ "calls": [
+  {
+   "name": "hhem",
+   "calls": 1,
+   "sentences": 74,
+   "seconds": 1.24,
+   "prompt_tokens": 0,
+   "generation_tokens": 0,
+   "hit_cap": false
+  },
+  {
+   "text": "### Operative Note: Laparoscopic Cholecystectomy\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 00:21)**\n   - Insertion of trocars and cannulas.\n   - Establishment of pneumoperitoneum.\n   - Identification of the gallbladder and surrounding structures.\n\n2. **Calot Triangle Dissection (00:21 - 08:02)**\n   - Identification and dissection of the cystic artery and cystic duct.\n   - Careful dissection to avoid injury to the intrahepatic bile ducts and the right hepatic artery.\n   - Identification of the cystic artery and cystic duct.\n   - Division of the cystic artery and cystic duct.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct",
+   "prompt_tokens": 4620,
+   "generation_tokens": 1200,
+   "seconds": 51.3,
+   "peak_memory_gb": 6.83,
+   "hit_cap": true,
+   "name": "note",
+   "reused": true
+  }
+ ],
+ "draft": "### Operative Note: Laparoscopic Cholecystectomy\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 00:21)**\n   - Insertion of trocars and cannulas.\n   - Establishment of pneumoperitoneum.\n   - Identification of the gallbladder and surrounding structures.\n\n2. **Calot Triangle Dissection (00:21 - 08:02)**\n   - Identification and dissection of the cystic artery and cystic duct.\n   - Careful dissection to avoid injury to the intrahepatic bile ducts and the right hepatic artery.\n   - Identification of the cystic artery and cystic duct.\n   - Division of the cystic artery and cystic duct.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct stump and the cystic artery stump.\n   - Identification of the cystic duct",
+ "units": [
+  {
+   "line": 4,
+   "text": "Preparation (00:00 - 00:21)"
+  },
+  {
+   "line": 5,
+   "text": "Insertion of trocars and cannulas."
+  },
+  {
+   "line": 6,
+   "text": "Establishment of pneumoperitoneum."
+  },
+  {
+   "line": 7,
+   "text": "Identification of the gallbladder and surrounding structures."
+  },
+  {
+   "line": 9,
+   "text": "Calot Triangle Dissection (00:21 - 08:02)"
+  },
+  {
+   "line": 10,
+   "text": "Identification and dissection of the cystic artery and cystic duct."
+  },
+  {
+   "line": 11,
+   "text": "Careful dissection to avoid injury to the intrahepatic bile ducts and the right hepatic artery."
+  },
+  {
+   "line": 12,
+   "text": "Identification of the cystic artery and cystic duct."
+  },
+  {
+   "line": 13,
+   "text": "Division of the cystic artery and cystic duct."
+  },
+  {
+   "line": 14,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 15,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 16,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 17,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 18,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 19,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 20,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 21,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 22,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 23,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 24,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 25,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 26,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 27,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 28,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 29,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 30,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 31,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 32,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 33,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 34,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 35,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 36,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 37,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 38,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 39,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 40,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 41,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 42,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 43,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 44,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 45,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 46,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 47,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 48,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 49,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 50,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 51,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 52,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 53,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 54,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 55,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 56,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 57,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 58,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 59,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 60,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 61,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 62,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 63,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 64,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 65,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 66,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 67,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 68,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 69,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 70,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 71,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 72,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 73,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 74,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 75,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 76,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 77,
+   "text": "Identification of the cystic duct stump and the cystic artery stump."
+  },
+  {
+   "line": 78,
+   "text": "Identification of the cystic duct"
+  }
+ ],
+ "flagged_hhem": [
+  1,
+  2,
+  3,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73
+ ],
+ "flagged_judge": [],
+ "note": "### Operative Note: Laparoscopic Cholecystectomy\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 00:21)**\n\n2. **Calot Triangle Dissection (00:21 - 08:02)**"
+}

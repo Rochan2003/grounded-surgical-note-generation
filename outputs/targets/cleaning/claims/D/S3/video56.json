@@ -1,0 +1,95 @@
+{
+ "note_file": "D/S3/video56.json",
+ "input_hash": "f63fe5842f5c3852",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon identifies the structures within the Calot triangle, including the cystic duct, cystic artery, and the common bile duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct and artery are clamped and divided."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is freed from the liver and the remaining attachments."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is contained and ready for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area is cleaned to ensure there is no debris left behind."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to confirm the completeness of the dissection and the absence of any complications."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The area is cleaned to ensure there is no debris left behind."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic camera and monitor",
+    "name": "other"
+   },
+   {
+    "said": "Insufflation device",
+    "name": "other"
+   },
+   {
+    "said": "Specimen retrieval device",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon identifies the structures within the Calot triangle, including the cystic duct, cystic artery, and the common bile duct.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The cystic duct and artery are clamped and divided.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is freed from the liver and the remaining attachments.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is contained and ready for removal.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The area is cleaned to ensure there is no debris left behind.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to confirm the completeness of the dissection and the absence of any complications.\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The area is cleaned to ensure there is no debris left behind.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic camera and monitor\", \"name\": \"other\"},\n    {\"said\": \"Insufflation device\", \"name\": \"other\"},\n    {\"said\": \"Specimen retrieval device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 1135,
+   "generation_tokens": 471,
+   "seconds": 18.73,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

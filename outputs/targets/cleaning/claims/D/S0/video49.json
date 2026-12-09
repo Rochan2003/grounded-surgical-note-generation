@@ -1,0 +1,71 @@
+{
+ "note_file": "D/S0/video49.json",
+ "input_hash": "1547c42262a88622",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Division of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Careful dissection around the gallbladder to avoid injury to the liver and other structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Identification of the cystic duct stump and the cystic artery stump."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Division of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Identification of the cystic duct stump and the cystic artery stump."
+   },
+   {
+    "step": "other",
+    "quote": "Identification of the gallbladder and surrounding structures."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "Division of the cystic artery and cystic duct."
+  },
+  "tools": [
+   {
+    "said": "trocar",
+    "name": "other"
+   },
+   {
+    "said": "cannula",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 63,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Division of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Careful dissection around the gallbladder to avoid injury to the liver and other structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Identification of the cystic duct stump and the cystic artery stump.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Division of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Identification of the cystic duct stump and the cystic artery stump.\"},\n    {\"step\": \"other\", \"quote\": \"Identification of the gallbladder and surrounding structures.\"}\n  ],\n  \"cleaning\": {\"claim\": \"done\", \"quote\": \"Division of the cystic artery and cystic duct.\"},\n  \"tools\": [\n    {\"said\": \"trocar\", \"name\": \"trocar\"},\n    {\"said\": \"cannula\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 605,
+   "generation_tokens": 327,
+   "seconds": 12.6,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

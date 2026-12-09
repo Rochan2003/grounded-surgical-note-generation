@@ -1,0 +1,91 @@
+{
+ "note_file": "E/S3/video56.json",
+ "input_hash": "69f70d8a33017db1",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The initial setup and preparation of the patient and surgical area are completed."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully isolates the gallbladder from the surrounding structures, including the liver and the cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic artery and cystic duct are clipped and cut to ensure a safe separation of the gallbladder from the liver."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected from the surrounding tissues, including the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a sterile specimen bag, ready for removal from the body."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgical site is cleaned and any remaining bleeding points are coagulated to ensure hemostasis."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure a clear view of the surgical site and to facilitate the removal of the gallbladder."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The surgical site is cleaned and any remaining bleeding points are coagulated to ensure hemostasis."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Laparoscopic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "Laparoscopic suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "Laparoscopic specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Laparoscopic coagulation device",
+    "name": "bipolar"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The initial setup and preparation of the patient and surgical area are completed.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully isolates the gallbladder from the surrounding structures, including the liver and the cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic artery and cystic duct are clipped and cut to ensure a safe separation of the gallbladder from the liver.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected from the surrounding tissues, including the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag, ready for removal from the body.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgical site is cleaned and any remaining bleeding points are coagulated to ensure hemostasis.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure a clear view of the surgical site and to facilitate the removal of the gallbladder.\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgical site is cleaned and any remaining bleeding points are coagulated to ensure hemostasis.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Laparoscopic clips\", \"name\": \"clipper\"},\n    {\"said\": \"Laparoscopic suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"Laparoscopic specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Laparoscopic coagulation device\", \"name\": \"bipolar\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 917,
+   "generation_tokens": 505,
+   "seconds": 19.56,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

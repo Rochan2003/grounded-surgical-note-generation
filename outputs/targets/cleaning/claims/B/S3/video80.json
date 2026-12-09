@@ -1,0 +1,151 @@
+{
+ "note_file": "B/S3/video80.json",
+ "input_hash": "3878e027be57f06b",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical site."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the structures within the Calot triangle, including the cystic duct and artery."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon clips the cystic duct and artery to control bleeding."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon carefully dissects the gallbladder from the surrounding structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon packs the gallbladder into a sterile specimen bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the gallbladder to ensure that all the structures have been completely dissected and that there is no residual tissue."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon ensures that the cystic duct and artery are completely divided and ligated to prevent any potential bleeding or leakage."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The surgeon ensures that the cystic duct and artery are completely divided and ligated to prevent any potential bleeding or leakage."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Endoscopic stapler",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic stapler cartridge",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic stapler handle",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic stapler trocar",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic stapler trocar handle",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic stapler trocar trocar handle",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic stapler trocar trocar trocar handle",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic stapler trocar trocar trocar trocar handle",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic stapler trocar trocar trocar trocar trocar handle",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic stapler trocar trocar trocar trocar trocar trocar handle",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic stapler trocar trocar trocar trocar trocar trocar trocar handle",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic stapler trocar trocar trocar trocar trocar trocar trocar trocar handle",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic stapler trocar trocar trocar trocar trocar trocar trocar trocar trocar handle",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic stapler trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar handle",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic stapler trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar handle",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic stapler trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar handle",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic stapler trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar handle",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic stapler trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar handle",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical site.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the structures within the Calot triangle, including the cystic duct and artery.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon clips the cystic duct and artery to control bleeding.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon carefully dissects the gallbladder from the surrounding structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon packs the gallbladder into a sterile specimen bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon retracts the gallbladder to ensure that all the structures have been completely dissected and that there is no residual tissue.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon ensures that the cystic duct and artery are completely divided and ligated to prevent any potential bleeding or leakage.\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon ensures that the cystic duct and artery are completely divided and ligated to prevent any potential bleeding or leakage.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Endoscopic stapler\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic stapler cartridge\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic stapler handle\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic stapler trocar\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic stapler trocar handle\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic stapler trocar trocar handle\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic stapler trocar trocar trocar handle\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic stapler trocar trocar trocar trocar handle\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic stapler trocar trocar trocar trocar trocar handle\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic stapler trocar trocar trocar trocar trocar trocar handle\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic stapler trocar trocar trocar trocar trocar trocar trocar handle\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic stapler trocar trocar trocar trocar trocar trocar trocar trocar handle\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic stapler trocar trocar trocar trocar trocar trocar trocar trocar trocar handle\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic stapler trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar handle\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic stapler trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar handle\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic stapler trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar handle\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic stapler trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar handle\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic stapler trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar trocar handle\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 1597,
+   "generation_tokens": 933,
+   "seconds": 36.69,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

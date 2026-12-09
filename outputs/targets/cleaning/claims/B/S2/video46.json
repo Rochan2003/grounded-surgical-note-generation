@@ -1,0 +1,107 @@
+{
+ "note_file": "B/S2/video46.json",
+ "input_hash": "db565432e6b0c14f",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and sets up the laparoscopic instruments."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the Calot triangle, isolating the cystic duct and artery."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Bleeding points are coagulated using a cautery device."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is completely dissected from the surrounding structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a sterile specimen bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted using a retractor and forceps."
+   },
+   {
+    "step": "other",
+    "quote": "The liver and surrounding structures are retracted to ensure a clear field of view."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Bleeding points are coagulated using a cautery device."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "Bleeding points are coagulated using a cautery device."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic camera",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Laparoscopic cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic stapler",
+    "name": "clipper"
+   },
+   {
+    "said": "Sterile specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Retractors",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": {
+    "quote": "Estimated blood loss: 50 mL"
+   },
+   "insufflation_pressure": {
+    "quote": "not visible"
+   },
+   "patient_position": {
+    "quote": "not visible"
+   },
+   "trocar_sites": {
+    "quote": "not visible"
+   },
+   "anesthesia": {
+    "quote": "not visible"
+   },
+   "pathology": {
+    "quote": "The specimen was sent for histopathological examination"
+   }
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, isolating the cystic duct and artery.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Bleeding points are coagulated using a cautery device.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is completely dissected from the surrounding structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted using a retractor and forceps.\"},\n    {\"step\": \"other\", \"quote\": \"The liver and surrounding structures are retracted to ensure a clear field of view.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Bleeding points are coagulated using a cautery device.\"}\n  ],\n  \"cleaning\": {\"claim\": \"done\", \"quote\": \"Bleeding points are coagulated using a cautery device.\"},\n  \"tools\": [\n    {\"said\": \"Laparoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Laparoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic stapler\", \"name\": \"clipper\"},\n    {\"said\": \"Sterile specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Retractors\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": {\"quote\": \"Estimated blood loss: 50 mL\"},\n    \"insufflation_pressure\": {\"quote\": \"not visible\"},\n    \"patient_position\": {\"quote\": \"not visible\"},\n    \"trocar_sites\": {\"quote\": \"not visible\"},\n    \"anesthesia\": {\"quote\": \"not visible\"},\n    \"pathology\": {\"quote\": \"The specimen was sent for histopathological examination\"}\n  }\n}",
+   "prompt_tokens": 972,
+   "generation_tokens": 500,
+   "seconds": 19.44,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

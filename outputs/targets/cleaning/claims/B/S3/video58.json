@@ -1,0 +1,95 @@
+{
+ "note_file": "B/S3/video58.json",
+ "input_hash": "41256509ed8bbd1c",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical site."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon identifies and isolates the structures within the Calot triangle, including the cystic duct and artery."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct and artery are clipped and cut."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon carefully dissects the gallbladder from the surrounding structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a specimen bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure all structures are clear and no residual tissue remains."
+   },
+   {
+    "step": "other",
+    "quote": "The surgeon uses a combination of blunt and sharp dissection techniques to separate the structures."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The abdomen is insufflated with carbon dioxide to create a pneumoperitoneum."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "laparoscopic specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "laparoscopic clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "specimen forceps",
+    "name": "other"
+   },
+   {
+    "said": "specimen bag",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical site.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon identifies and isolates the structures within the Calot triangle, including the cystic duct and artery.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery are clipped and cut.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon carefully dissects the gallbladder from the surrounding structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a specimen bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure all structures are clear and no residual tissue remains.\"},\n    {\"step\": \"other\", \"quote\": \"The surgeon uses a combination of blunt and sharp dissection techniques to separate the structures.\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The abdomen is insufflated with carbon dioxide to create a pneumoperitoneum.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic trocars and cannulas\", \"name\": \"trocar_sites\"},\n    {\"said\": \"laparoscopic suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"laparoscopic specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"laparoscopic clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"specimen forceps\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 967,
+   "generation_tokens": 463,
+   "seconds": 18.25,
+   "peak_memory_gb": 5.33,
+   "hit_cap": false
+  }
+ ]
+}

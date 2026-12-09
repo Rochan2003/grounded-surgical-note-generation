@@ -1,0 +1,83 @@
+{
+ "note_file": "C/S1/video57.json",
+ "input_hash": "ceef2405a796d337",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being handled and dissected"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is dissected and ligated"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is dissected and removed"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected and removed"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being removed and placed in a specimen bag"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted and removed"
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The gallbladder bed was cleaned, irrigated or suctioned"
+  },
+  "tools": [
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "other"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being handled and dissected\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is dissected and ligated\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The gallbladder is dissected and removed\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is dissected and removed\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being removed and placed in a specimen bag\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is retracted and removed\"}\n  ],\n  \"cleaning\": {\"claim\": \"done\", \"quote\": \"The gallbladder bed was cleaned, irrigated or suctioned\"},\n  \"tools\": [\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 823,
+   "generation_tokens": 356,
+   "seconds": 13.93,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

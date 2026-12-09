@@ -1,0 +1,101 @@
+{
+ "note_file": "E/S2/video43.json",
+ "input_hash": "f1fd526edbd0c883",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon uses a retractor to expose the gallbladder and a cautery device to coagulate blood vessels."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon uses a forceps to grasp it."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Forceps holding gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon uses a cautery device to coagulate and cut the gallbladder. The surgeon uses a cautery device to coagulate and cut the gallbladder. The surgeon uses a cautery device to coagulate and cut the gallbladder."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being retracted by a retractor."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being retracted by a retractor."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being retracted and the Calot triangle is being dissected."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being dissected and the cystic duct is being clamped and cut."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon uses a forceps to retract the gallbladder and a trocar to access the gallbladder fossa."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The gallbladder is being retracted by a retractor."
+  },
+  "tools": [
+   {
+    "said": "retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "trocar",
+    "name": "other"
+   },
+   {
+    "said": "endoscope",
+    "name": "other"
+   },
+   {
+    "said": "ultrasonic scalpel",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": {
+    "quote": "The estimated blood loss was minimal, approximately 50 mL."
+   },
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon uses a retractor to expose the gallbladder and a cautery device to coagulate blood vessels.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon uses a forceps to grasp it.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Forceps holding gallbladder.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the surgeon uses a cautery device to coagulate and cut the gallbladder. The surgeon uses a cautery device to coagulate and cut the gallbladder. The surgeon uses a cautery device to coagulate and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being retracted by a retractor.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being retracted by a retractor.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being retracted and the Calot triangle is being dissected.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and the cystic duct is being clamped and cut.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The surgeon uses a forceps to retract the gallbladder and a trocar to access the gallbladder fossa.\"}\n  ],\n  \"cleaning\": {\"claim\": \"done\", \"quote\": \"The gallbladder is being retracted by a retractor.\"},\n  \"tools\": [\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"trocar\", \"name\": \"trocar\"},\n    {\"said\": \"endoscope\", \"name\": \"other\"},\n    {\"said\": \"ultrasonic scalpel\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": {\"quote\": \"The estimated blood loss was minimal, approximately 50 mL.\"},\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 958,
+   "generation_tokens": 601,
+   "seconds": 22.92,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

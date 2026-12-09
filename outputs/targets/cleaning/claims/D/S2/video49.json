@@ -1,0 +1,83 @@
+{
+ "note_file": "D/S2/video49.json",
+ "input_hash": "8b26d02df81a4e1d",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is retracted and the area is cleaned."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is retracted and the dissection continues."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is retracted and the area is cleaned."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon uses a Versaseal device to seal a blood vessel."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon is retracting the gallbladder using a retractor."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder is being retracted and the liver is being retracted."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is visible, and the surgeon appears to be working on it."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The gallbladder is retracted and the area is cleaned."
+  },
+  "tools": [
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Versaseal device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Retractor",
+    "name": "grasper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 4,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is retracted and the area is cleaned.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is retracted and the dissection continues.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is retracted and the area is cleaned.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon uses a Versaseal device to seal a blood vessel.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon is retracting the gallbladder using a retractor.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being retracted and the liver is being retracted.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is visible, and the surgeon appears to be working on it.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is retracted and the area is cleaned.\"\n  },\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Versaseal device\", \"name\": \"bipolar\"},\n    {\"said\": \"Retractor\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 876,
+   "generation_tokens": 396,
+   "seconds": 15.74,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

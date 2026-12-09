@@ -1,0 +1,91 @@
+{
+ "note_file": "C/S2/video46.json",
+ "input_hash": "9650f618b77f0669",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and sets up the laparoscopic instruments."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the Calot triangle, isolating the cystic duct and artery."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Bleeding points are coagulated using a cautery device."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is completely dissected from the surrounding structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a sterile specimen bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted using a retractor and cautery device."
+   },
+   {
+    "step": "other",
+    "quote": "The liver and surrounding structures are inspected for any bleeding or damage."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "Bleeding points are coagulated using a cautery device."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic camera and video system",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic stapler",
+    "name": "clipper"
+   },
+   {
+    "said": "sterile specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "retractors",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Minimal blood loss was observed during the procedure, estimated at approximately 50 mL.",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, isolating the cystic duct and artery.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Bleeding points are coagulated using a cautery device.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is completely dissected from the surrounding structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted using a retractor and cautery device.\"},\n    {\"step\": \"other\", \"quote\": \"The liver and surrounding structures are inspected for any bleeding or damage.\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"Bleeding points are coagulated using a cautery device.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic camera and video system\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic stapler\", \"name\": \"clipper\"},\n    {\"said\": \"sterile specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"retractors\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal blood loss was observed during the procedure, estimated at approximately 50 mL.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 944,
+   "generation_tokens": 451,
+   "seconds": 17.63,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

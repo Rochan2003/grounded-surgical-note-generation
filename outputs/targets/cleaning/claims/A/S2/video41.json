@@ -1,0 +1,91 @@
+{
+ "note_file": "A/S2/video41.json",
+ "input_hash": "229bb37daef65a0e",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field, ensuring all necessary instruments and equipment are ready."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the Calot triangle, which is the area surrounding the gallbladder and its connections to the liver and bile ducts."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses clips to occlude the cystic artery and duct, followed by cutting the gallbladder from the liver bed."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon retracts the liver and gallbladder, exposing the area for dissection. The gallbladder is carefully dissected from the surrounding structures."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon uses a cautery device to coagulate any bleeding points and cleans the area to ensure a clear field for the next steps."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged in a sterile bag, ready for removal."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure all structures are clear and to prepare for the final steps of the procedure."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The surgeon uses a cautery device to coagulate any bleeding points and cleans the area to ensure a clear field for the next steps."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors and forceps",
+    "name": "scissors"
+   },
+   {
+    "said": "Bipolar cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Clips and clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "Suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "Sterile gloves and surgical drapes",
+    "name": "other"
+   },
+   {
+    "said": "Sterile surgical instruments and sponges",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field, ensuring all necessary instruments and equipment are ready.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, which is the area surrounding the gallbladder and its connections to the liver and bile ducts.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon uses clips to occlude the cystic artery and duct, followed by cutting the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon retracts the liver and gallbladder, exposing the area for dissection. The gallbladder is carefully dissected from the surrounding structures.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgeon uses a cautery device to coagulate any bleeding points and cleans the area to ensure a clear field for the next steps.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged in a sterile bag, ready for removal.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure all structures are clear and to prepare for the final steps of the procedure.\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon uses a cautery device to coagulate any bleeding points and cleans the area to ensure a clear field for the next steps.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors and forceps\", \"name\": \"scissors\"},\n    {\"said\": \"Bipolar cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Clips and clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"Suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"Sterile gloves and surgical drapes\", \"name\": \"other\"},\n    {\"said\": \"Sterile surgical instruments and sponges\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 990,
+   "generation_tokens": 549,
+   "seconds": 21.61,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "note_file": "C/S3/video56.json",
+ "input_hash": "af832981c5c59d40",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully separates the structures to ensure the cystic artery and duct are not damaged."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic artery and duct are then cut."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is freed from the liver bed and the remaining ligaments."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The bag is secured to prevent spillage of bile and other contents."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon inspects the area to ensure there are no residual structures or bleeding."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The gallbladder is completely separated from the liver."
+  },
+  "tools": [
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "clips",
+    "name": "clipper"
+   },
+   {
+    "said": "gallbladder retractor",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "endoscopic camera and monitor",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 37,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully separates the structures to ensure the cystic artery and duct are not damaged.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic artery and duct are then cut.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is freed from the liver bed and the remaining ligaments.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The bag is secured to prevent spillage of bile and other contents.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon inspects the area to ensure there are no residual structures or bleeding.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder is completely separated from the liver.\"\n  },\n  \"tools\": [\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"gallbladder retractor\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"endoscopic camera and monitor\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 1131,
+   "generation_tokens": 393,
+   "seconds": 15.56,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

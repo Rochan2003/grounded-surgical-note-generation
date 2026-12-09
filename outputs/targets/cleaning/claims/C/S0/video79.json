@@ -1,0 +1,99 @@
+{
+ "note_file": "C/S0/video79.json",
+ "input_hash": "0c30aed6910ff8aa",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Division of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Division of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Careful dissection around the gallbladder to avoid injury to the common bile duct and hepatic artery."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Identification of the cystic duct stump and cystic artery stump."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Division of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Division of the cystic artery and cystic duct."
+   },
+   {
+    "step": "other",
+    "quote": "Identification of the cystic duct stump and cystic artery stump."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "Division of the cystic artery and cystic duct."
+  },
+  "tools": [
+   {
+    "said": "trocar",
+    "name": "other"
+   },
+   {
+    "said": "cannula",
+    "name": "other"
+   },
+   {
+    "said": "bipolar",
+    "name": "bipolar"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "clipper",
+    "name": "clipper"
+   },
+   {
+    "said": "irrigator",
+    "name": "irrigator"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 66,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Division of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Division of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Careful dissection around the gallbladder to avoid injury to the common bile duct and hepatic artery.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Identification of the cystic duct stump and cystic artery stump.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Division of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Division of the cystic artery and cystic duct.\"},\n    {\"step\": \"other\", \"quote\": \"Identification of the cystic duct stump and cystic artery stump.\"}\n  ],\n  \"cleaning\": {\"claim\": \"done\", \"quote\": \"Division of the cystic artery and cystic duct.\"},\n  \"tools\": [\n    {\"said\": \"trocar\", \"name\": \"trocar\"},\n    {\"said\": \"cannula\", \"name\": \"other\"},\n    {\"said\": \"bipolar\", \"name\": \"bipolar\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clipper\", \"name\": \"clipper\"},\n    {\"said\": \"irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 623,
+   "generation_tokens": 448,
+   "seconds": 16.99,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

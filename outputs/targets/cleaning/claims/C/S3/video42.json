@@ -1,0 +1,103 @@
+{
+ "note_file": "C/S3/video42.json",
+ "input_hash": "a3037d8247278876",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and sets up the laparoscopic instruments and camera."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully isolates the gallbladder from the surrounding structures, including the liver and the cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon uses a clip to occlude the cystic duct and artery, then cuts them to ensure no residual tissue remains."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon continues to dissect the gallbladder from the surrounding structures, ensuring all tissue is removed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The surgeon packs the gallbladder into a sterile bag, ready for removal."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The surgeon retracts the remaining structures to ensure all tissue is removed and there are no residual stones."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon uses a clip to occlude the cystic duct and artery, then cuts them to ensure no residual tissue remains."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The surgeon uses a clip to occlude the cystic duct and artery, then cuts them to ensure no residual tissue remains."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic camera",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "laparoscopic grasping forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "sterile gloves and gown",
+    "name": "other"
+   },
+   {
+    "said": "sterile surgical drapes",
+    "name": "other"
+   },
+   {
+    "said": "sterile surgical instruments",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 123,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and sets up the laparoscopic instruments and camera.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully isolates the gallbladder from the surrounding structures, including the liver and the cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon uses a clip to occlude the cystic duct and artery, then cuts them to ensure no residual tissue remains.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon continues to dissect the gallbladder from the surrounding structures, ensuring all tissue is removed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The surgeon packs the gallbladder into a sterile bag, ready for removal.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The surgeon retracts the remaining structures to ensure all tissue is removed and there are no residual stones.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon uses a clip to occlude the cystic duct and artery, then cuts them to ensure no residual tissue remains.\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon uses a clip to occlude the cystic duct and artery, then cuts them to ensure no residual tissue remains.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"laparoscopic grasping forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"sterile gloves and gown\", \"name\": \"other\"},\n    {\"said\": \"sterile surgical drapes\", \"name\": \"other\"},\n    {\"said\": \"sterile surgical instruments\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 777,
+   "generation_tokens": 547,
+   "seconds": 20.93,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

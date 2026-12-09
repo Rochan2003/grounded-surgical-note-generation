@@ -1,0 +1,77 @@
+{
+ "note_file": "B/S1/video46.json",
+ "input_hash": "8e71869ba7288f90",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being grasped and manipulated by forceps and sponges (F1, F2, F4)"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is being dissected and removed using a grasper and hook, with the use of bipolar forceps and an irrigator (F24, F25, F26, F27)"
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The surrounding tissues were intact, and there were no signs of bleeding or perforation."
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "sponges",
+    "name": "other"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "suction device",
+    "name": "other"
+   },
+   {
+    "said": "irrigator",
+    "name": "irrigator"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": {
+    "quote": "The estimated blood loss was minimal, approximately 50 mL."
+   },
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being grasped and manipulated by forceps and sponges (F1, F2, F4)\"}, \n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is being dissected and removed using a grasper and hook, with the use of bipolar forceps and an irrigator (F24, F25, F26, F27)\"}\n  ],\n  \"cleaning\": {\"claim\": \"done\", \"quote\": \"The surrounding tissues were intact, and there were no signs of bleeding or perforation.\"},\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"}, \n    {\"said\": \"sponges\", \"name\": \"other\"}, \n    {\"said\": \"grasper\", \"name\": \"grasper\"}, \n    {\"said\": \"hook\", \"name\": \"hook\"}, \n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"}, \n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}, \n    {\"said\": \"suction device\", \"name\": \"other\"}, \n    {\"said\": \"irrigator\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": {\"quote\": \"The estimated blood loss was minimal, approximately 50 mL.\"},\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 688,
+   "generation_tokens": 354,
+   "seconds": 13.5,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

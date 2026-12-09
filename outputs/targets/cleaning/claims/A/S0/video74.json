@@ -1,0 +1,97 @@
+{
+ "note_file": "A/S0/video74.json",
+ "input_hash": "bec85f35f6fd8519",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and establishment of pneumoperitoneum."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Verification of hemostasis and absence of bleeding."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Verification of complete dissection and hemostasis."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Verification of complete hemostasis."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Ensuring the gallbladder is securely packaged and ready for removal."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Verification of the absence of any residual tissue or bleeding."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "Verification of complete hemostasis."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic camera",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Clips and clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "Bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Hemostatic forceps",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": {
+    "quote": "Estimated blood loss: 50 mL"
+   },
+   "insufflation_pressure": "not visible",
+   "patient_position": "silent",
+   "trocar_sites": "silent",
+   "anesthesia": "silent",
+   "pathology": "silent"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and establishment of pneumoperitoneum.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Verification of hemostasis and absence of bleeding.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Verification of complete dissection and hemostasis.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Verification of complete hemostasis.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Ensuring the gallbladder is securely packaged and ready for removal.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Verification of the absence of any residual tissue or bleeding.\"}\n  ],\n  \"cleaning\": {\"claim\": \"done\", \"quote\": \"Verification of complete hemostasis.\"},\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Clips and clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Hemostatic forceps\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": {\"quote\": \"Estimated blood loss: 50 mL\"},\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"silent\",\n    \"trocar_sites\": \"silent\",\n    \"anesthesia\": \"silent\",\n    \"pathology\": \"silent\"\n  }\n}",
+   "prompt_tokens": 1033,
+   "generation_tokens": 439,
+   "seconds": 17.67,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

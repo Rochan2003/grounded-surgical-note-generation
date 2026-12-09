@@ -1,0 +1,103 @@
+{
+ "note_file": "B/S1/video41.json",
+ "input_hash": "3ab6768052f7e449",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is dissected and removed using surgical scissors and forceps"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is dissected and ligated using bipolar forceps and scissors"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is clamped and cut using a laparoscopic forceps and needle driver"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected and removed using a grasper and a specimen bag"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged using a specimen bag, forceps, and scissors"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted using a laparoscope and a grasping forceps"
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was successfully removed without any visible complications"
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The gallbladder was dissected and ligated, clamped and cut, and then packaged and retracted"
+  },
+  "tools": [
+   {
+    "said": "surgical scissors and forceps",
+    "name": "scissors"
+   },
+   {
+    "said": "bipolar forceps and scissors",
+    "name": "bipolar"
+   },
+   {
+    "said": "grasper and specimen bag",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic forceps and needle driver",
+    "name": "hook"
+   },
+   {
+    "said": "laparoscopic trocar",
+    "name": "other"
+   },
+   {
+    "said": "specimen bag, forceps, and scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscope and grasping forceps",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": {
+    "quote": "minimal"
+   },
+   "insufflation_pressure": {
+    "quote": "not visible"
+   },
+   "patient_position": {
+    "quote": "not visible"
+   },
+   "trocar_sites": {
+    "quote": "not visible"
+   },
+   "anesthesia": {
+    "quote": "not visible"
+   },
+   "pathology": {
+    "quote": "not visible"
+   }
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is dissected and removed using surgical scissors and forceps\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is dissected and ligated using bipolar forceps and scissors\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is clamped and cut using a laparoscopic forceps and needle driver\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected and removed using a grasper and a specimen bag\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged using a specimen bag, forceps, and scissors\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted using a laparoscope and a grasping forceps\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was successfully removed without any visible complications\"}\n  ],\n  \"cleaning\": {\"claim\": \"done\", \"quote\": \"The gallbladder was dissected and ligated, clamped and cut, and then packaged and retracted\"},\n  \"tools\": [\n    {\"said\": \"surgical scissors and forceps\", \"name\": \"scissors\"},\n    {\"said\": \"bipolar forceps and scissors\", \"name\": \"bipolar\"},\n    {\"said\": \"grasper and specimen bag\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic forceps and needle driver\", \"name\": \"hook\"},\n    {\"said\": \"laparoscopic trocar\", \"name\": \"other\"},\n    {\"said\": \"specimen bag, forceps, and scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscope and grasping forceps\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": {\"quote\": \"minimal\"},\n    \"insufflation_pressure\": {\"quote\": \"not visible\"},\n    \"patient_position\": {\"quote\": \"not visible\"},\n    \"trocar_sites\": {\"quote\": \"not visible\"},\n    \"anesthesia\": {\"quote\": \"not visible\"},\n    \"pathology\": {\"quote\": \"not visible\"}\n  }\n}",
+   "prompt_tokens": 920,
+   "generation_tokens": 492,
+   "seconds": 19.01,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

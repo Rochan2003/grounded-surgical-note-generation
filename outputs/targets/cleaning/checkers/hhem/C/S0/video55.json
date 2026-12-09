@@ -1,0 +1,274 @@
+{
+ "video": "video55",
+ "setup": "C",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "5a365c66d9842828",
+ "premise": "00:00-00:21  Preparation\n00:21-08:02  Calot triangle dissection\n08:02-09:21  Clipping and cutting\n09:21-14:48  Gallbladder dissection\n14:48-16:28  Gallbladder packaging\n16:28-17:17  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 4,
+   "text": "Preparation (00:00 - 00:21)",
+   "score": 0.9645
+  },
+  {
+   "line": 5,
+   "text": "Insertion of trocars and cannulas.",
+   "score": 0.0055
+  },
+  {
+   "line": 6,
+   "text": "Establishment of pneumoperitoneum.",
+   "score": 0.0236
+  },
+  {
+   "line": 7,
+   "text": "Identification of the gallbladder and surrounding structures.",
+   "score": 0.1956
+  },
+  {
+   "line": 9,
+   "text": "Calot Triangle Dissection (00:21 - 08:02)",
+   "score": 0.9278
+  },
+  {
+   "line": 10,
+   "text": "Identification and mobilization of the cystic artery and cystic duct.",
+   "score": 0.0199
+  },
+  {
+   "line": 11,
+   "text": "Dissection of the Calot triangle to isolate the cystic duct and artery.",
+   "score": 0.0122
+  },
+  {
+   "line": 12,
+   "text": "Careful dissection to avoid injury to the intrahepatic bile ducts and the right hepatic artery.",
+   "score": 0.0082
+  },
+  {
+   "line": 14,
+   "text": "Clipping and Cutting (08:02 - 09:21)",
+   "score": 0.9307
+  },
+  {
+   "line": 15,
+   "text": "Placement of clips on the cystic duct and artery.",
+   "score": 0.0374
+  },
+  {
+   "line": 16,
+   "text": "Division of the cystic duct and artery.",
+   "score": 0.0174
+  },
+  {
+   "line": 17,
+   "text": "Verification of hemostasis and absence of bleeding.",
+   "score": 0.0519
+  },
+  {
+   "line": 19,
+   "text": "Gallbladder Dissection (09:21 - 14:48)",
+   "score": 0.8886
+  },
+  {
+   "line": 20,
+   "text": "Identification of the gallbladder and its base.",
+   "score": 0.0937
+  },
+  {
+   "line": 21,
+   "text": "Dissection of the gallbladder from the liver bed.",
+   "score": 0.03
+  },
+  {
+   "line": 22,
+   "text": "Careful dissection to avoid injury to the liver parenchyma and other structures.",
+   "score": 0.0074
+  },
+  {
+   "line": 23,
+   "text": "Removal of the gallbladder from the abdominal cavity.",
+   "score": 0.4209
+  },
+  {
+   "line": 25,
+   "text": "Gallbladder Packaging (14:48 - 16:28)",
+   "score": 0.8196
+  },
+  {
+   "line": 26,
+   "text": "Placement of the gallbladder into a sterile specimen bag.",
+   "score": 0.0939
+  },
+  {
+   "line": 27,
+   "text": "Ensuring the gallbladder is completely contained within the bag.",
+   "score": 0.1221
+  },
+  {
+   "line": 28,
+   "text": "Verification of the absence of bile leakage.",
+   "score": 0.0093
+  },
+  {
+   "line": 30,
+   "text": "Gallbladder Retraction (16:28 - 17:17)",
+   "score": 0.9375
+  },
+  {
+   "line": 31,
+   "text": "Retraction of the gallbladder to ensure complete removal and to prevent any potential spillage.",
+   "score": 0.0772
+  },
+  {
+   "line": 32,
+   "text": "Verification of the abdominal cavity for any remaining tissue or debris.",
+   "score": 0.0529
+  },
+  {
+   "line": 35,
+   "text": "Surgical Instruments:",
+   "score": 0.2999
+  },
+  {
+   "line": 36,
+   "text": "Laparoscopic trocars and cannulas.",
+   "score": 0.0103
+  },
+  {
+   "line": 37,
+   "text": "Laparoscopic scissors.",
+   "score": 0.0661
+  },
+  {
+   "line": 38,
+   "text": "Laparoscopic forceps.",
+   "score": 0.0188
+  },
+  {
+   "line": 39,
+   "text": "Clips and clip applier.",
+   "score": 0.8196
+  },
+  {
+   "line": 40,
+   "text": "Bipolar cautery.",
+   "score": 0.0335
+  },
+  {
+   "line": 41,
+   "text": "Specimen bag.",
+   "score": 0.0413
+  },
+  {
+   "line": 42,
+   "text": "Retractors.",
+   "score": 0.8656
+  },
+  {
+   "line": 43,
+   "text": "Hemostatic forceps.",
+   "score": 0.0201
+  },
+  {
+   "line": 45,
+   "text": "Other Equipment:",
+   "score": 0.0311
+  },
+  {
+   "line": 46,
+   "text": "Pneumoperitoneum generator.",
+   "score": 0.0029
+  },
+  {
+   "line": 47,
+   "text": "Laparoscopic camera and monitor.",
+   "score": 0.012
+  },
+  {
+   "line": 48,
+   "text": "Specimen retrieval device.",
+   "score": 0.4415
+  },
+  {
+   "line": 51,
+   "text": "The gallbladder was found to be inflamed and distended.",
+   "score": 0.0396
+  },
+  {
+   "line": 52,
+   "text": "The cystic duct and artery were clearly visible and isolated.",
+   "score": 0.0058
+  },
+  {
+   "line": 53,
+   "text": "The liver bed was intact without any visible damage.",
+   "score": 0.0088
+  },
+  {
+   "line": 54,
+   "text": "The gallbladder was successfully removed without any spillage of bile.",
+   "score": 0.0115
+  },
+  {
+   "line": 57,
+   "text": "Minimal blood loss, estimated at less than 50 mL.",
+   "score": 0.0493
+  },
+  {
+   "line": 58,
+   "text": "No significant intraoperative bleeding noted.",
+   "score": 0.0618
+  },
+  {
+   "line": 61,
+   "text": "None noted during the procedure.",
+   "score": 0.0292
+  },
+  {
+   "line": 62,
+   "text": "No injuries to the intrahepatic bile ducts or the right hepatic artery.",
+   "score": 0.0109
+  },
+  {
+   "line": 63,
+   "text": "No spillage of bile into the abdominal cavity.",
+   "score": 0.019
+  },
+  {
+   "line": 66,
+   "text": "The gallbladder was successfully removed and placed into a sterile specimen bag.",
+   "score": 0.0648
+  },
+  {
+   "line": 67,
+   "text": "The specimen was intact and free of any bile leakage.",
+   "score": 0.0041
+  },
+  {
+   "line": 68,
+   "text": "The bag was sealed and ready for removal from the operating room.",
+   "score": 0.0796
+  },
+  {
+   "line": 71,
+   "text": "The laparoscopic cholecystectomy was performed successfully with no complications.",
+   "score": 0.01
+  },
+  {
+   "line": 71,
+   "text": "The gallbladder was removed intact, and the patient is expected to recover well.",
+   "score": 0.0232
+  },
+  {
+   "line": 71,
+   "text": "The specimen will be sent for histopathological examination.",
+   "score": 0.008
+  }
+ ],
+ "seconds": 0.86
+}

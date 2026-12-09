@@ -1,0 +1,87 @@
+{
+ "note_file": "B/S2/video41.json",
+ "input_hash": "2a579b6eb641bcf2",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field, ensuring all necessary instruments and equipment are ready."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the Calot triangle, which is the area surrounding the gallbladder and its connections to the liver and bile ducts."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected from the liver and the surrounding tissues, ensuring all connections are carefully divided."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Bleeding points are carefully controlled and coagulated to minimize blood loss."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged in a sterile bag, ensuring it is securely contained and ready for removal."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder stump is clipped and sutured, and the area is retracted to ensure there are no residual structures or bleeding points."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Bleeding points are carefully controlled and coagulated to minimize blood loss."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "Bleeding points are carefully controlled and coagulated to minimize blood loss."
+  },
+  "tools": [
+   {
+    "said": "Scalpel",
+    "name": "scissors"
+   },
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Cautery Device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Surgical Clips",
+    "name": "clipper"
+   },
+   {
+    "said": "Suture Material",
+    "name": "other"
+   },
+   {
+    "said": "Sterile Bags",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field, ensuring all necessary instruments and equipment are ready.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, which is the area surrounding the gallbladder and its connections to the liver and bile ducts.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected from the liver and the surrounding tissues, ensuring all connections are carefully divided.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Bleeding points are carefully controlled and coagulated to minimize blood loss.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged in a sterile bag, ensuring it is securely contained and ready for removal.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder stump is clipped and sutured, and the area is retracted to ensure there are no residual structures or bleeding points.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Bleeding points are carefully controlled and coagulated to minimize blood loss.\"}\n  ],\n  \"cleaning\": {\"claim\": \"done\", \"quote\": \"Bleeding points are carefully controlled and coagulated to minimize blood loss.\"},\n  \"tools\": [\n    {\"said\": \"Scalpel\", \"name\": \"scissors\"},\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Cautery Device\", \"name\": \"bipolar\"},\n    {\"said\": \"Surgical Clips\", \"name\": \"clipper\"},\n    {\"said\": \"Suture Material\", \"name\": \"other\"},\n    {\"said\": \"Sterile Bags\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 947,
+   "generation_tokens": 472,
+   "seconds": 18.23,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

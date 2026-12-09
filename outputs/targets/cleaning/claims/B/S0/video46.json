@@ -1,0 +1,95 @@
+{
+ "note_file": "B/S0/video46.json",
+ "input_hash": "d261323ac02ec786",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and establishment of pneumoperitoneum."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the Calot triangle."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Verification of the hemostasis and absence of bleeding."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Verification of the complete dissection of the gallbladder."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Verification of the absence of any bile leakage."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Verification of the retraction and absence of any remaining tissue or structures in the abdominal cavity."
+   },
+   {
+    "step": "other",
+    "quote": "Closure of the abdominal wall incisions."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The gallbladder was cleaned, irrigated or suctioned, or lists a cleaning and coagulation step (coagulation used while dissecting does not count);"
+  },
+  "tools": [
+   {
+    "said": "Laparoscope",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Clips and clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "Bipolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Hemostatic forceps",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "Gallbladder with attached cystic artery and cystic duct, contained within a sterile specimen bag."
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and establishment of pneumoperitoneum.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the Calot triangle.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Verification of the hemostasis and absence of bleeding.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Verification of the complete dissection of the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Verification of the absence of any bile leakage.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Verification of the retraction and absence of any remaining tissue or structures in the abdominal cavity.\"},\n    {\"step\": \"other\", \"quote\": \"Closure of the abdominal wall incisions.\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was cleaned, irrigated or suctioned, or lists a cleaning and coagulation step (coagulation used while dissecting does not count);\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscope\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Clips and clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"Bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Hemostatic forceps\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"Gallbladder with attached cystic artery and cystic duct, contained within a sterile specimen bag.\"\n  }\n}",
+   "prompt_tokens": 1005,
+   "generation_tokens": 477,
+   "seconds": 18.62,
+   "peak_memory_gb": 5.24,
+   "hit_cap": false
+  }
+ ]
+}

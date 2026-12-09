@@ -1,0 +1,175 @@
+{
+ "calls": [
+  {
+   "name": "check_lines",
+   "calls": 12,
+   "seconds": 40.97,
+   "prompt_tokens": 12887,
+   "generation_tokens": 595,
+   "hit_cap": true
+  },
+  {
+   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:30)**\n   - Forceps retracting the gallbladder.\n   - The gallbladder is retracted and the area is cleaned.\n\n2. **Calot Triangle Dissection (01:30 - 07:49)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder.\n   - The gallbladder is retracted and the dissection continues.\n\n3. **Clipping and Cutting (07:49 - 08:52)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder.\n   - The gallbladder is retracted and the area is cleaned.\n\n4. **Gallbladder Dissection (08:52 - 18:31)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder.\n   - The gallbladder is retracted and the area is cleaned.\n   - The surgeon uses a Versaseal device to seal a blood vessel.\n\n5. **Gallbladder Packaging (18:31 - 26:25)**\n   - The surgeon uses a forceps to retract the liver and gallbladder, exposing the area around the gallbladder.\n\n6. **Gallbladder Retraction (26:25 - 27:51)**\n   - The video shows the dissection of the gallbladder and its surrounding structures.\n   - The surgeon uses a scalpel and forceps to carefully separate the gallbladder from the surrounding tissues.\n   - The video also shows the surgeon using a cautery device to coagulate any bleeding vessels.\n\n#### 2. Instruments Used\n- Forceps\n- Cautery device\n- Versaseal device\n- Scalpel\n- Forceps retractors\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and adherent to the surrounding structures.\n- There were multiple small bleeding points that were coagulated and sealed using the cautery device and Versaseal.\n\n#### 4. Estimated Blood Loss\n- The estimated blood loss was minimal, approximately 50 mL.\n\n#### 5. Complications\n- There were no significant complications observed during the procedure.\n\n#### 6. Specimen\n- The gallbladder was successfully removed intact and was sent for histopathological examination.",
+   "prompt_tokens": 5873,
+   "generation_tokens": 538,
+   "seconds": 30.02,
+   "peak_memory_gb": 6.83,
+   "hit_cap": false,
+   "name": "write"
+  }
+ ],
+ "checks": [
+  {
+   "seen": "Frame 1: Forceps retracting the gallbladder. Frame 2: Forceps retracting the gallbladder. Frame 3: Forceps retracting the gallbladder. Frame 4: Forceps retracting the gallbladder.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"Frame 1: Forceps retracting the gallbladder. Frame 2: Forceps retracting the gallbladder. Frame 3: Forceps retracting the gallbladder. Frame 4: Forceps retracting the gallbladder.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the area is cleaned.",
+   "step_seen": "CleaningCoagulation",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the area is cleaned.\",\n  \"step\": \"Cleaning and coagulation\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon uses a Versaseal device to seal a blood vessel.",
+   "step_seen": "CleaningCoagulation",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n[\n\t{\"seen\": \"The surgeon uses a Versaseal device to seal a blood vessel.\", \"step\": \"Cleaning and coagulation\"},\n\t{\"seen\": \"The surgeon uses a Versaseal device to seal a blood vessel.\", \"step\": \"Cleaning and coagulation\"},\n\t{\"seen\": \"The surgeon uses a Versaseal device to seal a blood vessel.\", \"step\": \"Cleaning and coagulation\"},\n\t{\"seen\": \"The surgeon uses a Versaseal device to seal a blood vessel.\", \"step\": \"Cleaning and coagulation\"},",
+   "judge": "```json\n{\n\t\"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon uses a forceps to retract the liver and gallbladder, exposing the area around the gallbladder.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n[\n\t{\"seen\": \"The surgeon uses a forceps to retract the liver and gallbladder, exposing the area around the gallbladder.\", \"step\": \"Gallbladder retraction\"},\n\t{\"seen\": \"The surgeon uses a forceps to retract the liver and gallbladder, exposing the area around the gallbladder.\", \"step\": \"Gallbladder retraction\"},\n\t{\"seen\": \"The surgeon uses a forceps to retract the liver and gallbladder, exposing the area around the gallbladder.\", \"step\": \"Gallbl",
+   "judge": "```json\n{\n\t\"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The video shows the dissection of the gallbladder and its surrounding structures. The surgeon uses a scalpel and forceps to carefully separate the gallbladder from the surrounding tissues. The video also shows the surgeon using a cautery device to coagulate any bleeding vessels.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The video shows the dissection of the gallbladder and its surrounding structures. The surgeon uses a scalpel and forceps to carefully separate the gallbladder from the surrounding tissues. The video also shows the surgeon using a cautery device to coagulate any bleeding vessels.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  }
+ ],
+ "verdicts": [
+  "supported",
+  "supported",
+  "supported",
+  "supported",
+  "supported",
+  "supported"
+ ],
+ "confidences": [
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95
+ ],
+ "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:30)**\n   - Forceps retracting the gallbladder.\n   - The gallbladder is retracted and the area is cleaned.\n\n2. **Calot Triangle Dissection (01:30 - 07:49)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder.\n   - The gallbladder is retracted and the dissection continues.\n\n3. **Clipping and Cutting (07:49 - 08:52)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder.\n   - The gallbladder is retracted and the area is cleaned.\n\n4. **Gallbladder Dissection (08:52 - 18:31)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder.\n   - The gallbladder is retracted and the area is cleaned.\n   - The surgeon uses a Versaseal device to seal a blood vessel.\n\n5. **Gallbladder Packaging (18:31 - 26:25)**\n   - The surgeon uses a forceps to retract the liver and gallbladder, exposing the area around the gallbladder.\n\n6. **Gallbladder Retraction (26:25 - 27:51)**\n   - The video shows the dissection of the gallbladder and its surrounding structures.\n   - The surgeon uses a scalpel and forceps to carefully separate the gallbladder from the surrounding tissues.\n   - The video also shows the surgeon using a cautery device to coagulate any bleeding vessels.\n\n#### 2. Instruments Used\n- Forceps\n- Cautery device\n- Versaseal device\n- Scalpel\n- Forceps retractors\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and adherent to the surrounding structures.\n- There were multiple small bleeding points that were coagulated and sealed using the cautery device and Versaseal.\n\n#### 4. Estimated Blood Loss\n- The estimated blood loss was minimal, approximately 50 mL.\n\n#### 5. Complications\n- There were no significant complications observed during the procedure.\n\n#### 6. Specimen\n- The gallbladder was successfully removed intact and was sent for histopathological examination.",
+ "video": "video49",
+ "setup": "C",
+ "sample": "phase",
+ "safeguard": "S2",
+ "prompt_version": "v1",
+ "input_hash": "2610c018358282c3",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 90.0,
+   "planted": false
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 90.0,
+   "end": 469.0,
+   "planted": false
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 469.0,
+   "end": 532.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 532.0,
+   "end": 1111.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 1111.0,
+   "end": 1585.0,
+   "planted": true
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 1585.0,
+   "end": 1671.04,
+   "planted": false
+  }
+ ],
+ "duration_shown": 1671.04,
+ "frame_log": {
+  "n_frames": 32,
+  "width": 448,
+  "clipping_frames": 4,
+  "times": [
+   11.24,
+   33.72,
+   56.24,
+   78.72,
+   127.88,
+   203.68,
+   279.48,
+   355.28,
+   431.08,
+   476.84,
+   492.6,
+   508.36,
+   524.12,
+   580.24,
+   676.72,
+   773.24,
+   869.72,
+   966.24,
+   1062.72,
+   1121.84,
+   1143.6,
+   1165.36,
+   1187.12,
+   1236.68,
+   1314.08,
+   1391.48,
+   1468.88,
+   1546.28,
+   1595.72,
+   1617.24,
+   1638.76,
+   1660.28
+  ],
+  "target_frames": 5
+ },
+ "seconds_total": 71.01,
+ "target": "cleaning"
+}

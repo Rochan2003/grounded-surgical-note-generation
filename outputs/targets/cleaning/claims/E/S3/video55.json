@@ -1,0 +1,139 @@
+{
+ "note_file": "E/S3/video55.json",
+ "input_hash": "10a7082a7077ff2b",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "This step is crucial for safely isolating the gallbladder and preparing it for removal."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon begins by dissecting the Calot triangle, which involves separating the gallbladder from the liver and the surrounding structures."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon clips the cystic artery and duct, ensuring that the blood supply and bile flow are interrupted."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The surgeon carefully dissects the gallbladder from the surrounding structures, including the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Once the gallbladder is completely dissected, it is placed into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon cleans the area where the gallbladder was removed, ensuring that all tissue and debris are removed."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure that the area is clear and ready for closure."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The surgeon cleans the area where the gallbladder was removed, ensuring that all tissue and debris are removed."
+  },
+  "tools": [
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "surgical forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "surgical cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "surgical clips",
+    "name": "clipper"
+   },
+   {
+    "said": "surgical stapler",
+    "name": "clipper"
+   },
+   {
+    "said": "surgical sutures",
+    "name": "other"
+   },
+   {
+    "said": "surgical sponges",
+    "name": "other"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "surgical stapler",
+    "name": "other"
+   },
+   {
+    "said": "endoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "endoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "endoscopic cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "endoscopic clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "endoscopic stapler",
+    "name": "clipper"
+   },
+   {
+    "said": "endoscopic suturing device",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "endoscopic suturing device",
+    "name": "other"
+   },
+   {
+    "said": "surgical sutures",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "intact and free of any gross abnormalities"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"This step is crucial for safely isolating the gallbladder and preparing it for removal.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon begins by dissecting the Calot triangle, which involves separating the gallbladder from the liver and the surrounding structures.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon clips the cystic artery and duct, ensuring that the blood supply and bile flow are interrupted.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The surgeon carefully dissects the gallbladder from the surrounding structures, including the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Once the gallbladder is completely dissected, it is placed into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon cleans the area where the gallbladder was removed, ensuring that all tissue and debris are removed.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure that the area is clear and ready for closure.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgeon cleans the area where the gallbladder was removed, ensuring that all tissue and debris are removed.\"\n  },\n  \"tools\": [\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"surgical forceps\", \"name\": \"grasper\"},\n    {\"said\": \"surgical cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"surgical clips\", \"name\": \"clipper\"},\n    {\"said\": \"surgical stapler\", \"name\": \"clipper\"},\n    {\"said\": \"surgical sutures\", \"name\": \"sutures\"},\n    {\"said\": \"surgical sponges\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"surgical stapler\", \"name\": \"other\"},\n    {\"said\": \"endoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"endoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"endoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"endoscopic clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"endoscopic stapler\", \"name\": \"clipper\"},\n    {\"said\": \"endoscopic suturing device\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"endoscopic suturing device\", \"name\": \"other\"},\n    {\"said\": \"surgical sutures\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"intact and free of any gross abnormalities\"\n  }\n}",
+   "prompt_tokens": 1157,
+   "generation_tokens": 694,
+   "seconds": 27.13,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

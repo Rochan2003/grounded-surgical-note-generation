@@ -1,0 +1,107 @@
+{
+ "note_file": "D/S2/video46.json",
+ "input_hash": "59934fd97c3c29ec",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the surgical field and positions the patient for laparoscopic cholecystectomy."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the Calot triangle, identifying and clamping the cystic duct and artery."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon clips and cuts the cystic duct and artery, ensuring hemostasis."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected from the surrounding structures, including the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged and placed in a sterile container, ready for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgical field is cleaned, and any remaining bleeding points are coagulated using a cautery device."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted using a retractor, ensuring the area is clear for final inspection and hemostasis."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder is retracted and the area is cleaned to ensure all tissue planes are dissected free."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The surgical field is cleaned, and any remaining bleeding points are coagulated using a cautery device."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "clamps",
+    "name": "other"
+   },
+   {
+    "said": "sterile container",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "submitted for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the surgical field and positions the patient for laparoscopic cholecystectomy.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the Calot triangle, identifying and clamping the cystic duct and artery.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon clips and cuts the cystic duct and artery, ensuring hemostasis.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected from the surrounding structures, including the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged and placed in a sterile container, ready for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgical field is cleaned, and any remaining bleeding points are coagulated using a cautery device.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted using a retractor, ensuring the area is clear for final inspection and hemostasis.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder is retracted and the area is cleaned to ensure all tissue planes are dissected free.\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The surgical field is cleaned, and any remaining bleeding points are coagulated using a cautery device.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clamps\", \"name\": \"other\"},\n    {\"said\": \"sterile container\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"submitted for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1062,
+   "generation_tokens": 571,
+   "seconds": 22.41,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

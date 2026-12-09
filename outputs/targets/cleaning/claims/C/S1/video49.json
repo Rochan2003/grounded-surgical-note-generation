@@ -1,0 +1,107 @@
+{
+ "note_file": "C/S1/video49.json",
+ "input_hash": "aec20db4404a421f",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is identified and dissected from the abdominal cavity."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder was dissected from the Calot triangle"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The gallbladder is clamped and cut."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder was further dissected and removed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder was packaged in a specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder was flushed with an irrigator"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": ""
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The gallbladder was flushed with an irrigator"
+  },
+  "tools": [
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Irrigator",
+    "name": "irrigator"
+   },
+   {
+    "said": "Versaseal device",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": {
+    "quote": "minimal"
+   },
+   "insufflation_pressure": {
+    "quote": ""
+   },
+   "patient_position": {
+    "quote": ""
+   },
+   "trocar_sites": {
+    "quote": ""
+   },
+   "anesthesia": {
+    "quote": ""
+   },
+   "pathology": {
+    "quote": ""
+   }
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is identified and dissected from the abdominal cavity.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder was dissected from the Calot triangle\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The gallbladder is clamped and cut.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder was further dissected and removed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder was packaged in a specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder was flushed with an irrigator\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"cleaning\": {\"claim\": \"done\", \"quote\": \"The gallbladder was flushed with an irrigator\"},\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Grasper\", \"name\": \"grasper\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"Versaseal device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": {\"quote\": \"minimal\"},\n    \"insufflation_pressure\": {\"quote\": \"\"},\n    \"patient_position\": {\"quote\": \"\"},\n    \"trocar_sites\": {\"quote\": \"\"},\n    \"anesthesia\": {\"quote\": \"\"},\n    \"pathology\": {\"quote\": \"\"}\n  }\n}",
+   "prompt_tokens": 758,
+   "generation_tokens": 409,
+   "seconds": 15.77,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "video": "video80",
+ "setup": "D",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "ec8c77203adcedd4",
+ "premise": "00:00-00:57  Preparation\n00:57-18:56  Calot triangle dissection\n18:56-21:08  Clipping and cutting\n21:08-25:31  Gallbladder dissection\n25:31-26:06  Gallbladder packaging\n26:06-26:28  Cleaning and coagulation\n26:28-28:22  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 4,
+   "text": "Preparation (00:00 - 00:57)",
+   "score": 0.9707
+  },
+  {
+   "line": 5,
+   "text": "The patient is positioned and the abdomen is prepared for surgery.",
+   "score": 0.1864
+  },
+  {
+   "line": 6,
+   "text": "The surgeon makes the incisions and inserts the laparoscopic instruments.",
+   "score": 0.0282
+  },
+  {
+   "line": 7,
+   "text": "The peritoneal cavity is entered, and the surgeon inspects the abdominal organs for any abnormalities.",
+   "score": 0.0199
+  },
+  {
+   "line": 9,
+   "text": "Calot Triangle Dissection (00:57 - 18:56)",
+   "score": 0.9369
+  },
+  {
+   "line": 10,
+   "text": "The surgeon carefully isolates the gallbladder from the surrounding structures.",
+   "score": 0.041
+  },
+  {
+   "line": 11,
+   "text": "The cystic artery and cystic duct are identified and ligated.",
+   "score": 0.0152
+  },
+  {
+   "line": 12,
+   "text": "The dissection proceeds around the gallbladder, ensuring all structures are safely separated.",
+   "score": 0.1016
+  },
+  {
+   "line": 14,
+   "text": "Clipping and Cutting (18:56 - 21:08)",
+   "score": 0.9481
+  },
+  {
+   "line": 15,
+   "text": "The cystic artery and cystic duct are clipped and cut.",
+   "score": 0.0416
+  },
+  {
+   "line": 16,
+   "text": "The surgeon ensures that all structures are securely ligated and cut to prevent any bleeding or leakage.",
+   "score": 0.0364
+  },
+  {
+   "line": 18,
+   "text": "Gallbladder Dissection (21:08 - 25:31)",
+   "score": 0.9142
+  },
+  {
+   "line": 19,
+   "text": "The surgeon continues the dissection, carefully separating the gallbladder from the surrounding tissues.",
+   "score": 0.1547
+  },
+  {
+   "line": 20,
+   "text": "The gallbladder is completely freed from the liver bed and the surrounding structures.",
+   "score": 0.0071
+  },
+  {
+   "line": 22,
+   "text": "Gallbladder Packaging (25:31 - 26:06)",
+   "score": 0.8945
+  },
+  {
+   "line": 23,
+   "text": "The gallbladder is placed into a sterile specimen bag.",
+   "score": 0.055
+  },
+  {
+   "line": 24,
+   "text": "The bag is secured to prevent any spillage during the removal process.",
+   "score": 0.024
+  },
+  {
+   "line": 26,
+   "text": "Cleaning and Coagulation (26:06 - 26:28)",
+   "score": 0.92
+  },
+  {
+   "line": 27,
+   "text": "The surgeon inspects the area for any remaining tissue or bleeding.",
+   "score": 0.1022
+  },
+  {
+   "line": 28,
+   "text": "Any small bleeding points are coagulated to ensure hemostasis.",
+   "score": 0.0116
+  },
+  {
+   "line": 30,
+   "text": "Gallbladder Retraction (26:28 - 28:22)",
+   "score": 0.9377
+  },
+  {
+   "line": 31,
+   "text": "The gallbladder is retracted to ensure that the area is clear and there are no residual structures.",
+   "score": 0.0047
+  },
+  {
+   "line": 32,
+   "text": "The surgeon inspects the area to ensure that all structures have been removed and there is no bleeding.",
+   "score": 0.046
+  },
+  {
+   "line": 36,
+   "text": "Laparoscopic instruments: Laparoscopic scissors, forceps, and a clip applier.",
+   "score": 0.0343
+  },
+  {
+   "line": 37,
+   "text": "Endoscopic camera: To visualize the internal structures.",
+   "score": 0.0131
+  },
+  {
+   "line": 38,
+   "text": "Specimen bag: To contain the removed gallbladder.",
+   "score": 0.03
+  },
+  {
+   "line": 39,
+   "text": "Coagulation device: To stop any bleeding points.",
+   "score": 0.0981
+  },
+  {
+   "line": 40,
+   "text": "Surgical sutures: Not used in this procedure.",
+   "score": 0.0047
+  },
+  {
+   "line": 44,
+   "text": "The gallbladder was found to be inflamed and distended.",
+   "score": 0.0466
+  },
+  {
+   "line": 45,
+   "text": "The cystic artery and cystic duct were clearly visible and were ligated without any difficulty.",
+   "score": 0.0042
+  },
+  {
+   "line": 46,
+   "text": "The surrounding tissues were healthy, and no other abnormalities were noted.",
+   "score": 0.0137
+  },
+  {
+   "line": 47,
+   "text": "The gallbladder was completely separated from the liver bed and surrounding structures.",
+   "score": 0.0165
+  },
+  {
+   "line": 51,
+   "text": "The estimated blood loss was minimal, approximately 50 mL.",
+   "score": 0.0277
+  },
+  {
+   "line": 52,
+   "text": "There were no significant bleeding points, and the area was coagulated to ensure hemostasis.",
+   "score": 0.0209
+  },
+  {
+   "line": 56,
+   "text": "There were no significant complications during the procedure.",
+   "score": 0.0497
+  },
+  {
+   "line": 57,
+   "text": "The surgeon ensured that all structures were safely ligated and cut, and there were no instances of bleeding or leakage.",
+   "score": 0.0821
+  },
+  {
+   "line": 61,
+   "text": "The gallbladder was successfully removed and placed into a sterile specimen bag.",
+   "score": 0.0853
+  },
+  {
+   "line": 62,
+   "text": "The specimen was intact and free of any gross abnormalities.",
+   "score": 0.0148
+  },
+  {
+   "line": 63,
+   "text": "The specimen was sent for histopathological examination to confirm the diagnosis.",
+   "score": 0.0071
+  }
+ ],
+ "seconds": 0.71
+}

@@ -1,0 +1,95 @@
+{
+ "note_file": "C/S0/video48.json",
+ "input_hash": "2a9ecf8a5806ee41",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas. Establishment of pneumoperitoneum. Identification of the gallbladder and surrounding structures."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and mobilization of the cystic artery and cystic duct. Dissection of the Calot triangle to isolate the cystic duct and artery. Careful dissection to avoid injury to the intrahepatic bile ducts and the right hepatic artery."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of clips on the cystic duct and artery. Division of the cystic duct and artery. Verification of hemostasis and absence of bleeding."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Identification of the gallbladder and its attachments. Dissection of the gallbladder from the liver bed. Careful dissection to avoid injury to the liver parenchyma and other structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a retrieval bag. Ensuring that all tissue and debris are removed from the operative field."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Final inspection of the operative field. Verification of hemostasis and absence of bleeding. Closure of the abdominal wall incisions."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was found to be inflamed and distended. The cystic duct and artery were clearly visualized and isolated. No significant adhesions were noted in the area. The liver bed was intact without any visible damage."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "Ensuring that all tissue and debris are removed from the operative field."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Clips and clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "Bipolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "Retrieval bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Hemostatic forceps",
+    "name": "other"
+   },
+   {
+    "said": "Suction device",
+    "name": "irrigator"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas. Establishment of pneumoperitoneum. Identification of the gallbladder and surrounding structures.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and mobilization of the cystic artery and cystic duct. Dissection of the Calot triangle to isolate the cystic duct and artery. Careful dissection to avoid injury to the intrahepatic bile ducts and the right hepatic artery.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of clips on the cystic duct and artery. Division of the cystic duct and artery. Verification of hemostasis and absence of bleeding.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Identification of the gallbladder and its attachments. Dissection of the gallbladder from the liver bed. Careful dissection to avoid injury to the liver parenchyma and other structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a retrieval bag. Ensuring that all tissue and debris are removed from the operative field.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Final inspection of the operative field. Verification of hemostasis and absence of bleeding. Closure of the abdominal wall incisions.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was found to be inflamed and distended. The cystic duct and artery were clearly visualized and isolated. No significant adhesions were noted in the area. The liver bed was intact without any visible damage.\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"Ensuring that all tissue and debris are removed from the operative field.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Clips and clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"Bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"Retrieval bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Hemostatic forceps\", \"name\": \"other\"},\n    {\"said\": \"Suction device\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1009,
+   "generation_tokens": 613,
+   "seconds": 23.55,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

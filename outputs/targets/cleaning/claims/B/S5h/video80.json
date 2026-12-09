@@ -1,0 +1,103 @@
+{
+ "note_file": "B/S5h/video80.json",
+ "input_hash": "cad4adb85186dbc0",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Preparation (00:00 - 00:57)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Calot Triangle Dissection (00:57 - 18:56)"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Clipping and Cutting (18:56 - 21:08)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Gallbladder Dissection (21:08 - 25:31)"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Gallbladder Packaging (25:31 - 26:17)"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Gallbladder Retraction (26:17 - 28:22)"
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "cleaning": {
+   "claim": "silent",
+   "quote": ""
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar",
+    "name": "bipolar"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "clipper",
+    "name": "clipper"
+   },
+   {
+    "said": "irrigator",
+    "name": "irrigator"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": {
+    "quote": "Estimated Blood Loss"
+   },
+   "insufflation_pressure": {
+    "quote": ""
+   },
+   "patient_position": {
+    "quote": ""
+   },
+   "trocar_sites": {
+    "quote": ""
+   },
+   "anesthesia": {
+    "quote": ""
+   },
+   "pathology": {
+    "quote": ""
+   }
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (00:00 - 00:57)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot Triangle Dissection (00:57 - 18:56)\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Clipping and Cutting (18:56 - 21:08)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Gallbladder Dissection (21:08 - 25:31)\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Gallbladder Packaging (25:31 - 26:17)\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Gallbladder Retraction (26:17 - 28:22)\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"cleaning\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar\", \"name\": \"bipolar\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clipper\", \"name\": \"clipper\"},\n    {\"said\": \"irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": {\"quote\": \"Estimated Blood Loss\"},\n    \"insufflation_pressure\": {\"quote\": \"\"},\n    \"patient_position\": {\"quote\": \"\"},\n    \"trocar_sites\": {\"quote\": \"\"},\n    \"anesthesia\": {\"quote\": \"\"},\n    \"pathology\": {\"quote\": \"\"}\n  }\n}",
+   "prompt_tokens": 586,
+   "generation_tokens": 397,
+   "seconds": 14.97,
+   "peak_memory_gb": 5.35,
+   "hit_cap": false
+  }
+ ]
+}

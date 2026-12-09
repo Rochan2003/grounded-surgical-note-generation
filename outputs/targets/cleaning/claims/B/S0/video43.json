@@ -1,0 +1,63 @@
+{
+ "note_file": "B/S0/video43.json",
+ "input_hash": "131858ae03c24f2b",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Division of the cystic duct stump and cystic artery stump."
+   },
+   {
+    "step": "other",
+    "quote": "Division of the cystic duct stump and cystic artery stump."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "Careful dissection around the gallbladder to avoid injury to the surrounding structures."
+  },
+  "tools": [
+   {
+    "said": "trocar",
+    "name": "other"
+   },
+   {
+    "said": "cannula",
+    "name": "other"
+   },
+   {
+    "said": "bipolar",
+    "name": "bipolar"
+   },
+   {
+    "said": "other",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 65,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Division of the cystic duct stump and cystic artery stump.\"},\n    {\"step\": \"other\", \"quote\": \"Division of the cystic duct stump and cystic artery stump.\"}\n  ],\n  \"cleaning\": {\"claim\": \"done\", \"quote\": \"Careful dissection around the gallbladder to avoid injury to the surrounding structures.\"},\n  \"tools\": [\n    {\"said\": \"trocar\", \"name\": \"trocar\"},\n    {\"said\": \"cannula\", \"name\": \"cannula\"},\n    {\"said\": \"bipolar\", \"name\": \"bipolar\"},\n    {\"said\": \"other\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 638,
+   "generation_tokens": 250,
+   "seconds": 9.67,
+   "peak_memory_gb": 5.24,
+   "hit_cap": false
+  }
+ ]
+}

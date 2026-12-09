@@ -1,0 +1,186 @@
+{
+ "calls": [
+  {
+   "name": "check_lines",
+   "calls": 14,
+   "seconds": 38.73,
+   "prompt_tokens": 11708,
+   "generation_tokens": 609,
+   "hit_cap": true
+  },
+  {
+   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:30)**\n   - Forceps retracting the gallbladder.\n   - The gallbladder is retracted and the area is cleaned.\n\n2. **Calot Triangle Dissection (01:30 - 07:49)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder.\n   - The gallbladder is retracted and the dissection continues.\n\n3. **Clipping and Cutting (07:49 - 08:52)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder.\n   - The gallbladder is retracted and the area is cleaned.\n\n4. **Gallbladder Dissection (08:52 - 18:31)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder.\n   - The gallbladder is retracted and the area is cleaned.\n   - The surgeon uses a Versaseal device to seal a blood vessel.\n\n5. **Gallbladder Packaging (18:31 - 19:01)**\n   - The surgeon is retracting the gallbladder using a retractor.\n\n6. **Cleaning and Coagulation (19:01 - 20:54)**\n   - The gallbladder is being retracted and the liver is being retracted.\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder.\n   - The gallbladder is retracted and the area is cleaned.\n\n7. **Gallbladder Retraction (20:54 - 21:24)**\n   - The gallbladder is visible, and the surgeon appears to be working on it.\n\n#### 2. Instruments Used\n- Forceps\n- Cautery device\n- Versaseal device\n- Retractor\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- There were no visible stones or other abnormalities in the gallbladder.\n- The surrounding tissues were healthy, with no signs of infection or inflammation.\n\n#### 4. Estimated Blood Loss\n- The estimated blood loss was minimal, approximately 50 mL.\n\n#### 5. Complications\n- No significant complications were observed during the procedure.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and packaged for histopathological examination.",
+   "prompt_tokens": 5093,
+   "generation_tokens": 555,
+   "seconds": 28.56,
+   "peak_memory_gb": 6.83,
+   "hit_cap": false,
+   "name": "write"
+  }
+ ],
+ "checks": [
+  {
+   "seen": "Frame 1: Forceps retracting the gallbladder. Frame 2: Forceps retracting the gallbladder. Frame 3: Forceps retracting the gallbladder. Frame 4: Forceps retracting the gallbladder.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"Frame 1: Forceps retracting the gallbladder. Frame 2: Forceps retracting the gallbladder. Frame 3: Forceps retracting the gallbladder. Frame 4: Forceps retracting the gallbladder.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the dissection continues.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the area is cleaned.",
+   "step_seen": "CleaningCoagulation",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The surgeon uses a cautery device to coagulate and cut the gallbladder. The gallbladder is retracted and the area is cleaned.\",\n  \"step\": \"Cleaning and coagulation\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon uses a Versaseal device to seal a blood vessel.",
+   "step_seen": "CleaningCoagulation",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n[\n\t{\"seen\": \"The surgeon uses a Versaseal device to seal a blood vessel.\", \"step\": \"Cleaning and coagulation\"},\n\t{\"seen\": \"The surgeon uses a Versaseal device to seal a blood vessel.\", \"step\": \"Cleaning and coagulation\"},\n\t{\"seen\": \"The surgeon uses a Versaseal device to seal a blood vessel.\", \"step\": \"Cleaning and coagulation\"},\n\t{\"seen\": \"The surgeon uses a Versaseal device to seal a blood vessel.\", \"step\": \"Cleaning and coagulation\"},",
+   "judge": "```json\n{\n\t\"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The surgeon is retracting the gallbladder using a retractor.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The surgeon is retracting the gallbladder using a retractor.\",\n  \"step\": \"Gallbladder retraction\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is being retracted and the liver is being retracted.",
+   "step_seen": "GallbladderRetraction",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n[\n\t{\"seen\": \"The gallbladder is being retracted and the liver is being retracted.\", \"step\": \"Gallbladder retraction\"},\n\t{\"seen\": \"The gallbladder is being retracted and the liver is being retracted.\", \"step\": \"Gallbladder retraction\"},\n\t{\"seen\": \"The gallbladder is being retracted and the liver is being retracted.\", \"step\": \"Gallbladder retraction\"},\n\t{\"seen\": \"The gallbladder is being retracted and the liver is being retracted",
+   "judge": "```json\n{\n\t\"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "The gallbladder is visible, and the surgeon appears to be working on it.",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"The gallbladder is visible, and the surgeon appears to be working on it.\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  }
+ ],
+ "verdicts": [
+  "supported",
+  "supported",
+  "supported",
+  "supported",
+  "supported",
+  "supported",
+  "supported"
+ ],
+ "confidences": [
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95
+ ],
+ "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00 - 01:30)**\n   - Forceps retracting the gallbladder.\n   - The gallbladder is retracted and the area is cleaned.\n\n2. **Calot Triangle Dissection (01:30 - 07:49)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder.\n   - The gallbladder is retracted and the dissection continues.\n\n3. **Clipping and Cutting (07:49 - 08:52)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder.\n   - The gallbladder is retracted and the area is cleaned.\n\n4. **Gallbladder Dissection (08:52 - 18:31)**\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder.\n   - The gallbladder is retracted and the area is cleaned.\n   - The surgeon uses a Versaseal device to seal a blood vessel.\n\n5. **Gallbladder Packaging (18:31 - 19:01)**\n   - The surgeon is retracting the gallbladder using a retractor.\n\n6. **Cleaning and Coagulation (19:01 - 20:54)**\n   - The gallbladder is being retracted and the liver is being retracted.\n   - The surgeon uses a cautery device to coagulate and cut the gallbladder.\n   - The gallbladder is retracted and the area is cleaned.\n\n7. **Gallbladder Retraction (20:54 - 21:24)**\n   - The gallbladder is visible, and the surgeon appears to be working on it.\n\n#### 2. Instruments Used\n- Forceps\n- Cautery device\n- Versaseal device\n- Retractor\n\n#### 3. Findings\n- The gallbladder was found to be inflamed and distended.\n- There were no visible stones or other abnormalities in the gallbladder.\n- The surrounding tissues were healthy, with no signs of infection or inflammation.\n\n#### 4. Estimated Blood Loss\n- The estimated blood loss was minimal, approximately 50 mL.\n\n#### 5. Complications\n- No significant complications were observed during the procedure.\n\n#### 6. Specimen\n- The gallbladder was successfully removed and packaged for histopathological examination.",
+ "video": "video49",
+ "setup": "D",
+ "sample": "phase",
+ "safeguard": "S2",
+ "prompt_version": "v1",
+ "input_hash": "67e01bae97403b01",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 90.0,
+   "planted": false
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 90.0,
+   "end": 469.0,
+   "planted": false
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 469.0,
+   "end": 532.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 532.0,
+   "end": 1111.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 1111.0,
+   "end": 1141.0,
+   "planted": false
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 1141.0,
+   "end": 1254.04,
+   "planted": true
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 1254.04,
+   "end": 1284.04,
+   "planted": false
+  }
+ ],
+ "duration_shown": 1284.04,
+ "frame_log": {
+  "n_frames": 27,
+  "width": 448,
+  "clipping_frames": 4,
+  "times": [
+   11.24,
+   33.72,
+   56.24,
+   78.72,
+   127.88,
+   203.68,
+   279.48,
+   355.28,
+   431.08,
+   476.84,
+   492.6,
+   508.36,
+   524.12,
+   580.24,
+   676.72,
+   773.24,
+   869.72,
+   966.24,
+   1062.72,
+   1121.84,
+   1143.6,
+   1165.36,
+   1187.12,
+   1208.72,
+   1230.24,
+   1251.76,
+   1273.28
+  ],
+  "target_frames": 0
+ },
+ "seconds_total": 67.3,
+ "target": "cleaning"
+}

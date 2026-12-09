@@ -1,0 +1,95 @@
+{
+ "note_file": "C/S3/video80.json",
+ "input_hash": "cc113e535b98f868",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The surgeon prepares the patient and the surgical field."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the structures within the Calot triangle, including the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The surgeon clips the cystic duct and artery to ensure hemostasis."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is completely detached from the liver."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The bag is secured to ensure the gallbladder is contained and protected."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The retraction is done gently to avoid any injury to the surrounding tissues."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was successfully removed and packed into a sterile specimen bag."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The abdomen is insufflated with carbon dioxide gas."
+  },
+  "tools": [
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "endoscopic camera",
+    "name": "other"
+   },
+   {
+    "said": "endoscopic light source",
+    "name": "other"
+   },
+   {
+    "said": "endoscopic suction device",
+    "name": "irrigator"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The surgeon prepares the patient and the surgical field.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the structures within the Calot triangle, including the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The surgeon clips the cystic duct and artery to ensure hemostasis.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is completely detached from the liver.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The bag is secured to ensure the gallbladder is contained and protected.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The retraction is done gently to avoid any injury to the surrounding tissues.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was successfully removed and packed into a sterile specimen bag.\"}\n  ],\n  \"cleaning\": {\n    \"claim\": \"done\",\n    \"quote\": \"The abdomen is insufflated with carbon dioxide gas.\"\n  },\n  \"tools\": [\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"endoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"endoscopic light source\", \"name\": \"other\"},\n    {\"said\": \"endoscopic suction device\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 1050,
+   "generation_tokens": 450,
+   "seconds": 17.76,
+   "peak_memory_gb": 5.67,
+   "hit_cap": false
+  }
+ ]
+}

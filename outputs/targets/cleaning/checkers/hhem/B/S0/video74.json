@@ -1,0 +1,209 @@
+{
+ "video": "video74",
+ "setup": "B",
+ "checker": "hhem",
+ "version": "c-v1",
+ "model": "vectara/hallucination_evaluation_model",
+ "input_hash": "df8445d800d129fe",
+ "premise": "00:00-01:27  Preparation\n01:27-08:21  Calot triangle dissection\n08:21-10:30  Clipping and cutting\n10:30-22:17  Gallbladder dissection\n22:17-23:59  Gallbladder packaging\n23:59-25:44  Gallbladder retraction",
+ "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
+ "threshold": 0.5,
+ "units": [
+  {
+   "line": 4,
+   "text": "Preparation (00:00 - 01:27)",
+   "score": 0.9639
+  },
+  {
+   "line": 5,
+   "text": "Insertion of trocars and establishment of pneumoperitoneum.",
+   "score": 0.0059
+  },
+  {
+   "line": 6,
+   "text": "Identification and marking of the gallbladder and surrounding structures.",
+   "score": 0.1556
+  },
+  {
+   "line": 8,
+   "text": "Calot Triangle Dissection (01:27 - 08:21)",
+   "score": 0.9425
+  },
+  {
+   "line": 9,
+   "text": "Identification and dissection of the cystic artery and cystic duct.",
+   "score": 0.0447
+  },
+  {
+   "line": 10,
+   "text": "Careful dissection around the gallbladder to avoid injury to the surrounding structures.",
+   "score": 0.1002
+  },
+  {
+   "line": 11,
+   "text": "Identification and ligation of the cystic artery and cystic duct.",
+   "score": 0.023
+  },
+  {
+   "line": 13,
+   "text": "Clipping and Cutting (08:21 - 10:30)",
+   "score": 0.9416
+  },
+  {
+   "line": 14,
+   "text": "Placement of clips at the base of the gallbladder.",
+   "score": 0.2732
+  },
+  {
+   "line": 15,
+   "text": "Cutting the gallbladder at the base, ensuring a clean and controlled cut.",
+   "score": 0.0527
+  },
+  {
+   "line": 17,
+   "text": "Gallbladder Dissection (10:30 - 22:17)",
+   "score": 0.8868
+  },
+  {
+   "line": 18,
+   "text": "Careful dissection of the gallbladder from the surrounding structures.",
+   "score": 0.1363
+  },
+  {
+   "line": 19,
+   "text": "Identification and ligation of any remaining vessels.",
+   "score": 0.0232
+  },
+  {
+   "line": 20,
+   "text": "Removal of the gallbladder from the abdominal cavity.",
+   "score": 0.5298
+  },
+  {
+   "line": 22,
+   "text": "Gallbladder Packaging (22:17 - 23:59)",
+   "score": 0.8611
+  },
+  {
+   "line": 23,
+   "text": "Placement of the gallbladder into a sterile specimen bag.",
+   "score": 0.1102
+  },
+  {
+   "line": 24,
+   "text": "Ensuring the gallbladder is securely packaged and ready for removal.",
+   "score": 0.5673
+  },
+  {
+   "line": 26,
+   "text": "Gallbladder Retraction (23:59 - 25:44)",
+   "score": 0.9389
+  },
+  {
+   "line": 27,
+   "text": "Removal of the gallbladder from the abdominal cavity.",
+   "score": 0.5298
+  },
+  {
+   "line": 28,
+   "text": "Closure of the abdominal wall incisions.",
+   "score": 0.3161
+  },
+  {
+   "line": 32,
+   "text": "Endoscopic instruments:",
+   "score": 0.1338
+  },
+  {
+   "line": 33,
+   "text": "Laparoscopic trocars (5mm and 12mm)",
+   "score": 0.0035
+  },
+  {
+   "line": 34,
+   "text": "Laparoscopic scissors",
+   "score": 0.0943
+  },
+  {
+   "line": 35,
+   "text": "Laparoscopic forceps",
+   "score": 0.0124
+  },
+  {
+   "line": 36,
+   "text": "Laparoscopic clips",
+   "score": 0.214
+  },
+  {
+   "line": 37,
+   "text": "Laparoscopic cautery device",
+   "score": 0.1181
+  },
+  {
+   "line": 39,
+   "text": "Other instruments:",
+   "score": 0.0391
+  },
+  {
+   "line": 40,
+   "text": "Sterile specimen bag",
+   "score": 0.0176
+  },
+  {
+   "line": 41,
+   "text": "Suction device",
+   "score": 0.3455
+  },
+  {
+   "line": 45,
+   "text": "The gallbladder was found to be inflamed and distended.",
+   "score": 0.0489
+  },
+  {
+   "line": 46,
+   "text": "The cystic artery and cystic duct were clearly visible and ligated without any difficulty.",
+   "score": 0.0038
+  },
+  {
+   "line": 47,
+   "text": "No significant adhesions were noted, and the gallbladder was easily dissected from the surrounding structures.",
+   "score": 0.0283
+  },
+  {
+   "line": 48,
+   "text": "The gallbladder was removed without any complications.",
+   "score": 0.019
+  },
+  {
+   "line": 52,
+   "text": "Estimated blood loss: 50 mL",
+   "score": 0.0076
+  },
+  {
+   "line": 56,
+   "text": "None observed",
+   "score": 0.0319
+  },
+  {
+   "line": 60,
+   "text": "The gallbladder was successfully removed and packaged in a sterile specimen bag.",
+   "score": 0.0888
+  },
+  {
+   "line": 60,
+   "text": "The specimen was grossly inflamed and distended, consistent with cholecystitis.",
+   "score": 0.0087
+  },
+  {
+   "line": 60,
+   "text": "The cystic artery and cystic duct were ligated and cut at the base of the gallbladder.",
+   "score": 0.0219
+  },
+  {
+   "line": 60,
+   "text": "The gallbladder was free of any stones or other abnormalities.",
+   "score": 0.0075
+  }
+ ],
+ "seconds": 0.62
+}

@@ -1,0 +1,93 @@
+{
+ "note_file": "B/S0/video55.json",
+ "input_hash": "f99964bf98869e02",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The patient is positioned and prepared for laparoscopic surgery."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon identifies the gallbladder and the cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct and artery are clipped and divided."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is completely freed from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a sterile specimen bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The abdominal cavity is reinspected for any potential complications."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgeon ensured that all bleeding points were controlled and ligated."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "The surgeon ensured that all bleeding points were controlled and ligated."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic stapler",
+    "name": "clipper"
+   },
+   {
+    "said": "clips",
+    "name": "clipper"
+   },
+   {
+    "said": "suture material",
+    "name": "other"
+   },
+   {
+    "said": "sterile specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": {
+    "quote": "approximately 50 mL"
+   },
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The patient is positioned and prepared for laparoscopic surgery.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon identifies the gallbladder and the cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery are clipped and divided.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is completely freed from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The abdominal cavity is reinspected for any potential complications.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The surgeon ensured that all bleeding points were controlled and ligated.\"}\n  ],\n  \"cleaning\": {\"claim\": \"done\", \"quote\": \"The surgeon ensured that all bleeding points were controlled and ligated.\"},\n  \"tools\": [\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic stapler\", \"name\": \"clipper\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"suture material\", \"name\": \"other\"},\n    {\"said\": \"sterile specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": {\"quote\": \"approximately 50 mL\"},\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1005,
+   "generation_tokens": 428,
+   "seconds": 16.68,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

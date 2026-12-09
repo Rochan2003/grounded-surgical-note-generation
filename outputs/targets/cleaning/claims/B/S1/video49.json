@@ -1,0 +1,111 @@
+{
+ "note_file": "B/S1/video49.json",
+ "input_hash": "2e79d201bbedc104",
+ "extractor_version": "x2-cleaning",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is identified and dissected."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "A trocar is used to access the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder was dissected and removed without any visible complications."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder was placed in a specimen bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder was retracted using a trocar."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "no significant bleeding was observed during the procedure."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was successfully removed laparoscopically."
+   }
+  ],
+  "cleaning": {
+   "claim": "done",
+   "quote": "no significant bleeding was observed during the procedure."
+  },
+  "tools": [
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "Versaseal device",
+    "name": "other"
+   },
+   {
+    "said": "Irrigator",
+    "name": "irrigator"
+   },
+   {
+    "said": "Trocar",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": {
+    "quote": "minimal"
+   },
+   "insufflation_pressure": {
+    "quote": "not visible"
+   },
+   "patient_position": {
+    "quote": "not visible"
+   },
+   "trocar_sites": {
+    "quote": "not visible"
+   },
+   "anesthesia": {
+    "quote": "not visible"
+   },
+   "pathology": {
+    "quote": "free of any visible pathology"
+   }
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is identified and dissected.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is retracted.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"A trocar is used to access the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder was dissected and removed without any visible complications.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder was placed in a specimen bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder was retracted using a trocar.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"no significant bleeding was observed during the procedure.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was successfully removed laparoscopically.\"}\n  ],\n  \"cleaning\": {\"claim\": \"done\", \"quote\": \"no significant bleeding was observed during the procedure.\"},\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Grasper\", \"name\": \"grasper\"},\n    {\"said\": \"Versaseal device\", \"name\": \"other\"},\n    {\"said\": \"Irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"Trocar\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": {\"quote\": \"minimal\"},\n    \"insufflation_pressure\": {\"quote\": \"not visible\"},\n    \"patient_position\": {\"quote\": \"not visible\"},\n    \"trocar_sites\": {\"quote\": \"not visible\"},\n    \"anesthesia\": {\"quote\": \"not visible\"},\n    \"pathology\": {\"quote\": \"free of any visible pathology\"}\n  }\n}",
+   "prompt_tokens": 700,
+   "generation_tokens": 462,
+   "seconds": 17.43,
+   "peak_memory_gb": 5.32,
+   "hit_cap": false
+  }
+ ]
+}

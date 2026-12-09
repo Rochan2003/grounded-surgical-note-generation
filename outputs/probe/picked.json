@@ -1,0 +1,93 @@
+{
+ "position_only": {
+  "cubic": {
+   "auc": 0.9655513684290663,
+   "auc_near": 0.7746031746031746,
+   "auc_uniform": 0.7274444444444444
+  },
+  "one_hot": {
+   "auc": 0.9914734878763656,
+   "auc_near": 0.9407407407407409,
+   "auc_uniform": 0.6821111111111112
+  }
+ },
+ "frame": {
+  "layer": 19,
+  "C": 0.01,
+  "val_auc": 0.9974649927571222,
+  "test_auc": 0.9932244680446118,
+  "test_bal_acc": 0.9550645198127212,
+  "test_auc_ci": [
+   0.98625830996794,
+   0.9980706899212841
+  ],
+  "steps": {
+   "clipping_steps_found": 15,
+   "clipping_steps": 15,
+   "other_steps_flagged": 0,
+   "other_steps": 90
+  }
+ },
+ "image_mean": {
+  "layer": 5,
+  "C": 0.01,
+  "val_auc": 1.0,
+  "test_auc": 0.9244444444444444,
+  "test_bal_acc": 0.8666666666666667,
+  "test_auc_ci": [
+   0.8533333333333334,
+   1.0
+  ]
+ },
+ "last": {
+  "layer": 1,
+  "C": 0.0001,
+  "val_auc": 1.0,
+  "test_auc": 1.0,
+  "test_bal_acc": 1.0,
+  "test_auc_ci": [
+   1.0,
+   1.0
+  ]
+ },
+ "image_mean_swap": {
+  "layer": 19,
+  "C": 0.01,
+  "val_auc": 0.828125,
+  "test_auc": 0.6577777777777778,
+  "test_bal_acc": 0.6666666666666666,
+  "test_auc_ci": [
+   0.56,
+   0.7911111111111111
+  ]
+ },
+ "last_swap": {
+  "layer": 18,
+  "C": 0.001,
+  "val_auc": 0.640625,
+  "test_auc": 0.5644444444444444,
+  "test_bal_acc": 0.5333333333333333,
+  "test_auc_ci": [
+   0.5111111111111111,
+   0.6622222222222222
+  ]
+ },
+ "frame_layer0": {
+  "layer": 0,
+  "C": 0.001,
+  "val_auc": 0.9577498792853694,
+  "test_auc": 0.9137832591070001,
+  "test_bal_acc": 0.8353888317917095,
+  "test_auc_ci": [
+   0.861926882287074,
+   0.9599642075481393
+  ],
+  "steps": {
+   "clipping_steps_found": 12,
+   "clipping_steps": 15,
+   "other_steps_flagged": 2,
+   "other_steps": 90
+  }
+ },
+ "same_frame_states_C_A_and_D_B": true
+}

@@ -3,6 +3,7 @@ Saved to outputs/figures
 
 python scripts/report_figures.py
 """
+import json
 import sys
 from pathlib import Path
 
@@ -290,6 +291,56 @@ def fig_budget(df, out):
     save(fig, out, "report_budget")
 
 
+def fig_probe(root, out):
+    """X2 probe figure: (a) frame probe AUC by layer, (b) last-token probes"""
+    d = root / "probe"
+    if not (d / "picked.json").exists():
+        print("  report_probe: waiting for the X2 probe")
+        return
+    layers = pd.read_csv(d / "layers.csv")
+    picked = json.loads((d / "picked.json").read_text())
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(WIDTH, 2.1), sharey=True)
+    fig.subplots_adjust(left=0.08, right=0.99, top=0.87, bottom=0.21, wspace=0.08)
+    frame = layers[layers.probe == "frame"]
+    pos = picked["position_only"]
+    pos_main, pos_uniform = max(p["auc"] for p in pos.values()), max(p["auc_uniform"] for p in pos.values())
+    # put the legends where there are no lines
+    panels = [
+        (ax1, "a  Is this frame from the clipping step?",
+         [(frame.test_auc, "main sample", 0), (frame.test_auc_uniform, "32 evenly spaced frames", 1)],
+         [(pos_main, 0), (pos_uniform, 1)], 0.42),
+        (ax2, "b  Does the video show clipping?",
+         [(layers[layers.probe == "last"].test_auc, "last token, A vs B", 2),
+          (layers[layers.probe == "last_swap"].test_auc, "last token, A vs A swapped", 3),
+          (layers[layers.probe == "image_mean_swap"].test_auc, "image tokens, A vs A swapped", 4)], [], 0.92),
+    ]
+    for ax, title, series, baselines, legend_top in panels:
+        ax.set_ylim(0.38, 1.03)
+        ax.set_yticks([0.5, 0.75, 1.0], ["0.50", "0.75", "1.00"])
+        for y in (0.75, 1.0):
+            ax.axhline(y, color=P.GRID, lw=0.6, zorder=0)
+        ax.axhline(0.5, color=P.INK_2, lw=0.6, ls=(0, (2, 2)), zorder=0)
+        ax.tick_params(length=0, pad=3)
+        for values, label, k in series:
+            if values.notna().any():
+                ax.plot(range(len(values)), values.values, color=P.CATEGORICAL[k], lw=1.4, zorder=2, label=label)
+        for y, k in baselines:
+            ax.axhline(y, color=P.CATEGORICAL[k], lw=0.9, ls=(0, (4, 2)), alpha=0.8, zorder=1)
+        n = int(layers.layer.max())
+        ax.set_xticks(range(0, n + 1, 7))
+        ax.set_xlim(-0.5, n + 0.5)
+        ax.set_xlabel("Layer (0 = the vision encoder's output)", color=P.INK_2)
+        ax.set_title(title, fontsize=7.5, fontweight="bold", color=P.INK, loc="left")
+        ax.legend(loc="upper right", bbox_to_anchor=(1, legend_top), frameon=False, fontsize=6.5, handlelength=1.4,
+                  borderaxespad=0.2)
+        for side in ("left", "bottom"):
+            ax.spines[side].set_visible(False)
+    ax1.set_ylabel("AUC on the test videos", color=P.INK_2)
+    for y in (pos_main, pos_uniform):
+        ax1.text(n, y - 0.035, "position only", fontsize=6.5, color=P.INK_2, ha="right")
+    save(fig, out, "report_probe")
+
+
 def table_vs_s0(root, out):
     """LaTeX rows for the safeguard vs S0 table (fixed / broken notes, starred if Holm p < 0.05)"""
     cols = [("test", "B"), ("test", "C"), ("test", "D"), ("all30", "B"), ("all30", "D")]
@@ -336,6 +387,7 @@ def main():
     fig_targets(cfg, out)
     fig_addback(df, out, rng)
     fig_budget(df, out)
+    fig_probe(root, out)
 
 
 if __name__ == "__main__":

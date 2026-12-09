@@ -16,6 +16,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from surgnotes.config import load_config, target_outputs
 from surgnotes.labels import TARGETS
+from surgnotes.setups import ADD_BACK
 
 N_BOOT = 10000
 
@@ -120,6 +121,8 @@ def main():
     df = pd.read_csv(tout / "scores" / "scores.csv")
     df = df[~df.setup.str.contains("-")]                 # uniform controls are reported separately
     df["error"] = df[f"{pre}_outcome"] == "error"
+    addback = df[df.setup.isin(ADD_BACK)]
+    df = df[~df.setup.isin(ADD_BACK)]
     out_dir = tout / "stats"
     out_dir.mkdir(parents=True, exist_ok=True)
     rng = np.random.default_rng(cfg["seed"])
@@ -144,6 +147,13 @@ def main():
         print(f"\nAll 30 videos (B and D cells run on both sets), {len(vs30)} tests:")
         print(vs30[["setup", "safeguard", "n", "error_a", "error_b", "change", "change_lo", "change_hi",
                     "fixed", "broke", "p", "p_holm"]].round(3).to_string(index=False))
+    # X1 add-back last so the main tables keep the same bootstrap draws
+    if not addback.empty:
+        cells_ab, vs_ab, _, _ = analyse(addback[addback.split == "test"], "addback", out_dir, rng)
+        print(f"\nAdd-back setups (X1), {len(vs_ab)} tests (Holm over these only):")
+        print(cells_ab.round(3).to_string(index=False))
+        print(vs_ab[["setup", "safeguard", "n", "error_a", "error_b", "fixed", "broke", "p", "p_holm"]]
+              .round(3).to_string(index=False))
 
     print(f"\nTables: {out_dir}")
 

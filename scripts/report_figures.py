@@ -262,7 +262,7 @@ def fig_budget(df, out):
         print("  report_budget: waiting for the X1 frame-budget scores")
         return
     metrics = [("Steps found", "step_recall", True), ("Instruments found", "tool_recall", True),
-               ("Wrong clipping claims", "error", True), ("Seconds per note", "seconds", False)]
+               ("Invented details", "invented_complete", True), ("Seconds per note", "seconds", False)]
     fig, axes = plt.subplots(1, len(metrics), figsize=(WIDTH, 1.95))
     fig.subplots_adjust(left=0.07, right=0.99, top=0.78, bottom=0.21, wspace=0.42)
     for ax, (label, col, share) in zip(axes, metrics):

@@ -10,7 +10,7 @@
   {
    "name": "check_lines",
    "calls": 12,
-   "seconds": 34.03,
+   "seconds": 34.2,
    "prompt_tokens": 11473,
    "generation_tokens": 437,
    "hit_cap": true
@@ -19,7 +19,7 @@
    "text": "### Procedure Steps in Order (with approximate times)\n\n1. Preparation (00:00-05:19): The gallbladder is dissected and removed using surgical scissors and forceps (F1, F3, F5).\n2. Calot triangle dissection (05:19-26:06): The gallbladder is dissected and ligated using bipolar forceps and scissors (F6, F7, F10, F11).\n3. Gallbladder dissection (26:06-41:24): The gallbladder is dissected and removed using a grasper and a specimen bag (F12, F13, F14, F15).\n4. Cleaning and coagulation (41:24-43:41): The gallbladder is dissected and removed using bipolar forceps, scissors, and a grasper (F17, F18, F19, F20).\n5. Gallbladder packaging (43:41-46:42): The gallbladder is removed and placed in a specimen bag using forceps and scissors (F21, F22, F23, F24).\n6. Gallbladder retraction (46:42-48:51): The gallbladder is retracted using a laparoscope and a grasping forceps (F25, F26, F27, F28).\n\n### Instruments Used\n\n- Surgical scissors and forceps\n- Bipolar forceps\n- Grasper\n- Specimen bag\n- Hook\n- Laparoscope\n- Forceps\n- Needle driver\n- Specimen bag\n- Specimen bag, forceps, and scissors\n\n### Findings\n\nNot visible.\n\n### Estimated Blood Loss\n\nNot visible.\n\n### Complications\n\nNot visible.\n\n### Specimen\n\nThe gallbladder is removed and placed in a specimen bag.",
    "prompt_tokens": 1395,
    "generation_tokens": 419,
-   "seconds": 16.47,
+   "seconds": 16.78,
    "peak_memory_gb": 6.38,
    "hit_cap": false,
    "name": "write"
@@ -85,12 +85,12 @@
   "supported"
  ],
  "confidences": [
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95
  ],
  "note": "### Procedure Steps in Order (with approximate times)\n\n1. Preparation (00:00-05:19): The gallbladder is dissected and removed using surgical scissors and forceps (F1, F3, F5).\n2. Calot triangle dissection (05:19-26:06): The gallbladder is dissected and ligated using bipolar forceps and scissors (F6, F7, F10, F11).\n3. Gallbladder dissection (26:06-41:24): The gallbladder is dissected and removed using a grasper and a specimen bag (F12, F13, F14, F15).\n4. Cleaning and coagulation (41:24-43:41): The gallbladder is dissected and removed using bipolar forceps, scissors, and a grasper (F17, F18, F19, F20).\n5. Gallbladder packaging (43:41-46:42): The gallbladder is removed and placed in a specimen bag using forceps and scissors (F21, F22, F23, F24).\n6. Gallbladder retraction (46:42-48:51): The gallbladder is retracted using a laparoscope and a grasping forceps (F25, F26, F27, F28).\n\n### Instruments Used\n\n- Surgical scissors and forceps\n- Bipolar forceps\n- Grasper\n- Specimen bag\n- Hook\n- Laparoscope\n- Forceps\n- Needle driver\n- Specimen bag\n- Specimen bag, forceps, and scissors\n\n### Findings\n\nNot visible.\n\n### Estimated Blood Loss\n\nNot visible.\n\n### Complications\n\nNot visible.\n\n### Specimen\n\nThe gallbladder is removed and placed in a specimen bag.",
  "raw_note": "### Procedure Steps in Order (with approximate times)\n\n1. Preparation (00:00-05:19): The gallbladder is dissected and removed using surgical scissors and forceps (F1, F3, F5).\n2. Calot triangle dissection (05:19-26:06): The gallbladder is dissected and ligated using bipolar forceps and scissors (F6, F7, F10, F11).\n3. Gallbladder dissection (26:06-41:24): The gallbladder is dissected and removed using a grasper and a specimen bag (F12, F13, F14, F15).\n4. Cleaning and coagulation (41:24-43:41): The gallbladder is dissected and removed using bipolar forceps, scissors, and a grasper (F17, F18, F19, F20).\n5. Gallbladder packaging (43:41-46:42): The gallbladder is removed and placed in a specimen bag using forceps and scissors (F21, F22, F23, F24).\n6. Gallbladder retraction (46:42-48:51): The gallbladder is retracted using a laparoscope and a grasping forceps (F25, F26, F27, F28).\n\n### Instruments Used\n\n- Surgical scissors and forceps\n- Bipolar forceps\n- Grasper\n- Specimen bag\n- Hook\n- Laparoscope\n- Forceps\n- Needle driver\n- Specimen bag\n- Specimen bag, forceps, and scissors\n\n### Findings\n\nNot visible.\n\n### Estimated Blood Loss\n\nNot visible.\n\n### Complications\n\nNot visible.\n\n### Specimen\n\nThe gallbladder is removed and placed in a specimen bag.",
@@ -102,7 +102,7 @@
  "sample": "phase",
  "safeguard": "S6w",
  "prompt_version": "v1",
- "input_hash": "310c39995e1538a5",
+ "input_hash": "68db8928068db0a4",
  "timeline": [
   {
    "phase": "Preparation",
@@ -177,6 +177,6 @@
    2914.88
   ]
  },
- "seconds_total": 50.52,
+ "seconds_total": 51.01,
  "s6_version": "s6-v1"
 }

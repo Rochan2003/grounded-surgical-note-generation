@@ -4,241 +4,81 @@
  "checker": "hhem",
  "version": "c-v1",
  "model": "vectara/hallucination_evaluation_model",
- "input_hash": "333173f13c9ae75f",
- "premise": "00:00-00:56  Preparation\n00:56-01:18  Gallbladder packaging\n01:18-02:18  Preparation\n02:18-07:01  Calot triangle dissection\n07:01-07:23  Preparation\n07:23-11:36  Calot triangle dissection\n11:36-11:56  Clipping and cutting\n11:56-13:44  Calot triangle dissection\n13:44-13:59  Clipping and cutting\n13:59-18:01  Calot triangle dissection\n18:01-22:10  Clipping and cutting\n22:10-36:36  Gallbladder dissection\n36:36-37:01  Gallbladder packaging\n37:01-39:34  Cleaning and coagulation\n39:34-41:16  Gallbladder packaging\n41:16-42:53  Gallbladder retraction\n42:53-43:52  Gallbladder packaging",
+ "input_hash": "2f6a8b86c20d1872",
+ "premise": "00:00-02:06  Preparation\n02:06-11:30  Calot triangle dissection\n11:30-12:51  Clipping and cutting\n12:51-13:24  Calot triangle dissection\n13:24-14:19  Clipping and cutting\n14:19-14:55  Calot triangle dissection\n14:55-17:08  Gallbladder dissection\n17:08-18:05  Calot triangle dissection\n18:05-21:22  Clipping and cutting\n21:22-36:32  Gallbladder dissection\n36:32-37:32  Gallbladder packaging\n37:32-39:31  Cleaning and coagulation\n39:31-40:59  Gallbladder packaging\n40:59-43:52  Gallbladder retraction",
  "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
  "threshold": 0.5,
  "units": [
   {
-   "line": 2,
-   "text": "Preparation (00:00-00:56)",
-   "score": 0.9659
-  },
-  {
-   "line": 2,
-   "text": "Sponge and forceps are visible, likely handling the gallbladder.",
-   "score": 0.0512
-  },
-  {
-   "line": 3,
-   "text": "Preparation (01:18-02:18)",
-   "score": 0.9552
-  },
-  {
-   "line": 3,
-   "text": "Bipolar, scissors, and grasper are visible, dissecting and removing the gallbladder.",
-   "score": 0.127
+   "line": 1,
+   "text": "00:00-02:06 Preparation",
+   "score": 0.8719
   },
   {
    "line": 4,
-   "text": "Calot triangle dissection (02:18-07:01)",
-   "score": 0.909
-  },
-  {
-   "line": 4,
-   "text": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder.",
-   "score": 0.0341
-  },
-  {
-   "line": 5,
-   "text": "Calot triangle dissection (07:01-07:23)",
-   "score": 0.9335
-  },
-  {
-   "line": 5,
-   "text": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder.",
-   "score": 0.0341
-  },
-  {
-   "line": 6,
-   "text": "Calot triangle dissection (07:23-11:36)",
-   "score": 0.9446
-  },
-  {
-   "line": 6,
-   "text": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder.",
-   "score": 0.0341
+   "text": "02:06-11:30 Calot triangle dissection",
+   "score": 0.9195
   },
   {
    "line": 7,
-   "text": "Clipping and cutting (11:36-11:56)",
+   "text": "11:30-12:51 Clipping and cutting",
+   "score": 0.9562
+  },
+  {
+   "line": 8,
+   "text": "12:51-13:24 Calot triangle dissection",
+   "score": 0.9474
+  },
+  {
+   "line": 9,
+   "text": "13:24-14:19 Clipping and cutting",
    "score": 0.9645
   },
   {
-   "line": 7,
-   "text": "Clipping and cutting are performed.",
-   "score": 0.9573
-  },
-  {
-   "line": 8,
-   "text": "Calot triangle dissection (11:56-13:44)",
-   "score": 0.9304
-  },
-  {
-   "line": 8,
-   "text": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder.",
-   "score": 0.0341
-  },
-  {
-   "line": 9,
-   "text": "Clipping and cutting (13:44-13:59)",
-   "score": 0.9635
-  },
-  {
-   "line": 9,
-   "text": "Clipping and cutting are performed.",
-   "score": 0.9573
-  },
-  {
    "line": 10,
-   "text": "Calot triangle dissection (13:59-18:01)",
-   "score": 0.9251
-  },
-  {
-   "line": 10,
-   "text": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder.",
-   "score": 0.0341
+   "text": "14:19-14:55 Calot triangle dissection",
+   "score": 0.9615
   },
   {
    "line": 11,
-   "text": "Clipping and cutting (18:01-22:10)",
-   "score": 0.9751
-  },
-  {
-   "line": 11,
-   "text": "Clipping and cutting are performed.",
-   "score": 0.9573
+   "text": "14:55-17:08 Gallbladder dissection",
+   "score": 0.9673
   },
   {
    "line": 12,
-   "text": "Gallbladder dissection (22:10-36:36)",
-   "score": 0.937
-  },
-  {
-   "line": 12,
-   "text": "Endoscopic instrument, possibly a grasping forceps, manipulating the gallbladder.",
-   "score": 0.0639
-  },
-  {
-   "line": 13,
-   "text": "Gallbladder packaging (36:36-37:01)",
-   "score": 0.9444
-  },
-  {
-   "line": 13,
-   "text": "Gallbladder is packaged.",
-   "score": 0.9848
-  },
-  {
-   "line": 14,
-   "text": "Cleaning and coagulation (37:01-39:34)",
-   "score": 0.9264
-  },
-  {
-   "line": 14,
-   "text": "Cleaning and coagulation are performed.",
-   "score": 0.9007
+   "text": "17:08-18:05 Calot triangle dissection",
+   "score": 0.9611
   },
   {
    "line": 15,
-   "text": "Gallbladder packaging (39:34-41:16)",
-   "score": 0.9115
-  },
-  {
-   "line": 15,
-   "text": "Gallbladder is packaged.",
-   "score": 0.9848
+   "text": "18:05-21:22 Clipping and cutting",
+   "score": 0.9584
   },
   {
    "line": 16,
-   "text": "Gallbladder retraction (41:16-42:53)",
-   "score": 0.9193
+   "text": "21:22-36:32 Gallbladder dissection",
+   "score": 0.9177
   },
   {
-   "line": 16,
-   "text": "Gallbladder is retracted.",
-   "score": 0.9243
-  },
-  {
-   "line": 17,
-   "text": "Gallbladder packaging (42:53-43:52)",
-   "score": 0.9134
-  },
-  {
-   "line": 17,
-   "text": "Gallbladder is packaged.",
-   "score": 0.9848
-  },
-  {
-   "line": 21,
-   "text": "Bipolar forceps",
-   "score": 0.0111
+   "line": 19,
+   "text": "36:32-37:32 Gallbladder packaging",
+   "score": 0.9094
   },
   {
    "line": 22,
-   "text": "Scissors",
-   "score": 0.1102
-  },
-  {
-   "line": 23,
-   "text": "Grasper",
-   "score": 0.2171
-  },
-  {
-   "line": 24,
-   "text": "Hook",
-   "score": 0.0635
+   "text": "37:32-39:31 Cleaning and coagulation",
+   "score": 0.881
   },
   {
    "line": 25,
-   "text": "Laparoscopic forceps",
-   "score": 0.0068
+   "text": "39:31-40:59 Gallbladder packaging",
+   "score": 0.8266
   },
   {
-   "line": 26,
-   "text": "Specimen bag",
-   "score": 0.0148
-  },
-  {
-   "line": 30,
-   "text": "The gallbladder is being dissected and removed.",
-   "score": 0.7538
-  },
-  {
-   "line": 31,
-   "text": "The gallbladder is being dissected from the liver.",
-   "score": 0.01
-  },
-  {
-   "line": 32,
-   "text": "The gallbladder is being retracted and packaged.",
-   "score": 0.8949
-  },
-  {
-   "line": 33,
-   "text": "The gallbladder is being coagulated and cleaned.",
-   "score": 0.8137
-  },
-  {
-   "line": 37,
-   "text": "Not visible",
-   "score": 0.0177
-  },
-  {
-   "line": 41,
-   "text": "Not visible",
-   "score": 0.0177
-  },
-  {
-   "line": 45,
-   "text": "Gallbladder",
-   "score": 0.8004
-  },
-  {
-   "line": 46,
-   "text": "Not visible",
-   "score": 0.0177
+   "line": 28,
+   "text": "40:59-43:52 Gallbladder retraction",
+   "score": 0.9221
   }
  ],
- "seconds": 1.87
+ "seconds": 0.39
 }

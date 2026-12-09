@@ -1,68 +1,40 @@
 {
  "note_file": "E/S6h/video41.json",
- "input_hash": "cd74e7088cd4c83d",
+ "input_hash": "d8c63ffc4765ca69",
  "extractor_version": "x2",
  "claims": {
   "steps": [
    {
     "step": "Preparation",
-    "quote": "Preparation (00:00-00:58)"
-   },
-   {
-    "step": "Gallbladder packaging",
-    "quote": "Tissue being dissected and removed."
+    "quote": "Clipping and Cutting (23:26 - 25:07)"
    },
    {
     "step": "Calot triangle dissection",
-    "quote": ""
-   },
-   {
-    "step": "Preparation",
-    "quote": "Preparation (03:21-04:26)"
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": ""
+    "quote": "Calot Triangle Dissection (25:07 - 26:04)"
    },
    {
     "step": "Clipping and cutting",
-    "quote": ""
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": "Tissue being dissected and removed."
-   },
-   {
-    "step": "Clipping and cutting",
-    "quote": ""
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": ""
+    "quote": "Clipping and Cutting (26:04 - 27:26)"
    },
    {
     "step": "Gallbladder dissection",
-    "quote": ""
+    "quote": "Gallbladder Dissection (27:26 - 44:22)"
    },
    {
     "step": "Cleaning and coagulation",
-    "quote": "Tissue being dissected and removed."
-   },
-   {
-    "step": "Cleaning and coagulation",
-    "quote": "The clip applier is being used on the gallbladder."
-   },
-   {
-    "step": "Gallbladder packaging",
-    "quote": "The tissue being handled appears to be the gallbladder. Removing gallbladder. Removing gallbladder. Removing gallbladder."
+    "quote": "Cleaning and Coagulation (44:22 - 46:28)"
    },
    {
     "step": "Gallbladder retraction",
-    "quote": ""
+    "quote": "Gallbladder Retraction (46:28 - 47:02)"
    },
    {
-    "step": "Preparation",
-    "quote": "Preparation (50:03-50:26)"
+    "step": "Gallbladder packaging",
+    "quote": "Gallbladder Packaging (47:02 - 49:13)"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Gallbladder Retraction (49:13 - 51:43)"
    }
   ],
   "clipping": {
@@ -71,8 +43,32 @@
   },
   "tools": [
    {
-    "said": "clip applier",
+    "said": "bipolar",
+    "name": "bipolar"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "clipper",
     "name": "clipper"
+   },
+   {
+    "said": "irrigator",
+    "name": "irrigator"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
    }
   ],
   "unobservable": {
@@ -88,11 +84,11 @@
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (00:00-00:58)\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Tissue being dissected and removed.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"\"},\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (03:21-04:26)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Tissue being dissected and removed.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Tissue being dissected and removed.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The clip applier is being used on the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The tissue being handled appears to be the gallbladder. Removing gallbladder. Removing gallbladder. Removing gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"\"},\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (50:03-50:26)\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"silent\",\n    \"quote\": \"\"\n  },\n  \"tools\": [\n    {\"said\": \"clip applier\", \"name\": \"clipper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
-   "prompt_tokens": 672,
-   "generation_tokens": 432,
-   "seconds": 17.54,
-   "peak_memory_gb": 5.16,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Clipping and Cutting (23:26 - 25:07)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot Triangle Dissection (25:07 - 26:04)\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Clipping and Cutting (26:04 - 27:26)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Gallbladder Dissection (27:26 - 44:22)\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Cleaning and Coagulation (44:22 - 46:28)\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Gallbladder Retraction (46:28 - 47:02)\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Gallbladder Packaging (47:02 - 49:13)\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Gallbladder Retraction (49:13 - 51:43)\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"bipolar\", \"name\": \"bipolar\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clipper\", \"name\": \"clipper\"},\n    {\"said\": \"irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 519,
+   "generation_tokens": 447,
+   "seconds": 16.3,
+   "peak_memory_gb": 5.06,
    "hit_cap": false
   }
  ]

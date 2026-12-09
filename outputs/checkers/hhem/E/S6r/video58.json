@@ -4,21 +4,256 @@
  "checker": "hhem",
  "version": "c-v1",
  "model": "vectara/hallucination_evaluation_model",
- "input_hash": "2fbb6b74aaee5509",
- "premise": "00:00-01:18  Preparation\n01:18-03:00  Calot triangle dissection\n03:00-03:44  Preparation\n03:44-05:17  Calot triangle dissection\n05:17-06:05  Preparation\n06:05-06:20  Calot triangle dissection\n06:20-08:09  Preparation\n08:09-08:46  Gallbladder packaging\n08:46-09:27  Calot triangle dissection\n09:27-09:56  Preparation\n09:56-24:57  Calot triangle dissection\n24:57-25:28  Gallbladder dissection\n25:28-27:00  Calot triangle dissection\n27:00-27:57  Gallbladder dissection\n27:57-29:49  Calot triangle dissection\n29:49-30:15  Gallbladder dissection\n30:15-32:37  Calot triangle dissection\n32:37-32:54  Gallbladder dissection\n32:54-34:48  Calot triangle dissection\n34:48-35:04  Cleaning and coagulation\n35:04-35:54  Calot triangle dissection\n35:54-41:34  Gallbladder dissection\n41:34-42:17  Calot triangle dissection\n42:17-42:45  Clipping and cutting\n42:45-43:22  Cleaning and coagulation\n43:22-43:48  Clipping and cutting\n43:48-44:56  Gallbladder dissection\n44:56-46:17  Calot triangle dissection\n46:17-47:10  Gallbladder dissection\n47:10-48:09  Calot triangle dissection\n48:09-48:24  Clipping and cutting\n48:24-57:32  Calot triangle dissection\n57:32-60:38  Clipping and cutting\n60:38-61:28  Gallbladder dissection\n61:28-61:45  Clipping and cutting\n61:45-63:15  Gallbladder dissection\n63:15-63:52  Clipping and cutting\n63:52-64:21  Calot triangle dissection\n64:21-64:44  Clipping and cutting\n64:44-65:37  Calot triangle dissection\n65:37-68:52  Clipping and cutting\n68:52-69:09  Gallbladder dissection\n69:09-69:55  Cleaning and coagulation\n69:55-76:23  Gallbladder dissection\n76:23-76:50  Calot triangle dissection\n76:50-85:17  Gallbladder dissection\n85:17-85:42  Gallbladder packaging\n85:42-90:45  Gallbladder dissection\n90:45-91:00  Preparation\n91:00-91:54  Gallbladder packaging\n91:54-92:39  Preparation\n92:39-93:37  Cleaning and coagulation\n93:37-93:55  Preparation\n93:55-94:17  Cleaning and coagulation\n94:17-95:20  Gallbladder packaging\n95:20-95:42  Gallbladder dissection\n95:42-96:10  Preparation\n96:10-96:32  Gallbladder packaging\n96:32-96:49  Preparation\n96:49-97:13  Gallbladder retraction\n97:13-98:03  Gallbladder packaging\n98:03-98:21  Gallbladder retraction\n98:21-99:25  Gallbladder packaging\n99:25-99:53  Gallbladder retraction",
+ "input_hash": "dc0efb4f3754342c",
+ "premise": "00:00-05:33  Calot triangle dissection\n05:33-06:13  Clipping and cutting\n06:13-27:24  Calot triangle dissection\n27:24-32:10  Gallbladder dissection\n32:10-34:46  Calot triangle dissection\n34:46-49:02  Gallbladder dissection\n49:02-49:40  Clipping and cutting\n49:40-55:11  Gallbladder dissection\n55:11-55:41  Clipping and cutting\n55:41-57:09  Calot triangle dissection\n57:09-59:18  Clipping and cutting\n59:18-66:18  Gallbladder dissection\n66:18-68:38  Clipping and cutting\n68:38-90:41  Gallbladder dissection\n90:41-92:08  Gallbladder packaging\n92:08-95:46  Cleaning and coagulation\n95:46-98:46  Gallbladder retraction\n98:46-99:23  Cleaning and coagulation\n99:23-99:53  Gallbladder retraction",
  "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
  "threshold": 0.5,
  "units": [
   {
-   "line": 2,
-   "text": "Preparation (00:00-01:18)",
-   "score": 0.9779
+   "line": 0,
+   "text": "Calot Triangle Dissection (00:00-05:33)",
+   "score": 0.9522
+  },
+  {
+   "line": 0,
+   "text": "Surgical scissors and forceps are used to dissect and remove the gallbladder.",
+   "score": 0.0458
+  },
+  {
+   "line": 1,
+   "text": "Clipping and Cutting (05:33-06:13)",
+   "score": 0.9604
+  },
+  {
+   "line": 1,
+   "text": "The image shows a laparoscopic cholecystectomy.",
+   "score": 0.0084
+  },
+  {
+   "line": 1,
+   "text": "The instruments visible are a grasper and a hook.",
+   "score": 0.0105
+  },
+  {
+   "line": 1,
+   "text": "The tissue being dissected is the gallbladder.",
+   "score": 0.7622
   },
   {
    "line": 2,
-   "text": "Surgical scissors and forceps are used to dissect and remove the gallbladder.",
-   "score": 0.033
+   "text": "Calot Triangle Dissection (06:13-27:24)",
+   "score": 0.9443
+  },
+  {
+   "line": 2,
+   "text": "The image shows a laparoscopic cholecystectomy.",
+   "score": 0.0084
+  },
+  {
+   "line": 2,
+   "text": "The instrument appears to be a trocar, and it is being used to access the gallbladder.",
+   "score": 0.0586
+  },
+  {
+   "line": 3,
+   "text": "Calot Triangle Dissection (32:10-34:46)",
+   "score": 0.9634
+  },
+  {
+   "line": 3,
+   "text": "The image shows a laparoscopic cholecystectomy.",
+   "score": 0.0084
+  },
+  {
+   "line": 3,
+   "text": "The instrument appears to be a laparoscopic forceps, and it is being used to grasp the gallbladder.",
+   "score": 0.0589
+  },
+  {
+   "line": 4,
+   "text": "Gallbladder Dissection (34:46-49:02)",
+   "score": 0.9681
+  },
+  {
+   "line": 4,
+   "text": "Forceps and scissors are visible.",
+   "score": 0.2257
+  },
+  {
+   "line": 4,
+   "text": "They are being used to dissect and remove the gallbladder.",
+   "score": 0.6821
+  },
+  {
+   "line": 5,
+   "text": "Gallbladder Dissection (49:40-55:11)",
+   "score": 0.9678
+  },
+  {
+   "line": 5,
+   "text": "The image shows a laparoscopic cholecystectomy, where the gallbladder is being removed.",
+   "score": 0.0147
+  },
+  {
+   "line": 6,
+   "text": "Clipping and Cutting (57:09-59:18)",
+   "score": 0.9748
+  },
+  {
+   "line": 6,
+   "text": "The image shows a surgical site with visible tissue, but specific instruments and actions cannot be identified.",
+   "score": 0.0887
+  },
+  {
+   "line": 7,
+   "text": "Gallbladder Dissection (59:18-66:18)",
+   "score": 0.9437
+  },
+  {
+   "line": 7,
+   "text": "The image shows a laparoscopic cholecystectomy.",
+   "score": 0.0084
+  },
+  {
+   "line": 7,
+   "text": "The instrument appears to be a grasping forceps, and it is being used to grasp the gallbladder.",
+   "score": 0.1392
+  },
+  {
+   "line": 8,
+   "text": "Clipping and Cutting (66:18-68:38)",
+   "score": 0.9719
+  },
+  {
+   "line": 8,
+   "text": "Bipolar forceps, scissors, and specimen bag.",
+   "score": 0.0517
+  },
+  {
+   "line": 8,
+   "text": "Tissue being dissected and removed.",
+   "score": 0.8236
+  },
+  {
+   "line": 9,
+   "text": "Gallbladder Dissection (68:38-90:41)",
+   "score": 0.9556
+  },
+  {
+   "line": 9,
+   "text": "The image shows a laparoscopic cholecystectomy.",
+   "score": 0.0084
+  },
+  {
+   "line": 9,
+   "text": "The instrument appears to be a grasping forceps, and it is being used to grasp the gallbladder.",
+   "score": 0.1392
+  },
+  {
+   "line": 10,
+   "text": "Gallbladder Dissection (68:38-90:41)",
+   "score": 0.9556
+  },
+  {
+   "line": 10,
+   "text": "The image shows a laparoscopic cholecystectomy.",
+   "score": 0.0084
+  },
+  {
+   "line": 10,
+   "text": "The instruments visible are a grasper and a specimen bag.",
+   "score": 0.0412
+  },
+  {
+   "line": 10,
+   "text": "The tissue being handled is the gallbladder.",
+   "score": 0.6563
+  },
+  {
+   "line": 11,
+   "text": "Gallbladder Dissection (68:38-90:41)",
+   "score": 0.9556
+  },
+  {
+   "line": 11,
+   "text": "The image shows a laparoscopic cholecystectomy.",
+   "score": 0.0084
+  },
+  {
+   "line": 11,
+   "text": "The tissue being removed is the gallbladder.",
+   "score": 0.5416
+  },
+  {
+   "line": 12,
+   "text": "Gallbladder Dissection (68:38-90:41)",
+   "score": 0.9556
+  },
+  {
+   "line": 12,
+   "text": "The image shows a laparoscopic cholecystectomy.",
+   "score": 0.0084
+  },
+  {
+   "line": 12,
+   "text": "The instrument appears to be a suction device, and it is being used to aspirate or remove material from the gallbladder.",
+   "score": 0.1663
+  },
+  {
+   "line": 13,
+   "text": "Gallbladder Packaging (90:41-92:08)",
+   "score": 0.8646
+  },
+  {
+   "line": 13,
+   "text": "Irrigator, specimen bag, and forceps.",
+   "score": 0.0159
+  },
+  {
+   "line": 13,
+   "text": "The gallbladder is being removed.",
+   "score": 0.7769
+  },
+  {
+   "line": 14,
+   "text": "Cleaning and Coagulation (92:08-95:46)",
+   "score": 0.922
+  },
+  {
+   "line": 14,
+   "text": "Sponge and forceps are visible.",
+   "score": 0.0253
+  },
+  {
+   "line": 14,
+   "text": "They are being used to handle the gallbladder tissue.",
+   "score": 0.3504
+  },
+  {
+   "line": 15,
+   "text": "Gallbladder Retraction (95:46-98:46)",
+   "score": 0.9451
+  },
+  {
+   "line": 15,
+   "text": "Bipolar forceps, scissors, and grasper are visible.",
+   "score": 0.0446
+  },
+  {
+   "line": 15,
+   "text": "They are being used to dissect and remove the gallbladder.",
+   "score": 0.6821
+  },
+  {
+   "line": 16,
+   "text": "Gallbladder Retraction (99:23-99:53)",
+   "score": 0.9572
+  },
+  {
+   "line": 16,
+   "text": "Bipolar forceps, tissue being coagulated and dissected.",
+   "score": 0.1029
   }
  ],
- "seconds": 0.38
+ "seconds": 2.15
 }

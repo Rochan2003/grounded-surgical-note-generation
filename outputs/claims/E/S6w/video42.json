@@ -1,48 +1,44 @@
 {
  "note_file": "E/S6w/video42.json",
- "input_hash": "94aeffdc149bd9e2",
+ "input_hash": "8ac27744af05d623",
  "extractor_version": "x2",
  "claims": {
   "steps": [
    {
     "step": "Preparation",
-    "quote": "The gallbladder is being removed, with the use of bipolar forceps, scissors, and a grasper (F1, F3, F4)."
+    "quote": "The gallbladder is being removed, and various instruments such as bipolar forceps, scissors, and a grasper are used to dissect and remove the gallbladder."
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "The gallbladder is being dissected using a laparoscopic forceps and scissors (F5, F8, F9, F10)."
+    "quote": "The gallbladder is being dissected from the liver using a laparoscopic forceps and scissors."
    },
    {
     "step": "Clipping and cutting",
-    "quote": "The gallbladder is being dissected and removed using bipolar forceps, scissors, and a grasper (F11, F12)."
+    "quote": "The gallbladder is being dissected and removed using bipolar forceps, scissors, and a grasper."
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "The gallbladder is being dissected using a grasper and an irrigator (F13)."
+    "quote": "The gallbladder is being dissected from the liver using a grasper and an irrigator."
    },
    {
     "step": "Clipping and cutting",
-    "quote": "The gallbladder is being dissected and removed using surgical scissors and forceps (F14)."
+    "quote": "The gallbladder is being dissected and removed using surgical scissors and forceps."
    },
    {
     "step": "Gallbladder dissection",
-    "quote": "The gallbladder is being dissected from the liver using a hook (F15, F16, F17, F18, F19)."
-   },
-   {
-    "step": "Gallbladder dissection",
-    "quote": "A surgical instrument, possibly a hook or clip applier, is being used on the gallbladder tissue (F20)."
+    "quote": "The gallbladder is being dissected from the liver using a hook, and the tissue is being handled with a grasping forceps and a specimen bag."
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "Sponge, forceps, scissors, a specimen bag, and a grasper are being used to remove the gallbladder (F21, F22, F23, F24, F25, F26)."
+    "quote": "The gallbladder is being handled with a grasper and a specimen bag."
    },
    {
     "step": "Cleaning and coagulation",
-    "quote": "Grasper and forceps are being used to manipulate the gallbladder tissue (F27, F28)."
+    "quote": "The gallbladder is being dissected and removed using scissors and forceps."
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "A grasper and a hook are being used to grasp and dissect the gallbladder from the liver (F29, F30, F31, F32)."
+    "quote": "The gallbladder is being dissected and removed using a grasper and a hook."
    }
   ],
   "clipping": {
@@ -71,16 +67,8 @@
     "name": "grasper"
    },
    {
-    "said": "laparoscopic scissors",
-    "name": "scissors"
-   },
-   {
     "said": "specimen bag",
     "name": "specimen bag"
-   },
-   {
-    "said": "grasping forceps",
-    "name": "grasper"
    },
    {
     "said": "laparoscopic trocar",
@@ -97,14 +85,14 @@
   }
  },
  "ok": true,
- "repeated_lines_dropped": 0,
+ "repeated_lines_dropped": 1,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being removed, with the use of bipolar forceps, scissors, and a grasper (F1, F3, F4).\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected using a laparoscopic forceps and scissors (F5, F8, F9, F10).\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is being dissected and removed using bipolar forceps, scissors, and a grasper (F11, F12).\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being dissected using a grasper and an irrigator (F13).\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The gallbladder is being dissected and removed using surgical scissors and forceps (F14).\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected from the liver using a hook (F15, F16, F17, F18, F19).\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"A surgical instrument, possibly a hook or clip applier, is being used on the gallbladder tissue (F20).\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Sponge, forceps, scissors, a specimen bag, and a grasper are being used to remove the gallbladder (F21, F22, F23, F24, F25, F26).\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Grasper and forceps are being used to manipulate the gallbladder tissue (F27, F28).\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"A grasper and a hook are being used to grasp and dissect the gallbladder from the liver (F29, F30, F31, F32).\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"grasping forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic trocar\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
-   "prompt_tokens": 999,
-   "generation_tokens": 683,
-   "seconds": 27.5,
-   "peak_memory_gb": 5.32,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being removed, and various instruments such as bipolar forceps, scissors, and a grasper are used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected from the liver using a laparoscopic forceps and scissors.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The gallbladder is being dissected and removed using bipolar forceps, scissors, and a grasper.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is being dissected from the liver using a grasper and an irrigator.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The gallbladder is being dissected and removed using surgical scissors and forceps.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is being dissected from the liver using a hook, and the tissue is being handled with a grasping forceps and a specimen bag.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being handled with a grasper and a specimen bag.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The gallbladder is being dissected and removed using scissors and forceps.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is being dissected and removed using a grasper and a hook.\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"laparoscopic trocar\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 927,
+   "generation_tokens": 535,
+   "seconds": 20.52,
+   "peak_memory_gb": 5.31,
    "hit_cap": false
   }
  ]

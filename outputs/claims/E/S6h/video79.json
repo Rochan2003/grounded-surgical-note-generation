@@ -1,52 +1,28 @@
 {
  "note_file": "E/S6h/video79.json",
- "input_hash": "8fc4cbaeffb3334d",
+ "input_hash": "e74548693035c208",
  "extractor_version": "x2",
  "claims": {
   "steps": [
    {
     "step": "Preparation",
-    "quote": ""
+    "quote": "Preparation (00:00-00:39)"
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "Calot Triangle Dissection (00:00-24:10)"
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": "Calot Triangle Dissection (24:43-26:56)"
-   },
-   {
-    "step": "Clipping and cutting",
-    "quote": "Clipping and Cutting (26:56-29:15)"
+    "quote": "Calot triangle dissection (00:39-24:29)"
    },
    {
     "step": "Gallbladder dissection",
-    "quote": "Gallbladder Dissection (29:34-37:44)"
-   },
-   {
-    "step": "Cleaning and coagulation",
-    "quote": "Cleaning and Coagulation (37:44-38:33)"
-   },
-   {
-    "step": "Gallbladder dissection",
-    "quote": "Gallbladder Dissection (38:33-47:17)"
-   },
-   {
-    "step": "Cleaning and coagulation",
-    "quote": "Cleaning and Coagulation (47:17-52:15)"
-   },
-   {
-    "step": "Gallbladder packaging",
-    "quote": "Gallbladder Packaging (52:15-53:52)"
-   },
-   {
-    "step": "Cleaning and coagulation",
-    "quote": "Cleaning and Coagulation (53:52-56:08)"
+    "quote": "The gallbladder is being dissected and removed."
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "The gallbladder is being retracted. (F32)"
+    "quote": "The gallbladder is being retracted."
+   },
+   {
+    "step": "other",
+    "quote": "The tissue being removed is the gallbladder."
    }
   ],
   "clipping": {
@@ -55,52 +31,28 @@
   },
   "tools": [
    {
-    "said": "grasper",
-    "name": "grasper"
-   },
-   {
-    "said": "bipolar",
-    "name": "bipolar"
-   },
-   {
-    "said": "hook",
-    "name": "hook"
-   },
-   {
-    "said": "scissors",
-    "name": "scissors"
-   },
-   {
-    "said": "clipper",
-    "name": "clipper"
-   },
-   {
-    "said": "irrigator",
-    "name": "irrigator"
-   },
-   {
-    "said": "specimen bag",
-    "name": "specimen bag"
+    "said": "Suction device",
+    "name": "other"
    }
   ],
   "unobservable": {
-   "blood_loss": "not visible",
-   "insufflation_pressure": "not visible",
-   "patient_position": "not visible",
-   "trocar_sites": "not visible",
-   "anesthesia": "not visible",
-   "pathology": "not visible"
+   "blood_loss": "Estimated Blood Loss",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "Specimen"
   }
  },
  "ok": true,
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot Triangle Dissection (00:00-24:10)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot Triangle Dissection (24:43-26:56)\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Clipping and Cutting (26:56-29:15)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Gallbladder Dissection (29:34-37:44)\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Cleaning and Coagulation (37:44-38:33)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Gallbladder Dissection (38:33-47:17)\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Cleaning and Coagulation (47:17-52:15)\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Gallbladder Packaging (52:15-53:52)\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Cleaning and Coagulation (53:52-56:08)\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted. (F32)\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar\", \"name\": \"bipolar\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clipper\", \"name\": \"clipper\"},\n    {\"said\": \"irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
-   "prompt_tokens": 560,
-   "generation_tokens": 511,
-   "seconds": 20.1,
-   "peak_memory_gb": 5.22,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (00:00-00:39)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot triangle dissection (00:39-24:29)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and removed.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted.\"},\n    {\"step\": \"other\", \"quote\": \"The tissue being removed is the gallbladder.\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"Suction device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Estimated Blood Loss\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"Specimen\"\n  }\n}",
+   "prompt_tokens": 482,
+   "generation_tokens": 235,
+   "seconds": 9.29,
+   "peak_memory_gb": 5.13,
    "hit_cap": false
   }
  ]

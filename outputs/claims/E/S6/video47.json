@@ -1,65 +1,66 @@
 {
  "note_file": "E/S6/video47.json",
- "input_hash": "5d9bbb22368605cc",
+ "input_hash": "42dca161f02a8ba5",
  "extractor_version": "x2",
  "claims": {
   "steps": [
    {
     "step": "Preparation",
-    "quote": "Preparation (00:00-00:39)"
-   },
-   {
-    "step": "Preparation",
-    "quote": "Preparation (00:54-01:45)"
+    "quote": "00:00-00:32 Preparation"
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "Calot Triangle Dissection (01:45-04:25)"
+    "quote": "00:32-07:36 Calot triangle dissection"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "09:50-10:57 Gallbladder dissection"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "15:09-29:46 Gallbladder dissection"
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "Gallbladder Packaging (04:25-04:46)"
+    "quote": "29:46-31:19 Gallbladder packaging"
    },
    {
-    "step": "Gallbladder dissection",
-    "quote": "Gallbladder Dissection (20:42-23:46)"
+    "step": "Cleaning and coagulation",
+    "quote": "31:19-35:52 Cleaning and coagulation"
    },
    {
-    "step": "Gallbladder dissection",
-    "quote": "Gallbladder Dissection (23:46-24:13)"
-   },
-   {
-    "step": "Gallbladder dissection",
-    "quote": "Gallbladder Dissection (28:02-28:26)"
-   },
-   {
-    "step": "other",
-    "quote": ""
+    "step": "Gallbladder retraction",
+    "quote": "35:52-37:39 Gallbladder retraction"
    }
   ],
   "clipping": {
    "claim": "silent",
    "quote": ""
   },
-  "tools": [],
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   }
+  ],
   "unobservable": {
-   "blood_loss": "Estimated Blood Loss",
-   "insufflation_pressure": "missing",
-   "patient_position": "missing",
-   "trocar_sites": "missing",
-   "anesthesia": "missing",
-   "pathology": "missing"
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
   }
  },
  "ok": true,
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (00:00-00:39)\"},\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (00:54-01:45)\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Calot Triangle Dissection (01:45-04:25)\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Gallbladder Packaging (04:25-04:46)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Gallbladder Dissection (20:42-23:46)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Gallbladder Dissection (23:46-24:13)\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Gallbladder Dissection (28:02-28:26)\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [],\n  \"unobservable\": {\n    \"blood_loss\": \"Estimated Blood Loss\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
-   "prompt_tokens": 560,
-   "generation_tokens": 299,
-   "seconds": 11.5,
-   "peak_memory_gb": 5.06,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"00:00-00:32 Preparation\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"00:32-07:36 Calot triangle dissection\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"09:50-10:57 Gallbladder dissection\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"15:09-29:46 Gallbladder dissection\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"29:46-31:19 Gallbladder packaging\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"31:19-35:52 Cleaning and coagulation\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"35:52-37:39 Gallbladder retraction\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 471,
+   "generation_tokens": 303,
+   "seconds": 11.12,
+   "peak_memory_gb": 5.02,
    "hit_cap": false
   }
  ]

@@ -1,6 +1,6 @@
 {
  "note_file": "E/S6w/video43.json",
- "input_hash": "2694fd4701b898d5",
+ "input_hash": "b926a6bcf8249110",
  "extractor_version": "x2",
  "claims": {
   "steps": [
@@ -10,44 +10,32 @@
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "The gallbladder is dissected from the liver using bipolar forceps, scissors, and grasper."
+    "quote": "The gallbladder is dissected from the liver using various instruments including bipolar forceps, scissors, and a grasper."
    },
    {
     "step": "Clipping and cutting",
-    "quote": "Surgical scissors and forceps are used to dissect and remove the gallbladder."
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": "The gallbladder is dissected from the liver using bipolar cautery and a grasper."
-   },
-   {
-    "step": "Clipping and cutting",
-    "quote": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder."
-   },
-   {
-    "step": "Cleaning and coagulation",
-    "quote": "The gallbladder is cleaned and coagulated using a grasper and a clip applier."
+    "quote": "The gallbladder is dissected and removed using surgical scissors and forceps."
    },
    {
     "step": "Gallbladder dissection",
-    "quote": "The gallbladder is dissected from the liver using a laparoscopic forceps and a needle driver."
+    "quote": "The gallbladder is dissected and removed using surgical scissors and forceps."
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "The gallbladder is removed using a specimen bag, forceps, and trocar."
-   },
-   {
-    "step": "Cleaning and coagulation",
-    "quote": "The gallbladder is cleaned and coagulated using a grasper and forceps."
+    "quote": "The gallbladder is packaged in a specimen bag, using forceps and scissors."
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "The gallbladder is retracted using a grasper and hook."
+    "quote": "The gallbladder is retracted, with the use of a grasper and hook."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder is removed and packaged in a specimen bag."
    }
   ],
   "clipping": {
    "claim": "done",
-   "quote": "Surgical scissors and forceps are used to dissect and remove the gallbladder."
+   "quote": "The gallbladder is dissected and removed using surgical scissors and forceps."
   },
   "tools": [
    {
@@ -56,18 +44,26 @@
    },
    {
     "said": "hook",
-    "name": "hook"
-   },
-   {
-    "said": "sponge",
-    "name": "other"
-   },
-   {
-    "said": "forceps",
     "name": "grasper"
    },
    {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
     "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "scissors"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "forceps",
     "name": "scissors"
    },
    {
@@ -75,56 +71,32 @@
     "name": "other"
    },
    {
-    "said": "bipolar forceps",
-    "name": "bipolar"
-   },
-   {
     "said": "bipolar cautery",
     "name": "other"
    },
    {
-    "said": "surgical scissors",
-    "name": "scissors"
-   },
-   {
-    "said": "laparoscopic forceps",
-    "name": "grasper"
-   },
-   {
     "said": "needle driver",
-    "name": "other"
-   },
-   {
-    "said": "specimen bag",
-    "name": "specimen bag"
-   },
-   {
-    "said": "trocar",
-    "name": "other"
-   },
-   {
-    "said": "grasper and clip applier",
     "name": "other"
    }
   ],
   "unobservable": {
    "blood_loss": "Not visible.",
    "insufflation_pressure": "Not visible.",
-   "patient_position": "Not visible.",
-   "trocar_sites": "Not visible.",
-   "anesthesia": "Not visible.",
-   "pathology": "Not visible."
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
   }
  },
  "ok": true,
  "repeated_lines_dropped": 1,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being prepared for removal.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is dissected from the liver using bipolar forceps, scissors, and grasper.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Surgical scissors and forceps are used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is dissected from the liver using bipolar cautery and a grasper.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is cleaned and coagulated using a grasper and a clip applier.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected from the liver using a laparoscopic forceps and a needle driver.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is removed using a specimen bag, forceps, and trocar.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is cleaned and coagulated using a grasper and forceps.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted using a grasper and hook.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Surgical scissors and forceps are used to dissect and remove the gallbladder.\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"sponge\", \"name\": \"other\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"suction device\", \"name\": \"other\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"bipolar cautery\", \"name\": \"other\"},\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"needle driver\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"trocar\", \"name\": \"other\"},\n    {\"said\": \"grasper and clip applier\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible.\",\n    \"insufflation_pressure\": \"Not visible.\",\n    \"patient_position\": \"Not visible.\",\n    \"trocar_sites\": \"Not visible.\",\n    \"anesthesia\": \"Not visible.\",\n    \"pathology\": \"Not visible.\"\n  }\n}",
-   "prompt_tokens": 972,
-   "generation_tokens": 663,
-   "seconds": 26.96,
-   "peak_memory_gb": 5.32,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being prepared for removal.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is dissected from the liver using various instruments including bipolar forceps, scissors, and a grasper.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The gallbladder is dissected and removed using surgical scissors and forceps.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected and removed using surgical scissors and forceps.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is packaged in a specimen bag, using forceps and scissors.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted, with the use of a grasper and hook.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder is removed and packaged in a specimen bag.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder is dissected and removed using surgical scissors and forceps.\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"scissors\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"forceps\", \"name\": \"scissors\"},\n    {\"said\": \"suction device\", \"name\": \"other\"},\n    {\"said\": \"bipolar cautery\", \"name\": \"other\"},\n    {\"said\": \"needle driver\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible.\",\n    \"insufflation_pressure\": \"Not visible.\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 746,
+   "generation_tokens": 483,
+   "seconds": 18.16,
+   "peak_memory_gb": 5.31,
    "hit_cap": false
   }
  ]

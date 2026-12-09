@@ -81,7 +81,7 @@
  "source": "S6r",
  "checks_version": "c-v1",
  "checkers": "both",
- "input_hash": "b38285bf73285528",
+ "input_hash": "1d27552dc935b364",
  "calls": [
   {
    "name": "hhem",
@@ -111,7 +111,7 @@
   {
    "name": "check_lines",
    "calls": 12,
-   "seconds": 34.67,
+   "seconds": 34.03,
    "prompt_tokens": 11486,
    "generation_tokens": 451,
    "hit_cap": false,
@@ -121,7 +121,7 @@
    "text": "### 1. Procedure steps in order (with approximate times)\n\n- Preparation (00:00-00:54): Forceps and scissors are used to dissect and remove the gallbladder (F1, F2, F3).\n- Calot triangle dissection (00:54-26:58): Forceps and scissors are used to dissect and remove the gallbladder (F5, F6, F7, F8, F9, F10).\n- Gallbladder dissection (26:58-45:03): Forceps and scissors are used to dissect and remove the gallbladder (F11, F12, F13, F14, F15).\n- Cleaning and coagulation (45:03-50:10): Forceps and scissors are used to dissect and remove the gallbladder (F16, F17, F18, F19, F20).\n- Gallbladder packaging (50:10-51:52): Forceps and specimen bag are used to remove the gallbladder (F21, F22, F23, F24).\n- Gallbladder retraction (51:52-54:40): Forceps and trocar are used to access and retract the gallbladder (F25, F26, F27, F28).\n\n### 2. Instruments used\n\n- Forceps\n- Scissors\n- Bipolar forceps\n- Grasper\n- Specimen bag\n- Trocar\n- Suction device\n- Endoscopic camera\n\n### 3. Findings\n\n- The gallbladder was successfully removed.\n- The gallbladder was dissected and removed from the liver and surrounding tissues.\n- The gallbladder was packaged and retracted using the instruments mentioned.\n\n### 4. Estimated blood loss\n\n- Not visible\n\n### 5. Complications\n\n- Not visible\n\n### 6. Specimen\n\n- The gallbladder was removed and packaged in a specimen bag.",
    "prompt_tokens": 1346,
    "generation_tokens": 450,
-   "seconds": 17.81,
+   "seconds": 17.2,
    "peak_memory_gb": 6.38,
    "hit_cap": false,
    "name": "write",
@@ -131,7 +131,7 @@
    "text": "### UNSUPPORTED:\n\n- Forceps and scissors are used to dissect and remove the gallbladder (F1, F2, F3).\n- Forceps and scissors are used to dissect and remove the gallbladder (F5, F6, F7, F8, F9, F10).\n- Forceps and scissors are used to dissect and remove the gallbladder (F11, F12, F13, F14, F15).\n- Forceps and scissors are used to dissect and remove the gallbladder (F16, F17, F18, F19, F20).\n- Forceps and specimen bag are used to remove the gallbladder (F21, F22, F23, F24).\n\n### CORRECTED NOTE:\n\n### 1. Procedure steps in order (with approximate times)\n\n- Preparation (00:00-00:54): Forceps and scissors are used to dissect and remove the gallbladder (F1, F2, F3).\n- Calot triangle dissection (00:54-26:58): Forceps and scissors are used to dissect and remove the gallbladder (F5, F6, F7, F8, F9, F10).\n- Gallbladder dissection (26:58-45:03): Forceps and scissors are used to dissect and remove the gallbladder (F11, F12, F13, F14, F15).\n- Cleaning and coagulation (45:03-50:10): Forceps and scissors are used to dissect and remove the gallbladder (F16, F17, F18, F19, F20).\n- Gallbladder packaging (50:10-51:52): Forceps and specimen bag are used to remove the gallbladder (F21, F22, F23, F24).\n- Gallbladder retraction (51:52-54:40): Forceps and trocar are used to access and retract the gallbladder (F25, F26, F27, F28).\n\n### 2. Instruments used\n\n- Forceps\n- Scissors\n- Bipolar forceps\n- Grasper\n- Specimen bag\n- Trocar\n- Suction device\n- Endoscopic camera\n\n### 3. Findings\n\n- The gallbladder was successfully removed.\n- The gallbladder was dissected and removed from the liver and surrounding tissues.\n- The gallbladder was packaged and retracted using the instruments mentioned.\n\n### 4. Estimated blood loss\n\n- Not visible\n\n### 5. Complications\n\n- Not visible\n\n### 6. Specimen\n\n- The gallbladder was removed and packaged in a specimen bag.",
    "prompt_tokens": 5088,
    "generation_tokens": 622,
-   "seconds": 32.04,
+   "seconds": 30.14,
    "peak_memory_gb": 6.83,
    "hit_cap": false,
    "name": "review",

@@ -85,7 +85,7 @@
  "source": "S6r",
  "checks_version": "c-v1",
  "checkers": "both",
- "input_hash": "6fe5a2d43c66f746",
+ "input_hash": "d71d63520be0f1fa",
  "calls": [
   {
    "name": "hhem",
@@ -115,7 +115,7 @@
   {
    "name": "check_lines",
    "calls": 12,
-   "seconds": 39.94,
+   "seconds": 38.65,
    "prompt_tokens": 12834,
    "generation_tokens": 541,
    "hit_cap": true,
@@ -125,7 +125,7 @@
    "text": "### Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-01:27):** Instruments and initial dissection of the gallbladder (F1, F2, F3).\n2. **Calot Triangle Dissection (01:27-10:30):** Dissection and removal of the gallbladder (F5, F6, F7).\n3. **Gallbladder Dissection (10:30-22:17):** Continued dissection and removal of the gallbladder (F15, F16, F17).\n4. **Cleaning and Coagulation (22:17-23:47):** Coagulation and cleaning of the gallbladder tissue (F21, F22, F23).\n5. **Gallbladder Packaging (23:47-25:29):** Packaging the gallbladder into a specimen bag (F25, F26, F27).\n6. **Gallbladder Retraction (25:29-27:14):** Retraction and final steps to ensure all tissue is removed (F29, F30, F31).\n\n### Instruments Used\n\n- Bipolar forceps\n- Scissors\n- Grasper\n- Specimen bag\n- Sponge\n- Laparoscopic forceps\n- Trocar\n- Clip applier\n\n### Findings\n\n- The gallbladder was successfully removed.\n- The gallbladder was dissected from the liver and surrounding tissues.\n- The gallbladder was coagulated and cleaned.\n- The gallbladder was packaged into a specimen bag.\n- The gallbladder was retracted to ensure all tissue was removed.\n\n### Estimated Blood Loss\n\n- Not visible\n\n### Complications\n\n- Not visible\n\n### Specimen\n\n- Gallbladder removed and packaged in a specimen bag (F25, F26, F27).",
    "prompt_tokens": 1411,
    "generation_tokens": 428,
-   "seconds": 17.09,
+   "seconds": 16.66,
    "peak_memory_gb": 6.54,
    "hit_cap": false,
    "name": "write",
@@ -135,7 +135,7 @@
    "text": "### UNSUPPORTED:\n\n- Preparation (00:00-01:27): The frames and timeline do not support a specific \"Preparation\" phase. The timeline starts with \"Calot triangle dissection\" at 01:27.\n- Calot Triangle Dissection (01:27-10:30): The frames and timeline do not support a specific \"Calot Triangle Dissection\" phase. The timeline starts with \"Calot triangle dissection\" at 01:27.\n- Gallbladder Dissection (10:30-22:17): The frames and timeline do not support a specific \"Gallbladder Dissection\" phase. The timeline starts with \"Gallbladder dissection\" at 10:30.\n- Cleaning and Coagulation (22:17-23:47): The frames and timeline do not support a specific \"Cleaning and Coagulation\" phase. The timeline starts with \"Cleaning and coagulation\" at 22:17.\n- Gallbladder Packaging (23:47-25:29): The frames and timeline do not support a specific \"Gallbladder Packaging\" phase. The timeline starts with \"Gallbladder packaging\" at 23:47.\n- Gallbladder Retraction (25:29-27:14): The frames and timeline do not support a specific \"Gallbladder Retraction\" phase. The timeline starts with \"Gallbladder retraction\" at 25:29.\n\n### CORRECTED NOTE:\n\n### Procedure Steps in Order (with approximate times)\n\n1. **Calot Triangle Dissection (01:27-10:30):** Dissection and removal of the gallbladder (F5, F6, F7).\n2. **Gallbladder Dissection (10:30-22:17):** Continued dissection and removal of the gallbladder (F15, F16, F17).\n3. **Cleaning and Coagulation (22:17-23:47):** Coagulation and cleaning of the gallbladder tissue (F21, F22, F23).\n4. **Gallbladder Packaging (23:47-25:29):** Packaging the gallbladder into a specimen bag (F25, F26, F27).\n5. **Gallbladder Retraction (25:29-27:14):** Retraction and final steps to ensure all tissue is removed (F29, F30, F31).\n\n### Instruments Used\n\n- Bipolar forceps\n- Scissors\n- Grasper\n- Specimen bag\n- Sponge\n- Laparoscopic forceps\n- Trocar\n- Clip applier\n\n### Findings\n\n- The gallbladder was successfully removed.\n- The gallbladder was dissected from the liver and surrounding tissues.\n- The gallbladder was coagulated and cleaned.\n- The gallbladder was packaged into a specimen bag.\n- The gallbladder was retracted to ensure all tissue was removed.\n\n### Estimated Blood Loss\n\n- Not visible\n\n### Complications\n\n- Not visible\n\n### Specimen\n\n- Gallbladder removed and packaged in a specimen bag (F25, F26, F27).",
    "prompt_tokens": 5695,
    "generation_tokens": 731,
-   "seconds": 40.9,
+   "seconds": 35.46,
    "peak_memory_gb": 6.83,
    "hit_cap": false,
    "name": "review",

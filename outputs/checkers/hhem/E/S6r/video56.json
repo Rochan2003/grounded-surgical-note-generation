@@ -4,131 +4,146 @@
  "checker": "hhem",
  "version": "c-v1",
  "model": "vectara/hallucination_evaluation_model",
- "input_hash": "55c4180e8e492fd6",
- "premise": "00:00-00:54  Preparation\n00:54-04:22  Calot triangle dissection\n04:22-04:41  Gallbladder packaging\n04:41-05:25  Calot triangle dissection\n05:25-05:49  Preparation\n05:49-11:10  Calot triangle dissection\n11:10-11:39  Gallbladder dissection\n11:39-11:56  Gallbladder packaging\n11:56-14:02  Calot triangle dissection\n14:02-14:42  Gallbladder packaging\n14:42-16:28  Calot triangle dissection\n16:28-17:34  Clipping and cutting\n17:34-22:34  Gallbladder dissection\n22:34-23:26  Gallbladder packaging\n23:26-24:38  Gallbladder dissection\n24:38-28:39  Gallbladder packaging\n28:39-29:41  Cleaning and coagulation\n29:41-30:01  Gallbladder packaging\n30:01-30:34  Gallbladder retraction",
+ "input_hash": "2764e192f05aca90",
+ "premise": "00:00-00:41  Preparation\n00:41-16:27  Calot triangle dissection\n16:27-17:23  Clipping and cutting\n17:23-25:31  Gallbladder dissection\n25:31-27:59  Gallbladder packaging\n27:59-29:43  Cleaning and coagulation\n29:43-30:34  Gallbladder retraction",
  "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
  "threshold": 0.5,
  "units": [
   {
-   "line": 0,
-   "text": "Preparation (00:00-00:54)",
-   "score": 0.9752
-  },
-  {
-   "line": 0,
-   "text": "The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame.",
-   "score": 0.0472
-  },
-  {
-   "line": 1,
-   "text": "Calot Triangle Dissection (00:54-04:22)",
-   "score": 0.942
-  },
-  {
-   "line": 1,
-   "text": "The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame.",
-   "score": 0.0472
+   "line": 2,
+   "text": "Preparation (00:00-00:41)",
+   "score": 0.9699
   },
   {
    "line": 2,
-   "text": "Preparation (05:25-05:49)",
-   "score": 0.9678
-  },
-  {
-   "line": 2,
-   "text": "The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame.",
-   "score": 0.0472
+   "text": "The image shows a laparoscopic cholecystectomy in progress, but no specific instruments can be identified.",
+   "score": 0.0156
   },
   {
    "line": 3,
-   "text": "Calot Triangle Dissection (05:49-11:10)",
-   "score": 0.9576
+   "text": "Calot Triangle Dissection (00:41-16:27)",
+   "score": 0.9399
   },
   {
    "line": 3,
-   "text": "The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame.",
-   "score": 0.0472
+   "text": "A grasper and a hook are used to dissect the gallbladder from the liver.",
+   "score": 0.0157
+  },
+  {
+   "line": 3,
+   "text": "Surgical scissors and forceps are also visible, being used to dissect and remove the gallbladder.",
+   "score": 0.0993
   },
   {
    "line": 4,
-   "text": "Calot Triangle Dissection (11:56-14:02)",
-   "score": 0.9364
+   "text": "Clipping and Cutting (16:27-17:23)",
+   "score": 0.9563
   },
   {
    "line": 4,
-   "text": "The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame.",
-   "score": 0.0472
+   "text": "Bipolar forceps, scissors, and specimen bag are used to dissect and remove the gallbladder.",
+   "score": 0.0818
   },
   {
    "line": 5,
-   "text": "Calot Triangle Dissection (14:42-16:28)",
-   "score": 0.8488
+   "text": "Gallbladder Dissection (17:23-25:31)",
+   "score": 0.9419
   },
   {
    "line": 5,
-   "text": "The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame.",
-   "score": 0.0472
+   "text": "Grasper and scissors are being used to dissect and remove the gallbladder.",
+   "score": 0.5237
   },
   {
    "line": 6,
-   "text": "Clipping and Cutting (16:28-17:34)",
-   "score": 0.9803
+   "text": "Gallbladder Packaging (25:31-27:59)",
+   "score": 0.887
   },
   {
    "line": 6,
-   "text": "The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame.",
-   "score": 0.0472
+   "text": "Sponge, forceps, and scissors are visible, and the tissue being handled appears to be the gallbladder.",
+   "score": 0.1842
   },
   {
    "line": 7,
-   "text": "Gallbladder Dissection (17:34-22:34)",
-   "score": 0.9076
+   "text": "Cleaning and Coagulation (27:59-29:43)",
+   "score": 0.9401
   },
   {
    "line": 7,
-   "text": "The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame.",
-   "score": 0.0472
+   "text": "Bipolar forceps, scissors, and suction device are visible.",
+   "score": 0.1323
+  },
+  {
+   "line": 7,
+   "text": "The tissue being dissected is the gallbladder.",
+   "score": 0.7841
   },
   {
    "line": 8,
-   "text": "Gallbladder Packaging (24:38-28:39)",
-   "score": 0.9201
+   "text": "Gallbladder Retraction (29:43-30:34)",
+   "score": 0.9735
   },
   {
    "line": 8,
-   "text": "The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame.",
-   "score": 0.0472
+   "text": "Sponge and forceps are visible, and the tissue appears to be the gallbladder.",
+   "score": 0.0973
   },
   {
-   "line": 9,
-   "text": "Cleaning and Coagulation (28:39-29:41)",
-   "score": 0.965
+   "line": 12,
+   "text": "Grasper",
+   "score": 0.0719
   },
   {
-   "line": 9,
-   "text": "The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame.",
-   "score": 0.0472
+   "line": 13,
+   "text": "Hook",
+   "score": 0.1542
   },
   {
-   "line": 10,
-   "text": "Gallbladder Packaging (29:41-30:01)",
-   "score": 0.8745
+   "line": 14,
+   "text": "Surgical scissors",
+   "score": 0.483
   },
   {
-   "line": 10,
-   "text": "The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame.",
-   "score": 0.0472
+   "line": 15,
+   "text": "Forceps",
+   "score": 0.0252
   },
   {
-   "line": 11,
-   "text": "Gallbladder Retraction (30:01-30:34)",
-   "score": 0.9426
+   "line": 16,
+   "text": "Bipolar forceps",
+   "score": 0.0102
   },
   {
-   "line": 11,
-   "text": "The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame.",
-   "score": 0.0472
+   "line": 17,
+   "text": "Specimen bag",
+   "score": 0.0268
+  },
+  {
+   "line": 18,
+   "text": "Suction device",
+   "score": 0.3891
+  },
+  {
+   "line": 22,
+   "text": "Not visible.",
+   "score": 0.0324
+  },
+  {
+   "line": 26,
+   "text": "Not visible.",
+   "score": 0.0324
+  },
+  {
+   "line": 30,
+   "text": "Not visible.",
+   "score": 0.0324
+  },
+  {
+   "line": 34,
+   "text": "The gallbladder is removed and placed in a specimen bag.",
+   "score": 0.0819
   }
  ],
- "seconds": 1.05
+ "seconds": 0.47
 }

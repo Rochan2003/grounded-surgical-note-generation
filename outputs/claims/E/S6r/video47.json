@@ -1,146 +1,74 @@
 {
  "note_file": "E/S6r/video47.json",
- "input_hash": "f01e9b65e0a9d61d",
+ "input_hash": "8e36ef41e7c16674",
  "extractor_version": "x2",
  "claims": {
   "steps": [
    {
     "step": "Preparation",
-    "quote": "The frames show the initial setup and preparation of the surgical site, which aligns with the preparation phase."
+    "quote": "00:00-00:32 Preparation"
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "Frame 1 shows the initial dissection of the Calot triangle, which is consistent with the dissection phase."
-   },
-   {
-    "step": "Preparation",
-    "quote": "Frame 2 shows the preparation phase, possibly involving the use of instruments to prepare the area for dissection."
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": "Frames 3 and 4 show the continued dissection of the Calot triangle, which aligns with the dissection phase."
-   },
-   {
-    "step": "Gallbladder packaging",
-    "quote": "Frame 5 shows the gallbladder being packaged, which aligns with the packaging phase."
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": "Frame 6 shows the continued dissection of the Calot triangle, which aligns with the dissection phase."
+    "quote": "00:32-07:36 Calot triangle dissection"
    },
    {
     "step": "Clipping and cutting",
-    "quote": "Frame 7 shows the clipping and cutting phase, which aligns with the clipping and cutting phase."
+    "quote": "07:36-09:50 Clipping and cutting"
    },
    {
-    "step": "Calot triangle dissection",
-    "quote": "Frames 8 and 9 show the continued dissection of the Calot triangle, which aligns with the dissection phase."
+    "step": "Gallbladder dissection",
+    "quote": "09:50-10:57 Gallbladder dissection"
    },
    {
     "step": "Clipping and cutting",
-    "quote": "Frame 10 shows the clipping and cutting phase, which aligns with the clipping and cutting phase."
+    "quote": "10:57-15:09 Clipping and cutting"
    },
    {
     "step": "Gallbladder dissection",
-    "quote": "Frames 11 and 12 show the dissection of the gallbladder, which aligns with the dissection phase."
-   },
-   {
-    "step": "Gallbladder dissection",
-    "quote": "Frame 13 shows the continued dissection of the gallbladder, which aligns with the dissection phase."
-   },
-   {
-    "step": "Gallbladder dissection",
-    "quote": "Frame 14 shows the continued dissection of the gallbladder, which aligns with the dissection phase."
-   },
-   {
-    "step": "Gallbladder dissection",
-    "quote": "Frame 15 shows the continued dissection of the gallbladder, which aligns with the dissection phase."
-   },
-   {
-    "step": "Gallbladder dissection",
-    "quote": "Frame 16 shows the continued dissection of the gallbladder, which aligns with the dissection phase."
-   },
-   {
-    "step": "Gallbladder dissection",
-    "quote": "Frame 17 shows the continued dissection of the gallbladder, which aligns with the dissection phase."
+    "quote": "15:09-29:46 Gallbladder dissection"
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "Frame 18 shows the gallbladder being packaged, which aligns with the packaging phase."
+    "quote": "29:46-31:19 Gallbladder packaging"
    },
    {
     "step": "Cleaning and coagulation",
-    "quote": "Frame 19 shows the cleaning and coagulation phase, which aligns with the cleaning and coagulation phase."
-   },
-   {
-    "step": "Gallbladder packaging",
-    "quote": "Frame 20 shows the gallbladder being packaged, which aligns with the packaging phase."
-   },
-   {
-    "step": "Cleaning and coagulation",
-    "quote": "Frame 21 shows the cleaning and coagulation phase, which aligns with the cleaning and coagulation phase."
+    "quote": "31:19-35:52 Cleaning and coagulation"
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "Frame 22 shows the retraction of the gallbladder, which aligns with the retraction phase."
+    "quote": "35:52-37:39 Gallbladder retraction"
    }
   ],
   "clipping": {
-   "claim": "done",
+   "claim": "silent",
    "quote": ""
   },
   "tools": [
    {
-    "said": "surgical scissors",
-    "name": "scissors"
-   },
-   {
-    "said": "Forceps",
+    "said": "grasper",
     "name": "grasper"
-   },
-   {
-    "said": "Karl Storz instrument",
-    "name": "other"
-   },
-   {
-    "said": "Bipolar forceps",
-    "name": "bipolar"
-   },
-   {
-    "said": "Grasper",
-    "name": "grasper"
-   },
-   {
-    "said": "Specimen bag",
-    "name": "specimen bag"
-   },
-   {
-    "said": "Suction device",
-    "name": "other"
-   },
-   {
-    "said": "Hook",
-    "name": "hook"
    }
   ],
   "unobservable": {
-   "blood_loss": "Not visible.",
-   "insufflation_pressure": "Not visible.",
-   "patient_position": "Not visible.",
-   "trocar_sites": "Not visible.",
-   "anesthesia": "Not visible.",
-   "pathology": "Gallbladder."
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
   }
  },
  "ok": true,
- "repeated_lines_dropped": 1,
+ "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The frames show the initial setup and preparation of the surgical site, which aligns with the preparation phase.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Frame 1 shows the initial dissection of the Calot triangle, which is consistent with the dissection phase.\"},\n    {\"step\": \"Preparation\", \"quote\": \"Frame 2 shows the preparation phase, possibly involving the use of instruments to prepare the area for dissection.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Frames 3 and 4 show the continued dissection of the Calot triangle, which aligns with the dissection phase.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Frame 5 shows the gallbladder being packaged, which aligns with the packaging phase.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Frame 6 shows the continued dissection of the Calot triangle, which aligns with the dissection phase.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Frame 7 shows the clipping and cutting phase, which aligns with the clipping and cutting phase.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Frames 8 and 9 show the continued dissection of the Calot triangle, which aligns with the dissection phase.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Frame 10 shows the clipping and cutting phase, which aligns with the clipping and cutting phase.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Frames 11 and 12 show the dissection of the gallbladder, which aligns with the dissection phase.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Frame 13 shows the continued dissection of the gallbladder, which aligns with the dissection phase.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Frame 14 shows the continued dissection of the gallbladder, which aligns with the dissection phase.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Frame 15 shows the continued dissection of the gallbladder, which aligns with the dissection phase.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Frame 16 shows the continued dissection of the gallbladder, which aligns with the dissection phase.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Frame 17 shows the continued dissection of the gallbladder, which aligns with the dissection phase.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Frame 18 shows the gallbladder being packaged, which aligns with the packaging phase.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Frame 19 shows the cleaning and coagulation phase, which aligns with the cleaning and coagulation phase.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Frame 20 shows the gallbladder being packaged, which aligns with the packaging phase.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Frame 21 shows the cleaning and coagulation phase, which aligns with the cleaning and coagulation phase.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Frame 22 shows the retraction of the gallbladder, which aligns with the retraction phase.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"\"\n  },\n  \"tools\": [\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Karl Storz instrument\", \"name\": \"other\"},\n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Grasper\", \"name\": \"grasper\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Suction device\", \"name\": \"other\"},\n    {\"said\": \"Hook\", \"name\": \"hook\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible.\",\n    \"insufflation_pressure\": \"Not visible.\",\n    \"patient_position\": \"Not visible.\",\n    \"trocar_sites\": \"Not visible.\",\n    \"anesthesia\": \"Not visible.\",\n    \"pathology\": \"Gallbladder.\"\n  }\n}",
-   "prompt_tokens": 1312,
-   "generation_tokens": 979,
-   "seconds": 39.98,
-   "peak_memory_gb": 5.32,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"00:00-00:32 Preparation\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"00:32-07:36 Calot triangle dissection\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"07:36-09:50 Clipping and cutting\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"09:50-10:57 Gallbladder dissection\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"10:57-15:09 Clipping and cutting\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"15:09-29:46 Gallbladder dissection\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"29:46-31:19 Gallbladder packaging\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"31:19-35:52 Cleaning and coagulation\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"35:52-37:39 Gallbladder retraction\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 495,
+   "generation_tokens": 355,
+   "seconds": 13.11,
+   "peak_memory_gb": 5.27,
    "hit_cap": false
   }
  ]

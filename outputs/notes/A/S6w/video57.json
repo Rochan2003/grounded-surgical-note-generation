@@ -10,7 +10,7 @@
   {
    "name": "check_lines",
    "calls": 14,
-   "seconds": 45.14,
+   "seconds": 43.21,
    "prompt_tokens": 13323,
    "generation_tokens": 654,
    "hit_cap": true
@@ -19,7 +19,7 @@
    "text": "### Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-02:25):** The gallbladder is being handled, and instruments such as a grasper and scissors are visible. (F1, F3, F4)\n2. **Calot Triangle Dissection (02:25-18:45):** Bipolar forceps, scissors, and a grasper are used to dissect and remove the gallbladder. (F5, F6, F7, F8, F9, F10)\n3. **Clipping and Cutting (18:45-22:02):** Graspers and scissors are used to dissect and remove the gallbladder. (F11, F12, F13, F14)\n4. **Gallbladder Dissection (22:02-37:27):** An endoscopic instrument, possibly a grasping forceps, manipulates the gallbladder. (F15, F16, F17, F18, F19, F20)\n5. **Cleaning and Coagulation (37:27-39:50):** Surgical scissors and bipolar forceps are used to dissect and ligate the gallbladder. (F21, F22, F23, F24)\n6. **Gallbladder Packaging (39:50-41:11):** A grasper and scissors are visible, likely being used to dissect and remove the gallbladder. (F25, F26, F27, F28)\n7. **Gallbladder Retraction (41:11-43:52):** A grasping forceps is used to grasp the gallbladder. (F29, F30, F31, F32)\n\n### Instruments Used\n\n- Graspers\n- Surgical scissors\n- Bipolar forceps\n- Hook\n- Laparoscopic forceps\n\n### Findings\n\nNot visible.\n\n### Estimated Blood Loss\n\nNot visible.\n\n### Complications\n\nNot visible.\n\n### Specimen\n\nGallbladder.",
    "prompt_tokens": 1591,
    "generation_tokens": 473,
-   "seconds": 18.93,
+   "seconds": 18.6,
    "peak_memory_gb": 6.38,
    "hit_cap": false,
    "name": "write"
@@ -94,13 +94,13 @@
   "supported"
  ],
  "confidences": [
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95
  ],
  "note": "### Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-02:25):** The gallbladder is being handled, and instruments such as a grasper and scissors are visible. (F1, F3, F4)\n2. **Calot Triangle Dissection (02:25-18:45):** Bipolar forceps, scissors, and a grasper are used to dissect and remove the gallbladder. (F5, F6, F7, F8, F9, F10)\n3. **Clipping and Cutting (18:45-22:02):** Graspers and scissors are used to dissect and remove the gallbladder. (F11, F12, F13, F14)\n4. **Gallbladder Dissection (22:02-37:27):** An endoscopic instrument, possibly a grasping forceps, manipulates the gallbladder. (F15, F16, F17, F18, F19, F20)\n5. **Cleaning and Coagulation (37:27-39:50):** Surgical scissors and bipolar forceps are used to dissect and ligate the gallbladder. (F21, F22, F23, F24)\n6. **Gallbladder Packaging (39:50-41:11):** A grasper and scissors are visible, likely being used to dissect and remove the gallbladder. (F25, F26, F27, F28)\n7. **Gallbladder Retraction (41:11-43:52):** A grasping forceps is used to grasp the gallbladder. (F29, F30, F31, F32)\n\n### Instruments Used\n\n- Graspers\n- Surgical scissors\n- Bipolar forceps\n- Hook\n- Laparoscopic forceps\n\n### Findings\n\nNot visible.\n\n### Estimated Blood Loss\n\nNot visible.\n\n### Complications\n\nNot visible.\n\n### Specimen\n\nGallbladder.",
  "raw_note": "### Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-02:25):** The gallbladder is being handled, and instruments such as a grasper and scissors are visible. (F1, F3, F4)\n2. **Calot Triangle Dissection (02:25-18:45):** Bipolar forceps, scissors, and a grasper are used to dissect and remove the gallbladder. (F5, F6, F7, F8, F9, F10)\n3. **Clipping and Cutting (18:45-22:02):** Graspers and scissors are used to dissect and remove the gallbladder. (F11, F12, F13, F14)\n4. **Gallbladder Dissection (22:02-37:27):** An endoscopic instrument, possibly a grasping forceps, manipulates the gallbladder. (F15, F16, F17, F18, F19, F20)\n5. **Cleaning and Coagulation (37:27-39:50):** Surgical scissors and bipolar forceps are used to dissect and ligate the gallbladder. (F21, F22, F23, F24)\n6. **Gallbladder Packaging (39:50-41:11):** A grasper and scissors are visible, likely being used to dissect and remove the gallbladder. (F25, F26, F27, F28)\n7. **Gallbladder Retraction (41:11-43:52):** A grasping forceps is used to grasp the gallbladder. (F29, F30, F31, F32)\n\n### Instruments Used\n\n- Graspers\n- Surgical scissors\n- Bipolar forceps\n- Hook\n- Laparoscopic forceps\n\n### Findings\n\nNot visible.\n\n### Estimated Blood Loss\n\nNot visible.\n\n### Complications\n\nNot visible.\n\n### Specimen\n\nGallbladder.",
@@ -112,7 +112,7 @@
  "sample": "phase",
  "safeguard": "S6w",
  "prompt_version": "v1",
- "input_hash": "d8e13cdfc2ced6e4",
+ "input_hash": "0c6ea9696282c1ce",
  "timeline": [
   {
    "phase": "Preparation",
@@ -197,6 +197,6 @@
    2611.88
   ]
  },
- "seconds_total": 64.09,
+ "seconds_total": 61.82,
  "s6_version": "s6-v1"
 }

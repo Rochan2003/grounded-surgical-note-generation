@@ -11,7 +11,7 @@
   {
    "name": "check_lines",
    "calls": 12,
-   "seconds": 42.59,
+   "seconds": 42.16,
    "prompt_tokens": 12902,
    "generation_tokens": 609,
    "hit_cap": true,
@@ -21,7 +21,7 @@
    "text": "### Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-01:30):** The gallbladder is identified and dissected. Forceps and scissors are used to remove the gallbladder (F1, F3, F4).\n2. **Calot Triangle Dissection (01:30-08:52):** The gallbladder is dissected and removed. Forceps and scissors are used to dissect and remove the gallbladder (F5, F12, F13).\n3. **Gallbladder Dissection (08:52-18:31):** The gallbladder is dissected and removed. Forceps and scissors are used to dissect and remove the gallbladder (F15, F18, F19).\n4. **Gallbladder Packaging (18:31-19:58):** The gallbladder is removed and placed in a specimen bag. Forceps and a specimen bag are used (F20, F21, F22).\n5. **Cleaning and Coagulation (19:58-26:25):** The surgical site is cleaned and coagulated. Forceps and scissors are used to dissect and remove the gallbladder (F24, F25, F26, F27, F28).\n6. **Gallbladder Retraction (26:25-27:51):** The gallbladder is retracted. A trocar is used to access the gallbladder (F29, F30, F31, F32).\n\n### Instruments Used\n\n- Forceps\n- Scissors\n- Specimen bag\n- Bipolar forceps\n- Grasper\n- Versaseal device (likely)\n\n### Findings\n\n- The gallbladder is removed.\n- The surgical site is cleaned and coagulated.\n- The gallbladder is retracted.\n\n### Estimated Blood Loss\n\nNot visible.\n\n### Complications\n\nNot visible.\n\n### Specimen\n\nThe gallbladder is removed and placed in a specimen bag.",
    "prompt_tokens": 1441,
    "generation_tokens": 461,
-   "seconds": 18.22,
+   "seconds": 17.89,
    "peak_memory_gb": 6.5,
    "hit_cap": false,
    "name": "write",
@@ -31,7 +31,7 @@
    "text": "### UNSUPPORTED:\n\n- The gallbladder is removed and placed in a specimen bag. (This is not supported by the frames and timeline. The gallbladder is dissected and removed, but not explicitly stated to be placed in a specimen bag.)\n\n### CORRECTED NOTE:\n\n1. **Preparation (00:00-01:30):** The gallbladder is identified and dissected. Forceps and scissors are used to remove the gallbladder (F1, F3, F4).\n2. **Calot Triangle Dissection (01:30-08:52):** The gallbladder is dissected and removed. Forceps and scissors are used to dissect and remove the gallbladder (F5, F12, F13).\n3. **Gallbladder Dissection (08:52-18:31):** The gallbladder is dissected and removed. Forceps and scissors are used to dissect and remove the gallbladder (F15, F18, F19).\n4. **Gallbladder Packaging (18:31-19:58):** The gallbladder is removed and placed in a specimen bag. Forceps and a specimen bag are used (F20, F21, F22).\n5. **Cleaning and Coagulation (19:58-26:25):** The surgical site is cleaned and coagulated. Forceps and scissors are used to dissect and remove the gallbladder (F24, F25, F26, F27, F28).\n6. **Gallbladder Retraction (26:25-27:51):** The gallbladder is retracted. A trocar is used to access the gallbladder (F29, F30, F31, F32).",
    "prompt_tokens": 5728,
    "generation_tokens": 409,
-   "seconds": 25.2,
+   "seconds": 23.97,
    "peak_memory_gb": 6.83,
    "hit_cap": false,
    "name": "review"
@@ -50,7 +50,7 @@
  "sample": "phase",
  "safeguard": "S6r",
  "prompt_version": "v1",
- "input_hash": "9e46cf2187b5ede2",
+ "input_hash": "ac08716ca0838144",
  "timeline": [
   {
    "phase": "Preparation",
@@ -129,6 +129,6 @@
    1660.28
   ]
  },
- "seconds_total": 25.2,
+ "seconds_total": 23.98,
  "review_version": "s4-v1"
 }

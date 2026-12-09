@@ -4,121 +4,141 @@
  "checker": "hhem",
  "version": "c-v1",
  "model": "vectara/hallucination_evaluation_model",
- "input_hash": "3033d84462b46c22",
- "premise": "00:00-02:09  Preparation\n02:09-02:45  Calot triangle dissection\n02:45-03:30  Preparation\n03:30-09:46  Calot triangle dissection\n09:46-11:37  Clipping and cutting\n11:37-17:27  Gallbladder dissection\n17:27-17:49  Preparation\n17:49-18:31  Calot triangle dissection\n18:31-21:25  Gallbladder dissection\n21:25-22:57  Gallbladder packaging\n22:57-26:13  Cleaning and coagulation\n26:13-26:36  Gallbladder packaging\n26:36-27:09  Gallbladder retraction\n27:09-27:33  Gallbladder packaging",
+ "input_hash": "ac630d988d2dea86",
+ "premise": "00:00-01:38  Preparation\n01:38-09:41  Calot triangle dissection\n09:41-11:32  Clipping and cutting\n11:32-17:17  Gallbladder dissection\n17:17-18:08  Gallbladder packaging\n18:08-21:25  Gallbladder dissection\n21:25-22:55  Gallbladder packaging\n22:55-26:10  Cleaning and coagulation\n26:10-27:33  Gallbladder retraction",
  "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
  "threshold": 0.5,
  "units": [
   {
    "line": 0,
-   "text": "Preparation (00:00-02:09)",
-   "score": 0.9567
+   "text": "Preparation (00:00-01:38)",
+   "score": 0.9789
   },
   {
    "line": 0,
-   "text": "The gallbladder is grasped and manipulated using forceps and sponges.",
-   "score": 0.0054
+   "text": "The image shows a laparoscopic cholecystectomy.",
+   "score": 0.0093
+  },
+  {
+   "line": 0,
+   "text": "The instrument appears to be a grasping forceps, and it is being used to grasp the gallbladder.",
+   "score": 0.1107
   },
   {
    "line": 1,
-   "text": "Calot Triangle Dissection (02:09-02:45)",
-   "score": 0.9192
+   "text": "Calot Triangle Dissection (01:38-09:41)",
+   "score": 0.9426
   },
   {
    "line": 1,
-   "text": "Forceps and scissors are used to dissect and remove the gallbladder.",
-   "score": 0.0747
+   "text": "Forceps and scissors are visible.",
+   "score": 0.3432
+  },
+  {
+   "line": 1,
+   "text": "They are being used to dissect and remove the gallbladder.",
+   "score": 0.6586
   },
   {
    "line": 2,
-   "text": "Calot Triangle Dissection (03:30-09:46)",
-   "score": 0.925
+   "text": "Clipping and Cutting (09:41-11:32)",
+   "score": 0.9655
   },
   {
    "line": 2,
-   "text": "Forceps and scissors are used to dissect the gallbladder from the liver.",
-   "score": 0.0152
+   "text": "Surgical scissors and forceps are visible.",
+   "score": 0.1417
+  },
+  {
+   "line": 2,
+   "text": "They are being used to dissect and remove the gallbladder.",
+   "score": 0.6586
   },
   {
    "line": 3,
-   "text": "Clipping and Cutting (09:46-11:37)",
-   "score": 0.9747
+   "text": "Gallbladder Dissection (11:32-17:17)",
+   "score": 0.9558
   },
   {
    "line": 3,
-   "text": "Surgical scissors and forceps are used to dissect and remove the gallbladder.",
-   "score": 0.0407
+   "text": "Grasper holding gallbladder, scissors cutting tissue.",
+   "score": 0.7116
   },
   {
    "line": 4,
-   "text": "Gallbladder Dissection (11:37-17:27)",
-   "score": 0.9147
+   "text": "Gallbladder Packaging (17:17-18:08)",
+   "score": 0.9207
   },
   {
    "line": 4,
-   "text": "Graspers and scissors are used to dissect and remove the gallbladder.",
-   "score": 0.1971
+   "text": "The image shows a surgical instrument, possibly a grasper, manipulating the gallbladder tissue.",
+   "score": 0.2513
   },
   {
    "line": 5,
-   "text": "Gallbladder Dissection (18:31-21:25)",
-   "score": 0.9495
+   "text": "Gallbladder Dissection (18:08-21:25)",
+   "score": 0.9434
   },
   {
    "line": 5,
-   "text": "Suction device aspirates blood, and surgical scissors and forceps are used to dissect and remove the gallbladder.",
-   "score": 0.1273
+   "text": "Suction device is being used to aspirate blood from the gallbladder.",
+   "score": 0.132
+  },
+  {
+   "line": 5,
+   "text": "Surgical scissors and forceps are visible.",
+   "score": 0.1417
+  },
+  {
+   "line": 5,
+   "text": "They are being used to dissect and remove the gallbladder.",
+   "score": 0.6586
   },
   {
    "line": 6,
-   "text": "Gallbladder Packaging (21:25-22:57)",
-   "score": 0.9113
+   "text": "Gallbladder Packaging (21:25-22:55)",
+   "score": 0.9197
   },
   {
    "line": 6,
-   "text": "Graspers and hooks are used to grasp and dissect the gallbladder.",
-   "score": 0.0134
+   "text": "The image shows a blurry view of a surgical procedure, but specific instruments and actions cannot be identified.",
+   "score": 0.0436
   },
   {
    "line": 7,
-   "text": "Cleaning and Coagulation (22:57-26:13)",
-   "score": 0.9645
+   "text": "Cleaning and Coagulation (22:55-26:10)",
+   "score": 0.9428
   },
   {
    "line": 7,
-   "text": "Bipolar forceps, scissors, and graspers are used to manipulate the gallbladder tissue.",
-   "score": 0.0254
+   "text": "Bipolar forceps, scissors, and grasper are visible.",
+   "score": 0.075
+  },
+  {
+   "line": 7,
+   "text": "The tissue being manipulated appears to be the gallbladder.",
+   "score": 0.6888
   },
   {
    "line": 8,
-   "text": "Gallbladder Packaging (26:13-26:36)",
-   "score": 0.881
+   "text": "Gallbladder Retraction (26:10-27:33)",
+   "score": 0.9697
   },
   {
    "line": 8,
-   "text": "Graspers and hooks are used to grasp and dissect the gallbladder.",
-   "score": 0.0134
+   "text": "The image shows a laparoscopic cholecystectomy.",
+   "score": 0.0093
   },
   {
-   "line": 9,
-   "text": "Gallbladder Retraction (26:36-27:09)",
-   "score": 0.8953
+   "line": 8,
+   "text": "The instruments visible are a grasper and a hook.",
+   "score": 0.0101
   },
   {
-   "line": 9,
-   "text": "Bipolar forceps and scissors are used to dissect and remove the gallbladder.",
-   "score": 0.0569
-  },
-  {
-   "line": 10,
-   "text": "Gallbladder Packaging (27:09-27:33)",
-   "score": 0.9005
-  },
-  {
-   "line": 10,
-   "text": "Irrigator and specimen bag are used to remove the gallbladder.",
-   "score": 0.0173
+   "line": 8,
+   "text": "The hook is being used to grasp and dissect the gallbladder from the liver.",
+   "score": 0.0391
   }
  ],
- "seconds": 0.69
+ "seconds": 0.56
 }

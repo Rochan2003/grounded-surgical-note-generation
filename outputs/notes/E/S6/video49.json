@@ -7,100 +7,65 @@
   {
    "phase": "Preparation",
    "start": 0.0,
-   "end": 95.0,
+   "end": 83.0,
    "planted": false,
-   "conf": 0.893
+   "conf": 0.821
   },
   {
    "phase": "CalotTriangleDissection",
-   "start": 95.0,
-   "end": 383.0,
+   "start": 83.0,
+   "end": 471.0,
    "planted": false,
-   "conf": 0.918
+   "conf": 0.985
   },
   {
    "phase": "ClippingCutting",
-   "start": 383.0,
-   "end": 402.0,
+   "start": 471.0,
+   "end": 539.0,
    "planted": false,
-   "conf": 0.639
-  },
-  {
-   "phase": "CalotTriangleDissection",
-   "start": 402.0,
-   "end": 463.0,
-   "planted": false,
-   "conf": 0.614
-  },
-  {
-   "phase": "ClippingCutting",
-   "start": 463.0,
-   "end": 543.0,
-   "planted": false,
-   "conf": 0.767
+   "conf": 0.958
   },
   {
    "phase": "GallbladderDissection",
-   "start": 543.0,
-   "end": 611.0,
+   "start": 539.0,
+   "end": 1086.0,
    "planted": false,
-   "conf": 0.683
-  },
-  {
-   "phase": "Preparation",
-   "start": 611.0,
-   "end": 632.0,
-   "planted": false,
-   "conf": 0.571
-  },
-  {
-   "phase": "GallbladderDissection",
-   "start": 632.0,
-   "end": 756.0,
-   "planted": false,
-   "conf": 0.614
+   "conf": 0.984
   },
   {
    "phase": "GallbladderPackaging",
-   "start": 756.0,
-   "end": 773.0,
+   "start": 1086.0,
+   "end": 1188.0,
    "planted": false,
-   "conf": 0.473
-  },
-  {
-   "phase": "GallbladderDissection",
-   "start": 773.0,
-   "end": 1069.0,
-   "planted": false,
-   "conf": 0.663
+   "conf": 0.951
   },
   {
    "phase": "CleaningCoagulation",
-   "start": 1069.0,
-   "end": 1090.0,
+   "start": 1188.0,
+   "end": 1469.0,
    "planted": false,
-   "conf": 0.341
-  },
-  {
-   "phase": "GallbladderPackaging",
-   "start": 1090.0,
-   "end": 1185.0,
-   "planted": false,
-   "conf": 0.713
-  },
-  {
-   "phase": "CleaningCoagulation",
-   "start": 1185.0,
-   "end": 1583.0,
-   "planted": false,
-   "conf": 0.905
+   "conf": 0.981
   },
   {
    "phase": "GallbladderRetraction",
-   "start": 1583.0,
+   "start": 1469.0,
+   "end": 1504.0,
+   "planted": false,
+   "conf": 0.722
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 1504.0,
+   "end": 1568.0,
+   "planted": false,
+   "conf": 0.753
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 1568.0,
    "end": 1671.04,
    "planted": false,
-   "conf": 0.583
+   "conf": 0.994
   }
  ],
  "duration_shown": 1671.04,
@@ -147,13 +112,13 @@
  "source": "S6r",
  "checks_version": "c-v1",
  "checkers": "both",
- "input_hash": "eaed97061ffa9621",
+ "input_hash": "fe5b634219accac8",
  "calls": [
   {
    "name": "hhem",
    "calls": 1,
-   "sentences": 26,
-   "seconds": 0.78,
+   "sentences": 30,
+   "seconds": 0.59,
    "prompt_tokens": 0,
    "generation_tokens": 0,
    "hit_cap": false
@@ -161,9 +126,9 @@
   {
    "name": "judge",
    "calls": 1,
-   "seconds": 7.92,
-   "prompt_tokens": 645,
-   "generation_tokens": 185,
+   "seconds": 8.01,
+   "prompt_tokens": 560,
+   "generation_tokens": 213,
    "hit_cap": false
   },
   {
@@ -176,167 +141,180 @@
   },
   {
    "name": "check_lines",
-   "calls": 20,
-   "seconds": 50.33,
-   "prompt_tokens": 14579,
-   "generation_tokens": 779,
+   "calls": 16,
+   "seconds": 42.76,
+   "prompt_tokens": 13698,
+   "generation_tokens": 653,
    "hit_cap": true,
    "reused": true
   },
   {
-   "text": "### Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-01:35):** The gallbladder is identified and removed from the abdominal cavity. Forceps and scissors are used to dissect and remove the gallbladder. (F1, F2, F3, F4)\n2. **Calot Triangle Dissection (01:35-06:23):** The gallbladder is dissected and removed. Surgical scissors and forceps are used. (F5, F6, F7, F8)\n3. **Clipping and Cutting (06:23-06:42):** Not visible.\n4. **Calot Triangle Dissection (06:42-07:43):** The gallbladder is irrigated. (F9)\n5. **Clipping and Cutting (07:43-09:03):** The gallbladder is irrigated and dissected. Forceps, scissors, and a grasper are used. (F10, F11, F12, F13)\n6. **Gallbladder Dissection (09:03-10:11):** The gallbladder is irrigated. (F14)\n7. **Preparation (10:11-10:32):** Not visible.\n8. **Gallbladder Dissection (10:32-12:36):** The gallbladder is dissected and removed. A grasper and a specimen bag are visible. (F15)\n9. **Gallbladder Packaging (12:36-12:53):** Not visible.\n10. **Gallbladder Dissection (12:53-17:49):** The gallbladder is dissected. A Versaseal device is used. (F16, F17, F18, F19)\n11. **Cleaning and Coagulation (17:49-18:10):** Not visible.\n12. **Gallbladder Packaging (18:10-19:45):** The gallbladder is handled and removed. Forceps and a specimen bag are visible. (F20, F21, F22)\n13. **Cleaning and Coagulation (19:45-26:23):** Forceps and scissors are used to dissect and remove the gallbladder. (F23, F24, F25, F26, F27, F28)\n14. **Gallbladder Retraction (26:23-27:51):** The gallbladder is retracted. (F29, F30, F31, F32)\n\n### Instruments Used\n\n- Forceps\n- Scissors\n- Grasper\n- Bipolar forceps\n- Specimen bag\n- Versaseal device\n\n### Findings\n\n- The gallbladder was successfully removed.\n- The gallbladder was dissected and removed from the abdominal cavity.\n- The gallbladder was irrigated and coagulated.\n- The gallbladder was packaged and retracted.\n\n### Estimated Blood Loss\n\n- Not visible.\n\n### Complications\n\n- Not visible.\n\n### Specimen\n\n- The gallbladder was removed and packaged in a specimen bag.",
-   "prompt_tokens": 1654,
-   "generation_tokens": 743,
-   "seconds": 28.71,
+   "text": "### 1. Procedure Steps in Order (with approximate times)\n\n- **Preparation (00:00-01:23):** The gallbladder is identified and removed from the abdominal cavity. (F1, F2, F3, F4)\n- **Calot Triangle Dissection (01:23-07:51):** The gallbladder is dissected and removed. (F5, F6, F7, F8, F9)\n- **Clipping and Cutting (07:51-08:59):** The gallbladder is dissected and removed. (F10, F11, F12, F13)\n- **Gallbladder Dissection (08:59-18:06):** The gallbladder is dissected and removed. (F14, F15, F16, F17, F18, F19)\n- **Gallbladder Packaging (18:06-19:48):** The gallbladder is removed and placed in a specimen bag. (F20, F21, F22, F23)\n- **Cleaning and Coagulation (19:48-24:29):** The surgical site is cleaned and coagulated. (F24, F25, F26, F27)\n- **Gallbladder Retraction (24:29-25:04):** Not visible.\n- **Cleaning and Coagulation (25:04-26:08):** The surgical site is cleaned and coagulated. (F28)\n- **Gallbladder Retraction (26:08-27:51):** The gallbladder is retracted. (F29, F30, F31, F32)\n\n### 2. Instruments Used\n\n- Forceps\n- Scissors\n- Bipolar forceps\n- Grasper\n- Specimen bag\n- Irrigator\n- Suction device\n- Versaseal device (likely)\n\n### 3. Findings\n\n- The gallbladder is removed from the abdominal cavity.\n- The gallbladder is dissected and removed.\n- The surgical site is cleaned and coagulated.\n- The gallbladder is retracted.\n- The gallbladder is placed in a specimen bag.\n\n### 4. Estimated Blood Loss\n\n- Not visible.\n\n### 5. Complications\n\n- Not visible.\n\n### 6. Specimen\n\n- The gallbladder is removed and placed in a specimen bag.",
+   "prompt_tokens": 1519,
+   "generation_tokens": 569,
+   "seconds": 20.95,
    "peak_memory_gb": 6.54,
    "hit_cap": false,
    "name": "write",
    "reused": true
   },
   {
-   "text": "### UNSUPPORTED:\n\n- \"The gallbladder is dissected and removed. Forceps and scissors are used.\" (Frame 11)\n- \"The gallbladder is dissected and removed. A grasper and a specimen bag are visible.\" (Frame 21)\n- \"The gallbladder is dissected. A Versaseal device is used.\" (Frame 17)\n- \"The gallbladder is handled and removed. Forceps and a specimen bag are visible.\" (Frame 20)\n- \"Forceps and scissors are used to dissect and remove the gallbladder.\" (Frame 28)\n\n### CORRECTED NOTE:\n\n1. **Preparation (00:00-01:35):** The gallbladder is identified and removed from the abdominal cavity. Forceps and scissors are used to dissect and remove the gallbladder. (F1, F2, F3, F4)\n2. **Calot Triangle Dissection (01:35-06:23):** The gallbladder is dissected and removed. Surgical scissors and forceps are used. (F5, F6, F7, F8)\n4. **Calot Triangle Dissection (06:42-07:43):** The gallbladder is irrigated. (F9)\n5. **Clipping and Cutting (07:43-09:03):** The gallbladder is irrigated and dissected. Forceps, scissors, and a grasper are used. (F10, F11, F12, F13)\n6. **Gallbladder Dissection (09:03-10:11):** The gallbladder is irrigated. (F14)\n8. **Gallbladder Dissection (10:32-12:36):** The gallbladder is dissected and removed. A grasper and a specimen bag are visible. (F15)\n10. **Gallbladder Dissection (12:53-17:49):** The gallbladder is dissected. A Versaseal device is used. (F16, F17, F18, F19)\n12. **Gallbladder Packaging (18:10-19:45):** The gallbladder is handled and removed. Forceps and a specimen bag are visible. (F20, F21, F22)\n13. **Cleaning and Coagulation (19:45-26:23):** Forceps and scissors are used to dissect and remove the gallbladder. (F23, F24, F25, F26, F27, F28)\n14. **Gallbladder Retraction (26:23-27:51):** The gallbladder is retracted. (F29, F30, F31, F32)",
-   "prompt_tokens": 6050,
-   "generation_tokens": 652,
-   "seconds": 35.04,
+   "text": "### UNSUPPORTED:\n\n- **Preparation (00:00-01:23):** The gallbladder is identified and removed from the abdominal cavity. (F1, F2, F3, F4)\n- **Calot Triangle Dissection (01:23-07:51):** The gallbladder is dissected and removed. (F5, F6, F7, F8, F9)\n- **Clipping and Cutting (07:51-08:59):** The gallbladder is dissected and removed. (F10, F11, F12, F13)\n- **Gallbladder Dissection (08:59-18:06):** The gallbladder is dissected and removed. (F14, F15, F16, F17, F18, F19)\n- **Gallbladder Packaging (18:06-19:48):** The gallbladder is removed and placed in a specimen bag. (F20, F21, F22, F23)\n- **Cleaning and Coagulation (19:48-24:29):** The surgical site is cleaned and coagulated. (F24, F25, F26, F27)\n- **Cleaning and Coagulation (25:04-26:08):** The surgical site is cleaned and coagulated. (F28)\n- **Gallbladder Retraction (26:08-27:51):** The gallbladder is retracted. (F29, F30, F31, F32)\n\n### CORRECTED NOTE:\n\n### 1. Procedure Steps in Order (with approximate times)\n\n- **Preparation (00:00-01:23):** The gallbladder is identified and removed from the abdominal cavity. (F1, F2, F3, F4)\n- **Calot Triangle Dissection (01:23-07:51):** The gallbladder is dissected and removed. (F5, F6, F7, F8, F9)\n- **Clipping and Cutting (07:51-08:59):** The gallbladder is dissected and removed. (F10, F11, F12, F13)\n- **Gallbladder Dissection (08:59-18:06):** The gallbladder is dissected and removed. (F14, F15, F16, F17, F18, F19)\n- **Gallbladder Packaging (18:06-19:48):** The gallbladder is removed and placed in a specimen bag. (F20, F21, F22, F23)\n- **Cleaning and Coagulation (19:48-24:29):** The surgical site is cleaned and coagulated. (F24, F25, F26, F27)\n- **Gallbladder Retraction (26:08-27:51):** The gallbladder is retracted. (F29, F30, F31, F32)\n\n### 2. Instruments Used\n\n- Forceps\n- Scissors\n- Bipolar forceps\n- Grasper\n- Specimen bag\n- Irrigator\n- Suction device\n- Versaseal device (likely)\n\n### 3. Findings\n\n- The gallbladder is removed from the abdominal cavity.\n- The gallbladder is dissected and removed.\n- The surgical site is cleaned and coagulated.\n- The gallbladder is retracted.\n- The gallbladder is placed in a specimen bag.\n\n### 4. Estimated Blood Loss\n\n- Not visible.\n\n### 5. Complications\n\n- Not visible.\n\n### 6. Specimen\n\n- The gallbladder is removed and placed in a specimen bag.",
+   "prompt_tokens": 5864,
+   "generation_tokens": 895,
+   "seconds": 41.62,
    "peak_memory_gb": 6.83,
    "hit_cap": false,
    "name": "review",
    "reused": true
   }
  ],
- "draft": "1. **Preparation (00:00-01:35):** The gallbladder is identified and removed from the abdominal cavity. Forceps and scissors are used to dissect and remove the gallbladder. (F1, F2, F3, F4)\n2. **Calot Triangle Dissection (01:35-06:23):** The gallbladder is dissected and removed. Surgical scissors and forceps are used. (F5, F6, F7, F8)\n4. **Calot Triangle Dissection (06:42-07:43):** The gallbladder is irrigated. (F9)\n5. **Clipping and Cutting (07:43-09:03):** The gallbladder is irrigated and dissected. Forceps, scissors, and a grasper are used. (F10, F11, F12, F13)\n6. **Gallbladder Dissection (09:03-10:11):** The gallbladder is irrigated. (F14)\n8. **Gallbladder Dissection (10:32-12:36):** The gallbladder is dissected and removed. A grasper and a specimen bag are visible. (F15)\n10. **Gallbladder Dissection (12:53-17:49):** The gallbladder is dissected. A Versaseal device is used. (F16, F17, F18, F19)\n12. **Gallbladder Packaging (18:10-19:45):** The gallbladder is handled and removed. Forceps and a specimen bag are visible. (F20, F21, F22)\n13. **Cleaning and Coagulation (19:45-26:23):** Forceps and scissors are used to dissect and remove the gallbladder. (F23, F24, F25, F26, F27, F28)\n14. **Gallbladder Retraction (26:23-27:51):** The gallbladder is retracted. (F29, F30, F31, F32)",
+ "draft": "### 1. Procedure Steps in Order (with approximate times)\n\n- **Preparation (00:00-01:23):** The gallbladder is identified and removed from the abdominal cavity. (F1, F2, F3, F4)\n- **Calot Triangle Dissection (01:23-07:51):** The gallbladder is dissected and removed. (F5, F6, F7, F8, F9)\n- **Clipping and Cutting (07:51-08:59):** The gallbladder is dissected and removed. (F10, F11, F12, F13)\n- **Gallbladder Dissection (08:59-18:06):** The gallbladder is dissected and removed. (F14, F15, F16, F17, F18, F19)\n- **Gallbladder Packaging (18:06-19:48):** The gallbladder is removed and placed in a specimen bag. (F20, F21, F22, F23)\n- **Cleaning and Coagulation (19:48-24:29):** The surgical site is cleaned and coagulated. (F24, F25, F26, F27)\n- **Gallbladder Retraction (26:08-27:51):** The gallbladder is retracted. (F29, F30, F31, F32)\n\n### 2. Instruments Used\n\n- Forceps\n- Scissors\n- Bipolar forceps\n- Grasper\n- Specimen bag\n- Irrigator\n- Suction device\n- Versaseal device (likely)\n\n### 3. Findings\n\n- The gallbladder is removed from the abdominal cavity.\n- The gallbladder is dissected and removed.\n- The surgical site is cleaned and coagulated.\n- The gallbladder is retracted.\n- The gallbladder is placed in a specimen bag.\n\n### 4. Estimated Blood Loss\n\n- Not visible.\n\n### 5. Complications\n\n- Not visible.\n\n### 6. Specimen\n\n- The gallbladder is removed and placed in a specimen bag.",
  "units": [
   {
-   "line": 0,
-   "text": "Preparation (00:00-01:35)"
+   "line": 2,
+   "text": "Preparation (00:00-01:23)"
   },
   {
-   "line": 0,
+   "line": 2,
    "text": "The gallbladder is identified and removed from the abdominal cavity."
   },
   {
-   "line": 0,
-   "text": "Forceps and scissors are used to dissect and remove the gallbladder."
+   "line": 3,
+   "text": "Calot Triangle Dissection (01:23-07:51)"
   },
   {
-   "line": 1,
-   "text": "Calot Triangle Dissection (01:35-06:23)"
-  },
-  {
-   "line": 1,
+   "line": 3,
    "text": "The gallbladder is dissected and removed."
   },
   {
-   "line": 1,
-   "text": "Surgical scissors and forceps are used."
-  },
-  {
-   "line": 2,
-   "text": "Calot Triangle Dissection (06:42-07:43)"
-  },
-  {
-   "line": 2,
-   "text": "The gallbladder is irrigated."
-  },
-  {
-   "line": 3,
-   "text": "Clipping and Cutting (07:43-09:03)"
-  },
-  {
-   "line": 3,
-   "text": "The gallbladder is irrigated and dissected."
-  },
-  {
-   "line": 3,
-   "text": "Forceps, scissors, and a grasper are used."
+   "line": 4,
+   "text": "Clipping and Cutting (07:51-08:59)"
   },
   {
    "line": 4,
-   "text": "Gallbladder Dissection (09:03-10:11)"
-  },
-  {
-   "line": 4,
-   "text": "The gallbladder is irrigated."
+   "text": "The gallbladder is dissected and removed."
   },
   {
    "line": 5,
-   "text": "Gallbladder Dissection (10:32-12:36)"
+   "text": "Gallbladder Dissection (08:59-18:06)"
   },
   {
    "line": 5,
    "text": "The gallbladder is dissected and removed."
   },
   {
-   "line": 5,
-   "text": "A grasper and a specimen bag are visible."
+   "line": 6,
+   "text": "Gallbladder Packaging (18:06-19:48)"
   },
   {
    "line": 6,
-   "text": "Gallbladder Dissection (12:53-17:49)"
-  },
-  {
-   "line": 6,
-   "text": "The gallbladder is dissected."
-  },
-  {
-   "line": 6,
-   "text": "A Versaseal device is used."
+   "text": "The gallbladder is removed and placed in a specimen bag."
   },
   {
    "line": 7,
-   "text": "Gallbladder Packaging (18:10-19:45)"
+   "text": "Cleaning and Coagulation (19:48-24:29)"
   },
   {
    "line": 7,
-   "text": "The gallbladder is handled and removed."
-  },
-  {
-   "line": 7,
-   "text": "Forceps and a specimen bag are visible."
+   "text": "The surgical site is cleaned and coagulated."
   },
   {
    "line": 8,
-   "text": "Cleaning and Coagulation (19:45-26:23)"
+   "text": "Gallbladder Retraction (26:08-27:51)"
   },
   {
    "line": 8,
-   "text": "Forceps and scissors are used to dissect and remove the gallbladder."
-  },
-  {
-   "line": 9,
-   "text": "Gallbladder Retraction (26:23-27:51)"
-  },
-  {
-   "line": 9,
    "text": "The gallbladder is retracted."
+  },
+  {
+   "line": 12,
+   "text": "Forceps"
+  },
+  {
+   "line": 13,
+   "text": "Scissors"
+  },
+  {
+   "line": 14,
+   "text": "Bipolar forceps"
+  },
+  {
+   "line": 15,
+   "text": "Grasper"
+  },
+  {
+   "line": 16,
+   "text": "Specimen bag"
+  },
+  {
+   "line": 17,
+   "text": "Irrigator"
+  },
+  {
+   "line": 18,
+   "text": "Suction device"
+  },
+  {
+   "line": 19,
+   "text": "Versaseal device (likely)"
+  },
+  {
+   "line": 23,
+   "text": "The gallbladder is removed from the abdominal cavity."
+  },
+  {
+   "line": 24,
+   "text": "The gallbladder is dissected and removed."
+  },
+  {
+   "line": 25,
+   "text": "The surgical site is cleaned and coagulated."
+  },
+  {
+   "line": 26,
+   "text": "The gallbladder is retracted."
+  },
+  {
+   "line": 27,
+   "text": "The gallbladder is placed in a specimen bag."
+  },
+  {
+   "line": 31,
+   "text": "Not visible."
+  },
+  {
+   "line": 35,
+   "text": "Not visible."
+  },
+  {
+   "line": 39,
+   "text": "The gallbladder is removed and placed in a specimen bag."
   }
  ],
  "flagged_hhem": [
   1,
-  2,
-  5,
-  7,
   9,
-  10,
-  12,
-  15,
+  14,
+  16,
   18,
-  20,
+  19,
   21,
-  23
+  22,
+  26,
+  27,
+  28,
+  29
  ],
  "flagged_judge": [
   1,
-  2,
-  4,
+  3,
   5,
   7,
-  8,
-  9,
-  10,
   12,
   14,
   15,
+  16,
   17,
   18,
   19,
@@ -344,7 +322,9 @@
   21,
   22,
   23,
-  24
+  25,
+  27,
+  28
  ],
- "note": "1. Preparation (00:00-01:35)\n2. Calot Triangle Dissection (01:35-06:23)\n4. Calot Triangle Dissection (06:42-07:43)\n6. Gallbladder Dissection (09:03-10:11)\n8. Gallbladder Dissection (10:32-12:36)\n10. Gallbladder Dissection (12:53-17:49)\n14. The gallbladder is retracted."
+ "note": "### 1. Procedure Steps in Order (with approximate times)\n\n- Preparation (00:00-01:23)\n- Calot Triangle Dissection (01:23-07:51)\n- Clipping and Cutting (07:51-08:59)\n- Gallbladder Dissection (08:59-18:06)\n- Gallbladder Packaging (18:06-19:48)\n- **Cleaning and Coagulation (19:48-24:29):** The surgical site is cleaned and coagulated. (F24, F25, F26, F27)\n- The gallbladder is retracted.\n\n### 2. Instruments Used\n\n\n### 3. Findings\n\n- The surgical site is cleaned and coagulated.\n\n### 4. Estimated Blood Loss\n\n\n### 5. Complications\n\n\n### 6. Specimen\n"
 }

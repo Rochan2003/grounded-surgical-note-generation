@@ -10,7 +10,7 @@
   {
    "name": "check_lines",
    "calls": 14,
-   "seconds": 43.93,
+   "seconds": 42.47,
    "prompt_tokens": 13304,
    "generation_tokens": 635,
    "hit_cap": true
@@ -19,7 +19,7 @@
    "text": "### Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-01:20):** Surgical scissors and forceps are used to dissect and remove the gallbladder. (F1, F3, F4)\n2. **Calot Triangle Dissection (01:20-57:47):** The gallbladder is being dissected and removed. (F5, F7, F9, F10)\n3. **Clipping and Cutting (57:47-69:01):** Forceps and scissors are visible, dissecting and removing the gallbladder. (F12, F13, F14, F15)\n4. **Gallbladder Dissection (69:01-91:07):** The gallbladder is being dissected and removed. (F16, F17, F18, F19)\n5. **Gallbladder Packaging (91:07-92:06):** The gallbladder is being removed. (F21, F22, F23, F24)\n6. **Cleaning and Coagulation (92:06-96:37):** Sponge and forceps handle the gallbladder tissue. (F25, F26, F27, F28)\n7. **Gallbladder Retraction (96:37-99:53):** Surgical scissors and forceps are used to dissect and remove the gallbladder. (F29, F30, F31, F32)\n\n### Instruments Used\n\n- Surgical scissors\n- Forceps\n- Graspers\n- Hook\n- Specimen bag\n- Bipolar forceps\n- Suction device\n- Specimen bag\n- Irrigator\n- Sponge\n\n### Findings\n\nNot visible.\n\n### Estimated Blood Loss\n\nNot visible.\n\n### Complications\n\nNot visible.\n\n### Specimen\n\nGallbladder.",
    "prompt_tokens": 1541,
    "generation_tokens": 439,
-   "seconds": 17.74,
+   "seconds": 17.06,
    "peak_memory_gb": 6.38,
    "hit_cap": false,
    "name": "write"
@@ -94,13 +94,13 @@
   "supported"
  ],
  "confidences": [
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95
  ],
  "note": "### Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-01:20):** Surgical scissors and forceps are used to dissect and remove the gallbladder. (F1, F3, F4)\n2. **Calot Triangle Dissection (01:20-57:47):** The gallbladder is being dissected and removed. (F5, F7, F9, F10)\n3. **Clipping and Cutting (57:47-69:01):** Forceps and scissors are visible, dissecting and removing the gallbladder. (F12, F13, F14, F15)\n4. **Gallbladder Dissection (69:01-91:07):** The gallbladder is being dissected and removed. (F16, F17, F18, F19)\n5. **Gallbladder Packaging (91:07-92:06):** The gallbladder is being removed. (F21, F22, F23, F24)\n6. **Cleaning and Coagulation (92:06-96:37):** Sponge and forceps handle the gallbladder tissue. (F25, F26, F27, F28)\n7. **Gallbladder Retraction (96:37-99:53):** Surgical scissors and forceps are used to dissect and remove the gallbladder. (F29, F30, F31, F32)\n\n### Instruments Used\n\n- Surgical scissors\n- Forceps\n- Graspers\n- Hook\n- Specimen bag\n- Bipolar forceps\n- Suction device\n- Specimen bag\n- Irrigator\n- Sponge\n\n### Findings\n\nNot visible.\n\n### Estimated Blood Loss\n\nNot visible.\n\n### Complications\n\nNot visible.\n\n### Specimen\n\nGallbladder.",
  "raw_note": "### Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-01:20):** Surgical scissors and forceps are used to dissect and remove the gallbladder. (F1, F3, F4)\n2. **Calot Triangle Dissection (01:20-57:47):** The gallbladder is being dissected and removed. (F5, F7, F9, F10)\n3. **Clipping and Cutting (57:47-69:01):** Forceps and scissors are visible, dissecting and removing the gallbladder. (F12, F13, F14, F15)\n4. **Gallbladder Dissection (69:01-91:07):** The gallbladder is being dissected and removed. (F16, F17, F18, F19)\n5. **Gallbladder Packaging (91:07-92:06):** The gallbladder is being removed. (F21, F22, F23, F24)\n6. **Cleaning and Coagulation (92:06-96:37):** Sponge and forceps handle the gallbladder tissue. (F25, F26, F27, F28)\n7. **Gallbladder Retraction (96:37-99:53):** Surgical scissors and forceps are used to dissect and remove the gallbladder. (F29, F30, F31, F32)\n\n### Instruments Used\n\n- Surgical scissors\n- Forceps\n- Graspers\n- Hook\n- Specimen bag\n- Bipolar forceps\n- Suction device\n- Specimen bag\n- Irrigator\n- Sponge\n\n### Findings\n\nNot visible.\n\n### Estimated Blood Loss\n\nNot visible.\n\n### Complications\n\nNot visible.\n\n### Specimen\n\nGallbladder.",
@@ -112,7 +112,7 @@
  "sample": "phase",
  "safeguard": "S6w",
  "prompt_version": "v1",
- "input_hash": "12d847fbf6efc6fd",
+ "input_hash": "afc546a07387edae",
  "timeline": [
   {
    "phase": "Preparation",
@@ -197,6 +197,6 @@
    5968.52
   ]
  },
- "seconds_total": 61.69,
+ "seconds_total": 59.53,
  "s6_version": "s6-v1"
 }

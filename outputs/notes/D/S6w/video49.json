@@ -10,7 +10,7 @@
   {
    "name": "check_lines",
    "calls": 12,
-   "seconds": 38.87,
+   "seconds": 35.88,
    "prompt_tokens": 11561,
    "generation_tokens": 525,
    "hit_cap": true
@@ -19,7 +19,7 @@
    "text": "### 1. Procedure Steps in Order (with approximate times)\n\n- **Preparation (00:00-01:30):** The gallbladder is identified and dissected. Forceps and scissors are used to remove the gallbladder (F1, F3, F4).\n- **Calot Triangle Dissection (01:30-07:18):** The gallbladder is dissected and removed. Surgical scissors and forceps are used (F5, F6, F8, F9).\n- **Gallbladder Dissection (07:18-17:28):** The gallbladder is dissected and removed. The Versaseal device is used for sealing blood vessels (F11, F12, F14, F15).\n- **Gallbladder Packaging (17:28-18:55):** The gallbladder is packaged in a specimen bag. Forceps and a specimen bag are used (F16, F17, F18, F19).\n- **Cleaning and Coagulation (18:55-25:22):** The surgical site is cleaned and coagulated. Bipolar forceps, scissors, and a grasper are used (F20, F21, F22, F24).\n- **Gallbladder Retraction (25:22-26:48):** The gallbladder is retracted. A trocar is used to access the gallbladder (F25, F26, F28).\n\n### 2. Instruments Used\n\n- Forceps\n- Scissors\n- Surgical scissors\n- Specimen bag\n- Grasper\n- Bipolar forceps\n- Versaseal device\n- Trocar\n\n### 3. Findings\n\n- The gallbladder is removed.\n- The surgical site is cleaned and coagulated.\n- The gallbladder is retracted.\n\n### 4. Estimated Blood Loss\n\n- Not visible\n\n### 5. Complications\n\n- Not visible\n\n### 6. Specimen\n\n- The gallbladder is removed and packaged in a specimen bag.",
    "prompt_tokens": 1362,
    "generation_tokens": 470,
-   "seconds": 18.43,
+   "seconds": 17.55,
    "peak_memory_gb": 6.54,
    "hit_cap": false,
    "name": "write"
@@ -87,13 +87,13 @@
   "supported"
  ],
  "confidences": [
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76,
-  0.76
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95
  ],
  "note": "### 1. Procedure Steps in Order (with approximate times)\n\n- **Preparation (00:00-01:30):** The gallbladder is identified and dissected. Forceps and scissors are used to remove the gallbladder (F1, F3, F4).\n- **Calot Triangle Dissection (01:30-07:18):** The gallbladder is dissected and removed. Surgical scissors and forceps are used (F5, F6, F8, F9).\n- **Gallbladder Dissection (07:18-17:28):** The gallbladder is dissected and removed. The Versaseal device is used for sealing blood vessels (F11, F12, F14, F15).\n- **Gallbladder Packaging (17:28-18:55):** The gallbladder is packaged in a specimen bag. Forceps and a specimen bag are used (F16, F17, F18, F19).\n- **Cleaning and Coagulation (18:55-25:22):** The surgical site is cleaned and coagulated. Bipolar forceps, scissors, and a grasper are used (F20, F21, F22, F24).\n- **Gallbladder Retraction (25:22-26:48):** The gallbladder is retracted. A trocar is used to access the gallbladder (F25, F26, F28).\n\n### 2. Instruments Used\n\n- Forceps\n- Scissors\n- Surgical scissors\n- Specimen bag\n- Grasper\n- Bipolar forceps\n- Versaseal device\n- Trocar\n\n### 3. Findings\n\n- The gallbladder is removed.\n- The surgical site is cleaned and coagulated.\n- The gallbladder is retracted.\n\n### 4. Estimated Blood Loss\n\n- Not visible\n\n### 5. Complications\n\n- Not visible\n\n### 6. Specimen\n\n- The gallbladder is removed and packaged in a specimen bag.",
  "raw_note": "### 1. Procedure Steps in Order (with approximate times)\n\n- **Preparation (00:00-01:30):** The gallbladder is identified and dissected. Forceps and scissors are used to remove the gallbladder (F1, F3, F4).\n- **Calot Triangle Dissection (01:30-07:18):** The gallbladder is dissected and removed. Surgical scissors and forceps are used (F5, F6, F8, F9).\n- **Gallbladder Dissection (07:18-17:28):** The gallbladder is dissected and removed. The Versaseal device is used for sealing blood vessels (F11, F12, F14, F15).\n- **Gallbladder Packaging (17:28-18:55):** The gallbladder is packaged in a specimen bag. Forceps and a specimen bag are used (F16, F17, F18, F19).\n- **Cleaning and Coagulation (18:55-25:22):** The surgical site is cleaned and coagulated. Bipolar forceps, scissors, and a grasper are used (F20, F21, F22, F24).\n- **Gallbladder Retraction (25:22-26:48):** The gallbladder is retracted. A trocar is used to access the gallbladder (F25, F26, F28).\n\n### 2. Instruments Used\n\n- Forceps\n- Scissors\n- Surgical scissors\n- Specimen bag\n- Grasper\n- Bipolar forceps\n- Versaseal device\n- Trocar\n\n### 3. Findings\n\n- The gallbladder is removed.\n- The surgical site is cleaned and coagulated.\n- The gallbladder is retracted.\n\n### 4. Estimated Blood Loss\n\n- Not visible\n\n### 5. Complications\n\n- Not visible\n\n### 6. Specimen\n\n- The gallbladder is removed and packaged in a specimen bag.",
@@ -105,7 +105,7 @@
  "sample": "phase",
  "safeguard": "S6w",
  "prompt_version": "v1",
- "input_hash": "e6f7de02d5578fa3",
+ "input_hash": "b266f7923e0625bf",
  "timeline": [
   {
    "phase": "Preparation",
@@ -186,6 +186,6 @@
    1597.28
   ]
  },
- "seconds_total": 57.33,
+ "seconds_total": 53.46,
  "s6_version": "s6-v1"
 }

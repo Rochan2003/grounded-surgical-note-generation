@@ -4,112 +4,107 @@
  "checker": "judge",
  "version": "c-v1",
  "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
- "input_hash": "e1edad3b753a783a",
- "premise": "00:00-24:10  Calot triangle dissection\n24:10-24:43  Gallbladder dissection\n24:43-26:56  Calot triangle dissection\n26:56-29:15  Clipping and cutting\n29:15-29:34  Gallbladder packaging\n29:34-37:44  Gallbladder dissection\n37:44-38:33  Cleaning and coagulation\n38:33-47:17  Gallbladder dissection\n47:17-52:15  Cleaning and coagulation\n52:15-53:52  Gallbladder packaging\n53:52-56:08  Cleaning and coagulation\n56:08-56:54  Gallbladder retraction",
+ "input_hash": "487675469bb947fe",
+ "premise": "00:00-00:39  Preparation\n00:39-24:29  Calot triangle dissection\n24:29-26:33  Gallbladder dissection\n26:33-29:12  Clipping and cutting\n29:12-47:49  Gallbladder dissection\n47:49-52:29  Cleaning and coagulation\n52:29-53:54  Gallbladder packaging\n53:54-56:02  Cleaning and coagulation\n56:02-56:54  Gallbladder retraction",
  "units": [
   {
-   "line": 0,
-   "text": "Calot Triangle Dissection (00:00-24:10)"
-  },
-  {
-   "line": 0,
-   "text": "The gallbladder is dissected and removed using bipolar forceps, scissors, and a grasper."
-  },
-  {
-   "line": 1,
-   "text": "Calot Triangle Dissection (24:43-26:56)"
-  },
-  {
-   "line": 1,
-   "text": "The gallbladder tissue is being dissected and removed using bipolar forceps."
+   "line": 2,
+   "text": "Preparation (00:00-00:39)"
   },
   {
    "line": 2,
-   "text": "Clipping and Cutting (26:56-29:15)"
-  },
-  {
-   "line": 2,
-   "text": "The gallbladder is being dissected and removed using bipolar forceps, scissors, and a specimen bag."
+   "text": "Forceps, scissors, and grasper are used to dissect and remove the gallbladder."
   },
   {
    "line": 3,
-   "text": "Gallbladder Dissection (29:34-37:44)"
+   "text": "Calot triangle dissection (00:39-24:29)"
   },
   {
    "line": 3,
-   "text": "The gallbladder is being dissected and removed using a trocar and a grasping forceps."
-  },
-  {
-   "line": 4,
-   "text": "Cleaning and Coagulation (37:44-38:33)"
-  },
-  {
-   "line": 4,
-   "text": "Bipolar forceps and a grasper are used on the gallbladder tissue."
-  },
-  {
-   "line": 5,
-   "text": "Gallbladder Dissection (38:33-47:17)"
-  },
-  {
-   "line": 5,
-   "text": "The gallbladder is being dissected and removed using a trocar and a grasping forceps."
-  },
-  {
-   "line": 6,
-   "text": "Cleaning and Coagulation (47:17-52:15)"
-  },
-  {
-   "line": 6,
-   "text": "Forceps and a bipolar forceps are used to grasp and dissect the gallbladder tissue."
+   "text": "A hook dissects the gallbladder from the liver."
   },
   {
    "line": 7,
-   "text": "Gallbladder Packaging (52:15-53:52)"
-  },
-  {
-   "line": 7,
-   "text": "The gallbladder is being removed using a specimen bag and forceps."
+   "text": "Forceps"
   },
   {
    "line": 8,
-   "text": "Cleaning and Coagulation (53:52-56:08)"
-  },
-  {
-   "line": 8,
-   "text": "Sponge, forceps, and scissors are visible, indicating the handling of the gallbladder tissue."
+   "text": "Scissors"
   },
   {
    "line": 9,
-   "text": "Gallbladder Retraction (56:08-56:54)"
+   "text": "Bipolar forceps"
   },
   {
-   "line": 9,
+   "line": 10,
+   "text": "Grasper"
+  },
+  {
+   "line": 11,
+   "text": "Specimen bag"
+  },
+  {
+   "line": 12,
+   "text": "Trocar"
+  },
+  {
+   "line": 13,
+   "text": "Suction device"
+  },
+  {
+   "line": 14,
+   "text": "Irrigator"
+  },
+  {
+   "line": 18,
+   "text": "The gallbladder is being dissected and removed."
+  },
+  {
+   "line": 19,
+   "text": "The tissue being removed is the gallbladder."
+  },
+  {
+   "line": 20,
    "text": "The gallbladder is being retracted."
+  },
+  {
+   "line": 24,
+   "text": "Not visible."
+  },
+  {
+   "line": 28,
+   "text": "Not visible."
+  },
+  {
+   "line": 32,
+   "text": "The gallbladder is removed and packaged in a specimen bag."
   }
  ],
  "flagged": [
-  0,
-  2,
+  1,
+  3,
   4,
+  5,
   6,
+  7,
   8,
+  9,
   10,
-  12,
+  11,
   14,
-  16,
-  18
+  15,
+  16
  ],
  "ok": true,
  "calls": [
   {
-   "text": "{\n  \"1\": \"unsupported\",\n  \"2\": \"supported\",\n  \"3\": \"unsupported\",\n  \"4\": \"supported\",\n  \"5\": \"unsupported\",\n  \"6\": \"supported\",\n  \"7\": \"unsupported\",\n  \"8\": \"supported\",\n  \"9\": \"unsupported\",\n  \"10\": \"supported\",\n  \"11\": \"unsupported\",\n  \"12\": \"supported\",\n  \"13\": \"unsupported\",\n  \"14\": \"supported\",\n  \"15\": \"unsupported\",\n  \"16\": \"supported\",\n  \"17\": \"unsupported\",\n  \"18\": \"supported\",\n  \"19\": \"unsupported\",\n  \"20\": \"supported\"\n}",
-   "prompt_tokens": 637,
-   "generation_tokens": 143,
-   "seconds": 6.28,
-   "peak_memory_gb": 5.74,
+   "text": "{\"1\": \"supported\", \"2\": \"unsupported\", \"3\": \"supported\", \"4\": \"unsupported\", \"5\": \"unsupported\", \"6\": \"unsupported\", \"7\": \"unsupported\", \"8\": \"unsupported\", \"9\": \"unsupported\", \"10\": \"unsupported\", \"11\": \"unsupported\", \"12\": \"unsupported\", \"13\": \"supported\", \"14\": \"supported\", \"15\": \"unsupported\", \"16\": \"unsupported\", \"17\": \"unsupported\", \"18\": \"supported\"}",
+   "prompt_tokens": 401,
+   "generation_tokens": 109,
+   "seconds": 4.23,
+   "peak_memory_gb": 5.25,
    "hit_cap": false
   }
  ],
- "seconds": 6.28
+ "seconds": 4.23
 }

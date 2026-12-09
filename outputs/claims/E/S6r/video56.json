@@ -1,56 +1,36 @@
 {
  "note_file": "E/S6r/video56.json",
- "input_hash": "4d9f99fe6244e820",
+ "input_hash": "372029eaf46a5239",
  "extractor_version": "x2",
  "claims": {
   "steps": [
    {
     "step": "Preparation",
-    "quote": "The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame."
+    "quote": "The image shows a laparoscopic cholecystectomy in progress, but no specific instruments can be identified."
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame."
-   },
-   {
-    "step": "Preparation",
-    "quote": "The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame."
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": "The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame."
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": "The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame."
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": "The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame."
+    "quote": "A grasper and a hook are used to dissect the gallbladder from the liver. Surgical scissors and forceps are also visible, being used to dissect and remove the gallbladder."
    },
    {
     "step": "Clipping and cutting",
-    "quote": "The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame."
+    "quote": "Bipolar forceps, scissors, and specimen bag are used to dissect and remove the gallbladder."
    },
    {
     "step": "Gallbladder dissection",
-    "quote": "The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame."
+    "quote": "Grasper and scissors are being used to dissect and remove the gallbladder."
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame."
+    "quote": "Sponge, forceps, and scissors are visible, and the tissue being handled appears to be the gallbladder."
    },
    {
     "step": "Cleaning and coagulation",
-    "quote": "The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame."
-   },
-   {
-    "step": "Gallbladder packaging",
-    "quote": "The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame."
+    "quote": "Bipolar forceps, scissors, and suction device are visible. The tissue being dissected is the gallbladder."
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame."
+    "quote": "Sponge and forceps are visible, and the tissue appears to be the gallbladder."
    }
   ],
   "clipping": {
@@ -59,28 +39,56 @@
   },
   "tools": [
    {
-    "said": "instruments",
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "sponge",
     "name": "other"
    }
   ],
   "unobservable": {
-   "blood_loss": "not visible",
-   "insufflation_pressure": "not visible",
-   "patient_position": "not visible",
-   "trocar_sites": "not visible",
-   "anesthesia": "not visible",
-   "pathology": "not visible"
+   "blood_loss": "Not visible.",
+   "insufflation_pressure": "Not visible.",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
   }
  },
  "ok": true,
- "repeated_lines_dropped": 0,
+ "repeated_lines_dropped": 1,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame.\"},\n    {\"step\": \"Preparation\", \"quote\": \"The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The image shows a laparoscopic cholecystectomy in progress, but the specific instruments and procedure cannot be determined from this single frame.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"silent\",\n    \"quote\": \"\"\n  },\n  \"tools\": [\n    {\"said\": \"instruments\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
-   "prompt_tokens": 1035,
-   "generation_tokens": 628,
-   "seconds": 25.63,
-   "peak_memory_gb": 5.32,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The image shows a laparoscopic cholecystectomy in progress, but no specific instruments can be identified.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"A grasper and a hook are used to dissect the gallbladder from the liver. Surgical scissors and forceps are also visible, being used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Bipolar forceps, scissors, and specimen bag are used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Grasper and scissors are being used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Sponge, forceps, and scissors are visible, and the tissue being handled appears to be the gallbladder.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Bipolar forceps, scissors, and suction device are visible. The tissue being dissected is the gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Sponge and forceps are visible, and the tissue appears to be the gallbladder.\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"sponge\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible.\",\n    \"insufflation_pressure\": \"Not visible.\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 835,
+   "generation_tokens": 489,
+   "seconds": 18.65,
+   "peak_memory_gb": 5.27,
    "hit_cap": false
   }
  ]

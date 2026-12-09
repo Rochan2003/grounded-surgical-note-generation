@@ -1,53 +1,93 @@
 {
  "note_file": "E/S6w/video57.json",
- "input_hash": "7f166dc92a0483b1",
+ "input_hash": "afd1fdc26b6d0652",
  "extractor_version": "x2",
  "claims": {
   "steps": [
    {
     "step": "Preparation",
-    "quote": "Sponge and forceps are visible, likely handling the gallbladder"
-   },
-   {
-    "step": "Preparation",
-    "quote": "Bipolar, scissors, and grasper are visible, dissecting and removing the gallbladder"
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": "Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder"
+    "quote": "Sponge and forceps are visible."
    },
    {
     "step": "Gallbladder dissection",
-    "quote": "Endoscopic instrument, possibly a grasping forceps, manipulating the gallbladder"
+    "quote": "Bipolar, scissors, and grasper are visible. They are being used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Bipolar forceps, scissors, and grasper are used to dissect and ligate the cystic artery and duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Grasper and forceps are used to manipulate the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Grasper and scissors are being used to dissect the gallbladder from the liver."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Surgical scissors and forceps are visible, likely used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The instruments visible are a grasper and a specimen bag. The tissue being removed is the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Grasper and scissors are visible. The tissue being dissected is the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Surgical scissors and forceps are visible. They are being used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Grasper and scissors are visible. They are being used to dissect and remove the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Bipolar forceps, scissors, and grasper are visible. The tissue being dissected is the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The instrument appears to be an endoscopic instrument, possibly a grasping forceps, manipulating the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The instrument appears to be a grasping forceps, and it is being used to grasp the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The instrument appears to be a grasping forceps, and it is being used to grasp the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The instrument appears to be a hook, and it is being used to dissect the gallbladder from the liver."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The instrument appears to be a laparoscopic forceps, and it is being used to grasp and manipulate the gallbladder tissue."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The instrument appears to be a hook, and it is being used to dissect tissue, likely the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Surgical scissors are cutting the gallbladder from the liver."
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "The gallbladder is being retracted and packaged"
-   },
-   {
-    "step": "Cleaning and coagulation",
-    "quote": "The gallbladder is being coagulated and cleaned"
-   },
-   {
-    "step": "other",
-    "quote": "The gallbladder is being dissected and removed"
-   },
-   {
-    "step": "other",
-    "quote": "The gallbladder is being dissected from the liver"
-   },
-   {
-    "step": "Gallbladder retraction",
-    "quote": "The gallbladder is being retracted and packaged"
+    "quote": "Bipolar and scissors are visible. They are being used"
    }
   ],
   "clipping": {
-   "claim": "silent",
-   "quote": ""
+   "claim": "done",
+   "quote": "Bipolar forceps, scissors, and grasper are used to dissect and ligate the cystic artery and duct."
   },
   "tools": [
    {
-    "said": "bipolar forceps",
+    "said": "bipolar",
     "name": "bipolar"
    },
    {
@@ -59,36 +99,40 @@
     "name": "grasper"
    },
    {
-    "said": "hook",
-    "name": "hook"
-   },
-   {
-    "said": "laparoscopic forceps",
-    "name": "other"
+    "said": "forceps",
+    "name": "grasper"
    },
    {
     "said": "specimen bag",
     "name": "specimen bag"
+   },
+   {
+    "said": "hook",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "other"
    }
   ],
   "unobservable": {
-   "blood_loss": "Not visible",
-   "insufflation_pressure": "missing",
-   "patient_position": "missing",
-   "trocar_sites": "missing",
-   "anesthesia": "missing",
-   "pathology": "missing"
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
   }
  },
  "ok": true,
- "repeated_lines_dropped": 1,
+ "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Sponge and forceps are visible, likely handling the gallbladder\"},\n    {\"step\": \"Preparation\", \"quote\": \"Bipolar, scissors, and grasper are visible, dissecting and removing the gallbladder\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Bipolar forceps, scissors, and grasper are used to dissect and remove the gallbladder\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Endoscopic instrument, possibly a grasping forceps, manipulating the gallbladder\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being retracted and packaged\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder is being coagulated and cleaned\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder is being dissected and removed\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder is being dissected from the liver\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted and packaged\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
-   "prompt_tokens": 663,
-   "generation_tokens": 443,
-   "seconds": 17.53,
-   "peak_memory_gb": 5.32,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Sponge and forceps are visible.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Bipolar, scissors, and grasper are visible. They are being used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Bipolar forceps, scissors, and grasper are used to dissect and ligate the cystic artery and duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Grasper and forceps are used to manipulate the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Grasper and scissors are being used to dissect the gallbladder from the liver.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Surgical scissors and forceps are visible, likely used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The instruments visible are a grasper and a specimen bag. The tissue being removed is the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Grasper and scissors are visible. The tissue being dissected is the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Surgical scissors and forceps are visible. They are being used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Grasper and scissors are visible. They are being used to dissect and remove the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Bipolar forceps, scissors, and grasper are visible. The tissue being dissected is the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The instrument appears to be an endoscopic instrument, possibly a grasping forceps, manipulating the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The instrument appears to be a grasping forceps, and it is being used to grasp the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The instrument appears to be a grasping forceps, and it is being used to grasp the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The instrument appears to be a hook, and it is being used to dissect the gallbladder from the liver.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The instrument appears to be a laparoscopic forceps, and it is being used to grasp and manipulate the gallbladder tissue.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The instrument appears to be a hook, and it is being used to dissect tissue, likely the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Surgical scissors are cutting the gallbladder from the liver.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Bipolar and scissors are visible. They are being used\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Bipolar forceps, scissors, and grasper are used to dissect and ligate the cystic artery and duct.\"\n  },\n  \"tools\": [\n    {\"said\": \"bipolar\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"hook\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 1056,
+   "generation_tokens": 919,
+   "seconds": 35.18,
+   "peak_memory_gb": 5.31,
    "hit_cap": false
   }
  ]

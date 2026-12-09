@@ -81,7 +81,7 @@
  "source": "S6r",
  "checks_version": "c-v1",
  "checkers": "both",
- "input_hash": "76b34e49541e762b",
+ "input_hash": "f0a0de0b1b35c236",
  "calls": [
   {
    "name": "hhem",
@@ -111,7 +111,7 @@
   {
    "name": "check_lines",
    "calls": 12,
-   "seconds": 37.43,
+   "seconds": 35.95,
    "prompt_tokens": 11561,
    "generation_tokens": 525,
    "hit_cap": true,
@@ -121,7 +121,7 @@
    "text": "### Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-01:30):** The gallbladder is identified and the specimen bag containing the gallbladder is removed from the abdominal cavity. Forceps and scissors are used to dissect and remove the gallbladder. (F1, F2, F3, F4)\n2. **Calot Triangle Dissection (01:30-07:49):** Surgical scissors and forceps are used to dissect and remove the gallbladder. The gallbladder is being removed. (F5, F6, F7, F8, F9)\n3. **Gallbladder Dissection (07:49-17:28):** The gallbladder is being dissected and removed. The Versaseal device is likely used for sealing blood vessels. (F10, F11, F12, F13, F14, F15)\n4. **Gallbladder Packaging (17:28-18:55):** The gallbladder is being removed and handled with a grasping forceps and a specimen bag. (F16, F17, F18, F19)\n5. **Cleaning and Coagulation (18:55-25:22):** Bipolar forceps, scissors, and specimen bag are used to dissect and remove the gallbladder. (F20, F21, F22, F23, F24)\n6. **Gallbladder Retraction (25:22-26:48):** The gallbladder is retracted, but specific instruments and actions are not discernible. (F25, F26, F27, F28)\n\n### Instruments Used\n\n- Forceps\n- Scissors\n- Surgical scissors\n- Specimen bag\n- Grasper\n- Bipolar forceps\n- Versaseal device\n\n### Findings\n\n- The gallbladder is removed.\n- The gallbladder is dissected and removed.\n- The gallbladder is handled and packaged.\n- The gallbladder is coagulated and cleaned.\n- The gallbladder is retracted.\n\n### Estimated Blood Loss\n\nNot visible.\n\n### Complications\n\nNot visible.\n\n### Specimen\n\nThe gallbladder is removed and packaged in a specimen bag.",
    "prompt_tokens": 1333,
    "generation_tokens": 518,
-   "seconds": 19.81,
+   "seconds": 19.11,
    "peak_memory_gb": 6.38,
    "hit_cap": false,
    "name": "write",
@@ -131,7 +131,7 @@
    "text": "### UNSUPPORTED:\n\n- The gallbladder is removed. (Frame 11 does not show the gallbladder being removed; it shows a close-up of the gallbladder.)\n- The gallbladder is dissected and removed. (Frame 11 does not show the gallbladder being dissected; it shows a close-up of the gallbladder.)\n- The gallbladder is handled and packaged. (Frame 11 does not show the gallbladder being handled and packaged; it shows a close-up of the gallbladder.)\n- The gallbladder is coagulated and cleaned. (Frame 11 does not show the gallbladder being coagulated and cleaned; it shows a close-up of the gallbladder.)\n- The gallbladder is retracted. (Frame 11 does not show the gallbladder being retracted; it shows a close-up of the gallbladder.)\n\n### CORRECTED NOTE:\n\n### Procedure Steps in Order (with approximate times)\n\n1. **Preparation (00:00-01:30):** The gallbladder is identified and the specimen bag containing the gallbladder is removed from the abdominal cavity. Forceps and scissors are used to dissect and remove the gallbladder. (F1, F2, F3, F4)\n2. **Calot Triangle Dissection (01:30-07:49):** Surgical scissors and forceps are used to dissect and remove the gallbladder. The gallbladder is being removed. (F5, F6, F7, F8, F9)\n3. **Gallbladder Dissection (07:49-17:28):** The gallbladder is being dissected and removed. The Versaseal device is likely used for sealing blood vessels. (F10, F11, F12, F13, F14, F15)\n4. **Gallbladder Packaging (17:28-18:55):** The gallbladder is being removed and handled with a grasping forceps and a specimen bag. (F16, F17, F18, F19)\n5. **Cleaning and Coagulation (18:55-25:22):** Bipolar forceps, scissors, and specimen bag are used to dissect and remove the gallbladder. (F20, F21, F22, F23, F24)\n6. **Gallbladder Retraction (25:22-26:48):** The gallbladder is retracted, but specific instruments and actions are not discernible. (F25, F26, F27, F28)\n\n### Instruments Used\n\n- Forceps\n- Scissors\n- Surgical scissors\n- Specimen bag\n- Grasper\n- Bipolar forceps\n- Versaseal device\n\n### Findings\n\n- The gallbladder is removed.\n- The gallbladder is dissected and removed.\n- The gallbladder is handled and packaged.\n- The gallbladder is coagulated and cleaned.\n- The gallbladder is retracted.\n\n### Estimated Blood Loss\n\nNot visible.\n\n### Complications\n\nNot visible.\n\n### Specimen\n\nThe gallbladder is removed and packaged in a specimen bag.",
    "prompt_tokens": 5157,
    "generation_tokens": 716,
-   "seconds": 36.09,
+   "seconds": 33.22,
    "peak_memory_gb": 6.8,
    "hit_cap": false,
    "name": "review",

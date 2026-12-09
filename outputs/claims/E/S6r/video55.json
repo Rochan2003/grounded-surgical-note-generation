@@ -1,44 +1,40 @@
 {
  "note_file": "E/S6r/video55.json",
- "input_hash": "222b4d95fb732259",
+ "input_hash": "e7fae7201a87ee59",
  "extractor_version": "x2",
  "claims": {
   "steps": [
    {
     "step": "Preparation",
-    "quote": "The gallbladder is being prepared for removal"
+    "quote": ""
    },
    {
     "step": "Calot triangle dissection",
-    "quote": "The preparation phase continues, with the gallbladder being manipulated"
-   },
-   {
-    "step": "Calot triangle dissection",
-    "quote": "The preparation phase continues, with the gallbladder being manipulated"
+    "quote": "The gallbladder is being dissected from the liver using surgical scissors and forceps."
    },
    {
     "step": "Clipping and cutting",
-    "quote": "The preparation phase continues, with the gallbladder being dissected and removed"
+    "quote": "The gallbladder is being dissected and removed using a grasper and forceps."
    },
    {
     "step": "Gallbladder dissection",
-    "quote": "The preparation phase continues, with the gallbladder being dissected and removed"
-   },
-   {
-    "step": "Cleaning and coagulation",
-    "quote": "The preparation phase continues, with the gallbladder being dissected and removed"
+    "quote": "The gallbladder is being dissected and removed using a grasper, bipolar forceps, and scissors."
    },
    {
     "step": "Gallbladder packaging",
-    "quote": "The preparation phase continues, with the gallbladder being dissected and removed"
+    "quote": "The gallbladder is being removed into a specimen bag."
    },
    {
     "step": "Cleaning and coagulation",
-    "quote": "The preparation phase continues, with the gallbladder being dissected and removed"
+    "quote": "The area is being coagulated and cleaned using bipolar forceps, scissors, and a grasper."
    },
    {
     "step": "Gallbladder retraction",
-    "quote": "The preparation phase continues, with the gallbladder being retracted"
+    "quote": "The gallbladder is being retracted using a grasping forceps and a specimen bag."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was successfully removed."
    }
   ],
   "clipping": {
@@ -47,28 +43,24 @@
   },
   "tools": [
    {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
     "said": "grasper",
     "name": "grasper"
    },
    {
-    "said": "bipolar",
-    "name": "bipolar"
-   },
-   {
     "said": "hook",
     "name": "hook"
-   },
-   {
-    "said": "scissors",
-    "name": "scissors"
-   },
-   {
-    "said": "clipper",
-    "name": "clipper"
-   },
-   {
-    "said": "irrigator",
-    "name": "irrigator"
    },
    {
     "said": "specimen bag",
@@ -76,23 +68,23 @@
    }
   ],
   "unobservable": {
-   "blood_loss": "not visible",
-   "insufflation_pressure": "not visible",
-   "patient_position": "not visible",
-   "trocar_sites": "not visible",
-   "anesthesia": "not visible",
-   "pathology": "not visible"
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
   }
  },
  "ok": true,
  "repeated_lines_dropped": 0,
  "calls": [
   {
-   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being prepared for removal\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The preparation phase continues, with the gallbladder being manipulated\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The preparation phase continues, with the gallbladder being manipulated\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The preparation phase continues, with the gallbladder being dissected and removed\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The preparation phase continues, with the gallbladder being dissected and removed\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The preparation phase continues, with the gallbladder being dissected and removed\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The preparation phase continues, with the gallbladder being dissected and removed\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The preparation phase continues, with the gallbladder being dissected and removed\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The preparation phase continues, with the gallbladder being retracted\"}\n  ],\n  \"clipping\": {\"claim\": \"silent\", \"quote\": \"\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar\", \"name\": \"bipolar\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clipper\", \"name\": \"clipper\"},\n    {\"said\": \"irrigator\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
-   "prompt_tokens": 772,
-   "generation_tokens": 469,
-   "seconds": 18.92,
-   "peak_memory_gb": 5.32,
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The gallbladder is being dissected from the liver using surgical scissors and forceps.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The gallbladder is being dissected and removed using a grasper and forceps.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is being dissected and removed using a grasper, bipolar forceps, and scissors.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is being removed into a specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area is being coagulated and cleaned using bipolar forceps, scissors, and a grasper.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is being retracted using a grasping forceps and a specimen bag.\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was successfully removed.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"silent\",\n    \"quote\": \"\"\n  },\n  \"tools\": [\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 790,
+   "generation_tokens": 425,
+   "seconds": 16.25,
+   "peak_memory_gb": 5.27,
    "hit_cap": false
   }
  ]

@@ -4,111 +4,101 @@
  "checker": "hhem",
  "version": "c-v1",
  "model": "vectara/hallucination_evaluation_model",
- "input_hash": "6084eb233f407fcc",
- "premise": "00:00-03:18  Preparation\n03:18-28:54  Calot triangle dissection\n28:54-31:22  Clipping and cutting\n31:22-32:46  Calot triangle dissection\n32:46-34:45  Clipping and cutting\n34:45-35:21  Calot triangle dissection\n35:21-52:11  Gallbladder dissection\n52:11-52:30  Gallbladder packaging\n52:30-54:40  Gallbladder dissection\n54:40-54:58  Gallbladder packaging\n54:58-57:22  Gallbladder dissection\n57:22-59:37  Gallbladder packaging\n59:37-61:01  Cleaning and coagulation\n61:01-61:52  Gallbladder retraction",
+ "input_hash": "2f4836faebcea12e",
+ "premise": "00:00-03:04  Preparation\n03:04-29:06  Calot triangle dissection\n29:06-31:34  Clipping and cutting\n31:34-32:38  Calot triangle dissection\n32:38-34:39  Clipping and cutting\n34:39-57:22  Gallbladder dissection\n57:22-58:45  Gallbladder packaging\n58:45-60:58  Cleaning and coagulation\n60:58-61:52  Gallbladder retraction",
  "revision": "de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8",
  "threshold": 0.5,
  "units": [
   {
    "line": 0,
-   "text": "Preparation (00:00-03:18)",
-   "score": 0.9685
+   "text": "Preparation (00:00-03:04)",
+   "score": 0.9662
   },
   {
    "line": 0,
-   "text": "The gallbladder is being removed, with the use of bipolar forceps, scissors, and a grasper.",
-   "score": 0.0095
+   "text": "The gallbladder is being removed, and various instruments such as bipolar forceps, scissors, and a grasper are used to dissect and remove the gallbladder.",
+   "score": 0.1181
   },
   {
    "line": 1,
-   "text": "Calot Triangle Dissection (03:18-28:54)",
-   "score": 0.9285
+   "text": "Calot Triangle Dissection (03:04-29:06)",
+   "score": 0.9401
   },
   {
    "line": 1,
-   "text": "The gallbladder is being dissected using a laparoscopic forceps and scissors.",
-   "score": 0.0115
+   "text": "The gallbladder is being dissected from the liver using a laparoscopic forceps and scissors.",
+   "score": 0.0129
   },
   {
    "line": 2,
-   "text": "Clipping and Cutting (28:54-31:22)",
-   "score": 0.9456
+   "text": "Clipping and Cutting (29:06-31:34)",
+   "score": 0.9513
   },
   {
    "line": 2,
    "text": "The gallbladder is being dissected and removed using bipolar forceps, scissors, and a grasper.",
-   "score": 0.0112
+   "score": 0.012
   },
   {
    "line": 3,
-   "text": "Calot Triangle Dissection (31:22-32:46)",
-   "score": 0.8953
+   "text": "Calot Triangle Dissection (31:34-32:38)",
+   "score": 0.8853
   },
   {
    "line": 3,
-   "text": "The gallbladder is being dissected using a grasper and an irrigator.",
-   "score": 0.0055
+   "text": "The gallbladder is being dissected from the liver using a grasper and an irrigator.",
+   "score": 0.006
   },
   {
    "line": 4,
-   "text": "Clipping and Cutting (32:46-34:45)",
-   "score": 0.9739
+   "text": "Clipping and Cutting (32:38-34:39)",
+   "score": 0.9726
   },
   {
    "line": 4,
    "text": "The gallbladder is being dissected and removed using surgical scissors and forceps.",
-   "score": 0.0108
+   "score": 0.0127
   },
   {
    "line": 5,
-   "text": "Gallbladder Dissection (35:21-52:11)",
-   "score": 0.962
+   "text": "Gallbladder Dissection (34:39-57:22)",
+   "score": 0.965
   },
   {
    "line": 5,
-   "text": "The gallbladder is being dissected from the liver using a hook.",
-   "score": 0.0072
+   "text": "The gallbladder is being dissected from the liver using a hook, and the tissue is being handled with a grasping forceps and a specimen bag.",
+   "score": 0.0142
   },
   {
    "line": 6,
-   "text": "Gallbladder Dissection (54:58-57:22)",
-   "score": 0.8804
+   "text": "Gallbladder Packaging (57:22-58:45)",
+   "score": 0.8849
   },
   {
    "line": 6,
-   "text": "A surgical instrument, possibly a hook or clip applier, is being used on the gallbladder tissue.",
-   "score": 0.1488
+   "text": "The gallbladder is being handled with a grasper and a specimen bag.",
+   "score": 0.0609
   },
   {
    "line": 7,
-   "text": "Gallbladder Packaging (57:22-59:37)",
-   "score": 0.8994
+   "text": "Cleaning and Coagulation (58:45-60:58)",
+   "score": 0.9434
   },
   {
    "line": 7,
-   "text": "Sponge, forceps, scissors, a specimen bag, and a grasper are being used to remove the gallbladder.",
-   "score": 0.03
+   "text": "The gallbladder is being dissected and removed using scissors and forceps.",
+   "score": 0.0294
   },
   {
    "line": 8,
-   "text": "Cleaning and Coagulation (59:37-61:01)",
-   "score": 0.948
+   "text": "Gallbladder Retraction (60:58-61:52)",
+   "score": 0.9674
   },
   {
    "line": 8,
-   "text": "Grasper and forceps are being used to manipulate the gallbladder tissue.",
-   "score": 0.046
-  },
-  {
-   "line": 9,
-   "text": "Gallbladder Retraction (61:01-61:52)",
-   "score": 0.9555
-  },
-  {
-   "line": 9,
-   "text": "A grasper and a hook are being used to grasp and dissect the gallbladder from the liver.",
-   "score": 0.0345
+   "text": "The gallbladder is being dissected and removed using a grasper and a hook.",
+   "score": 0.0067
   }
  ],
- "seconds": 0.87
+ "seconds": 0.46
 }

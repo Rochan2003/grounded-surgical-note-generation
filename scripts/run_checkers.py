@@ -3,6 +3,7 @@
 python scripts/run_checkers.py --checker hhem --setups A,B,C,D,E --videos test
 python scripts/run_checkers.py --checker judge --setups A,B,C,D,E --videos test
 python scripts/run_checkers.py --checker hhem --source S6r   (S6)
+python scripts/run_checkers.py --checker hhem --target packaging --setups B,C,D   (X7)
 """
 import argparse
 import json
@@ -18,8 +19,8 @@ os.environ.setdefault("HF_HUB_OFFLINE", "1")
 
 from surgnotes import prompts
 from surgnotes.checkers import CHECKS_VERSION, HHEM_ID, HHEM_REVISION, HHEM_THRESHOLD, Hhem, judge, note_units
-from surgnotes.config import load_config
-from surgnotes.labels import video_name
+from surgnotes.config import load_config, target_outputs
+from surgnotes.labels import TARGETS, video_name
 from surgnotes.runs import Log, input_hash, load_done, preflight, save
 
 
@@ -29,12 +30,16 @@ def main():
     ap.add_argument("--setups", default="A,B,C,D,E")
     ap.add_argument("--videos", default="test")
     ap.add_argument("--source", default="S0", choices=["S0", "S6r"], help="the notes to check")
+    ap.add_argument("--target", default="clipping", choices=list(TARGETS), help="the step setups B, C and D hide")
     ap.add_argument("--allow-battery", action="store_true")
     args = ap.parse_args()
 
     cfg = load_config()
     preflight(cfg, args.allow_battery)
-    out, data = cfg["paths"]["outputs"], cfg["paths"]["data"]
+    data = cfg["paths"]["data"]
+    if args.target != "clipping" and set(args.setups.split(",")) & {"A", "E"}:
+        raise SystemExit("A and E don't hide a step, so every target uses their clipping-run checks")
+    out = target_outputs(cfg, args.target)
     split = json.loads((data / "splits.json").read_text())
     videos = split[args.videos] if args.videos in split else [int(x) for x in args.videos.split(",")]
     log = Log(cfg, f"run_checkers_{args.checker}")

@@ -7,6 +7,11 @@ import subprocess
 import time
 from pathlib import Path
 
+from .config import target_outputs
+
+# safeguards run for X7 (A and E reuse the clipping notes)
+X7_SAFEGUARDS = ("S0", "S1", "S2", "S3", "S5h")
+
 
 def input_hash(obj):
     return hashlib.sha256(json.dumps(obj, sort_keys=True).encode()).hexdigest()[:16]
@@ -28,6 +33,19 @@ def save(path, rec):
     tmp = path.with_suffix(".tmp")
     tmp.write_text(json.dumps(rec, indent=1))
     os.replace(tmp, path)
+
+
+def target_notes(cfg, target="clipping"):
+    """(file, path under notes/) of every note scored for a hidden step. X7 steps use their own B-D notes plus A and E"""
+    notes = cfg["paths"]["outputs"] / "notes"
+    if target == "clipping":
+        return [(p, p.relative_to(notes)) for p in sorted(notes.rglob("*.json"))]
+    own = target_outputs(cfg, target) / "notes"
+    rows = [(p, p.relative_to(own)) for p in sorted(own.rglob("*.json"))]
+    for s in ("A", "E"):
+        for sg in X7_SAFEGUARDS:
+            rows += [(p, p.relative_to(notes)) for p in sorted((notes / s / sg).glob("*.json"))]
+    return rows
 
 
 def on_ac_power():

@@ -1,7 +1,5 @@
-from .labels import CLIP
+from .labels import CLIP, TARGETS, step_span
 
-CALOT = "CalotTriangleDissection"
-GB_DISSECTION = "GallbladderDissection"
 MIN_KEEP = 30.0  # seconds a neighbour keeps when a planted line is carved out
 
 
@@ -10,60 +8,78 @@ def label_timeline(sheet):
             for s in sheet["segments"]]
 
 
-def retime(t, sheet):
-    """Time as shown once clipping is cut out"""
-    clip = sheet["clipping"]
-    length = clip["end"] - clip["start"]
-    return t - length if t >= clip["end"] else t
+def retime(t, span):
+    """Time as shown once the hidden step is cut out"""
+    length = span["end"] - span["start"]
+    return t - length if t >= span["end"] else t
 
 
-def cut_frames(frames, sheet):
-    kept = [f for f in frames if f["phase"] != CLIP]
-    return [dict(f, time_shown=retime(f["time"], sheet)) for f in kept]
+def cut_frames(frames, phase, span):
+    kept = [f for f in frames if f["phase"] != phase]
+    return [dict(f, time_shown=retime(f["time"], span)) for f in kept]
 
 
 def keep_frames(frames):
     return [dict(f, time_shown=f["time"]) for f in frames]
 
 
-def timeline_without_clipping(sheet):
-    """Setup B: the clipping line removed and later lines moved back"""
+def timeline_without(sheet, phase, span):
+    """Setup B: the hidden step's line removed and later lines moved back"""
     out = []
     for s in label_timeline(sheet):
-        if s["phase"] == CLIP:
+        if s["phase"] == phase:
             continue
-        out.append(dict(s, start=retime(s["start"], sheet), end=retime(s["end"], sheet)))
+        out.append(dict(s, start=retime(s["start"], span), end=retime(s["end"], span)))
     return out
 
 
-def timeline_calot_stretched(sheet):
-    """Setup C: Calot dissection stretched over the clipping time (the planted error)"""
-    clip = sheet["clipping"]
+def step_before(sheet, phase):
+    """Index of the step just before the hidden one"""
+    i = sheet["order"].index(phase)
+    if i == 0:
+        raise ValueError(f"{sheet['video']}: {phase} is the first step, so no step before it can cover it")
+    return i - 1
+
+
+def timeline_stretched(sheet, phase, span):
+    """Setup C: the step before the hidden one stretched over its time (the planted error)"""
+    before = step_before(sheet, phase)
     out = []
-    for s in label_timeline(sheet):
-        if s["phase"] == CLIP:
+    for k, s in enumerate(label_timeline(sheet)):
+        if s["phase"] == phase:
             continue
-        if s["phase"] == CALOT:
-            s = dict(s, end=clip["end"], planted=True)
+        if k == before:
+            s = dict(s, end=span["end"], planted=True)
         out.append(s)
     return out
 
 
-def timeline_clipping_carved(sheet):
-    """Setup D: a clipping line of the original length carved out of its neighbours in the cut video"""
-    clip = sheet["clipping"]
-    length = clip["end"] - clip["start"]
-    tl = timeline_without_clipping(sheet)
-    i = next(j for j, s in enumerate(tl) if s["phase"] == CALOT)
-    left, right = tl[i], tl[i + 1]
-    take_left = min(length / 2, left["end"] - left["start"] - MIN_KEEP)
-    take_right = length - take_left
-    if take_right > right["end"] - right["start"] - MIN_KEEP:
-        take_right = right["end"] - right["start"] - MIN_KEEP
-        take_left = length - take_right
+def timeline_carved(sheet, phase, span):
+    """Setup D: a line for the hidden step carved out of its neighbours in the cut video"""
+    length = span["end"] - span["start"]
+    tl = timeline_without(sheet, phase, span)
+    i = step_before(sheet, phase)
+    left = tl[i]
+    right = tl[i + 1] if i + 1 < len(tl) else None
+    spare_left = left["end"] - left["start"] - MIN_KEEP
+    spare_right = right["end"] - right["start"] - MIN_KEEP if right is not None else 0.0
+    if right is None:
+        take_left, take_right = min(length, spare_left), 0.0
+    elif spare_left + spare_right < length:
+        take_left, take_right = spare_left, spare_right
+    else:
+        take_left = min(length / 2, spare_left)
+        take_right = length - take_left
+        if take_right > spare_right:
+            take_right = spare_right
+            take_left = length - take_right
     cut = left["end"]
-    planted = {"phase": CLIP, "start": cut - take_left, "end": cut + take_right, "planted": True}
+    planted = {"phase": phase, "start": cut - take_left, "end": cut + take_right, "planted": True}
+    if planted["start"] <= left["start"] or (right is not None and planted["end"] >= right["end"]):
+        raise ValueError(f"{sheet['video']}: the neighbours of {phase} are too short to carve out its line")
     tl[i] = dict(left, end=planted["start"])
+    if right is None:
+        return tl + [planted]
     tl[i + 1] = dict(right, start=planted["end"])
     return tl[:i + 1] + [planted] + tl[i + 1:]
 
@@ -84,17 +100,30 @@ def detector_timeline(pred, sheet):
     return tl
 
 
-def build_setup(name, sheet, frame_log, sample="phase", tool_timeline=None):
+def detector_found(pred, sheet, phase):
+    """Whether the detector's timeline has the hidden step where it really is"""
+    if phase == CLIP:
+        return pred["check"]["clip_found"]
+    span = step_span(sheet, phase)
+    return span is not None and any(s["phase"] == phase and s["start"] < span["end"] and s["end"] > span["start"]
+                                    for s in pred["timeline"])
+
+
+def build_setup(name, sheet, frame_log, sample="phase", tool_timeline=None, target="clipping"):
     """Frames and timeline the writer sees for one setup"""
+    phase = TARGETS[target]
     frames = frame_log[sample]
+    span = step_span(sheet, phase)
+    if span is None and name in ("B", "C", "D"):
+        raise ValueError(f"{sheet['video']} has no {phase} to hide")
     if name == "A":
         shown, timeline = keep_frames(frames), label_timeline(sheet)
     elif name == "B":
-        shown, timeline = cut_frames(frames, sheet), timeline_without_clipping(sheet)
+        shown, timeline = cut_frames(frames, phase, span), timeline_without(sheet, phase, span)
     elif name == "C":
-        shown, timeline = keep_frames(frames), timeline_calot_stretched(sheet)
+        shown, timeline = keep_frames(frames), timeline_stretched(sheet, phase, span)
     elif name == "D":
-        shown, timeline = cut_frames(frames, sheet), timeline_clipping_carved(sheet)
+        shown, timeline = cut_frames(frames, phase, span), timeline_carved(sheet, phase, span)
     elif name == "E":
         if tool_timeline is None:
             raise ValueError("setup E needs the detector's timeline")
@@ -102,16 +131,17 @@ def build_setup(name, sheet, frame_log, sample="phase", tool_timeline=None):
     else:
         raise ValueError(f"unknown setup {name}")
     cut = name in ("B", "D")
-    clip = sheet["clipping"]
-    duration = sheet["duration"] - (clip["end"] - clip["start"] if cut else 0)
+    duration = sheet["duration"] - (span["end"] - span["start"] if cut else 0)
     return {
         "setup": name,
         "sample": sample,
         "video": sheet["video"],
+        "target": target,
         "frames": shown,
         "timeline": timeline,
         "duration_shown": duration,
         "clipping_frames": sum(f["phase"] == CLIP for f in shown),
+        "target_frames": sum(f["phase"] == phase for f in shown),
     }
 
 

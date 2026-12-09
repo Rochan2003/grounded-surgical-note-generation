@@ -5,6 +5,7 @@ python scripts/run_notes.py --setups A,C --safeguards S0 --sample uniform
 python scripts/run_notes.py --setups C,D --safeguards S2,S2L   (needs s2_numbers.json)
 python scripts/run_notes.py --setups A,B,C,D,E --safeguards S4a,S4b   (reviews the S0 notes)
 python scripts/run_notes.py --setups A,B,C,D,E --safeguards S6w,S6r   (S6)
+python scripts/run_notes.py --target packaging --setups B,C,D --safeguards S0,S1,S2,S3   (X7)
 """
 import argparse
 import json
@@ -15,8 +16,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from surgnotes import prompts
-from surgnotes.config import load_config
-from surgnotes.labels import video_name
+from surgnotes.config import load_config, target_outputs
+from surgnotes.labels import TARGETS, video_name
 from surgnotes.runs import Log, input_hash, load_done, preflight, save
 from surgnotes.safeguards import SAFEGUARDS
 from surgnotes.setups import build_setup, check_setup, detector_timeline
@@ -33,12 +34,13 @@ def video_list(arg, data):
     return [int(x) for x in arg.split(",")]
 
 
-def note_path(cfg, setup, sample, sg, v):
+def note_path(cfg, setup, sample, sg, v, target="clipping"):
     folder = setup if sample == "phase" else f"{setup}-{sample}"
-    return cfg["paths"]["outputs"] / "notes" / folder / sg / f"{video_name(v)}.json"
+    root = cfg["paths"]["outputs"] if setup in ("A", "E") else target_outputs(cfg, target)
+    return root / "notes" / folder / sg / f"{video_name(v)}.json"
 
 
-def note_inputs(cfg, sg, setup, draft=None):
+def note_inputs(cfg, sg, setup, draft=None, target="clipping"):
     """Everything a note depends on (if the hash matches, the note is skipped)"""
     inputs = {"prompts": prompts.PROMPT_VERSION, "model": cfg["models"]["writer"],
               "max_tokens": cfg["models"]["max_tokens"], "safeguard": sg,
@@ -46,6 +48,8 @@ def note_inputs(cfg, sg, setup, draft=None):
               "timeline": setup["timeline"]}
     if cfg["models"].get("thinking") is not None:
         inputs["thinking"] = cfg["models"]["thinking"]
+    if target != "clipping":
+        inputs["target"] = target
     if sg in S2_FAMILY:
         inputs.update(s2_prompts=prompts.S2_VERSION, s2=cfg["s2"])
     if sg == "S6w":
@@ -62,8 +66,11 @@ def main():
     ap.add_argument("--safeguards", default="S0")
     ap.add_argument("--videos", default="test")
     ap.add_argument("--sample", default="phase", choices=["phase", "uniform"])
+    ap.add_argument("--target", default="clipping", choices=list(TARGETS), help="the step setups B, C and D hide")
     ap.add_argument("--allow-battery", action="store_true")
     args = ap.parse_args()
+    if args.target != "clipping" and set(args.setups.split(",")) & {"A", "E"}:
+        raise SystemExit("A and E don't hide a step, so every target uses their clipping-run notes")
 
     cfg = load_config()
     preflight(cfg, args.allow_battery)
@@ -76,8 +83,8 @@ def main():
         # typical / low / threshold from s2_numbers.py
         cfg["s2"] = json.loads((detector_dir / "s2_numbers.json").read_text())
         log(f"S2 numbers: {cfg['s2']}")
-    log(f"{len(jobs)} notes: safeguards {args.safeguards}, setups {args.setups}, sample {args.sample}, "
-        f"videos {videos}, prompts {prompts.PROMPT_VERSION}")
+    log(f"{len(jobs)} notes: target {args.target}, safeguards {args.safeguards}, setups {args.setups}, "
+        f"sample {args.sample}, videos {videos}, prompts {prompts.PROMPT_VERSION}")
 
     model = None
     done = skipped = 0
@@ -88,17 +95,17 @@ def main():
         tool_tl = None
         if s == "E":
             tool_tl = detector_timeline(json.loads((detector_dir / f"{video_name(v)}.json").read_text()), sheet)
-        setup = build_setup(s, sheet, frames, args.sample, tool_tl)
+        setup = build_setup(s, sheet, frames, args.sample, tool_tl, args.target)
         check_setup(setup)
         draft = None
         if sg in DRAFT_OF:
-            draft_path = note_path(cfg, s, args.sample, DRAFT_OF[sg], v)
+            draft_path = note_path(cfg, s, args.sample, DRAFT_OF[sg], v, args.target)
             if not draft_path.exists():
                 raise SystemExit(f"{sg} needs the {DRAFT_OF[sg]} note first: {draft_path}")
             draft = json.loads(draft_path.read_text())
             setup = dict(setup, draft=draft)
-        key = input_hash(note_inputs(cfg, sg, setup, draft))
-        path = note_path(cfg, s, args.sample, sg, v)
+        key = input_hash(note_inputs(cfg, sg, setup, draft, args.target))
+        path = note_path(cfg, s, args.sample, sg, v, args.target)
         if load_done(path, key):
             skipped += 1
             continue
@@ -116,6 +123,9 @@ def main():
                           "times": [round(f["time_shown"], 2) for f in setup["frames"]]},
             "seconds_total": round(time.time() - t0, 2),
         })
+        if args.target != "clipping":
+            rec["target"] = args.target
+            rec["frame_log"]["target_frames"] = setup["target_frames"]
         if sg in DRAFT_OF:
             rec["review_version"] = prompts.S4_VERSION
         if sg == "S6w":
@@ -123,7 +133,7 @@ def main():
         save(path, rec)
         done += 1
         capped = any(c.get("hit_cap") for c in rec["calls"])
-        log(f"{sg} {s} {video_name(v)}: {rec['seconds_total']:.0f} s{' (hit cap)' if capped else ''} "
+        log(f"{sg} {s} {video_name(v)}{'' if args.target == 'clipping' else ' ' + args.target}: {rec['seconds_total']:.0f} s{' (hit cap)' if capped else ''} "
             f"[{done + skipped}/{len(jobs)}]")
     log(f"finished: {done} written, {skipped} already done, {(time.time() - t_start) / 60:.1f} min")
 

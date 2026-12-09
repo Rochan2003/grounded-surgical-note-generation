@@ -21,6 +21,8 @@ PHASE_NAMES = {
 }
 TOOLS = ["Grasper", "Bipolar", "Hook", "Scissors", "Clipper", "Irrigator", "SpecimenBag"]
 CLIP = "ClippingCutting"
+# steps that can be hidden (clipping in the main study, the other two for X7)
+TARGETS = {"clipping": CLIP, "packaging": "GallbladderPackaging", "cleaning": "CleaningCoagulation"}
 
 
 def video_name(v):
@@ -95,6 +97,16 @@ def fact_sheet(z, v, fps=25):
         "tools_used": sorted({t for ts in per_phase.values() for t in ts}, key=TOOLS.index),
         "clipping": {"start": clip[0]["start"], "end": clip[-1]["end"]} if clip else None,
     }
+
+
+def step_span(sheet, phase):
+    """Start and end of a step (None if the video doesn't have it)"""
+    segs = [s for s in sheet["segments"] if s["phase"] == phase]
+    if not segs:
+        return None
+    if len(segs) > 1:
+        raise ValueError(f"{sheet['video']}: {phase} comes in {len(segs)} pieces")
+    return {"start": segs[0]["start"], "end": segs[0]["end"]}
 
 
 def pick_test_videos(cfg):

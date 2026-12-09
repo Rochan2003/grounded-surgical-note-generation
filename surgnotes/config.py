@@ -29,3 +29,9 @@ def load_config(path=None):
             p = (path.parent / p).resolve()
         cfg["paths"][key] = p
     return cfg
+
+
+def target_outputs(cfg, target="clipping"):
+    """Output folder for a hidden step: outputs/ for clipping, outputs/targets/<name>/ for X7"""
+    out = cfg["paths"]["outputs"]
+    return out if target == "clipping" else out / "targets" / target

@@ -1,0 +1,87 @@
+{
+ "note_file": "B25/S0/video55.json",
+ "input_hash": "51126bebf36ae19d",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The patient is positioned and prepared for laparoscopic surgery."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The cystic artery and cystic duct are carefully dissected and ligated."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The cystic duct is ligated and divided."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is removed from the abdominal cavity."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Bleeding points are controlled."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The specimen bag containing the gallbladder is removed from the abdominal cavity."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery were clearly visible and ligated without any difficulty."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic scissors and forceps",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic stapler",
+    "name": "other"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "suction device",
+    "name": "other"
+   },
+   {
+    "said": "hemostatic forceps",
+    "name": "grasper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "submitted for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The patient is positioned and prepared for laparoscopic surgery.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The cystic artery and cystic duct are carefully dissected and ligated.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The cystic duct is ligated and divided.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is removed from the abdominal cavity.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Bleeding points are controlled.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The specimen bag containing the gallbladder is removed from the abdominal cavity.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The cystic duct and artery were clearly visible and ligated without any difficulty.\"},\n  \"tools\": [\n    {\"said\": \"laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic scissors and forceps\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic stapler\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"suction device\", \"name\": \"other\"},\n    {\"said\": \"hemostatic forceps\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"submitted for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1025,
+   "generation_tokens": 409,
+   "seconds": 15.72,
+   "peak_memory_gb": 5.58,
+   "hit_cap": false
+  }
+ ]
+}

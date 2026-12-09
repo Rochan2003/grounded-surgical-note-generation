@@ -1,0 +1,103 @@
+{
+ "note_file": "A-n64w448/S0/video49.json",
+ "input_hash": "239a29ddaeb73a38",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and isolation of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of clips at the junction of the cystic duct and the common bile duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Dissection of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Identification and coagulation of any remaining bleeding points."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Verification of the absence of any residual tissue or bleeding points."
+   },
+   {
+    "step": "other",
+    "quote": "Insertion of trocars and cannulas."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Placement of clips at the junction of the cystic duct and the common bile duct."
+  },
+  "tools": [
+   {
+    "said": "trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "clips and clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "hemostatic forceps",
+    "name": "other"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "camera and monitor",
+    "name": "other"
+   },
+   {
+    "said": "lights and magnification devices",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Minimal blood loss, approximately 50 mL.",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "The gallbladder was sent for histopathological examination."
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and isolation of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of clips at the junction of the cystic duct and the common bile duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Identification and coagulation of any remaining bleeding points.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Verification of the absence of any residual tissue or bleeding points.\"},\n    {\"step\": \"other\", \"quote\": \"Insertion of trocars and cannulas.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Placement of clips at the junction of the cystic duct and the common bile duct.\"\n  },\n  \"tools\": [\n    {\"said\": \"trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clips and clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"hemostatic forceps\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"camera and monitor\", \"name\": \"other\"},\n    {\"said\": \"lights and magnification devices\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal blood loss, approximately 50 mL.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"The gallbladder was sent for histopathological examination.\"\n  }\n}",
+   "prompt_tokens": 1087,
+   "generation_tokens": 495,
+   "seconds": 18.86,
+   "peak_memory_gb": 5.58,
+   "hit_cap": false
+  }
+ ]
+}

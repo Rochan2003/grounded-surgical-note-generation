@@ -1,0 +1,91 @@
+{
+ "note_file": "A-n64w224/S0/video80.json",
+ "input_hash": "f91275c165a32ea5",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The patient is positioned in a supine position with the abdomen prepared and draped."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The surgeon carefully dissects the structures within the Calot triangle, including the cystic duct and artery."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct and artery are clipped and cut to isolate the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is dissected from the surrounding structures, including the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Any remaining bleeding points are coagulated to ensure hemostasis."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure a clear view of the area."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery are clipped and cut to isolate the gallbladder."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "laparoscopic coagulation device",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "supine",
+   "trocar_sites": "not visible",
+   "anesthesia": "controlled conditions",
+   "pathology": "intact and free of any gross abnormalities"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The patient is positioned in a supine position with the abdomen prepared and draped.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The surgeon carefully dissects the structures within the Calot triangle, including the cystic duct and artery.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery are clipped and cut to isolate the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is dissected from the surrounding structures, including the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Any remaining bleeding points are coagulated to ensure hemostasis.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure a clear view of the area.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery are clipped and cut to isolate the gallbladder.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic clips\", \"name\": \"clipper\"},\n    {\"said\": \"laparoscopic coagulation device\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"supine\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"controlled conditions\",\n    \"pathology\": \"intact and free of any gross abnormalities\"\n  }\n}",
+   "prompt_tokens": 1027,
+   "generation_tokens": 475,
+   "seconds": 20.2,
+   "peak_memory_gb": 5.58,
+   "hit_cap": false
+  }
+ ]
+}

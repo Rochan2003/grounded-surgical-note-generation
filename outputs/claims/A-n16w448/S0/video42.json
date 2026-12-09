@@ -1,0 +1,103 @@
+{
+ "note_file": "A-n16w448/S0/video42.json",
+ "input_hash": "9b335ccfe373f1a9",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas. Establishment of pneumoperitoneum. Identification of the gallbladder and surrounding structures."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and mobilization of the cystic artery and cystic duct. Dissection of the Calot triangle to isolate the cystic duct and artery. Careful dissection to avoid injury to the intrahepatic bile ducts and the right hepatic artery."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of clips on the cystic duct and artery. Division of the cystic duct and artery. Verification of hemostasis and absence of bleeding."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Identification of the gallbladder and its attachments. Dissection of the gallbladder from the liver bed. Careful dissection to avoid injury to the liver parenchyma and other structures. Verification of complete dissection and hemostasis."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a specimen bag. Ensuring the gallbladder is completely contained within the bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Removal of the gallbladder and specimen bag. Cleaning of the surgical field. Coagulation of any remaining bleeding points. Verification of hemostasis."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Final retraction of the gallbladder to ensure all structures are clear. Verification of the surgical site for any missed structures or bleeding."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery were clipped and divided."
+  },
+  "tools": [
+   {
+    "said": "trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "clips and clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "hemostatic forceps",
+    "name": "other"
+   },
+   {
+    "said": "suction device",
+    "name": "other"
+   },
+   {
+    "said": "bipolar cautery",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "submitted for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas. Establishment of pneumoperitoneum. Identification of the gallbladder and surrounding structures.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and mobilization of the cystic artery and cystic duct. Dissection of the Calot triangle to isolate the cystic duct and artery. Careful dissection to avoid injury to the intrahepatic bile ducts and the right hepatic artery.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of clips on the cystic duct and artery. Division of the cystic duct and artery. Verification of hemostasis and absence of bleeding.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Identification of the gallbladder and its attachments. Dissection of the gallbladder from the liver bed. Careful dissection to avoid injury to the liver parenchyma and other structures. Verification of complete dissection and hemostasis.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a specimen bag. Ensuring the gallbladder is completely contained within the bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Removal of the gallbladder and specimen bag. Cleaning of the surgical field. Coagulation of any remaining bleeding points. Verification of hemostasis.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Final retraction of the gallbladder to ensure all structures are clear. Verification of the surgical site for any missed structures or bleeding.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were clipped and divided.\"\n  },\n  \"tools\": [\n    {\"said\": \"trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clips and clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"hemostatic forceps\", \"name\": \"other\"},\n    {\"said\": \"suction device\", \"name\": \"other\"},\n    {\"said\": \"bipolar cautery\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"submitted for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1078,
+   "generation_tokens": 621,
+   "seconds": 23.12,
+   "peak_memory_gb": 5.31,
+   "hit_cap": false
+  }
+ ]
+}

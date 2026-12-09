@@ -1,0 +1,99 @@
+{
+ "note_file": "A-n16w224/S0/video42.json",
+ "input_hash": "c2f95218e03faa4b",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and establishment of pneumoperitoneum."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of clips on the cystic artery and duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Identification and dissection of the gallbladder from the surrounding structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Removal of any remaining debris and coagulation of any small bleeding points."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Placement of the gallbladder into a retraction device."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and duct were clearly identified and ligated."
+  },
+  "tools": [
+   {
+    "said": "trocars",
+    "name": "other"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "retractor",
+    "name": "other"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "hemostatic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar cautery",
+    "name": "bipolar"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and establishment of pneumoperitoneum.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of clips on the cystic artery and duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Identification and dissection of the gallbladder from the surrounding structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Removal of any remaining debris and coagulation of any small bleeding points.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Placement of the gallbladder into a retraction device.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery and duct were clearly identified and ligated.\"\n  },\n  \"tools\": [\n    {\"said\": \"trocars\", \"name\": \"other\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"retractor\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"hemostatic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar cautery\", \"name\": \"bipolar\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1003,
+   "generation_tokens": 456,
+   "seconds": 17.33,
+   "peak_memory_gb": 5.31,
+   "hit_cap": false
+  }
+ ]
+}

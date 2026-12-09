@@ -1,0 +1,95 @@
+{
+ "note_file": "B50/S0/video43.json",
+ "input_hash": "abb2a9b8000464e1",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and establishment of pneumoperitoneum."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Division of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Division of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Ensuring the gallbladder is securely packaged and ready for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Ensuring hemostasis and absence of active bleeding."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Ensuring the retraction devices do not interfere with the surgical procedure."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and cystic duct were clearly identified and ligated."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors and forceps",
+    "name": "scissors"
+   },
+   {
+    "said": "Bipolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "Hemostatic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "Specimen retrieval bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Retractors",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic camera and video system",
+    "name": "other"
+   },
+   {
+    "said": "Specimen retrieval device",
+    "name": "other"
+   },
+   {
+    "said": "Hemostatic forceps",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and establishment of pneumoperitoneum.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Division of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Division of the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Ensuring the gallbladder is securely packaged and ready for removal.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Ensuring hemostasis and absence of active bleeding.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Ensuring the retraction devices do not interfere with the surgical procedure.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The cystic artery and cystic duct were clearly identified and ligated.\"},\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors and forceps\", \"name\": \"scissors\"},\n    {\"said\": \"Bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"Hemostatic clips\", \"name\": \"clipper\"},\n    {\"said\": \"Specimen retrieval bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Retractors\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic camera and video system\", \"name\": \"other\"},\n    {\"said\": \"Specimen retrieval device\", \"name\": \"other\"},\n    {\"said\": \"Hemostatic forceps\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1025,
+   "generation_tokens": 443,
+   "seconds": 16.84,
+   "peak_memory_gb": 5.58,
+   "hit_cap": false
+  }
+ ]
+}

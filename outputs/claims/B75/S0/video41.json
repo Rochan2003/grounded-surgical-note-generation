@@ -1,0 +1,87 @@
+{
+ "note_file": "B75/S0/video41.json",
+ "input_hash": "c050b08406bd3ed9",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and establishment of pneumoperitoneum."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Division of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic artery and cystic duct were clearly identified and ligated."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Removal of the gallbladder from the abdominal cavity."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Verification of hemostasis."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Verification of the absence of any residual tissue or bleeding."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and cystic duct were clearly identified and ligated."
+  },
+  "tools": [
+   {
+    "said": "trocars",
+    "name": "other"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "bipolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "clips",
+    "name": "clipper"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "prepared for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and establishment of pneumoperitoneum.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Division of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic artery and cystic duct were clearly identified and ligated.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Removal of the gallbladder from the abdominal cavity.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Verification of hemostasis.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Verification of the absence of any residual tissue or bleeding.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery and cystic duct were clearly identified and ligated.\"\n  },\n  \"tools\": [\n    {\"said\": \"trocars\", \"name\": \"other\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"prepared for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 997,
+   "generation_tokens": 392,
+   "seconds": 15.08,
+   "peak_memory_gb": 5.58,
+   "hit_cap": false
+  }
+ ]
+}

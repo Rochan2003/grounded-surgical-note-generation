@@ -1,0 +1,115 @@
+{
+ "note_file": "B50/S1/video43.json",
+ "input_hash": "9476f5ce6f63b243",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The gallbladder is being prepared for removal."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The gallbladder is dissected from the liver."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is further dissected and removed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is packaged in a specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The surgical site is cleaned and coagulated."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder was dissected from the liver and the surrounding structures."
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "trocar",
+    "name": "other"
+   },
+   {
+    "said": "suction device",
+    "name": "other"
+   },
+   {
+    "said": "needle driver",
+    "name": "other"
+   },
+   {
+    "said": "grasping forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The gallbladder is being prepared for removal.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The gallbladder is dissected from the liver.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The gallbladder is further dissected and removed.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is packaged in a specimen bag.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The surgical site is cleaned and coagulated.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is retracted.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was dissected from the liver and the surrounding structures.\"\n  },\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"trocar\", \"name\": \"trocar\"},\n    {\"said\": \"suction device\", \"name\": \"other\"},\n    {\"said\": \"needle driver\", \"name\": \"other\"},\n    {\"said\": \"grasping forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 1018,
+   "generation_tokens": 490,
+   "seconds": 18.59,
+   "peak_memory_gb": 5.58,
+   "hit_cap": false
+  }
+ ]
+}

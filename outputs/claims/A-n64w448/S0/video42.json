@@ -1,0 +1,103 @@
+{
+ "note_file": "A-n64w448/S0/video42.json",
+ "input_hash": "a5800b2fa58397b3",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and establishment of pneumoperitoneum."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of clips to secure the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Dissection of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Removal of the gallbladder and cleaning of the surgical field."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Retraction of the remaining structures to ensure a clear view of the surgical site."
+   },
+   {
+    "step": "other",
+    "quote": "No significant complications were observed during the procedure."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Placement of clips to secure the cystic artery and cystic duct."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Laparoscopic clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "Laparoscopic energy device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Laparoscopic specimen retrieval bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Specimen retrieval forceps",
+    "name": "other"
+   },
+   {
+    "said": "Hemostatic forceps",
+    "name": "other"
+   },
+   {
+    "said": "Bipolar cautery",
+    "name": "bipolar"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50-100 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "unremarkable in terms of stones or other pathologies"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and establishment of pneumoperitoneum.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of clips to secure the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Removal of the gallbladder and cleaning of the surgical field.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Retraction of the remaining structures to ensure a clear view of the surgical site.\"},\n    {\"step\": \"other\", \"quote\": \"No significant complications were observed during the procedure.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Placement of clips to secure the cystic artery and cystic duct.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Laparoscopic clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"Laparoscopic energy device\", \"name\": \"bipolar\"},\n    {\"said\": \"Laparoscopic specimen retrieval bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Specimen retrieval forceps\", \"name\": \"other\"},\n    {\"said\": \"Hemostatic forceps\", \"name\": \"other\"},\n    {\"said\": \"Bipolar cautery\", \"name\": \"bipolar\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50-100 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"unremarkable in terms of stones or other pathologies\"\n  }\n}",
+   "prompt_tokens": 1109,
+   "generation_tokens": 520,
+   "seconds": 20.52,
+   "peak_memory_gb": 5.58,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "note_file": "B75/S0/video80.json",
+ "input_hash": "031121d93e7f48b7",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The patient is positioned and the abdomen is prepared for surgery."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The cystic artery and cystic duct are carefully dissected and ligated."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is completely dissected from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area is coagulated to ensure hemostasis and prevent bleeding."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to ensure that the surgical site is clear and ready for closure."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and cystic duct were clearly identified and ligated without any complications."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic scissors and forceps",
+    "name": "scissors"
+   },
+   {
+    "said": "bipolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "hemostatic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "endoscopic stapler",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic camera and monitor",
+    "name": "other"
+   },
+   {
+    "said": "surgical lights and magnification devices",
+    "name": "other"
+   },
+   {
+    "said": "sterile gloves and surgical drapes",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "intact and free of any gross pathologies"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "```json\n{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The patient is positioned and the abdomen is prepared for surgery.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The cystic artery and cystic duct are carefully dissected and ligated.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is completely dissected from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The area is coagulated to ensure hemostasis and prevent bleeding.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted to ensure that the surgical site is clear and ready for closure.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery and cystic duct were clearly identified and ligated without any complications.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscopic scissors and forceps\", \"name\": \"scissors\"},\n    {\"said\": \"bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"hemostatic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"endoscopic stapler\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic camera and monitor\", \"name\": \"other\"},\n    {\"said\": \"surgical lights and magnification devices\", \"name\": \"other\"},\n    {\"said\": \"sterile gloves and surgical drapes\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"intact and free of any gross pathologies\"\n  }\n}\n```",
+   "prompt_tokens": 1111,
+   "generation_tokens": 479,
+   "seconds": 18.65,
+   "peak_memory_gb": 5.58,
+   "hit_cap": false
+  }
+ ]
+}

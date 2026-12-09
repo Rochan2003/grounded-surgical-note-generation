@@ -1,0 +1,99 @@
+{
+ "note_file": "B25/S0/video41.json",
+ "input_hash": "92491085f20f049f",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and establishment of pneumoperitoneum."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Identification and ligation of the cystic artery and duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Complete dissection of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Coagulation of any bleeding points using bipolar forceps and cautery."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Verification of the retraction site and surrounding area for any residual tissue or bleeding."
+   },
+   {
+    "step": "other",
+    "quote": "Final inspection of the abdominal cavity for any remaining tissue or bleeding."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and duct were clearly identified and ligated."
+  },
+  "tools": [
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "ligature forceps",
+    "name": "other"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "hemostatic forceps",
+    "name": "other"
+   },
+   {
+    "said": "bipolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic camera",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and establishment of pneumoperitoneum.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Identification and ligation of the cystic artery and duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Complete dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Coagulation of any bleeding points using bipolar forceps and cautery.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Verification of the retraction site and surrounding area for any residual tissue or bleeding.\"},\n    {\"step\": \"other\", \"quote\": \"Final inspection of the abdominal cavity for any remaining tissue or bleeding.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery and duct were clearly identified and ligated.\"\n  },\n  \"tools\": [\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"ligature forceps\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"hemostatic forceps\", \"name\": \"other\"},\n    {\"said\": \"bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic camera\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 985,
+   "generation_tokens": 473,
+   "seconds": 18.16,
+   "peak_memory_gb": 5.58,
+   "hit_cap": false
+  }
+ ]
+}

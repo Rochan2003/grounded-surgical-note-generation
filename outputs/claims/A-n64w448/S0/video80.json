@@ -1,0 +1,79 @@
+{
+ "note_file": "A-n64w448/S0/video80.json",
+ "input_hash": "7c92fad0fd9d5faa",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The patient is positioned and the abdomen is prepared for surgery."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The cystic artery and cystic duct are clamped and divided."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct and artery are clipped and divided to ensure hemostasis."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is completely separated from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Any small bleeding points are coagulated using the bipolar forceps."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The abdominal cavity is inspected to ensure there is no bleeding or other complications."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery are clipped and divided to ensure hemostasis."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Clips and clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "sent for histopathological analysis"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The patient is positioned and the abdomen is prepared for surgery.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The cystic artery and cystic duct are clamped and divided.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery are clipped and divided to ensure hemostasis.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is completely separated from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Any small bleeding points are coagulated using the bipolar forceps.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The abdominal cavity is inspected to ensure there is no bleeding or other complications.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery are clipped and divided to ensure hemostasis.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Clips and clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"sent for histopathological analysis\"\n  }\n}",
+   "prompt_tokens": 1162,
+   "generation_tokens": 398,
+   "seconds": 15.98,
+   "peak_memory_gb": 5.58,
+   "hit_cap": false
+  }
+ ]
+}

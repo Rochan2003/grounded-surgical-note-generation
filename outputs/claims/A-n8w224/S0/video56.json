@@ -1,0 +1,107 @@
+{
+ "note_file": "A-n8w224/S0/video56.json",
+ "input_hash": "249f66bc232514ae",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and vein."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of clips on the cystic duct and artery."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Dissection of the gallbladder from the surrounding structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a retrieval bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Removal of any remaining tissue and debris."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Final retraction of the gallbladder to ensure all structures are clear."
+   },
+   {
+    "step": "other",
+    "quote": "Verification of the absence of any residual tissue."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery were clearly identified and ligated."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "Laparoscopic cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Laparoscopic retrieval bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Laparoscopic trocars and cannulas",
+    "name": "grasper"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Laparoscopic camera and monitor",
+    "name": "other"
+   },
+   {
+    "said": "Surgical gloves",
+    "name": "other"
+   },
+   {
+    "said": "Surgical drapes",
+    "name": "other"
+   },
+   {
+    "said": "Surgical lights",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and vein.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of clips on the cystic duct and artery.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Dissection of the gallbladder from the surrounding structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a retrieval bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Removal of any remaining tissue and debris.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Final retraction of the gallbladder to ensure all structures are clear.\"},\n    {\"step\": \"other\", \"quote\": \"Verification of the absence of any residual tissue.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were clearly identified and ligated.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic clips\", \"name\": \"clipper\"},\n    {\"said\": \"Laparoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Laparoscopic retrieval bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"grasper\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Laparoscopic camera and monitor\", \"name\": \"other\"},\n    {\"said\": \"Surgical gloves\", \"name\": \"other\"},\n    {\"said\": \"Surgical drapes\", \"name\": \"other\"},\n    {\"said\": \"Surgical lights\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 970,
+   "generation_tokens": 502,
+   "seconds": 19.79,
+   "peak_memory_gb": 5.58,
+   "hit_cap": false
+  }
+ ]
+}

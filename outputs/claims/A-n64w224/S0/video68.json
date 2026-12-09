@@ -1,0 +1,99 @@
+{
+ "note_file": "A-n64w224/S0/video68.json",
+ "input_hash": "417b6ba58a983335",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and establishment of pneumoperitoneum."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of clips on the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Dissection of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a retrieval bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Application of coagulation devices to stop any active bleeding."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Placement of retraction sutures to maintain retraction of the liver and other structures."
+   },
+   {
+    "step": "other",
+    "quote": "The operation was completed successfully, and the patient was taken to the recovery room in stable condition."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic artery and cystic duct were clearly identified and ligated."
+  },
+  "tools": [
+   {
+    "said": "trocars",
+    "name": "other"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "clips",
+    "name": "clipper"
+   },
+   {
+    "said": "coagulation device",
+    "name": "bipolar"
+   },
+   {
+    "said": "retrieval bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "sutures",
+    "name": "other"
+   },
+   {
+    "said": "camera",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and establishment of pneumoperitoneum.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of clips on the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a retrieval bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Application of coagulation devices to stop any active bleeding.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Placement of retraction sutures to maintain retraction of the liver and other structures.\"},\n    {\"step\": \"other\", \"quote\": \"The operation was completed successfully, and the patient was taken to the recovery room in stable condition.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic artery and cystic duct were clearly identified and ligated.\"\n  },\n  \"tools\": [\n    {\"said\": \"trocars\", \"name\": \"other\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"coagulation device\", \"name\": \"bipolar\"},\n    {\"said\": \"retrieval bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"sutures\", \"name\": \"other\"},\n    {\"said\": \"camera\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 1043,
+   "generation_tokens": 461,
+   "seconds": 18.37,
+   "peak_memory_gb": 5.58,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "note_file": "A-n8w224/S0/video46.json",
+ "input_hash": "73002d3975efaa45",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas. Establishment of pneumoperitoneum. Identification of the gallbladder and surrounding structures."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and cystic duct. Careful dissection to avoid injury to the intrahepatic bile ducts and the right hepatic artery."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of clips on the cystic duct and artery. Division of the cystic duct and artery. Verification of hemostasis and absence of bleeding."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Dissection of the gallbladder from the liver bed. Identification and division of the gallbladder's vascular pedicle. Careful dissection to avoid injury to the underlying structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a sterile specimen bag. Ensuring the gallbladder is completely contained within the bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Removal of the gallbladder and the specimen bag. Cleaning of the operative field. Coagulation of any remaining bleeding points. Verification of hemostasis."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Final inspection of the operative field. Removal of the trocars and cannulas. Closure of the abdominal wall incisions."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery were clearly visible and were successfully clipped and divided."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "laparoscopic cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "laparoscopic suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "hemostatic forceps",
+    "name": "other"
+   },
+   {
+    "said": "suture material and needle",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas. Establishment of pneumoperitoneum. Identification of the gallbladder and surrounding structures.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct. Careful dissection to avoid injury to the intrahepatic bile ducts and the right hepatic artery.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Placement of clips on the cystic duct and artery. Division of the cystic duct and artery. Verification of hemostasis and absence of bleeding.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Dissection of the gallbladder from the liver bed. Identification and division of the gallbladder's vascular pedicle. Careful dissection to avoid injury to the underlying structures.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Placement of the gallbladder into a sterile specimen bag. Ensuring the gallbladder is completely contained within the bag.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Removal of the gallbladder and the specimen bag. Cleaning of the operative field. Coagulation of any remaining bleeding points. Verification of hemostasis.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Final inspection of the operative field. Removal of the trocars and cannulas. Closure of the abdominal wall incisions.\"},\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The cystic duct and artery were clearly visible and were successfully clipped and divided.\"},\n  \"tools\": [\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic clips\", \"name\": \"clipper\"},\n    {\"said\": \"laparoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"laparoscopic suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"hemostatic forceps\", \"name\": \"other\"},\n    {\"said\": \"suture material and needle\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1055,
+   "generation_tokens": 578,
+   "seconds": 22.92,
+   "peak_memory_gb": 5.58,
+   "hit_cap": false
+  }
+ ]
+}

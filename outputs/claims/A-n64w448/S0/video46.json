@@ -1,0 +1,95 @@
+{
+ "note_file": "A-n64w448/S0/video46.json",
+ "input_hash": "c6bb051a4be6f5b6",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Cutting the cystic duct and artery at the base of the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Dissection of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Identification and coagulation of any remaining bleeding points."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Insertion of retraction devices to maintain exposure of the surgical field."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery were clearly visible and were ligated at the base of the gallbladder."
+  },
+  "tools": [
+   {
+    "said": "Trocars and Cannulas",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscope",
+    "name": "other"
+   },
+   {
+    "said": "Clip Applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "Bipolar Forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Specimen Bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Retraction Devices",
+    "name": "other"
+   },
+   {
+    "said": "Suction Device",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Cutting the cystic duct and artery at the base of the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Identification and coagulation of any remaining bleeding points.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Insertion of retraction devices to maintain exposure of the surgical field.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were clearly visible and were ligated at the base of the gallbladder.\"\n  },\n  \"tools\": [\n    {\"said\": \"Trocars and Cannulas\", \"name\": \"other\"},\n    {\"said\": \"Laparoscope\", \"name\": \"other\"},\n    {\"said\": \"Clip Applicator\", \"name\": \"clipper\"},\n    {\"said\": \"Bipolar Forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Specimen Bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Retraction Devices\", \"name\": \"other\"},\n    {\"said\": \"Suction Device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1041,
+   "generation_tokens": 447,
+   "seconds": 17.44,
+   "peak_memory_gb": 5.58,
+   "hit_cap": false
+  }
+ ]
+}

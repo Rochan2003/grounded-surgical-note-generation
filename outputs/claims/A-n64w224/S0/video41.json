@@ -1,0 +1,95 @@
+{
+ "note_file": "A-n64w224/S0/video41.json",
+ "input_hash": "28ab1aa2e3ac3376",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The patient is positioned in a supine position with the head turned slightly to the left."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The cystic artery and duct are carefully dissected and isolated."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct and artery are clipped and divided."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder is carefully mobilized, ensuring that all ligaments and attachments are divided."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Any remaining bleeding points are coagulated using the bipolar forceps."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is placed into a sterile specimen bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted and the incision is closed."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery are clipped and divided."
+  },
+  "tools": [
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Laparoscopic scissors and forceps",
+    "name": "scissors"
+   },
+   {
+    "said": "Clips and clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "Sutures and suture needle",
+    "name": "other"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Laparoscopic camera and monitor",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic trocars and cannulas",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "supine position",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The patient is positioned in a supine position with the head turned slightly to the left.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The cystic artery and duct are carefully dissected and isolated.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery are clipped and divided.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder is carefully mobilized, ensuring that all ligaments and attachments are divided.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Any remaining bleeding points are coagulated using the bipolar forceps.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder is placed into a sterile specimen bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder is retracted and the incision is closed.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery are clipped and divided.\"\n  },\n  \"tools\": [\n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"Laparoscopic scissors and forceps\", \"name\": \"scissors\"},\n    {\"said\": \"Clips and clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"Sutures and suture needle\", \"name\": \"other\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Laparoscopic camera and monitor\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"supine position\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1126,
+   "generation_tokens": 471,
+   "seconds": 18.13,
+   "peak_memory_gb": 5.31,
+   "hit_cap": false
+  }
+ ]
+}

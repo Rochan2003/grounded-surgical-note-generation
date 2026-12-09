@@ -1,0 +1,63 @@
+{
+ "note_file": "A-n8w448/S0/video43.json",
+ "input_hash": "d64cb4565254af75",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and establishment of pneumoperitoneum."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Dissection of the cystic artery and duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of clips on the cystic duct and artery."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Identification and division of the gallbladder neck."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Placement of clips on the cystic duct and artery."
+  },
+  "tools": [
+   {
+    "said": "trocar",
+    "name": "other"
+   },
+   {
+    "said": "bipolar",
+    "name": "bipolar"
+   },
+   {
+    "said": "other",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 71,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and establishment of pneumoperitoneum.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Dissection of the cystic artery and duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of clips on the cystic duct and artery.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Identification and division of the gallbladder neck.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Placement of clips on the cystic duct and artery.\"\n  },\n  \"tools\": [\n    {\"said\": \"trocar\", \"name\": \"trocar\"},\n    {\"said\": \"bipolar\", \"name\": \"bipolar\"},\n    {\"said\": \"other\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 693,
+   "generation_tokens": 260,
+   "seconds": 9.89,
+   "peak_memory_gb": 5.58,
+   "hit_cap": false
+  }
+ ]
+}

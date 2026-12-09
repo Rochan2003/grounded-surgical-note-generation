@@ -1,0 +1,103 @@
+{
+ "note_file": "A-n8w448/S0/video46.json",
+ "input_hash": "ad28ceafc60a0ba8",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and isolation of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of clips on the cystic duct and artery."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Identification of the gallbladder and its attachments."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Coagulation of any remaining bleeding points."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Retraction of the gallbladder bed to ensure there is no residual tissue or bleeding."
+   },
+   {
+    "step": "other",
+    "quote": "Final inspection of the surgical site."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery were clipped and divided."
+  },
+  "tools": [
+   {
+    "said": "trocar and cannula",
+    "name": "grasper"
+   },
+   {
+    "said": "laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "laparoscopic clips",
+    "name": "clipper"
+   },
+   {
+    "said": "bipolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "hemostatic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "suction device",
+    "name": "other"
+   },
+   {
+    "said": "bipolar coagulation device",
+    "name": "other"
+   },
+   {
+    "said": "laparoscopic camera and monitor",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "10 mm trocar and cannula in the umbilicus, 5 mm trocar and cannula in the right upper quadrant, 5 mm trocar and cannula in the right lower quadrant, 5 mm trocar and cannula in the left lower quadrant, 12 mm trocar and cannula in the right lower quadrant for the camera.",
+   "anesthesia": "not visible",
+   "pathology": "submitted for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and isolation of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of clips on the cystic duct and artery.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Identification of the gallbladder and its attachments.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Coagulation of any remaining bleeding points.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Retraction of the gallbladder bed to ensure there is no residual tissue or bleeding.\"},\n    {\"step\": \"other\", \"quote\": \"Final inspection of the surgical site.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were clipped and divided.\"\n  },\n  \"tools\": [\n    {\"said\": \"trocar and cannula\", \"name\": \"grasper\"},\n    {\"said\": \"laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"laparoscopic clips\", \"name\": \"clipper\"},\n    {\"said\": \"bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"hemostatic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"suction device\", \"name\": \"other\"},\n    {\"said\": \"bipolar coagulation device\", \"name\": \"other\"},\n    {\"said\": \"laparoscopic camera and monitor\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"10 mm trocar and cannula in the umbilicus, 5 mm trocar and cannula in the right upper quadrant, 5 mm trocar and cannula in the right lower quadrant, 5 mm trocar and cannula in the left lower quadrant, 12 mm trocar and cannula in the right lower quadrant for the camera.\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"submitted for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1198,
+   "generation_tokens": 548,
+   "seconds": 21.08,
+   "peak_memory_gb": 5.58,
+   "hit_cap": false
+  }
+ ]
+}

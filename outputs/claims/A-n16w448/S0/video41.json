@@ -1,0 +1,87 @@
+{
+ "note_file": "A-n16w448/S0/video41.json",
+ "input_hash": "eee3b9f1f8d7ce81",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Setup of the operating room and instruments."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the Calot triangle."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of clips at the cystic duct and artery."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Dissection of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Removal of any remaining tissue and debris."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a sterile specimen bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Removal of the gallbladder from the abdominal cavity."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery were clearly identified and ligated."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors and forceps",
+    "name": "scissors"
+   },
+   {
+    "said": "Clips and clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "Bipolar forceps and coagulation devices",
+    "name": "bipolar"
+   },
+   {
+    "said": "Specimen retrieval bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Hemostatic forceps and sponges",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Setup of the operating room and instruments.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the Calot triangle.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of clips at the cystic duct and artery.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Removal of any remaining tissue and debris.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a sterile specimen bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Removal of the gallbladder from the abdominal cavity.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were clearly identified and ligated.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors and forceps\", \"name\": \"scissors\"},\n    {\"said\": \"Clips and clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"Bipolar forceps and coagulation devices\", \"name\": \"bipolar\"},\n    {\"said\": \"Specimen retrieval bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Hemostatic forceps and sponges\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 1122,
+   "generation_tokens": 414,
+   "seconds": 15.87,
+   "peak_memory_gb": 5.31,
+   "hit_cap": false
+  }
+ ]
+}

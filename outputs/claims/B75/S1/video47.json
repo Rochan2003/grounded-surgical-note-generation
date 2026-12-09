@@ -1,0 +1,75 @@
+{
+ "note_file": "B75/S1/video47.json",
+ "input_hash": "bc9338208a534449",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Surgical scissors and forceps are used to dissect and remove the gallbladder (F1, F2, F3, F4)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Sponge and forceps are seen, likely used to clean and manipulate the gallbladder tissue (F5). Forceps and scissors are used to dissect and remove the gallbladder (F6, F7, F8, F9, F10, F11, F12)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Bipolar forceps, scissors, and specimen bag are used to dissect and remove the gallbladder (F13, F14, F15, F16, F17, F18)"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is being removed (F19, F20, F21, F22)"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Grasping forceps and a specimen bag are used to handle the gallbladder (F28, F29, F30, F31)"
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed during the procedure. The gallbladder was dissected and removed from the liver and other surrounding tissues."
+  },
+  "tools": [
+   {
+    "said": "surgical scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "grasping forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Surgical scissors and forceps are used to dissect and remove the gallbladder (F1, F2, F3, F4)\"}, \n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Sponge and forceps are seen, likely used to clean and manipulate the gallbladder tissue (F5). Forceps and scissors are used to dissect and remove the gallbladder (F6, F7, F8, F9, F10, F11, F12)\"}, \n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Bipolar forceps, scissors, and specimen bag are used to dissect and remove the gallbladder (F13, F14, F15, F16, F17, F18)\"}, \n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is being removed (F19, F20, F21, F22)\"}, \n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Grasping forceps and a specimen bag are used to handle the gallbladder (F28, F29, F30, F31)\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder was successfully removed during the procedure. The gallbladder was dissected and removed from the liver and other surrounding tissues.\"},\n  \"tools\": [\n    {\"said\": \"surgical scissors\", \"name\": \"scissors\"}, \n    {\"said\": \"forceps\", \"name\": \"grasper\"}, \n    {\"said\": \"bipolar forceps\", \"name\": \"bipolar\"}, \n    {\"said\": \"grasping forceps\", \"name\": \"grasper\"}, \n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 840,
+   "generation_tokens": 471,
+   "seconds": 17.87,
+   "peak_memory_gb": 5.58,
+   "hit_cap": false
+  }
+ ]
+}

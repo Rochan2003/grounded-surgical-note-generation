@@ -1,0 +1,107 @@
+{
+ "note_file": "A-n8w224/S0/video48.json",
+ "input_hash": "72978ce909236df9",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of clips at the junction of the cystic duct and artery."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Dissection of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Coagulation of any remaining bleeding points."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Retraction of the liver and other structures to ensure a clear view of the operative field."
+   },
+   {
+    "step": "other",
+    "quote": "Verification of hemostasis and absence of bleeding."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Placement of clips at the junction of the cystic duct and artery."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic clips and clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "Laparoscopic cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Laparoscopic suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "Laparoscopic specimen retrieval bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic camera and monitor",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic light source",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic trocar and cannula set",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic trocar and cannula set",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 49,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of clips at the junction of the cystic duct and artery.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Dissection of the gallbladder from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Coagulation of any remaining bleeding points.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Retraction of the liver and other structures to ensure a clear view of the operative field.\"},\n    {\"step\": \"other\", \"quote\": \"Verification of hemostasis and absence of bleeding.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Placement of clips at the junction of the cystic duct and artery.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic clips and clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"Laparoscopic cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Laparoscopic suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"Laparoscopic specimen retrieval bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic camera and monitor\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic light source\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic trocar and cannula set\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic trocar and cannula set\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 970,
+   "generation_tokens": 533,
+   "seconds": 20.93,
+   "peak_memory_gb": 5.58,
+   "hit_cap": false
+  }
+ ]
+}

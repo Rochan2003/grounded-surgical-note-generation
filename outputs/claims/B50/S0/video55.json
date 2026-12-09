@@ -1,0 +1,87 @@
+{
+ "note_file": "B50/S0/video55.json",
+ "input_hash": "0e1ccba6b8c9cbfb",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and isolation of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Identification of the gallbladder fundus and the gallbladder neck."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder into a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Coagulation of any remaining bleeding points using bipolar forceps and cautery."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Retraction of the liver and other structures to ensure a clear view of the surgical site."
+   },
+   {
+    "step": "other",
+    "quote": "Final inspection of the surgical site."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Hemostatic clips."
+  },
+  "tools": [
+   {
+    "said": "trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "clips",
+    "name": "clipper"
+   },
+   {
+    "said": "camera and video system",
+    "name": "other"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "verified",
+   "trocar_sites": "inserted",
+   "anesthesia": "not mentioned",
+   "pathology": "intact and free of any gross abnormalities"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and isolation of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Identification of the gallbladder fundus and the gallbladder neck.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder into a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Coagulation of any remaining bleeding points using bipolar forceps and cautery.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Retraction of the liver and other structures to ensure a clear view of the surgical site.\"},\n    {\"step\": \"other\", \"quote\": \"Final inspection of the surgical site.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Hemostatic clips.\"},\n  \"tools\": [\n    {\"said\": \"trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"bipolar\"},\n    {\"said\": \"clips\", \"name\": \"clipper\"},\n    {\"said\": \"camera and video system\", \"name\": \"other\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"verified\",\n    \"trocar_sites\": \"inserted\",\n    \"anesthesia\": \"not mentioned\",\n    \"pathology\": \"intact and free of any gross abnormalities\"\n  }\n}",
+   "prompt_tokens": 1017,
+   "generation_tokens": 395,
+   "seconds": 15.15,
+   "peak_memory_gb": 5.58,
+   "hit_cap": false
+  }
+ ]
+}

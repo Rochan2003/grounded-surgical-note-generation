@@ -1,0 +1,95 @@
+{
+ "note_file": "A-n16w224/S0/video41.json",
+ "input_hash": "d04578b2ff6e6fc2",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Division of the cystic artery and vein."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Division of the cystic duct and artery."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Division of the gallbladder from the liver bed."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Coagulation of any remaining bleeding points."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Sealing of the specimen bag."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Final inspection of the area for any remaining tissue."
+   },
+   {
+    "step": "other",
+    "quote": "No perforations or bleeding were observed during the procedure."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery were clearly identified and divided without any difficulty."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Clips and clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "Bipolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Suction device",
+    "name": "irrigator"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "Gallbladder with a specimen bag containing the removed gallbladder."
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Division of the cystic artery and vein.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Division of the cystic duct and artery.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Division of the gallbladder from the liver bed.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Coagulation of any remaining bleeding points.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Sealing of the specimen bag.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Final inspection of the area for any remaining tissue.\"},\n    {\"step\": \"other\", \"quote\": \"No perforations or bleeding were observed during the procedure.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were clearly identified and divided without any difficulty.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Clips and clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"Bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"Suction device\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"Gallbladder with a specimen bag containing the removed gallbladder.\"\n  }\n}",
+   "prompt_tokens": 936,
+   "generation_tokens": 446,
+   "seconds": 16.84,
+   "peak_memory_gb": 5.31,
+   "hit_cap": false
+  }
+ ]
+}

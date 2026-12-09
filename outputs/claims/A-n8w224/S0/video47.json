@@ -1,0 +1,91 @@
+{
+ "note_file": "A-n8w224/S0/video47.json",
+ "input_hash": "73bdd15fed96bab7",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The patient was positioned in the supine position, and the abdomen was prepared and draped."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The cystic artery and the cystic duct were dissected and ligated."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct and artery were clipped and divided."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder was dissected from the surrounding structures."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder was packaged in a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder bed was cleaned and coagulated."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder was retracted and the gallbladder bed was inspected for any bleeding and coagulated as necessary."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery were clipped and divided."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic camera",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Laparoscopic forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Laparoscopic clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "Laparoscopic needle driver",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic trocars",
+    "name": "other"
+   },
+   {
+    "said": "Laparoscopic specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "12 mmHg",
+   "patient_position": "supine",
+   "trocar_sites": "Four ports were placed",
+   "anesthesia": "missing",
+   "pathology": "The gallbladder was found to be grossly normal in appearance."
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 23,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The patient was positioned in the supine position, and the abdomen was prepared and draped.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The cystic artery and the cystic duct were dissected and ligated.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery were clipped and divided.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder was dissected from the surrounding structures.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder was packaged in a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder bed was cleaned and coagulated.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder was retracted and the gallbladder bed was inspected for any bleeding and coagulated as necessary.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were clipped and divided.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Laparoscopic forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Laparoscopic clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"Laparoscopic needle driver\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic trocars\", \"name\": \"other\"},\n    {\"said\": \"Laparoscopic specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"12 mmHg\",\n    \"patient_position\": \"supine\",\n    \"trocar_sites\": \"Four ports were placed\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"The gallbladder was found to be grossly normal in appearance.\"\n  }\n}",
+   "prompt_tokens": 1140,
+   "generation_tokens": 467,
+   "seconds": 18.58,
+   "peak_memory_gb": 5.58,
+   "hit_cap": false
+  }
+ ]
+}

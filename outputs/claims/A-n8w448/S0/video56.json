@@ -1,0 +1,95 @@
+{
+ "note_file": "A-n8w448/S0/video56.json",
+ "input_hash": "735cbdbf18aada66",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The patient was positioned in the supine position, and the abdomen was prepared and draped."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The dissection began at the gallbladder bed, where the cystic artery and cystic duct were identified and ligated."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct and artery were clipped and divided using a clip applier and a monopolar cautery device."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder was dissected from the surrounding structures, including the liver bed and the retroperitoneum."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder was placed into a specimen bag and secured with a suture."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The gallbladder bed was cleaned, and any remaining bleeding points were coagulated using a monopolar cautery device."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder was retracted using a retractor, and the abdomen was inspected for any remaining bleeding points."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery were clipped and divided using a clip applier and a monopolar cautery device."
+  },
+  "tools": [
+   {
+    "said": "Laparoscope",
+    "name": "other"
+   },
+   {
+    "said": "Right-hand instrument",
+    "name": "other"
+   },
+   {
+    "said": "Left-hand instrument",
+    "name": "other"
+   },
+   {
+    "said": "Assistant port",
+    "name": "other"
+   },
+   {
+    "said": "Clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "Monopolar cautery device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Sutures",
+    "name": "other"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "less than 50 mL",
+   "insufflation_pressure": "12 mmHg",
+   "patient_position": "supine",
+   "trocar_sites": "four ports were placed",
+   "anesthesia": "not mentioned",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The patient was positioned in the supine position, and the abdomen was prepared and draped.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The dissection began at the gallbladder bed, where the cystic artery and cystic duct were identified and ligated.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"The cystic duct and artery were clipped and divided using a clip applier and a monopolar cautery device.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder was dissected from the surrounding structures, including the liver bed and the retroperitoneum.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder was placed into a specimen bag and secured with a suture.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"The gallbladder bed was cleaned, and any remaining bleeding points were coagulated using a monopolar cautery device.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"The gallbladder was retracted using a retractor, and the abdomen was inspected for any remaining bleeding points.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The cystic duct and artery were clipped and divided using a clip applier and a monopolar cautery device.\"},\n  \"tools\": [\n    {\"said\": \"Laparoscope\", \"name\": \"other\"},\n    {\"said\": \"Right-hand instrument\", \"name\": \"other\"},\n    {\"said\": \"Left-hand instrument\", \"name\": \"other\"},\n    {\"said\": \"Assistant port\", \"name\": \"other\"},\n    {\"said\": \"Clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"Monopolar cautery device\", \"name\": \"bipolar\"},\n    {\"said\": \"Sutures\", \"name\": \"other\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"less than 50 mL\",\n    \"insufflation_pressure\": \"12 mmHg\",\n    \"patient_position\": \"supine\",\n    \"trocar_sites\": \"four ports were placed\",\n    \"anesthesia\": \"not mentioned\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1150,
+   "generation_tokens": 520,
+   "seconds": 19.89,
+   "peak_memory_gb": 5.58,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "note_file": "B50/S1/video79.json",
+ "input_hash": "0733f50c0e02c041",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Forceps and scissors are used to dissect and remove the gallbladder (F1, F2, F3)"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Forceps and scissors are used to dissect and remove the gallbladder (F5, F6, F7)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Forceps and scissors are used to dissect and remove the gallbladder (F13, F14, F15)"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Forceps and scissors are used to dissect and remove the gallbladder (F18, F19, F20)"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Forceps and scissors are used to remove the gallbladder (F23, F24, F25)"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Forceps and scissors are used to retract the gallbladder (F27, F28, F29)"
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder was successfully removed laparoscopically. The gallbladder was dissected and removed from the liver and surrounding tissues."
+  },
+  "tools": [
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Bipolar forceps",
+    "name": "bipolar"
+   },
+   {
+    "said": "Grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "Trocar",
+    "name": "other"
+   },
+   {
+    "said": "Irrigator",
+    "name": "irrigator"
+   },
+   {
+    "said": "Suction device",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "not visible",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Forceps and scissors are used to dissect and remove the gallbladder (F1, F2, F3)\"}, \n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Forceps and scissors are used to dissect and remove the gallbladder (F5, F6, F7)\"}, \n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Forceps and scissors are used to dissect and remove the gallbladder (F13, F14, F15)\"}, \n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Forceps and scissors are used to dissect and remove the gallbladder (F18, F19, F20)\"}, \n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Forceps and scissors are used to remove the gallbladder (F23, F24, F25)\"}, \n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Forceps and scissors are used to retract the gallbladder (F27, F28, F29)\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder was successfully removed laparoscopically. The gallbladder was dissected and removed from the liver and surrounding tissues.\"},\n  \"tools\": [\n    {\"said\": \"Forceps\", \"name\": \"grasper\"}, \n    {\"said\": \"Scissors\", \"name\": \"scissors\"}, \n    {\"said\": \"Bipolar forceps\", \"name\": \"bipolar\"}, \n    {\"said\": \"Grasper\", \"name\": \"grasper\"}, \n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"}, \n    {\"said\": \"Trocar\", \"name\": \"other\"}, \n    {\"said\": \"Irrigator\", \"name\": \"irrigator\"}, \n    {\"said\": \"Suction device\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 777,
+   "generation_tokens": 496,
+   "seconds": 18.72,
+   "peak_memory_gb": 5.58,
+   "hit_cap": false
+  }
+ ]
+}

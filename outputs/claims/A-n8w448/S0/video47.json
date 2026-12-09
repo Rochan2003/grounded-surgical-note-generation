@@ -1,0 +1,87 @@
+{
+ "note_file": "A-n8w448/S0/video47.json",
+ "input_hash": "d57740e26dc270d0",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "The patient was positioned in the supine position, and the abdomen was prepared and draped."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The dissection began at the gallbladder bed, where the cystic artery and cystic duct were identified and ligated."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "The cystic duct and artery were clipped and divided."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The gallbladder was dissected from the surrounding structures, and the gallbladder was freed from the liver bed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder was placed into a sterile specimen bag and secured with a suture."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The operative field was cleaned, and any remaining blood clots were removed."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder was retracted with a retractor, and the operative field was inspected for any remaining structures or bleeding."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery were clipped and divided."
+  },
+  "tools": [
+   {
+    "said": "Clips",
+    "name": "clipper"
+   },
+   {
+    "said": "Sutures (5-0 Vicryl)",
+    "name": "other"
+   },
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Bipolar cautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "Specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "less than 50 mL",
+   "insufflation_pressure": "12 mmHg",
+   "patient_position": "supine position",
+   "trocar_sites": "four ports were placed",
+   "anesthesia": "not mentioned",
+   "pathology": "sent for histopathological examination"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"The patient was positioned in the supine position, and the abdomen was prepared and draped.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"The dissection began at the gallbladder bed, where the cystic artery and cystic duct were identified and ligated.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"The cystic duct and artery were clipped and divided.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"The gallbladder was dissected from the surrounding structures, and the gallbladder was freed from the liver bed.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"The gallbladder was placed into a sterile specimen bag and secured with a suture.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The operative field was cleaned, and any remaining blood clots were removed.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder was retracted with a retractor, and the operative field was inspected for any remaining structures or bleeding.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The cystic duct and artery were clipped and divided.\"},\n  \"tools\": [\n    {\"said\": \"Clips\", \"name\": \"clipper\"},\n    {\"said\": \"Sutures (5-0 Vicryl)\", \"name\": \"other\"},\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Bipolar cautery\", \"name\": \"bipolar\"},\n    {\"said\": \"Specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"less than 50 mL\",\n    \"insufflation_pressure\": \"12 mmHg\",\n    \"patient_position\": \"supine position\",\n    \"trocar_sites\": \"four ports were placed\",\n    \"anesthesia\": \"not mentioned\",\n    \"pathology\": \"sent for histopathological examination\"\n  }\n}",
+   "prompt_tokens": 1088,
+   "generation_tokens": 463,
+   "seconds": 17.7,
+   "peak_memory_gb": 5.58,
+   "hit_cap": false
+  }
+ ]
+}

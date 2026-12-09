@@ -1,0 +1,75 @@
+{
+ "note_file": "A-n16w448/S0/video55.json",
+ "input_hash": "20f30053b1cffa65",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Division of the cystic duct and cystic artery."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Division of the cystic duct and cystic artery."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Identification of the cystic duct and cystic artery."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Division of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Identification of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Identification of the cystic duct and cystic artery."
+   },
+   {
+    "step": "other",
+    "quote": "Division of the cystic duct and cystic artery."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Division of the cystic duct and cystic artery."
+  },
+  "tools": [
+   {
+    "said": "trocar",
+    "name": "other"
+   },
+   {
+    "said": "cannula",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 75,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Division of the cystic duct and cystic artery.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Division of the cystic duct and cystic artery.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Identification of the cystic duct and cystic artery.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Division of the cystic artery and cystic duct.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Identification of the cystic artery and cystic duct.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Identification of the cystic duct and cystic artery.\"},\n    {\"step\": \"other\", \"quote\": \"Division of the cystic duct and cystic artery.\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Division of the cystic duct and cystic artery.\"\n  },\n  \"tools\": [\n    {\"said\": \"trocar\", \"name\": \"trocar\"},\n    {\"said\": \"cannula\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 603,
+   "generation_tokens": 344,
+   "seconds": 12.77,
+   "peak_memory_gb": 5.31,
+   "hit_cap": false
+  }
+ ]
+}

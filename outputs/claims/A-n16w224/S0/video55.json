@@ -1,0 +1,59 @@
+{
+ "note_file": "A-n16w224/S0/video55.json",
+ "input_hash": "e63d4a6646345308",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of the laparoscopic instruments and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Division of the cystic duct and artery."
+   },
+   {
+    "step": "other",
+    "quote": "Division of the cystic duct and artery."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Division of the cystic duct and artery."
+  },
+  "tools": [
+   {
+    "said": "laparoscopic instruments",
+    "name": "grasper"
+   },
+   {
+    "said": "cannulas",
+    "name": "other"
+   },
+   {
+    "said": "bipolar",
+    "name": "bipolar"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 91,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of the laparoscopic instruments and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Division of the cystic duct and artery.\"},\n    {\"step\": \"other\", \"quote\": \"Division of the cystic duct and artery.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Division of the cystic duct and artery.\"},\n  \"tools\": [\n    {\"said\": \"laparoscopic instruments\", \"name\": \"grasper\"},\n    {\"said\": \"cannulas\", \"name\": \"other\"},\n    {\"said\": \"bipolar\", \"name\": \"bipolar\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 576,
+   "generation_tokens": 224,
+   "seconds": 8.36,
+   "peak_memory_gb": 5.31,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "note_file": "A-n8w224/S0/video57.json",
+ "input_hash": "b66a41cff7d648f4",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Insertion of trocars and cannulas."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Identification and dissection of the cystic artery and cystic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Placement of clips on the cystic artery and duct."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Identification of the gallbladder and its attachments."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Placement of the gallbladder in a sterile specimen bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Coagulation of any remaining bleeding points."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Retraction of the gallbladder to ensure complete dissection and retraction of the liver bed."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Placement of clips on the cystic artery and duct."
+  },
+  "tools": [
+   {
+    "said": "trocars and cannulas",
+    "name": "other"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "clips and clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "liver retractor",
+    "name": "other"
+   },
+   {
+    "said": "liver hook",
+    "name": "hook"
+   },
+   {
+    "said": "liver needle driver",
+    "name": "other"
+   },
+   {
+    "said": "liver needle",
+    "name": "other"
+   },
+   {
+    "said": "liver forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "liver hook",
+    "name": "hook"
+   },
+   {
+    "said": "liver needle driver",
+    "name": "other"
+   },
+   {
+    "said": "liver needle",
+    "name": "other"
+   },
+   {
+    "said": "liver forceps",
+    "name": "grasper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "not visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 71,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Insertion of trocars and cannulas.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Identification and dissection of the cystic artery and cystic duct.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Placement of clips on the cystic artery and duct.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Identification of the gallbladder and its attachments.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Placement of the gallbladder in a sterile specimen bag.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Coagulation of any remaining bleeding points.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Retraction of the gallbladder to ensure complete dissection and retraction of the liver bed.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Placement of clips on the cystic artery and duct.\"\n  },\n  \"tools\": [\n    {\"said\": \"trocars and cannulas\", \"name\": \"other\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"clips and clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"liver retractor\", \"name\": \"other\"},\n    {\"said\": \"liver hook\", \"name\": \"hook\"},\n    {\"said\": \"liver needle driver\", \"name\": \"other\"},\n    {\"said\": \"liver needle\", \"name\": \"other\"},\n    {\"said\": \"liver forceps\", \"name\": \"grasper\"},\n    {\"said\": \"liver hook\", \"name\": \"hook\"},\n    {\"said\": \"liver needle driver\", \"name\": \"other\"},\n    {\"said\": \"liver needle\", \"name\": \"other\"},\n    {\"said\": \"liver forceps\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"not visible\"\n  }\n}",
+   "prompt_tokens": 955,
+   "generation_tokens": 520,
+   "seconds": 20.46,
+   "peak_memory_gb": 5.58,
+   "hit_cap": false
+  }
+ ]
+}

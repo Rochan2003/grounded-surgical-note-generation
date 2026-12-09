@@ -7,6 +7,7 @@ python scripts/run_notes.py --setups A,B,C,D,E --safeguards S4a,S4b   (reviews t
 python scripts/run_notes.py --setups A,B,C,D,E --safeguards S6w,S6r   (S6)
 python scripts/run_notes.py --target packaging --setups B,C,D --safeguards S0,S1,S2,S3   (X7)
 python scripts/run_notes.py --setups B25,B50,B75 --safeguards S0,S1   (X1 add-back)
+python scripts/run_notes.py --setups A --safeguards S0 --sample n8w224   (X1 frame budget)
 """
 import argparse
 import json
@@ -18,6 +19,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from surgnotes import prompts
 from surgnotes.config import load_config, target_outputs
+from surgnotes.frames import BUDGETS, budget_name
 from surgnotes.labels import TARGETS, video_name
 from surgnotes.runs import Log, input_hash, load_done, preflight, save
 from surgnotes.safeguards import SAFEGUARDS
@@ -66,7 +68,7 @@ def main():
     ap.add_argument("--setups", default="A,B,C,D")
     ap.add_argument("--safeguards", default="S0")
     ap.add_argument("--videos", default="test")
-    ap.add_argument("--sample", default="phase", choices=["phase", "uniform"])
+    ap.add_argument("--sample", default="phase", choices=["phase", "uniform"] + [budget_name(n, w) for n, w in BUDGETS])
     ap.add_argument("--target", default="clipping", choices=list(TARGETS), help="the step setups B, C and D hide")
     ap.add_argument("--allow-battery", action="store_true")
     args = ap.parse_args()

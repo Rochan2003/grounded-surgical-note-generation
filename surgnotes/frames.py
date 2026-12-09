@@ -103,6 +103,34 @@ def extract_1fps(z, v, phases, tools, out_dir, temp_dir, size=224, step=25):
     return n
 
 
+# X1 frame budgets (frames, width), n32w448 is the main sample
+BUDGETS = [(8, 448), (16, 448), (64, 448), (8, 224), (16, 224), (32, 224), (64, 224)]
+
+
+def budget_name(n, width):
+    return f"n{n}w{width}"
+
+
+def extract_budget_frames(z, v, sheet, cfg):
+    """Add the X1 frame-budget samples to a video's frame log"""
+    root = cfg["paths"]["data"] / "frames" / video_name(v)
+    log_path = root / "frames.json"
+    log = json.loads(log_path.read_text())
+    todo = [(n, w) for n, w in BUDGETS if budget_name(n, w) not in log]
+    if not todo:
+        return log
+    segs = sheet["segments"]
+    n_phases = len({s["phase"] for s in segs})
+    with unpacked_video(z, v, cfg["paths"]["temp"]) as video:
+        for n, w in todo:
+            picked = phase_aware_pick(segs, n, min(cfg["frames"]["min_per_phase"], n // n_phases))
+            log[budget_name(n, w)] = grab_frames(video, picked, root / budget_name(n, w), w, cfg["frames"]["fps"])
+    tmp = log_path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(log, indent=1))
+    tmp.replace(log_path)
+    return log
+
+
 def extract_video_frames(z, v, sheet, cfg):
     """Phase-aware and uniform samples for one video, plus their frame logs"""
     fc = cfg["frames"]

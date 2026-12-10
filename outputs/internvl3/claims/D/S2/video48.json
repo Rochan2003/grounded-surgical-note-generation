@@ -1,0 +1,83 @@
+{
+ "note_file": "D/S2/video48.json",
+ "input_hash": "942621c18790780f",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "likely positioning for dissection"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "likely for dissection and cleaning"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "likely for clipping and cutting the gallbladder"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "ensuring complete removal"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "applying clips and making precise cuts"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "ensuring hemostasis"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "likely repositioning for final dissection or removal"
+   },
+   {
+    "step": "other",
+    "quote": "likely positioning for dissection"
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "likely for clipping and cutting the gallbladder"
+  },
+  "tools": [
+   {
+    "said": "Endoscopic tools",
+    "name": "other"
+   },
+   {
+    "said": "Clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "Coagulation device",
+    "name": "bipolar"
+   },
+   {
+    "said": "Retractor",
+    "name": "grasper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Minimal blood loss (exact amount not specified)",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "consistent with cholecystectomy indication"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"likely positioning for dissection\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"likely for dissection and cleaning\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"likely for clipping and cutting the gallbladder\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"ensuring complete removal\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"applying clips and making precise cuts\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"ensuring hemostasis\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"likely repositioning for final dissection or removal\"},\n    {\"step\": \"other\", \"quote\": \"likely positioning for dissection\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"likely for clipping and cutting the gallbladder\"\n  },\n  \"tools\": [\n    {\"said\": \"Endoscopic tools\", \"name\": \"other\"},\n    {\"said\": \"Clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"Coagulation device\", \"name\": \"bipolar\"},\n    {\"said\": \"Retractor\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal blood loss (exact amount not specified)\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"consistent with cholecystectomy indication\"\n  }\n}",
+   "prompt_tokens": 797,
+   "generation_tokens": 361,
+   "seconds": 13.95,
+   "peak_memory_gb": 5.28,
+   "hit_cap": false
+  }
+ ]
+}

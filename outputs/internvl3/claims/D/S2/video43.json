@@ -1,0 +1,75 @@
+{
+ "note_file": "D/S2/video43.json",
+ "input_hash": "7f818638441d162d",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Preparation (00:00-01:18)"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Clipping and Cutting (01:18-15:02)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Gallbladder Dissection (15:02-18:20)"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Gallbladder Packaging (18:20-27:13)"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning and Coagulation (27:13-33:46)"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Gallbladder Dissection (33:46-36:04)"
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Identification and dissection of the gallbladder and surrounding tissues."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic instruments",
+    "name": "other"
+   },
+   {
+    "said": "Clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "Endoscopic tools for dissection and coagulation",
+    "name": "other"
+   },
+   {
+    "said": "Suction and irrigation devices",
+    "name": "irrigator"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Minimal (less than 50 mL)",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Preparation (00:00-01:18)\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Clipping and Cutting (01:18-15:02)\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Gallbladder Dissection (15:02-18:20)\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Gallbladder Packaging (18:20-27:13)\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Cleaning and Coagulation (27:13-33:46)\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Gallbladder Dissection (33:46-36:04)\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Identification and dissection of the gallbladder and surrounding tissues.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic instruments\", \"name\": \"other\"},\n    {\"said\": \"Clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"Endoscopic tools for dissection and coagulation\", \"name\": \"other\"},\n    {\"said\": \"Suction and irrigation devices\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal (less than 50 mL)\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 686,
+   "generation_tokens": 361,
+   "seconds": 13.9,
+   "peak_memory_gb": 5.28,
+   "hit_cap": false
+  }
+ ]
+}

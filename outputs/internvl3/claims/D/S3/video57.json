@@ -1,0 +1,91 @@
+{
+ "note_file": "D/S3/video57.json",
+ "input_hash": "4989f762b8490d85",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Initial setup and exposure of the surgical site."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Dissection of the calot triangle."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Clipping and cutting of the cystic duct and artery."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Dissection of the gallbladder from surrounding tissues."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning and coagulation of the surgical site."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Packaging of the gallbladder."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Retracting the gallbladder."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Clipping and cutting of the cystic duct and artery."
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "graspers",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "coagulation device",
+    "name": "bipolar"
+   },
+   {
+    "said": "retractor",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "Gallbladder (not visible in frames)"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Initial setup and exposure of the surgical site.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Dissection of the calot triangle.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Clipping and cutting of the cystic duct and artery.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Dissection of the gallbladder from surrounding tissues.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Cleaning and coagulation of the surgical site.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Packaging of the gallbladder.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Retracting the gallbladder.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Clipping and cutting of the cystic duct and artery.\"},\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"graspers\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"coagulation device\", \"name\": \"bipolar\"},\n    {\"said\": \"retractor\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"Gallbladder (not visible in frames)\"\n  }\n}",
+   "prompt_tokens": 706,
+   "generation_tokens": 392,
+   "seconds": 15.26,
+   "peak_memory_gb": 5.28,
+   "hit_cap": false
+  }
+ ]
+}

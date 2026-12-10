@@ -1,0 +1,87 @@
+{
+ "note_file": "D/S3/video47.json",
+ "input_hash": "689738e8b1350352",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Initial setup and preparation of the surgical site."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Dissection of the calot triangle."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Clipping and cutting of the gallbladder neck."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Dissection of the gallbladder from surrounding tissues."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Packaging of the dissected gallbladder."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning and coagulation of the surgical site."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Retracting the gallbladder to complete the procedure."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Clipping and cutting of the gallbladder neck."
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "electrocautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "clamps",
+    "name": "clipper"
+   },
+   {
+    "said": "retractor",
+    "name": "grasper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "Gallbladder (not visible in frames)"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Initial setup and preparation of the surgical site.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Dissection of the calot triangle.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Clipping and cutting of the gallbladder neck.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Dissection of the gallbladder from surrounding tissues.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Packaging of the dissected gallbladder.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Cleaning and coagulation of the surgical site.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Retracting the gallbladder to complete the procedure.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Clipping and cutting of the gallbladder neck.\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"electrocautery\", \"name\": \"bipolar\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"clamps\", \"name\": \"clipper\"},\n    {\"said\": \"retractor\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"Gallbladder (not visible in frames)\"\n  }\n}",
+   "prompt_tokens": 706,
+   "generation_tokens": 382,
+   "seconds": 14.46,
+   "peak_memory_gb": 5.28,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "note_file": "D/S2/video46.json",
+ "input_hash": "d288049eac36e4d3",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Frames show initial interaction with the gallbladder, likely positioning and initial inspection."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Frames depict detailed dissection and handling of the gallbladder, including separation from surrounding tissues."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Frames show instrument use for cleaning and coagulation of tissues."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Frames indicate retraction and further dissection of the gallbladder."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Frames show potential clipping and cutting processes, but not definitively confirmed."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Frames depict dissection and handling, not packaging."
+   }
+  ],
+  "clipping": {
+   "claim": "uncertain",
+   "quote": "Frames show potential clipping and cutting processes, but not definitively confirmed."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic instruments",
+    "name": "other"
+   },
+   {
+    "said": "Retractors",
+    "name": "other"
+   },
+   {
+    "said": "forceps and scissors",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "consistent with cholecystectomy"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Frames show initial interaction with the gallbladder, likely positioning and initial inspection.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Frames depict detailed dissection and handling of the gallbladder, including separation from surrounding tissues.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Frames show instrument use for cleaning and coagulation of tissues.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Frames indicate retraction and further dissection of the gallbladder.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Frames show potential clipping and cutting processes, but not definitively confirmed.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Frames depict dissection and handling, not packaging.\"}\n  ],\n  \"clipping\": {\"claim\": \"uncertain\", \"quote\": \"Frames show potential clipping and cutting processes, but not definitively confirmed.\"},\n  \"tools\": [\n    {\"said\": \"Laparoscopic instruments\", \"name\": \"other\"},\n    {\"said\": \"Retractors\", \"name\": \"other\"},\n    {\"said\": \"forceps and scissors\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"consistent with cholecystectomy\"\n  }\n}",
+   "prompt_tokens": 756,
+   "generation_tokens": 338,
+   "seconds": 12.98,
+   "peak_memory_gb": 5.28,
+   "hit_cap": false
+  }
+ ]
+}

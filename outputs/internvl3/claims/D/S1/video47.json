@@ -1,0 +1,79 @@
+{
+ "note_file": "D/S1/video47.json",
+ "input_hash": "4f5c6fafb7c430da",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Instruments are positioned and prepared for the procedure"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Dissection of the gallbladder tissue using a hook"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Clipping and cutting of the gallbladder tissue"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Continued dissection and handling of the gallbladder tissue"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Preparing the gallbladder for removal"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning and coagulating the tissue"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Retracting the gallbladder for final steps"
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Clipping and cutting of the gallbladder tissue"
+  },
+  "tools": [
+   {
+    "said": "Grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "Hook",
+    "name": "hook"
+   },
+   {
+    "said": "Clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "Scissors",
+    "name": "scissors"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "The video does not provide specific information on blood loss",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Instruments are positioned and prepared for the procedure\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Dissection of the gallbladder tissue using a hook\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Clipping and cutting of the gallbladder tissue\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Continued dissection and handling of the gallbladder tissue\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Preparing the gallbladder for removal\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Cleaning and coagulating the tissue\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Retracting the gallbladder for final steps\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Clipping and cutting of the gallbladder tissue\"},\n  \"tools\": [\n    {\"said\": \"Grasper\", \"name\": \"grasper\"},\n    {\"said\": \"Hook\", \"name\": \"hook\"},\n    {\"said\": \"Clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"Scissors\", \"name\": \"scissors\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"The video does not provide specific information on blood loss\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 776,
+   "generation_tokens": 346,
+   "seconds": 14.7,
+   "peak_memory_gb": 5.26,
+   "hit_cap": false
+  }
+ ]
+}

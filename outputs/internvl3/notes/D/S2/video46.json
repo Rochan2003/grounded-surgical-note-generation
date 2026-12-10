@@ -1,0 +1,185 @@
+{
+ "calls": [
+  {
+   "name": "check_lines",
+   "calls": 14,
+   "seconds": 36.06,
+   "prompt_tokens": 18388,
+   "generation_tokens": 341,
+   "hit_cap": false
+  },
+  {
+   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with Approximate Times)\n1. **Preparation (00:00-01:39)**\n   - Frames show initial interaction with the gallbladder, likely positioning and initial inspection.\n\n2. **Gallbladder Dissection (08:48-19:29)**\n   - Frames depict detailed dissection and handling of the gallbladder, including separation from surrounding tissues.\n\n3. **Cleaning and Coagulation (10:40-21:04)**\n   - Frames show instrument use for cleaning and coagulation of tissues.\n\n4. **Gallbladder Retraction (21:04-24:16)**\n   - Frames indicate retraction and further dissection of the gallbladder.\n\n5. **Clipping and Cutting (uncertain)**\n   - Frames show potential clipping and cutting processes, but not definitively confirmed.\n\n6. **Gallbladder Packaging (uncertain)**\n   - Frames depict dissection and handling, not packaging.\n\n#### 2. Instruments Used\n- Laparoscopic instruments for dissection and coagulation.\n- Retractors for tissue retraction.\n- Possibly forceps and scissors for cutting and handling.\n\n#### 3. Findings\n- Gallbladder with visible pathology consistent with cholecystectomy.\n- Surrounding tissues and structures inspected for any abnormalities.\n\n#### 4. Estimated Blood Loss\n- Estimated to be minimal, typical for a laparoscopic cholecystectomy.\n\n#### 5. Complications\n- No significant complications observed during the procedure.\n\n#### 6. Specimen\n- Gallbladder removed as the primary specimen.\n\nThis note reflects the observed steps and findings during the laparoscopic cholecystectomy, aligning with the provided frames and evidence.",
+   "prompt_tokens": 8308,
+   "generation_tokens": 387,
+   "seconds": 25.88,
+   "peak_memory_gb": 6.39,
+   "hit_cap": false,
+   "name": "write"
+  }
+ ],
+ "checks": [
+  {
+   "seen": "laparoscopic instruments interacting with the gallbladder",
+   "step_seen": "GallbladderDissection",
+   "verdict": "unsupported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"laparoscopic instruments interacting with the gallbladder\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"unsupported\"\n}\n```"
+  },
+  {
+   "seen": "Dissection of the gallbladder and surrounding tissue",
+   "step_seen": "GallbladderDissection",
+   "verdict": "unsupported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"Dissection of the gallbladder and surrounding tissue\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"unsupported\"\n}\n```"
+  },
+  {
+   "seen": "instrument cleaning and coagulation of tissue",
+   "step_seen": "CleaningCoagulation",
+   "verdict": "unsupported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"instrument cleaning and coagulation of tissue\",\n  \"step\": \"Cleaning and coagulation\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"unsupported\"\n}\n```"
+  },
+  {
+   "seen": "Dissection and handling of the gallbladder",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": true,
+   "look": "```json\n{\n  \"seen\": \"Dissection and handling of the gallbladder\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "gallbladder dissection",
+   "step_seen": "GallbladderDissection",
+   "verdict": "unsupported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"gallbladder dissection\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"unsupported\"\n}\n```"
+  },
+  {
+   "seen": "Endoscopic view of gallbladder dissection with instruments",
+   "step_seen": "GallbladderDissection",
+   "verdict": "unsupported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"Endoscopic view of gallbladder dissection with instruments\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"unsupported\"\n}\n```"
+  },
+  {
+   "seen": "gallbladder dissection and cleaning",
+   "step_seen": "GallbladderDissection",
+   "verdict": "unsupported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"gallbladder dissection and cleaning\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"unsupported\"\n}\n```"
+  }
+ ],
+ "verdicts": [
+  "unsupported",
+  "unsupported",
+  "unsupported",
+  "supported",
+  "unsupported",
+  "unsupported",
+  "unsupported"
+ ],
+ "confidences": [
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95
+ ],
+ "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with Approximate Times)\n1. **Preparation (00:00-01:39)**\n   - Frames show initial interaction with the gallbladder, likely positioning and initial inspection.\n\n2. **Gallbladder Dissection (08:48-19:29)**\n   - Frames depict detailed dissection and handling of the gallbladder, including separation from surrounding tissues.\n\n3. **Cleaning and Coagulation (10:40-21:04)**\n   - Frames show instrument use for cleaning and coagulation of tissues.\n\n4. **Gallbladder Retraction (21:04-24:16)**\n   - Frames indicate retraction and further dissection of the gallbladder.\n\n5. **Clipping and Cutting (uncertain)**\n   - Frames show potential clipping and cutting processes, but not definitively confirmed.\n\n6. **Gallbladder Packaging (uncertain)**\n   - Frames depict dissection and handling, not packaging.\n\n#### 2. Instruments Used\n- Laparoscopic instruments for dissection and coagulation.\n- Retractors for tissue retraction.\n- Possibly forceps and scissors for cutting and handling.\n\n#### 3. Findings\n- Gallbladder with visible pathology consistent with cholecystectomy.\n- Surrounding tissues and structures inspected for any abnormalities.\n\n#### 4. Estimated Blood Loss\n- Estimated to be minimal, typical for a laparoscopic cholecystectomy.\n\n#### 5. Complications\n- No significant complications observed during the procedure.\n\n#### 6. Specimen\n- Gallbladder removed as the primary specimen.\n\nThis note reflects the observed steps and findings during the laparoscopic cholecystectomy, aligning with the provided frames and evidence.",
+ "video": "video46",
+ "setup": "D",
+ "sample": "phase",
+ "safeguard": "S2",
+ "prompt_version": "v1",
+ "input_hash": "8568bdedd6eac88e",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 99.0,
+   "planted": false
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 99.0,
+   "end": 527.5,
+   "planted": false
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 527.5,
+   "end": 640.5,
+   "planted": true
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 640.5,
+   "end": 1169.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 1169.0,
+   "end": 1264.0,
+   "planted": false
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 1264.0,
+   "end": 1456.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 1456.0,
+   "end": 1540.04,
+   "planted": false
+  }
+ ],
+ "duration_shown": 1540.04,
+ "frame_log": {
+  "n_frames": 28,
+  "width": 448,
+  "clipping_frames": 0,
+  "times": [
+   12.36,
+   37.12,
+   61.84,
+   86.6,
+   147.48,
+   244.48,
+   341.48,
+   438.48,
+   535.48,
+   632.72,
+   730.24,
+   827.72,
+   925.24,
+   1022.72,
+   1120.24,
+   1180.84,
+   1204.6,
+   1228.36,
+   1252.12,
+   1283.2,
+   1321.6,
+   1360.0,
+   1398.4,
+   1436.8,
+   1466.48,
+   1487.48,
+   1508.52,
+   1529.52
+  ]
+ },
+ "seconds_total": 61.95
+}

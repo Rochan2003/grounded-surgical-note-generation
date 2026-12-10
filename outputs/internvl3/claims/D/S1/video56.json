@@ -1,0 +1,79 @@
+{
+ "note_file": "D/S1/video56.json",
+ "input_hash": "8a4969dfe7e684e1",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Instruments are prepared for the procedure, including a grasper holding tissue (F1, F2, F3, F4)."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Dissection of the gallbladder area using a grasper and hook (F5, F6, F7, F8, F9, F10)."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Continued dissection and manipulation of the gallbladder with a grasper (F11, F12, F13, F14, F15)."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Packaging of the gallbladder tissue with a grasper and irrigator flushing the area (F16, F17, F18, F19, F20)."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning and coagulation of the area with a grasper and hook interacting with the gallbladder (F21, F22, F23, F24)."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Retracting the gallbladder tissue with a grasper (F25, F26, F27, F28)."
+   },
+   {
+    "step": "other",
+    "quote": "The gallbladder was manipulated and clipped during the dissection process."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder was manipulated and clipped during the dissection process."
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "irrigator",
+    "name": "irrigator"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "No specific mention of blood loss in the observations.",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Instruments are prepared for the procedure, including a grasper holding tissue (F1, F2, F3, F4).\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Dissection of the gallbladder area using a grasper and hook (F5, F6, F7, F8, F9, F10).\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Continued dissection and manipulation of the gallbladder with a grasper (F11, F12, F13, F14, F15).\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Packaging of the gallbladder tissue with a grasper and irrigator flushing the area (F16, F17, F18, F19, F20).\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Cleaning and coagulation of the area with a grasper and hook interacting with the gallbladder (F21, F22, F23, F24).\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Retracting the gallbladder tissue with a grasper (F25, F26, F27, F28).\"},\n    {\"step\": \"other\", \"quote\": \"The gallbladder was manipulated and clipped during the dissection process.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"The gallbladder was manipulated and clipped during the dissection process.\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"irrigator\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"No specific mention of blood loss in the observations.\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 808,
+   "generation_tokens": 478,
+   "seconds": 18.35,
+   "peak_memory_gb": 5.28,
+   "hit_cap": false
+  }
+ ]
+}

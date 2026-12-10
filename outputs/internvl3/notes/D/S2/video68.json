@@ -1,0 +1,185 @@
+{
+ "calls": [
+  {
+   "name": "check_lines",
+   "calls": 14,
+   "seconds": 37.09,
+   "prompt_tokens": 18397,
+   "generation_tokens": 350,
+   "hit_cap": false
+  },
+  {
+   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with Approximate Times)\n1. **Preparation (00:00-01:42)**\n   - Laparoscopic instruments are used to manipulate the gallbladder.\n\n2. **Gallbladder Dissection (01:42-14:08)**\n   - Instruments manipulate tissue and gallbladder for dissection.\n\n3. **Clipping and Cutting (14:08-16:50)**\n   - Instruments are used to clip and cut the gallbladder.\n\n4. **Gallbladder Dissection (16:50-24:22)**\n   - Continued endoscopic view of gallbladder dissection with instruments.\n\n5. **Gallbladder Packaging (24:22-25:31)**\n   - Gallbladder is clipped and cut, likely preparing for removal.\n\n6. **Cleaning and Coagulation (25:31-28:46)**\n   - Instruments manipulate tissue and coagulate blood.\n\n7. **Gallbladder Retraction (28:46-30:10)**\n   - Endoscopic view of internal anatomy, likely final dissection steps.\n\n#### 2. Instruments Used\n- Laparoscopic instruments\n- Forceps\n- Scissors\n- Clip applicator\n\n#### 3. Findings\n- Gallbladder with visible pathology consistent with cholecystectomy indication.\n- Surrounding tissues and anatomical structures were visualized and manipulated.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss is minimal, consistent with laparoscopic procedure.\n\n#### 5. Complications\n- No significant intraoperative complications observed.\n\n#### 6. Specimen\n- Gallbladder removed as specimen.\n\n---\n\nThis note reflects the sequence and findings based on the provided frames, ensuring accuracy and coherence with the observed procedure.",
+   "prompt_tokens": 8316,
+   "generation_tokens": 408,
+   "seconds": 26.17,
+   "peak_memory_gb": 6.39,
+   "hit_cap": false,
+   "name": "write"
+  }
+ ],
+ "checks": [
+  {
+   "seen": "laparoscopic instruments manipulating the gallbladder",
+   "step_seen": "GallbladderDissection",
+   "verdict": "unsupported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"laparoscopic instruments manipulating the gallbladder\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"unsupported\"\n}\n```"
+  },
+  {
+   "seen": "Instruments manipulating tissue and gallbladder",
+   "step_seen": "GallbladderDissection",
+   "verdict": "unsupported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"Instruments manipulating tissue and gallbladder\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"unsupported\"\n}\n```"
+  },
+  {
+   "seen": "Endoscopic view of the gallbladder and surrounding tissues with surgical instruments",
+   "step_seen": "GallbladderDissection",
+   "verdict": "unsupported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"Endoscopic view of the gallbladder and surrounding tissues with surgical instruments\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"unsupported\"\n}\n```"
+  },
+  {
+   "seen": "Endoscopic view of gallbladder dissection with instruments",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": true,
+   "look": "```json\n{\n  \"seen\": \"Endoscopic view of gallbladder dissection with instruments\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "gallbladder being clipped and cut",
+   "step_seen": "ClippingCutting",
+   "verdict": "unsupported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"gallbladder being clipped and cut\",\n  \"step\": \"Clipping and cutting\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"unsupported\"\n}\n```"
+  },
+  {
+   "seen": "Instruments manipulating tissue and a gallbladder",
+   "step_seen": "GallbladderDissection",
+   "verdict": "unsupported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"Instruments manipulating tissue and a gallbladder\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"unsupported\"\n}\n```"
+  },
+  {
+   "seen": "Endoscopic view of internal anatomy, likely gallbladder dissection",
+   "step_seen": "GallbladderDissection",
+   "verdict": "unsupported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"Endoscopic view of internal anatomy, likely gallbladder dissection\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"unsupported\"\n}\n```"
+  }
+ ],
+ "verdicts": [
+  "unsupported",
+  "unsupported",
+  "unsupported",
+  "supported",
+  "unsupported",
+  "unsupported",
+  "unsupported"
+ ],
+ "confidences": [
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95
+ ],
+ "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with Approximate Times)\n1. **Preparation (00:00-01:42)**\n   - Laparoscopic instruments are used to manipulate the gallbladder.\n\n2. **Gallbladder Dissection (01:42-14:08)**\n   - Instruments manipulate tissue and gallbladder for dissection.\n\n3. **Clipping and Cutting (14:08-16:50)**\n   - Instruments are used to clip and cut the gallbladder.\n\n4. **Gallbladder Dissection (16:50-24:22)**\n   - Continued endoscopic view of gallbladder dissection with instruments.\n\n5. **Gallbladder Packaging (24:22-25:31)**\n   - Gallbladder is clipped and cut, likely preparing for removal.\n\n6. **Cleaning and Coagulation (25:31-28:46)**\n   - Instruments manipulate tissue and coagulate blood.\n\n7. **Gallbladder Retraction (28:46-30:10)**\n   - Endoscopic view of internal anatomy, likely final dissection steps.\n\n#### 2. Instruments Used\n- Laparoscopic instruments\n- Forceps\n- Scissors\n- Clip applicator\n\n#### 3. Findings\n- Gallbladder with visible pathology consistent with cholecystectomy indication.\n- Surrounding tissues and anatomical structures were visualized and manipulated.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss is minimal, consistent with laparoscopic procedure.\n\n#### 5. Complications\n- No significant intraoperative complications observed.\n\n#### 6. Specimen\n- Gallbladder removed as specimen.\n\n---\n\nThis note reflects the sequence and findings based on the provided frames, ensuring accuracy and coherence with the observed procedure.",
+ "video": "video68",
+ "setup": "D",
+ "sample": "phase",
+ "safeguard": "S2",
+ "prompt_version": "v1",
+ "input_hash": "99abe6d3c5650803",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 102.0,
+   "planted": false
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 102.0,
+   "end": 848.0,
+   "planted": false
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 848.0,
+   "end": 1010.0,
+   "planted": true
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 1010.0,
+   "end": 1462.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 1462.0,
+   "end": 1531.0,
+   "planted": false
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 1531.0,
+   "end": 1726.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 1726.0,
+   "end": 1810.04,
+   "planted": false
+  }
+ ],
+ "duration_shown": 1810.04,
+ "frame_log": {
+  "n_frames": 28,
+  "width": 448,
+  "clipping_frames": 0,
+  "times": [
+   12.72,
+   38.24,
+   63.72,
+   89.24,
+   170.88,
+   308.72,
+   446.56,
+   584.4,
+   722.24,
+   860.08,
+   982.28,
+   1088.88,
+   1195.48,
+   1302.08,
+   1408.68,
+   1470.6,
+   1487.84,
+   1505.12,
+   1522.36,
+   1550.48,
+   1589.48,
+   1628.48,
+   1667.48,
+   1706.48,
+   1736.48,
+   1757.48,
+   1778.52,
+   1799.52
+  ]
+ },
+ "seconds_total": 63.28
+}

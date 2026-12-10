@@ -1,0 +1,87 @@
+{
+ "note_file": "D/S3/video48.json",
+ "input_hash": "278439dee2216fdf",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Instruments are positioned and the area is prepared."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Dissection of the calot triangle is performed."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Clipping and cutting of the gallbladder neck or cystic duct is done."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Further dissection of the gallbladder is carried out."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The gallbladder is prepared for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The area is cleaned and coagulated."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted to complete the procedure."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Clipping and cutting of the gallbladder neck or cystic duct is done."
+  },
+  "tools": [
+   {
+    "said": "grasping",
+    "name": "grasper"
+   },
+   {
+    "said": "electrocautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "Gallbladder (not visible in frames)"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Instruments are positioned and the area is prepared.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Dissection of the calot triangle is performed.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Clipping and cutting of the gallbladder neck or cystic duct is done.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Further dissection of the gallbladder is carried out.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The gallbladder is prepared for removal.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The area is cleaned and coagulated.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is retracted to complete the procedure.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Clipping and cutting of the gallbladder neck or cystic duct is done.\"},\n  \"tools\": [\n    {\"said\": \"grasping\", \"name\": \"grasper\"},\n    {\"said\": \"electrocautery\", \"name\": \"bipolar\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"Gallbladder (not visible in frames)\"\n  }\n}",
+   "prompt_tokens": 725,
+   "generation_tokens": 400,
+   "seconds": 15.07,
+   "peak_memory_gb": 5.28,
+   "hit_cap": false
+  }
+ ]
+}

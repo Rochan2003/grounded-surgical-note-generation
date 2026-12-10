@@ -1,0 +1,91 @@
+{
+ "note_file": "D/S2/video41.json",
+ "input_hash": "ed5d083f2f415198",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Laparoscopic instruments interacting with the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Instruments dissecting and manipulating tissue near the gallbladder."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Clip application and coagulation."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Endoscopic view of cleaning and coagulation processes."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Gallbladder being packaged for removal."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Continued endoscopic view of gallbladder dissection and clipping."
+   },
+   {
+    "step": "Preparation",
+    "quote": ""
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Clip application and coagulation."
+  },
+  "tools": [
+   {
+    "said": "Endoscopic instruments",
+    "name": "other"
+   },
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "Suction device",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic camera",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Minimal (less than 50 mL)",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "consistent with cholecystitis"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Laparoscopic instruments interacting with the gallbladder.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Instruments dissecting and manipulating tissue near the gallbladder.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Clip application and coagulation.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Endoscopic view of cleaning and coagulation processes.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Gallbladder being packaged for removal.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Continued endoscopic view of gallbladder dissection and clipping.\"},\n    {\"step\": \"Preparation\", \"quote\": \"\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Clip application and coagulation.\"\n  },\n  \"tools\": [\n    {\"said\": \"Endoscopic instruments\", \"name\": \"other\"},\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"Suction device\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic camera\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal (less than 50 mL)\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"consistent with cholecystitis\"\n  }\n}",
+   "prompt_tokens": 740,
+   "generation_tokens": 383,
+   "seconds": 14.75,
+   "peak_memory_gb": 5.28,
+   "hit_cap": false
+  }
+ ]
+}

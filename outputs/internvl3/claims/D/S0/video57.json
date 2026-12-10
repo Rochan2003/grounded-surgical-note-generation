@@ -1,0 +1,91 @@
+{
+ "note_file": "D/S0/video57.json",
+ "input_hash": "5ea285d830bc5562",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Initial setup and exposure of the surgical site."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Dissection around the gallbladder neck and common hepatic duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Application of clips to the cystic duct and artery."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Careful dissection of the gallbladder from surrounding tissues."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Hemostasis and cleaning of the surgical site."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Preparing the gallbladder for removal."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Final steps to ensure clear visibility and complete removal."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Application of clips to the cystic duct and artery."
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "graspers",
+    "name": "grasper"
+   },
+   {
+    "said": "clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "Hemostatic tools",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Initial setup and exposure of the surgical site.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Dissection around the gallbladder neck and common hepatic duct.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Application of clips to the cystic duct and artery.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Careful dissection of the gallbladder from surrounding tissues.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Hemostasis and cleaning of the surgical site.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Preparing the gallbladder for removal.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Final steps to ensure clear visibility and complete removal.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Application of clips to the cystic duct and artery.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"graspers\", \"name\": \"grasper\"},\n    {\"said\": \"clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"Hemostatic tools\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 817,
+   "generation_tokens": 398,
+   "seconds": 15.05,
+   "peak_memory_gb": 5.25,
+   "hit_cap": false
+  }
+ ]
+}

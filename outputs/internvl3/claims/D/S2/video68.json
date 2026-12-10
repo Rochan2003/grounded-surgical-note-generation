@@ -1,0 +1,83 @@
+{
+ "note_file": "D/S2/video68.json",
+ "input_hash": "cfd905ce9ecf3cb1",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Laparoscopic instruments are used to manipulate the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Instruments manipulate tissue and gallbladder for dissection."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Instruments are used to clip and cut the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Continued endoscopic view of gallbladder dissection with instruments."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Gallbladder is clipped and cut, likely preparing for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Instruments manipulate tissue and coagulate blood."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Endoscopic view of internal anatomy, likely final dissection steps."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Gallbladder is clipped and cut, likely preparing for removal."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic instruments",
+    "name": "other"
+   },
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Clip applicator",
+    "name": "clipper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Laparoscopic instruments are used to manipulate the gallbladder.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Instruments manipulate tissue and gallbladder for dissection.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Instruments are used to clip and cut the gallbladder.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Continued endoscopic view of gallbladder dissection with instruments.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Gallbladder is clipped and cut, likely preparing for removal.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Instruments manipulate tissue and coagulate blood.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Endoscopic view of internal anatomy, likely final dissection steps.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Gallbladder is clipped and cut, likely preparing for removal.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic instruments\", \"name\": \"other\"},\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Clip applicator\", \"name\": \"clipper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"visible\"\n  }\n}",
+   "prompt_tokens": 765,
+   "generation_tokens": 382,
+   "seconds": 14.51,
+   "peak_memory_gb": 5.28,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "note_file": "D/S1/video79.json",
+ "input_hash": "ddc7cd548fcff3f5",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Instruments are positioned near the gallbladder, with the grasper holding tissue and the hook near the gallbladder (F1, F2, F3, F4)."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "The grasper holds tissue while the hook dissects tissue near the gallbladder (F5, F6, F7, F8, F9, F10)."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "The grasper holds tissue and the hook interacts with the gallbladder (F11, F12, F13, F14, F15)."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "The grasper holds tissue and the hook interacts with the gallbladder (F16, F17, F18, F19, F20)."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "The grasper holds tissue and the hook is near a gallbladder incision (F21, F22), and a specimen bag is prepared (F23), with a clip applied to gallbladder tissue (F24)."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The grasper holds tissue and the hook is near the gallbladder (F25, F26), and the grasper holds tissue with no other instruments visible (F27, F28)."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "A clip was applied to gallbladder tissue."
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "The video does not provide specific information on blood loss.",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Instruments are positioned near the gallbladder, with the grasper holding tissue and the hook near the gallbladder (F1, F2, F3, F4).\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"The grasper holds tissue while the hook dissects tissue near the gallbladder (F5, F6, F7, F8, F9, F10).\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"The grasper holds tissue and the hook interacts with the gallbladder (F11, F12, F13, F14, F15).\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"The grasper holds tissue and the hook interacts with the gallbladder (F16, F17, F18, F19, F20).\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"The grasper holds tissue and the hook is near a gallbladder incision (F21, F22), and a specimen bag is prepared (F23), with a clip applied to gallbladder tissue (F24).\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The grasper holds tissue and the hook is near the gallbladder (F25, F26), and the grasper holds tissue with no other instruments visible (F27, F28).\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"A clip was applied to gallbladder tissue.\"\n  },\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"The video does not provide specific information on blood loss.\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 850,
+   "generation_tokens": 499,
+   "seconds": 19.02,
+   "peak_memory_gb": 5.28,
+   "hit_cap": false
+  }
+ ]
+}

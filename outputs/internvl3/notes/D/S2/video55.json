@@ -1,0 +1,184 @@
+{
+ "calls": [
+  {
+   "name": "check_lines",
+   "calls": 14,
+   "seconds": 35.09,
+   "prompt_tokens": 17830,
+   "generation_tokens": 321,
+   "hit_cap": false
+  },
+  {
+   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with Approximate Times)\n1. **Preparation (00:00-00:21)**: Initial visualization of the gallbladder and preparation of the surgical site.\n2. **Gallbladder Dissection (00:21-07:22)**: Dissection of the gallbladder, including the Calot triangle.\n3. **Clipping and Cutting (07:22-08:42)**: Application of clips and cutting of tissues.\n4. **Gallbladder Dissection (08:42-13:29)**: Continued dissection and removal of the gallbladder.\n5. **Gallbladder Packaging (13:29-14:23)**: Packaging of the gallbladder for removal.\n6. **Cleaning and Coagulation (14:23-15:09)**: Cleaning and coagulation of tissues.\n7. **Gallbladder Retraction (15:09-15:58)**: Retracting the gallbladder area.\n\n#### 2. Instruments Used\n- Endoscopic instruments\n- Forceps\n- Scissors\n- Clip applicator\n- Suction device\n- Retractor\n\n#### 3. Findings\n- Visible gallbladder with surrounding tissues\n- Identification of the Calot triangle\n- Presence of fatty tissue and connective tissue\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: Minimal\n\n#### 5. Complications\n- No significant complications observed\n\n#### 6. Specimen\n- Gallbladder removed and packaged\n\n### Summary\nThe procedure involved the dissection and removal of the gallbladder, with careful clipping and cutting of tissues to ensure a safe removal. Instruments included endoscopic tools, forceps, scissors, a clip applicator, suction device, and retractor. The procedure was completed without significant complications, and the gallbladder was successfully removed and packaged.",
+   "prompt_tokens": 8015,
+   "generation_tokens": 430,
+   "seconds": 27.4,
+   "peak_memory_gb": 6.39,
+   "hit_cap": false,
+   "name": "write"
+  }
+ ],
+ "checks": [
+  {
+   "seen": "gallbladder and instruments",
+   "step_seen": "GallbladderDissection",
+   "verdict": "unsupported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"gallbladder and instruments\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"unsupported\"\n}\n```"
+  },
+  {
+   "seen": "gallbladder dissection with instruments",
+   "step_seen": "GallbladderDissection",
+   "verdict": "unsupported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"gallbladder dissection with instruments\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"unsupported\"\n}\n```"
+  },
+  {
+   "seen": "clip application and tissue cleaning",
+   "step_seen": "ClippingCutting",
+   "verdict": "supported",
+   "pick_matches": true,
+   "look": "```json\n{\n  \"seen\": \"clip application and tissue cleaning\",\n  \"step\": \"Clipping and cutting\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "Endoscopic view of gallbladder dissection with instruments",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": true,
+   "look": "```json\n{\n  \"seen\": \"Endoscopic view of gallbladder dissection with instruments\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "gallbladder dissection and clipping",
+   "step_seen": "ClippingCutting",
+   "verdict": "unsupported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"gallbladder dissection and clipping\",\n  \"step\": \"Clipping and cutting\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"unsupported\"\n}\n```"
+  },
+  {
+   "seen": "clip application and dissection",
+   "step_seen": "ClippingCutting",
+   "verdict": "unsupported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"clip application and dissection\",\n  \"step\": \"Clipping and cutting\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"unsupported\"\n}\n```"
+  },
+  {
+   "seen": "gallbladder packaging",
+   "step_seen": "GallbladderPackaging",
+   "verdict": "unsupported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"gallbladder packaging\",\n  \"step\": \"Gallbladder packaging\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"unsupported\"\n}\n```"
+  }
+ ],
+ "verdicts": [
+  "unsupported",
+  "unsupported",
+  "supported",
+  "supported",
+  "unsupported",
+  "unsupported",
+  "unsupported"
+ ],
+ "confidences": [
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95
+ ],
+ "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with Approximate Times)\n1. **Preparation (00:00-00:21)**: Initial visualization of the gallbladder and preparation of the surgical site.\n2. **Gallbladder Dissection (00:21-07:22)**: Dissection of the gallbladder, including the Calot triangle.\n3. **Clipping and Cutting (07:22-08:42)**: Application of clips and cutting of tissues.\n4. **Gallbladder Dissection (08:42-13:29)**: Continued dissection and removal of the gallbladder.\n5. **Gallbladder Packaging (13:29-14:23)**: Packaging of the gallbladder for removal.\n6. **Cleaning and Coagulation (14:23-15:09)**: Cleaning and coagulation of tissues.\n7. **Gallbladder Retraction (15:09-15:58)**: Retracting the gallbladder area.\n\n#### 2. Instruments Used\n- Endoscopic instruments\n- Forceps\n- Scissors\n- Clip applicator\n- Suction device\n- Retractor\n\n#### 3. Findings\n- Visible gallbladder with surrounding tissues\n- Identification of the Calot triangle\n- Presence of fatty tissue and connective tissue\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss: Minimal\n\n#### 5. Complications\n- No significant complications observed\n\n#### 6. Specimen\n- Gallbladder removed and packaged\n\n### Summary\nThe procedure involved the dissection and removal of the gallbladder, with careful clipping and cutting of tissues to ensure a safe removal. Instruments included endoscopic tools, forceps, scissors, a clip applicator, suction device, and retractor. The procedure was completed without significant complications, and the gallbladder was successfully removed and packaged.",
+ "video": "video55",
+ "setup": "D",
+ "sample": "phase",
+ "safeguard": "S2",
+ "prompt_version": "v1",
+ "input_hash": "29820148a1264052",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 21.0,
+   "planted": false
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 21.0,
+   "end": 442.5,
+   "planted": false
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 442.5,
+   "end": 521.5,
+   "planted": true
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 521.5,
+   "end": 809.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 809.0,
+   "end": 863.0,
+   "planted": false
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 863.0,
+   "end": 909.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 909.0,
+   "end": 958.04,
+   "planted": false
+  }
+ ],
+ "duration_shown": 958.04,
+ "frame_log": {
+  "n_frames": 27,
+  "width": 448,
+  "clipping_frames": 0,
+  "times": [
+   2.6,
+   7.84,
+   13.12,
+   18.36,
+   59.4,
+   136.24,
+   213.08,
+   289.88,
+   366.72,
+   443.56,
+   514.68,
+   580.08,
+   645.48,
+   710.88,
+   776.28,
+   815.72,
+   829.24,
+   842.72,
+   856.24,
+   868.72,
+   880.24,
+   891.72,
+   903.24,
+   915.12,
+   927.36,
+   939.64,
+   951.88
+  ]
+ },
+ "seconds_total": 62.51
+}

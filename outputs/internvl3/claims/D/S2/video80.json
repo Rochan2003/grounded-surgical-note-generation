@@ -1,0 +1,83 @@
+{
+ "note_file": "D/S2/video80.json",
+ "input_hash": "400da0040d2756bd",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Laparoscopic instruments interact with the gallbladder, likely positioning for the procedure."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Instruments apply clips to tissue, followed by cutting."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Endoscopic tools manipulate tissue, likely for dissection."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Gallbladder is handled with instruments and packaged in a bag."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Continued dissection of the gallbladder."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Instruments manipulate tissue, likely for cleaning and coagulation."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Instruments retract the gallbladder, likely for better visualization."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Instruments apply clips to tissue, followed by cutting."
+  },
+  "tools": [
+   {
+    "said": "Endoscopic tools",
+    "name": "grasper"
+   },
+   {
+    "said": "Clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "Dissection instruments",
+    "name": "hook"
+   },
+   {
+    "said": "Suction/irrigation device",
+    "name": "irrigator"
+   },
+   {
+    "said": "Retractor",
+    "name": "grasper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "visible"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Laparoscopic instruments interact with the gallbladder, likely positioning for the procedure.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Instruments apply clips to tissue, followed by cutting.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Endoscopic tools manipulate tissue, likely for dissection.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Gallbladder is handled with instruments and packaged in a bag.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Continued dissection of the gallbladder.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Instruments manipulate tissue, likely for cleaning and coagulation.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Instruments retract the gallbladder, likely for better visualization.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Instruments apply clips to tissue, followed by cutting.\"},\n  \"tools\": [\n    {\"said\": \"Endoscopic tools\", \"name\": \"grasper\"},\n    {\"said\": \"Clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"Dissection instruments\", \"name\": \"hook\"},\n    {\"said\": \"Suction/irrigation device\", \"name\": \"irrigator\"},\n    {\"said\": \"Retractor\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"visible\"\n  }\n}",
+   "prompt_tokens": 759,
+   "generation_tokens": 382,
+   "seconds": 14.38,
+   "peak_memory_gb": 5.28,
+   "hit_cap": false
+  }
+ ]
+}

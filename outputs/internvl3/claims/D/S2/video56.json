@@ -1,0 +1,75 @@
+{
+ "note_file": "D/S2/video56.json",
+ "input_hash": "842069ab79f9cfb5",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Endoscopic view of gallbladder with surgical instruments."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Dissection and handling of the gallbladder, including Calot triangle dissection and Clipping and cutting."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Continued endoscopic tools manipulating tissue for dissection."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Further dissection and handling of the gallbladder."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Cleaning and coagulation of the gallbladder area."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Endoscopic view of gallbladder and instruments."
+   },
+   {
+    "step": "other",
+    "quote": "No significant complications noted during the procedure."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Clipping instruments"
+  },
+  "tools": [
+   {
+    "said": "Endoscopic tools",
+    "name": "other"
+   },
+   {
+    "said": "Clipping instruments",
+    "name": "clipper"
+   },
+   {
+    "said": "Coagulation devices",
+    "name": "bipolar"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Minimal blood loss (exact amount not specified)",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Endoscopic view of gallbladder with surgical instruments.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Dissection and handling of the gallbladder, including Calot triangle dissection and Clipping and cutting.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Continued endoscopic tools manipulating tissue for dissection.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Further dissection and handling of the gallbladder.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Cleaning and coagulation of the gallbladder area.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Endoscopic view of gallbladder and instruments.\"},\n    {\"step\": \"other\", \"quote\": \"No significant complications noted during the procedure.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Clipping instruments\"},\n  \"tools\": [\n    {\"said\": \"Endoscopic tools\", \"name\": \"other\"},\n    {\"said\": \"Clipping instruments\", \"name\": \"clipper\"},\n    {\"said\": \"Coagulation devices\", \"name\": \"bipolar\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal blood loss (exact amount not specified)\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 736,
+   "generation_tokens": 344,
+   "seconds": 13.23,
+   "peak_memory_gb": 5.28,
+   "hit_cap": false
+  }
+ ]
+}

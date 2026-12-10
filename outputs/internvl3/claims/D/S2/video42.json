@@ -1,0 +1,83 @@
+{
+ "note_file": "D/S2/video42.json",
+ "input_hash": "40903db760bf4488",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Frames 1-4 show the initial view of the gallbladder and subsequent manipulation of tissues, indicating the start of the dissection process."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Frames 5-9 depict the detailed dissection and handling of the gallbladder and surrounding tissues, likely involving the removal of the gallbladder."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Frames 10-16 show the process of packaging the gallbladder, ensuring it is securely prepared for removal."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Frames 17-19 continue to show the dissection and handling of the gallbladder, confirming ongoing surgical steps."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Frames 20-23 depict the cleaning and coagulation of tissues, likely to control bleeding and prepare the area for final steps."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Frames 24-28 show the final stages of the dissection, with instruments manipulating tissues near the gallbladder."
+   },
+   {
+    "step": "Preparation",
+    "quote": "Successfully dissected and prepared for removal."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "likely involving the removal of the gallbladder."
+  },
+  "tools": [
+   {
+    "said": "Robotic/Endoscopic Instruments",
+    "name": "other"
+   },
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Scalpel or Similar",
+    "name": "hook"
+   },
+   {
+    "said": "Suction/Drainage Device",
+    "name": "irrigator"
+   },
+   {
+    "said": "Packaging Material",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Minimal",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Frames 1-4 show the initial view of the gallbladder and subsequent manipulation of tissues, indicating the start of the dissection process.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Frames 5-9 depict the detailed dissection and handling of the gallbladder and surrounding tissues, likely involving the removal of the gallbladder.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Frames 10-16 show the process of packaging the gallbladder, ensuring it is securely prepared for removal.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Frames 17-19 continue to show the dissection and handling of the gallbladder, confirming ongoing surgical steps.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Frames 20-23 depict the cleaning and coagulation of tissues, likely to control bleeding and prepare the area for final steps.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Frames 24-28 show the final stages of the dissection, with instruments manipulating tissues near the gallbladder.\"},\n    {\"step\": \"Preparation\", \"quote\": \"Successfully dissected and prepared for removal.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"likely involving the removal of the gallbladder.\"},\n  \"tools\": [\n    {\"said\": \"Robotic/Endoscopic Instruments\", \"name\": \"other\"},\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Scalpel or Similar\", \"name\": \"hook\"},\n    {\"said\": \"Suction/Drainage Device\", \"name\": \"irrigator\"},\n    {\"said\": \"Packaging Material\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 892,
+   "generation_tokens": 463,
+   "seconds": 18.24,
+   "peak_memory_gb": 5.28,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "note_file": "D/S0/video58.json",
+ "input_hash": "ff323a4628ef37d3",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Initial setup and exposure of the surgical site."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Dissection around the gallbladder neck and common bile duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Application of clips to the cystic duct and artery."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Complete dissection of the gallbladder from surrounding tissues."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Preparing the gallbladder for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Hemostasis and cleaning of the surgical site."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Final retraction and inspection of the site."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Adequate vascular structures identified and clipped successfully."
+  },
+  "tools": [
+   {
+    "said": "Laparoscopic graspers",
+    "name": "grasper"
+   },
+   {
+    "said": "Electrocautery/Coagulation devices",
+    "name": "bipolar"
+   },
+   {
+    "said": "Clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "Suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "Retractor",
+    "name": "grasper"
+   },
+   {
+    "said": "Endoscopic camera",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL.",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Initial setup and exposure of the surgical site.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Dissection around the gallbladder neck and common bile duct.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Application of clips to the cystic duct and artery.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Complete dissection of the gallbladder from surrounding tissues.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Preparing the gallbladder for removal.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Hemostasis and cleaning of the surgical site.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Final retraction and inspection of the site.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Adequate vascular structures identified and clipped successfully.\"\n  },\n  \"tools\": [\n    {\"said\": \"Laparoscopic graspers\", \"name\": \"grasper\"},\n    {\"said\": \"Electrocautery/Coagulation devices\", \"name\": \"bipolar\"},\n    {\"said\": \"Clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"Suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"Retractor\", \"name\": \"grasper\"},\n    {\"said\": \"Endoscopic camera\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 780,
+   "generation_tokens": 406,
+   "seconds": 15.39,
+   "peak_memory_gb": 5.25,
+   "hit_cap": false
+  }
+ ]
+}

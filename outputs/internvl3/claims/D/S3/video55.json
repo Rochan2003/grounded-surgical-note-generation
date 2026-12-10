@@ -1,0 +1,87 @@
+{
+ "note_file": "D/S3/video55.json",
+ "input_hash": "ece5e0c99e9fdca1",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Initial setup and exposure of the gallbladder."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Dissection of the calot triangle to expose the gallbladder neck."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Application of clips to the cystic duct and artery, followed by cutting."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Further dissection and removal of the gallbladder."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Encapsulation of the gallbladder for removal."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning the area and coagulating any remaining tissue."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Retracting the area to complete the procedure."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Application of clips to the cystic duct and artery, followed by cutting."
+  },
+  "tools": [
+   {
+    "said": "Endoscopic camera",
+    "name": "other"
+   },
+   {
+    "said": "Grasping forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "Suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "Retractor",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "Gallbladder (not visible in the frames)"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Initial setup and exposure of the gallbladder.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Dissection of the calot triangle to expose the gallbladder neck.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Application of clips to the cystic duct and artery, followed by cutting.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Further dissection and removal of the gallbladder.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Encapsulation of the gallbladder for removal.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Cleaning the area and coagulating any remaining tissue.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Retracting the area to complete the procedure.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Application of clips to the cystic duct and artery, followed by cutting.\"},\n  \"tools\": [\n    {\"said\": \"Endoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"Grasping forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"Suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"Retractor\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"Gallbladder (not visible in the frames)\"\n  }\n}",
+   "prompt_tokens": 729,
+   "generation_tokens": 398,
+   "seconds": 15.06,
+   "peak_memory_gb": 5.28,
+   "hit_cap": false
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "note_file": "D/S3/video74.json",
+ "input_hash": "0a6a21730a5373b6",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Initial setup and positioning."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Dissection of the calot triangle."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Clipping and cutting of the gallbladder neck."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Dissection of the gallbladder."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning and coagulation of the area."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Packaging of the gallbladder."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Retracting the gallbladder."
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Clipping and cutting of the gallbladder neck."
+  },
+  "tools": [
+   {
+    "said": "Endoscopic instruments",
+    "name": "other"
+   },
+   {
+    "said": "Forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "Scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "Suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "Retractor",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Initial setup and positioning.\"},\n    {\"step\": \"Calot triangle dissection\", \"quote\": \"Dissection of the calot triangle.\"},\n    {\"step\": \"Clipping and cutting\", \"quote\": \"Clipping and cutting of the gallbladder neck.\"},\n    {\"step\": \"Gallbladder dissection\", \"quote\": \"Dissection of the gallbladder.\"},\n    {\"step\": \"Cleaning and coagulation\", \"quote\": \"Cleaning and coagulation of the area.\"},\n    {\"step\": \"Gallbladder packaging\", \"quote\": \"Packaging of the gallbladder.\"},\n    {\"step\": \"Gallbladder retraction\", \"quote\": \"Retracting the gallbladder.\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Clipping and cutting of the gallbladder neck.\"},\n  \"tools\": [\n    {\"said\": \"Endoscopic instruments\", \"name\": \"other\"},\n    {\"said\": \"Forceps\", \"name\": \"grasper\"},\n    {\"said\": \"Scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"Suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"Retractor\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 721,
+   "generation_tokens": 357,
+   "seconds": 14.17,
+   "peak_memory_gb": 5.28,
+   "hit_cap": false
+  }
+ ]
+}

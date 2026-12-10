@@ -1,0 +1,95 @@
+{
+ "note_file": "D/S1/video58.json",
+ "input_hash": "07c142d3c0f213aa",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Instruments are prepared for the procedure, including a grasper holding tissue and a clip applier applied to the gallbladder"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "A grasper holds tissue while a hook interacts with the gallbladder"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "A grasper holds tissue and a clip applier is applied to the gallbladder"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "A grasper holds tissue while a hook interacts with the gallbladder"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "A grasper holds tissue and a specimen bag is used"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "A grasper holds tissue while a hook likely dissects or cauterizes tissue"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "A grasper holds tissue and a needle holder holds a suture"
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder was dissected and clipped during the procedure"
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   },
+   {
+    "said": "dissector",
+    "name": "other"
+   },
+   {
+    "said": "needle holder",
+    "name": "other"
+   },
+   {
+    "said": "suture",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal bleeding",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Instruments are prepared for the procedure, including a grasper holding tissue and a clip applier applied to the gallbladder\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"A grasper holds tissue while a hook interacts with the gallbladder\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"A grasper holds tissue and a clip applier is applied to the gallbladder\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"A grasper holds tissue while a hook interacts with the gallbladder\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"A grasper holds tissue and a specimen bag is used\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"A grasper holds tissue while a hook likely dissects or cauterizes tissue\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"A grasper holds tissue and a needle holder holds a suture\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder was dissected and clipped during the procedure\"\n  },\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"},\n    {\"said\": \"dissector\", \"name\": \"other\"},\n    {\"said\": \"needle holder\", \"name\": \"other\"},\n    {\"said\": \"suture\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal bleeding\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 866,
+   "generation_tokens": 445,
+   "seconds": 17.19,
+   "peak_memory_gb": 5.28,
+   "hit_cap": false
+  }
+ ]
+}

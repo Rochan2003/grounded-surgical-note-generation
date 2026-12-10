@@ -1,0 +1,178 @@
+{
+ "calls": [
+  {
+   "name": "check_lines",
+   "calls": 12,
+   "seconds": 32.77,
+   "prompt_tokens": 17906,
+   "generation_tokens": 287,
+   "hit_cap": false
+  },
+  {
+   "text": "### Operative Note\n\n#### 1. Procedure Steps in Order (with Approximate Times)\n1. **Preparation (00:00-00:54)**: Laparoscopic tools interact with the gallbladder, setting up the procedure.\n2. **Gallbladder Dissection (00:54-25:51)**: Dissection and handling of the gallbladder, including the Calot triangle.\n3. **Gallbladder Dissection (25:51-45:03)**: Continued dissection and handling of the gallbladder.\n4. **Gallbladder Dissection (45:03-50:10)**: Further dissection and handling of the gallbladder, including cleaning and coagulation.\n5. **Gallbladder Packaging (50:10-51:52)**: Packaging of the gallbladder for removal.\n6. **Gallbladder Dissection (51:52-54:40)**: Final dissection and handling of the gallbladder.\n\n#### 2. Instruments Used\n- Laparoscopic tools\n- Dissection instruments\n- Clipping devices (if used)\n- Suction and irrigation devices (if used)\n- Packaging materials\n\n#### 3. Findings\n- Gallbladder with visible pathology consistent with cholecystectomy indications.\n- Adequate visualization of the gallbladder and surrounding structures.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss is minimal, consistent with a laparoscopic procedure.\n\n#### 5. Complications\n- No significant intraoperative complications observed.\n\n#### 6. Specimen\n- Gallbladder removed as a specimen.\n\n---\n\nThis note reflects the sequence and findings based on the provided frames, ensuring all steps are supported by visual evidence.",
+   "prompt_tokens": 8288,
+   "generation_tokens": 386,
+   "seconds": 25.11,
+   "peak_memory_gb": 6.39,
+   "hit_cap": false,
+   "name": "write"
+  }
+ ],
+ "checks": [
+  {
+   "seen": "laparoscopic tools interacting with the gallbladder",
+   "step_seen": "GallbladderDissection",
+   "verdict": "unsupported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"laparoscopic tools interacting with the gallbladder\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"unsupported\"\n}\n```"
+  },
+  {
+   "seen": "Dissection and handling of the gallbladder",
+   "step_seen": "GallbladderDissection",
+   "verdict": "unsupported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"Dissection and handling of the gallbladder\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"unsupported\"\n}\n```"
+  },
+  null,
+  {
+   "seen": "Dissection and handling of the gallbladder",
+   "step_seen": "GallbladderDissection",
+   "verdict": "supported",
+   "pick_matches": true,
+   "look": "```json\n{\n  \"seen\": \"Dissection and handling of the gallbladder\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "Dissection and handling of the gallbladder",
+   "step_seen": "GallbladderDissection",
+   "verdict": "unsupported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"Dissection and handling of the gallbladder\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"unsupported\"\n}\n```"
+  },
+  {
+   "seen": "gallbladder packaging",
+   "step_seen": "GallbladderPackaging",
+   "verdict": "supported",
+   "pick_matches": true,
+   "look": "```json\n{\n  \"seen\": \"gallbladder packaging\",\n  \"step\": \"Gallbladder packaging\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"supported\"\n}\n```"
+  },
+  {
+   "seen": "gallbladder dissection",
+   "step_seen": "GallbladderDissection",
+   "verdict": "unsupported",
+   "pick_matches": false,
+   "look": "```json\n{\n  \"seen\": \"gallbladder dissection\",\n  \"step\": \"Gallbladder dissection\"\n}\n```",
+   "judge": "```json\n{\n  \"verdict\": \"unsupported\"\n}\n```"
+  }
+ ],
+ "verdicts": [
+  "unsupported",
+  "unsupported",
+  null,
+  "supported",
+  "unsupported",
+  "supported",
+  "unsupported"
+ ],
+ "confidences": [
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95,
+  0.95
+ ],
+ "note": "### Operative Note\n\n#### 1. Procedure Steps in Order (with Approximate Times)\n1. **Preparation (00:00-00:54)**: Laparoscopic tools interact with the gallbladder, setting up the procedure.\n2. **Gallbladder Dissection (00:54-25:51)**: Dissection and handling of the gallbladder, including the Calot triangle.\n3. **Gallbladder Dissection (25:51-45:03)**: Continued dissection and handling of the gallbladder.\n4. **Gallbladder Dissection (45:03-50:10)**: Further dissection and handling of the gallbladder, including cleaning and coagulation.\n5. **Gallbladder Packaging (50:10-51:52)**: Packaging of the gallbladder for removal.\n6. **Gallbladder Dissection (51:52-54:40)**: Final dissection and handling of the gallbladder.\n\n#### 2. Instruments Used\n- Laparoscopic tools\n- Dissection instruments\n- Clipping devices (if used)\n- Suction and irrigation devices (if used)\n- Packaging materials\n\n#### 3. Findings\n- Gallbladder with visible pathology consistent with cholecystectomy indications.\n- Adequate visualization of the gallbladder and surrounding structures.\n\n#### 4. Estimated Blood Loss\n- Estimated blood loss is minimal, consistent with a laparoscopic procedure.\n\n#### 5. Complications\n- No significant intraoperative complications observed.\n\n#### 6. Specimen\n- Gallbladder removed as a specimen.\n\n---\n\nThis note reflects the sequence and findings based on the provided frames, ensuring all steps are supported by visual evidence.",
+ "video": "video79",
+ "setup": "D",
+ "sample": "phase",
+ "safeguard": "S2",
+ "prompt_version": "v1",
+ "input_hash": "3de968f6240227be",
+ "timeline": [
+  {
+   "phase": "Preparation",
+   "start": 0.0,
+   "end": 54.0,
+   "planted": false
+  },
+  {
+   "phase": "CalotTriangleDissection",
+   "start": 54.0,
+   "end": 1551.0,
+   "planted": false
+  },
+  {
+   "phase": "ClippingCutting",
+   "start": 1551.0,
+   "end": 1685.0,
+   "planted": true
+  },
+  {
+   "phase": "GallbladderDissection",
+   "start": 1685.0,
+   "end": 2703.0,
+   "planted": false
+  },
+  {
+   "phase": "CleaningCoagulation",
+   "start": 2703.0,
+   "end": 3010.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderPackaging",
+   "start": 3010.0,
+   "end": 3112.0,
+   "planted": false
+  },
+  {
+   "phase": "GallbladderRetraction",
+   "start": 3112.0,
+   "end": 3280.04,
+   "planted": false
+  }
+ ],
+ "duration_shown": 3280.04,
+ "frame_log": {
+  "n_frames": 28,
+  "width": 448,
+  "clipping_frames": 0,
+  "times": [
+   6.72,
+   20.24,
+   33.72,
+   47.24,
+   184.32,
+   445.0,
+   705.64,
+   966.32,
+   1227.0,
+   1487.64,
+   1726.48,
+   1943.48,
+   2160.48,
+   2377.48,
+   2594.48,
+   2733.68,
+   2795.08,
+   2856.48,
+   2917.88,
+   2979.28,
+   3022.72,
+   3048.24,
+   3073.72,
+   3099.24,
+   3133.0,
+   3175.0,
+   3217.0,
+   3259.0
+  ]
+ },
+ "seconds_total": 57.9
+}

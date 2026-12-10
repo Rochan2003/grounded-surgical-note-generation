@@ -1,0 +1,107 @@
+{
+ "note_file": "D/S0/video46.json",
+ "input_hash": "81641ac54d57ed92",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Initial setup and positioning of the laparoscope and initial visualization of the abdominal cavity."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Dissection of the Calot triangle to expose the gallbladder neck and ducts."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Application of clips to the cystic duct and artery, followed by cutting."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Careful dissection of the gallbladder from surrounding tissues."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Preparing the gallbladder for removal by placing it in a retrieval bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning the surgical site and coagulating any remaining blood vessels."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Final retraction and inspection of the site to ensure all structures are accounted for."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The cystic duct and artery were successfully clipped and cut without significant bleeding."
+  },
+  "tools": [
+   {
+    "said": "laparoscope",
+    "name": "other"
+   },
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "retractors",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic scissors",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic forceps",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic suction device",
+    "name": "irrigator"
+   },
+   {
+    "said": "Endoscopic irrigator",
+    "name": "irrigator"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 50 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "not visible",
+   "trocar_sites": "not visible",
+   "anesthesia": "not visible",
+   "pathology": "pathology analysis"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Initial setup and positioning of the laparoscope and initial visualization of the abdominal cavity.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Dissection of the Calot triangle to expose the gallbladder neck and ducts.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Application of clips to the cystic duct and artery, followed by cutting.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Careful dissection of the gallbladder from surrounding tissues.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Preparing the gallbladder for removal by placing it in a retrieval bag.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Cleaning the surgical site and coagulating any remaining blood vessels.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Final retraction and inspection of the site to ensure all structures are accounted for.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The cystic duct and artery were successfully clipped and cut without significant bleeding.\"\n  },\n  \"tools\": [\n    {\"said\": \"laparoscope\", \"name\": \"other\"},\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"retractors\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic scissors\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic forceps\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic suction device\", \"name\": \"irrigator\"},\n    {\"said\": \"Endoscopic irrigator\", \"name\": \"irrigator\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 50 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"not visible\",\n    \"trocar_sites\": \"not visible\",\n    \"anesthesia\": \"not visible\",\n    \"pathology\": \"pathology analysis\"\n  }\n}",
+   "prompt_tokens": 835,
+   "generation_tokens": 503,
+   "seconds": 18.91,
+   "peak_memory_gb": 5.25,
+   "hit_cap": false
+  }
+ ]
+}

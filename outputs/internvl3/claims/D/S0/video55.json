@@ -1,0 +1,103 @@
+{
+ "note_file": "D/S0/video55.json",
+ "input_hash": "8eda312fdd19c873",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Initial setup and exposure of the gallbladder."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Dissection around the gallbladder neck and common bile duct."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Application of clips to the cystic duct and artery, followed by their cutting."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Complete dissection of the gallbladder from surrounding tissues."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Preparing the gallbladder for removal by placing it in a retrieval bag."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning the surgical site and coagulating any remaining bleeding points."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Final retraction and inspection of the area."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Application of clips to the cystic duct and artery, followed by their cutting."
+  },
+  "tools": [
+   {
+    "said": "forceps",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "graspers",
+    "name": "grasper"
+   },
+   {
+    "said": "clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "suction device",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic camera",
+    "name": "other"
+   },
+   {
+    "said": "Retractor",
+    "name": "other"
+   },
+   {
+    "said": "Endoscopic scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "Endoscopic forceps",
+    "name": "grasper"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal, approximately 20-30 mL",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Initial setup and exposure of the gallbladder.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Dissection around the gallbladder neck and common bile duct.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Application of clips to the cystic duct and artery, followed by their cutting.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Complete dissection of the gallbladder from surrounding tissues.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Preparing the gallbladder for removal by placing it in a retrieval bag.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Cleaning the surgical site and coagulating any remaining bleeding points.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Final retraction and inspection of the area.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Application of clips to the cystic duct and artery, followed by their cutting.\"\n  },\n  \"tools\": [\n    {\"said\": \"forceps\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"graspers\", \"name\": \"grasper\"},\n    {\"said\": \"clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"suction device\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic camera\", \"name\": \"other\"},\n    {\"said\": \"Retractor\", \"name\": \"other\"},\n    {\"said\": \"Endoscopic scissors\", \"name\": \"scissors\"},\n    {\"said\": \"Endoscopic forceps\", \"name\": \"grasper\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal, approximately 20-30 mL\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 833,
+   "generation_tokens": 461,
+   "seconds": 17.3,
+   "peak_memory_gb": 5.25,
+   "hit_cap": false
+  }
+ ]
+}

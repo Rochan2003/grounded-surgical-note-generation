@@ -1,0 +1,87 @@
+{
+ "note_file": "D/S0/video48.json",
+ "input_hash": "203dd2bd690acb58",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Initial setup and exposure of the gallbladder area."
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Dissection around the Calot triangle to expose the gallbladder neck and ducts."
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "Application of clips to the cystic duct and artery, followed by cutting."
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Careful dissection of the gallbladder from surrounding tissues."
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Preparing the gallbladder for removal by folding and securing it."
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Cleaning the area and coagulating any remaining blood vessels."
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Final retraction and inspection of the area post-removal."
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Application of clips to the cystic duct and artery, followed by cutting."
+  },
+  "tools": [
+   {
+    "said": "grasping",
+    "name": "grasper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "electrocautery",
+    "name": "bipolar"
+   },
+   {
+    "said": "clip applicator",
+    "name": "clipper"
+   },
+   {
+    "said": "Endoscopic camera",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "Minimal, approximately 50 ml.",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Initial setup and exposure of the gallbladder area.\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Dissection around the Calot triangle to expose the gallbladder neck and ducts.\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"Application of clips to the cystic duct and artery, followed by cutting.\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Careful dissection of the gallbladder from surrounding tissues.\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Preparing the gallbladder for removal by folding and securing it.\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Cleaning the area and coagulating any remaining blood vessels.\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Final retraction and inspection of the area post-removal.\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Application of clips to the cystic duct and artery, followed by cutting.\"\n  },\n  \"tools\": [\n    {\"said\": \"grasping\", \"name\": \"grasper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"electrocautery\", \"name\": \"bipolar\"},\n    {\"said\": \"clip applicator\", \"name\": \"clipper\"},\n    {\"said\": \"Endoscopic camera\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"Minimal, approximately 50 ml.\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 757,
+   "generation_tokens": 407,
+   "seconds": 15.18,
+   "peak_memory_gb": 5.25,
+   "hit_cap": false
+  }
+ ]
+}

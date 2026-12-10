@@ -1,0 +1,83 @@
+{
+ "note_file": "D/S1/video46.json",
+ "input_hash": "e1333f8d9d97a6fe",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Instruments are prepared and positioned for the procedure"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "A grasper and hook are used to dissect the gallbladder from the liver"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "A grasper and hook are used to clip and cut the gallbladder tissue"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Continued dissection of the gallbladder from the liver"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Instruments are used to package the gallbladder"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "A clip applier and scissors are used to clean and coagulate the tissue"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "Instruments are used to retract the gallbladder"
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Tissue was clipped and cut as necessary during the procedure"
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "specimen bag",
+    "name": "specimen bag"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "minimal bleeding",
+   "insufflation_pressure": "not visible",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Instruments are prepared and positioned for the procedure\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"A grasper and hook are used to dissect the gallbladder from the liver\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"A grasper and hook are used to clip and cut the gallbladder tissue\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Continued dissection of the gallbladder from the liver\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Instruments are used to package the gallbladder\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"A clip applier and scissors are used to clean and coagulate the tissue\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"Instruments are used to retract the gallbladder\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"Tissue was clipped and cut as necessary during the procedure\"\n  },\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"specimen bag\", \"name\": \"specimen bag\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"minimal bleeding\",\n    \"insufflation_pressure\": \"not visible\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 835,
+   "generation_tokens": 385,
+   "seconds": 14.72,
+   "peak_memory_gb": 5.26,
+   "hit_cap": false
+  }
+ ]
+}

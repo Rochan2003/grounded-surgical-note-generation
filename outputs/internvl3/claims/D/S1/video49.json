@@ -1,0 +1,75 @@
+{
+ "note_file": "D/S1/video49.json",
+ "input_hash": "afc8bd50721b9026",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Instruments are prepared and positioned near the gallbladder"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "Dissection of the gallbladder is performed using a grasper and hook"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "Further dissection and clipping of the gallbladder tissue"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "Instruments are used to prepare the gallbladder for removal"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "Instruments are used to clean and coagulate tissue"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "The gallbladder is retracted for final positioning"
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "Further dissection and clipping of the gallbladder tissue"
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "No specific blood loss was noted in the observations",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Instruments are prepared and positioned near the gallbladder\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"Dissection of the gallbladder is performed using a grasper and hook\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"Further dissection and clipping of the gallbladder tissue\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"Instruments are used to prepare the gallbladder for removal\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"Instruments are used to clean and coagulate tissue\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"The gallbladder is retracted for final positioning\"}\n  ],\n  \"clipping\": {\"claim\": \"done\", \"quote\": \"Further dissection and clipping of the gallbladder tissue\"},\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"No specific blood loss was noted in the observations\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 761,
+   "generation_tokens": 335,
+   "seconds": 13.11,
+   "peak_memory_gb": 5.26,
+   "hit_cap": false
+  }
+ ]
+}

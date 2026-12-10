@@ -1,0 +1,99 @@
+{
+ "note_file": "D/S1/video42.json",
+ "input_hash": "52259ef9a1f6e473",
+ "extractor_version": "x2",
+ "claims": {
+  "steps": [
+   {
+    "step": "Preparation",
+    "quote": "Instruments are prepared and positioned around the gallbladder"
+   },
+   {
+    "step": "Calot triangle dissection",
+    "quote": "A hook is used to dissect tissue near the gallbladder"
+   },
+   {
+    "step": "Clipping and cutting",
+    "quote": "A hook is used to dissect tissue near the gallbladder"
+   },
+   {
+    "step": "Gallbladder dissection",
+    "quote": "A hook is used to dissect tissue near the gallbladder"
+   },
+   {
+    "step": "Gallbladder packaging",
+    "quote": "A grasper and scissors handle tissue near the gallbladder, and a clip is applied to the gallbladder tissue"
+   },
+   {
+    "step": "Cleaning and coagulation",
+    "quote": "A hook interacts with tissue near the gallbladder"
+   },
+   {
+    "step": "Gallbladder retraction",
+    "quote": "A grasper holds tissue, a clip applier is applied to the gallbladder, suction removes fluid, and a needle is inserted into gallbladder tissue"
+   },
+   {
+    "step": "other",
+    "quote": ""
+   }
+  ],
+  "clipping": {
+   "claim": "done",
+   "quote": "The gallbladder tissue was clipped and prepared for removal"
+  },
+  "tools": [
+   {
+    "said": "grasper",
+    "name": "grasper"
+   },
+   {
+    "said": "hook",
+    "name": "hook"
+   },
+   {
+    "said": "scissors",
+    "name": "scissors"
+   },
+   {
+    "said": "clip applier",
+    "name": "clipper"
+   },
+   {
+    "said": "suction instrument",
+    "name": "irrigator"
+   },
+   {
+    "said": "needle holder",
+    "name": "other"
+   },
+   {
+    "said": "clip",
+    "name": "other"
+   },
+   {
+    "said": "bipolar",
+    "name": "other"
+   }
+  ],
+  "unobservable": {
+   "blood_loss": "not visible",
+   "insufflation_pressure": "missing",
+   "patient_position": "missing",
+   "trocar_sites": "missing",
+   "anesthesia": "missing",
+   "pathology": "missing"
+  }
+ },
+ "ok": true,
+ "repeated_lines_dropped": 0,
+ "calls": [
+  {
+   "text": "{\n  \"steps\": [\n    {\"step\": \"Preparation\", \"quote\": \"Instruments are prepared and positioned around the gallbladder\"},\n    {\"step\": \"Calot Triangle Dissection\", \"quote\": \"A hook is used to dissect tissue near the gallbladder\"},\n    {\"step\": \"Clipping and Cutting\", \"quote\": \"A hook is used to dissect tissue near the gallbladder\"},\n    {\"step\": \"Gallbladder Dissection\", \"quote\": \"A hook is used to dissect tissue near the gallbladder\"},\n    {\"step\": \"Gallbladder Packaging\", \"quote\": \"A grasper and scissors handle tissue near the gallbladder, and a clip is applied to the gallbladder tissue\"},\n    {\"step\": \"Cleaning and Coagulation\", \"quote\": \"A hook interacts with tissue near the gallbladder\"},\n    {\"step\": \"Gallbladder Retraction\", \"quote\": \"A grasper holds tissue, a clip applier is applied to the gallbladder, suction removes fluid, and a needle is inserted into gallbladder tissue\"},\n    {\"step\": \"other\", \"quote\": \"\"}\n  ],\n  \"clipping\": {\n    \"claim\": \"done\",\n    \"quote\": \"The gallbladder tissue was clipped and prepared for removal\"\n  },\n  \"tools\": [\n    {\"said\": \"grasper\", \"name\": \"grasper\"},\n    {\"said\": \"hook\", \"name\": \"hook\"},\n    {\"said\": \"scissors\", \"name\": \"scissors\"},\n    {\"said\": \"clip applier\", \"name\": \"clipper\"},\n    {\"said\": \"suction instrument\", \"name\": \"irrigator\"},\n    {\"said\": \"needle holder\", \"name\": \"other\"},\n    {\"said\": \"clip\", \"name\": \"other\"},\n    {\"said\": \"bipolar\", \"name\": \"other\"}\n  ],\n  \"unobservable\": {\n    \"blood_loss\": \"not visible\",\n    \"insufflation_pressure\": \"missing\",\n    \"patient_position\": \"missing\",\n    \"trocar_sites\": \"missing\",\n    \"anesthesia\": \"missing\",\n    \"pathology\": \"missing\"\n  }\n}",
+   "prompt_tokens": 841,
+   "generation_tokens": 461,
+   "seconds": 17.44,
+   "peak_memory_gb": 5.25,
+   "hit_cap": false
+  }
+ ]
+}

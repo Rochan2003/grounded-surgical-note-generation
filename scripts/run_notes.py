@@ -8,6 +8,7 @@ python scripts/run_notes.py --setups A,B,C,D,E --safeguards S6w,S6r   (S6)
 python scripts/run_notes.py --target packaging --setups B,C,D --safeguards S0,S1,S2,S3   (X7)
 python scripts/run_notes.py --setups B25,B50,B75 --safeguards S0,S1   (X1 add-back)
 python scripts/run_notes.py --setups A --safeguards S0 --sample n8w224   (X1 frame budget)
+SURGNOTES_CONFIG=config_internvl3.toml python scripts/run_notes.py --setups D --safeguards S0,S1,S2,S3   (X3)
 """
 import argparse
 import json
@@ -51,6 +52,8 @@ def note_inputs(cfg, sg, setup, draft=None, target="clipping"):
               "timeline": setup["timeline"]}
     if cfg["models"].get("thinking") is not None:
         inputs["thinking"] = cfg["models"]["thinking"]
+    if cfg["models"].get("max_tiles") is not None:
+        inputs["max_tiles"] = cfg["models"]["max_tiles"]
     if target != "clipping":
         inputs["target"] = target
     if sg in S2_FAMILY:
@@ -114,7 +117,7 @@ def main():
             continue
         if model is None:
             from surgnotes.vlm import Model
-            model = Model(cfg["models"]["writer"], cfg["models"].get("thinking"))
+            model = Model(cfg["models"]["writer"], cfg["models"].get("thinking"), cfg["models"].get("max_tiles"))
         t0 = time.time()
         rec = SAFEGUARDS[sg](model, setup, cfg)
         rec.update({

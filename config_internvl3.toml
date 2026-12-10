@@ -1,0 +1,11 @@
+# X3: InternVL3-8B as a second writer on setup D, everything else comes from config.toml
+# SURGNOTES_CONFIG=config_internvl3.toml python scripts/run_notes.py --setups D --safeguards S0,S1,S2,S3 --videos test
+base = "config.toml"
+
+[paths]
+outputs = "outputs/internvl3"
+
+[models]
+writer = "/Volumes/Storage/SSD/CS6180_FinalProject/models/InternVL3-8B-MLX-4bit"
+# one 448x448 tile per frame (like InternVL does for video)
+max_tiles = 1

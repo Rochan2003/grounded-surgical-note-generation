@@ -134,8 +134,9 @@ def main():
     show = vs_s0[["setup", "safeguard", "n", "error_a", "error_b", "change", "change_lo", "change_hi",
                   "fixed", "broke", "p", "p_holm"]]
     print(show.round(3).to_string(index=False))
-    print("\nUnder S0, each setup against A:")
-    print(vs_a.drop(columns=["safeguard", "against"]).round(3).to_string(index=False))
+    if not vs_a.empty:   # empty for X3 (setup D only)
+        print("\nUnder S0, each setup against A:")
+        print(vs_a.drop(columns=["safeguard", "against"]).round(3).to_string(index=False))
     if not inv.empty:
         print("\nInvented details, S3 against S0 (complete notes):")
         print(inv.round(3).to_string(index=False))

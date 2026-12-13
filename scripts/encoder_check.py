@@ -24,7 +24,8 @@ from surgnotes.scoring import OUTCOME  # noqa: E402
 LAYER = 0
 SETUPS = ["A", "B", "C", "D", "E"]
 ADD_BACK = ["B25", "B50", "B75"]
-FRAMES_OF = {"A": "A", "C": "A", "E": "A", "B": "B", "D": "B", "B25": "B25", "B50": "B50", "B75": "B75"}
+FRAMES_OF = {"A": "A", "C": "A", "E": "A", "B": "B", "D": "B", "B25": "B25", "B50": "B50", "B75": "B75",
+             "A-uniform": "A-uniform", "C-uniform": "A-uniform"}
 
 
 def logit(p):
@@ -100,10 +101,14 @@ def check_step(cfg, out_dir):
     for s in ["A", "B"] + ADD_BACK:
         g = vids[vids.frames == s]
         print(f"  {s} frames ({g.clipping_frames.mean():.1f} clipping on average): called visible {g.visible.sum()}/{len(g)}")
+    check_notes(cfg, vids, out_dir, f"encoder check (cutoff p > {info['cutoff_p']:.4f})")
 
-    # the check on the S0 notes
+
+def check_notes(cfg, vids, out_dir, title, split="test", setups=SETUPS + ADD_BACK, suffix=""):
+    """Apply a per-video visible / not visible readout to the S0 notes and test each setup
+    against S0 (also used by detector_check.py)"""
     scores = pd.read_csv(cfg["paths"]["outputs"] / "scores" / "scores.csv")
-    notes = scores[(scores.safeguard == "S0") & (scores.split == "test") & scores.setup.isin(SETUPS + ADD_BACK)
+    notes = scores[(scores.safeguard == "S0") & (scores.split == split) & scores.setup.isin(setups)
                    & scores.clip_claim.notna()].copy()
     assert (notes.clip_outcome == [OUTCOME[a][c] for a, c in zip(notes.scored_as, notes.clip_claim)]).all()
     look = vids.set_index(["frames", "video"]).visible
@@ -111,10 +116,10 @@ def check_step(cfg, out_dir):
     notes["check_claim"] = np.where((notes.clip_claim == "done") & ~notes.visible, "silent", notes.clip_claim)
     notes["check_outcome"] = [OUTCOME[a][c] for a, c in zip(notes.scored_as, notes.check_claim)]
     notes[["setup", "video", "scored_as", "clip_claim", "clip_outcome", "visible", "check_claim", "check_outcome"]] \
-        .to_csv(out_dir / "notes.csv", index=False)
+        .to_csv(out_dir / f"notes{suffix}.csv", index=False)
 
     summary = []
-    for s in SETUPS + ADD_BACK:
+    for s in setups:
         g = notes[notes.setup == s]
         before, after = g.clip_outcome == "error", g.check_outcome == "error"
         fixed, broke = int((before & ~after).sum()), int((~before & after).sum())
@@ -124,9 +129,10 @@ def check_step(cfg, out_dir):
     summary = pd.DataFrame(summary)
     main_rows = summary.setup.isin(SETUPS)
     summary.loc[main_rows, "p_holm"] = holm(summary.loc[main_rows, "p"])
-    summary.to_csv(out_dir / "summary.csv", index=False)
-    print(f"\nS0 with the encoder check (cutoff p > {info['cutoff_p']:.4f}):")
+    summary.to_csv(out_dir / f"summary{suffix}.csv", index=False)
+    print(f"\nS0 with the {title}:")
     print(summary.to_string(index=False))
+    return summary
 
 
 def main():

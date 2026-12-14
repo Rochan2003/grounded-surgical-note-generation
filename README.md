@@ -213,7 +213,7 @@ $PY scripts/check_detector_40.py
 | X3 | Does a second writer fail the same way? | `outputs/internvl3/` |
 | X7 | Is it clipping, or memory in general? | `outputs/targets/packaging/`, `outputs/targets/cleaning/` |
 | X8 | The encoder probe as a frame check | `outputs/encoder_check/` |
-| X9 | The detector's frame model as a frame check | `outputs/detector_check/` |
+| X9 | The detector's frame model as a frame check | `outputs/detector_check/`, `outputs/targets/*/detector_check/` |
 | Qwen3.5 | Does a newer writer of a similar size see the steps better? | `outputs/qwen35/` |
 
 ```bash
@@ -250,6 +250,9 @@ $PY scripts/encoder_check.py cutoff
 $PY scripts/encoder_check.py check
 $PY scripts/detector_check.py scores
 $PY scripts/detector_check.py check
+for t in packaging cleaning; do   # X9 on the X7 steps (needs X7)
+  $PY scripts/detector_check.py scores --target $t && $PY scripts/detector_check.py check --target $t
+done
 
 # Qwen3.5-9B on the perception check
 SURGNOTES_CONFIG=config_qwen35.toml $PY scripts/run_perception.py --videos test

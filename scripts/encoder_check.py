@@ -17,7 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from run_probe import TRAIN_VIDEOS, features, fit, load_states  # noqa: E402
 from stats import holm, mcnemar  # noqa: E402
-from surgnotes.config import load_config  # noqa: E402
+from surgnotes.config import load_config, target_outputs  # noqa: E402
 from surgnotes.labels import video_name  # noqa: E402
 from surgnotes.scoring import OUTCOME  # noqa: E402
 
@@ -104,27 +104,29 @@ def check_step(cfg, out_dir):
     check_notes(cfg, vids, out_dir, f"encoder check (cutoff p > {info['cutoff_p']:.4f})")
 
 
-def check_notes(cfg, vids, out_dir, title, split="test", setups=SETUPS + ADD_BACK, suffix=""):
+def check_notes(cfg, vids, out_dir, title, split="test", setups=SETUPS + ADD_BACK, suffix="", target="clipping"):
     """Apply a per-video visible / not visible readout to the S0 notes and test each setup
-    against S0 (also used by detector_check.py)"""
-    scores = pd.read_csv(cfg["paths"]["outputs"] / "scores" / "scores.csv")
+    against S0 (also used by detector_check.py, for clipping and the X7 steps)"""
+    pre = "clip" if target == "clipping" else target
+    claim, outcome = f"{pre}_claim", f"{pre}_outcome"
+    scores = pd.read_csv(target_outputs(cfg, target) / "scores" / "scores.csv")
     notes = scores[(scores.safeguard == "S0") & (scores.split == split) & scores.setup.isin(setups)
-                   & scores.clip_claim.notna()].copy()
-    assert (notes.clip_outcome == [OUTCOME[a][c] for a, c in zip(notes.scored_as, notes.clip_claim)]).all()
+                   & scores[claim].notna()].copy()
+    assert (notes[outcome] == [OUTCOME[a][c] for a, c in zip(notes.scored_as, notes[claim])]).all()
     look = vids.set_index(["frames", "video"]).visible
     notes["visible"] = [bool(look[(FRAMES_OF[s], v)]) for s, v in zip(notes.setup, notes.video)]
-    notes["check_claim"] = np.where((notes.clip_claim == "done") & ~notes.visible, "silent", notes.clip_claim)
+    notes["check_claim"] = np.where((notes[claim] == "done") & ~notes.visible, "silent", notes[claim])
     notes["check_outcome"] = [OUTCOME[a][c] for a, c in zip(notes.scored_as, notes.check_claim)]
-    notes[["setup", "video", "scored_as", "clip_claim", "clip_outcome", "visible", "check_claim", "check_outcome"]] \
+    notes[["setup", "video", "scored_as", claim, outcome, "visible", "check_claim", "check_outcome"]] \
         .to_csv(out_dir / f"notes{suffix}.csv", index=False)
 
     summary = []
     for s in setups:
         g = notes[notes.setup == s]
-        before, after = g.clip_outcome == "error", g.check_outcome == "error"
+        before, after = g[outcome] == "error", g.check_outcome == "error"
         fixed, broke = int((before & ~after).sum()), int((~before & after).sum())
         summary.append({"setup": s, "n": len(g), "s0_errors": int(before.sum()), "check_errors": int(after.sum()),
-                        "fixed": fixed, "broke": broke, "claims_switched_off": int((g.check_claim != g.clip_claim).sum()),
+                        "fixed": fixed, "broke": broke, "claims_switched_off": int((g.check_claim != g[claim]).sum()),
                         "p": mcnemar(fixed, broke) if s in SETUPS else np.nan})
     summary = pd.DataFrame(summary)
     main_rows = summary.setup.isin(SETUPS)

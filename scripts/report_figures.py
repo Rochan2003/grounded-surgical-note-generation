@@ -93,13 +93,25 @@ def percent_axis(ax, axis="y"):
     ax.tick_params(length=0, pad=3)
 
 
+def corner_key(fig, h, lines):
+    """Notes and the colour scale in the empty top-left corner of a heatmap"""
+    for k, text in enumerate(lines):
+        fig.text(0.05 / WIDTH, 1 - (0.10 + 0.13 * k) / h, text, fontsize=6.5, color=P.INK_2, va="center")
+    y = 1 - (0.14 + 0.13 * len(lines)) / h
+    sx = fig.add_axes([0.22 / WIDTH, y - 0.035 / h, 0.45 / WIDTH, 0.07 / h])
+    sx.imshow(np.array([[P.ramp_color(v) for v in np.linspace(0, 1, 200)]]), aspect="auto")
+    sx.axis("off")
+    fig.text(0.19 / WIDTH, y, "0%", fontsize=6.5, color=P.INK_2, ha="right", va="center")
+    fig.text(0.70 / WIDTH, y, "100%", fontsize=6.5, color=P.INK_2, ha="left", va="center")
+
+
 def fig_heatmap(cells, vs_s0, out):
     """Heatmap of wrong clipping claims with 95% CIs, starred where the change vs S0 survives Holm"""
     cells = cells.set_index(["setup", "safeguard"])
     sig = {(r.setup, r.safeguard) for r in vs_s0.itertuples() if r.p_holm < 0.05}
     group_of = {c: g for g, (_, members) in enumerate(GROUPS) for c in members}
     xs = [j + 0.22 * group_of[c] for j, c in enumerate(MAIN_COLS)]
-    left, top, bottom, row = 1.40, 0.66, 0.34, 0.40
+    left, top, bottom, row = 1.40, 0.66, 0.06, 0.35
     h = top + row * len(SETUP_ROWS) + bottom
     fig = plt.figure(figsize=(WIDTH, h))
     ax = fig.add_axes([left / WIDTH, bottom / h, (WIDTH - left - 0.04) / WIDTH, row * len(SETUP_ROWS) / h])
@@ -117,30 +129,24 @@ def fig_heatmap(cells, vs_s0, out):
                     color=P.INK_2)
     rows_tf = blended_transform_factory(ax.transAxes, ax.transData)
     for i, (s, (name, wrong)) in enumerate(SETUP_ROWS.items()):
-        ax.text(-0.02, i + 0.40, f"{s}  {name}", ha="right", va="center", fontsize=7.5, fontweight="bold",
+        ax.text(-0.02, i + 0.36, f"{s}  {name}", ha="right", va="center", fontsize=7.5, fontweight="bold",
                 color=P.INK, transform=rows_tf)
         ax.text(-0.02, i + 0.70, wrong, ha="right", va="center", fontsize=6.5, color=P.INK_2, transform=rows_tf)
         for x, sg in zip(xs, MAIN_COLS):
             if (s, sg) not in cells.index:
                 P.cell(ax, x, i, 1, 1, P.GRID)
-                ax.text(x + 0.5, i + 0.5, "not run", ha="center", va="center", fontsize=6, color=P.INK_2)
+                ax.text(x + 0.5, i + 0.5, "not run", ha="center", va="center", fontsize=6.5, color=P.INK_2)
                 continue
             c = cells.loc[(s, sg)]
             color = P.ramp_color(c.error)
             P.cell(ax, x, i, 1, 1, color)
             ink = P.text_on(color)
             star = "*" if (s, sg) in sig else ""
-            ax.text(x + 0.5, i + 0.42, pct(c.error) + star, ha="center", va="center", fontsize=8.5,
+            ax.text(x + 0.5, i + 0.37, pct(c.error) + star, ha="center", va="center", fontsize=8.5,
                     fontweight="bold", color=ink)
-            ax.text(x + 0.5, i + 0.74, f"{100 * c.error_lo:.0f}–{100 * c.error_hi:.0f}", ha="center",
-                    va="center", fontsize=5.8, color=ink)
-    sx = fig.add_axes([(WIDTH - 1.45) / WIDTH, 0.10 / h, 1.0 / WIDTH, 0.07 / h])
-    sx.imshow(np.array([[P.ramp_color(v) for v in np.linspace(0, 1, 200)]]), aspect="auto")
-    sx.axis("off")
-    fig.text((WIDTH - 1.50) / WIDTH, 0.135 / h, "0%", fontsize=6.5, color=P.INK_2, ha="right", va="center")
-    fig.text((WIDTH - 0.42) / WIDTH, 0.135 / h, "100%", fontsize=6.5, color=P.INK_2, ha="left", va="center")
-    fig.text(0.02, 0.135 / h, f"{int(cells.n.max())} test videos per cell; small numbers are the 95% interval",
-             fontsize=6.5, color=P.INK_2, va="center")
+            ax.text(x + 0.5, i + 0.73, f"{100 * c.error_lo:.0f}–{100 * c.error_hi:.0f}", ha="center",
+                    va="center", fontsize=6.5, color=ink)
+    corner_key(fig, h, [f"{int(cells.n.max())} test videos per cell", "small numbers: 95% interval"])
     save(fig, out, "report_heatmap")
 
 
@@ -215,26 +221,37 @@ def fig_targets(cfg, out):
     if len(frames) < 2:
         print("  report_targets: waiting for the X7 scores")
         return
+    # one heatmap per hidden step, setups as rows and safeguards as columns, same colours as the main heatmap
     setups = ["A", "B", "C", "D"]
-    fig, axes = plt.subplots(1, len(setups), figsize=(WIDTH, 2.15), sharey=True)
-    fig.subplots_adjust(left=0.09, right=0.99, top=0.78, bottom=0.14, wspace=0.10)
-    offsets = np.linspace(-0.22, 0.22, len(frames))
-    for ax, s in zip(axes, setups):
-        percent_axis(ax)
-        ax.set_title(f"{s}  {PANEL_NAMES[s]}", fontsize=7.5, fontweight="bold", color=P.INK, loc="left")
-        for k, (t, df) in enumerate(frames.items()):
-            rates = [df[(df.setup == s) & (df.safeguard == sg)].error.mean() for sg in X7_SAFEGUARDS]
-            xs = np.arange(len(X7_SAFEGUARDS)) + offsets[k]
-            ax.scatter(xs, rates, s=18, color=P.CATEGORICAL[k], edgecolor=P.SURFACE, linewidth=0.8, zorder=3,
-                       label=TARGET_NAMES[t])
-        ax.set_xticks(range(len(X7_SAFEGUARDS)), X7_SAFEGUARDS)
-        ax.set_xlim(-0.6, len(X7_SAFEGUARDS) - 0.4)
-        for side in ("left", "bottom"):
-            ax.spines[side].set_visible(False)
-    axes[0].set_ylabel("Notes with a wrong claim", color=P.INK_2)
-    handles, labels = axes[0].get_legend_handles_labels()
-    fig.legend(handles, [f"{l} hidden" for l in labels], loc="upper left", bbox_to_anchor=(0.08, 1.0), ncol=3,
-               frameon=False, fontsize=7.5, handletextpad=0.2, columnspacing=1.4)
+    ncol, gap = len(X7_SAFEGUARDS), 0.35
+    left, top, bottom, row = 1.02, 0.50, 0.06, 0.27
+    h = top + row * len(setups) + bottom
+    fig = plt.figure(figsize=(WIDTH, h))
+    ax = fig.add_axes([left / WIDTH, bottom / h, (WIDTH - left - 0.04) / WIDTH, row * len(setups) / h])
+    ax.set_xlim(0, len(frames) * (ncol + gap) - gap)
+    ax.set_ylim(len(setups), 0)
+    ax.axis("off")
+    for k, (t, df) in enumerate(frames.items()):
+        x0 = k * (ncol + gap)
+        ax.plot([x0 + 0.06, x0 + ncol - 0.06], [-0.72, -0.72], color=P.AXIS, lw=0.8, clip_on=False)
+        ax.text(x0 + ncol / 2, -0.80, f"{TARGET_NAMES[t]} hidden", ha="center", va="bottom", fontsize=7.5,
+                fontweight="bold", color=P.INK)
+        for j, sg in enumerate(X7_SAFEGUARDS):
+            ax.text(x0 + j + 0.5, -0.10, sg, ha="center", va="bottom", fontsize=7, fontweight="bold", color=P.INK)
+            for i, s in enumerate(setups):
+                g = df[(df.setup == s) & (df.safeguard == sg)]
+                if g.empty:
+                    P.cell(ax, x0 + j, i, 1, 1, P.GRID)
+                    continue
+                color = P.ramp_color(g.error.mean())
+                P.cell(ax, x0 + j, i, 1, 1, color)
+                ax.text(x0 + j + 0.5, i + 0.52, f"{100 * g.error.mean():.0f}", ha="center", va="center",
+                        fontsize=7.5, fontweight="bold", color=P.text_on(color))
+    rows_tf = blended_transform_factory(ax.transAxes, ax.transData)
+    for i, s in enumerate(setups):
+        ax.text(-0.012, i + 0.52, f"{s}  {PANEL_NAMES[s]}", ha="right", va="center", fontsize=7.5,
+                fontweight="bold", color=P.INK, transform=rows_tf)
+    corner_key(fig, h, ["Wrong claims (%)"])
     save(fig, out, "report_targets")
 
 
@@ -338,8 +355,9 @@ def fig_probe(root, out):
         return
     layers = pd.read_csv(d / "layers.csv")
     picked = json.loads((d / "picked.json").read_text())
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(WIDTH, 2.1), sharey=True)
-    fig.subplots_adjust(left=0.08, right=0.99, top=0.87, bottom=0.21, wspace=0.08)
+    h = 1.75
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(WIDTH, h), sharey=True)
+    fig.subplots_adjust(left=0.08, right=0.99, top=1 - 0.28 / h, bottom=0.44 / h, wspace=0.08)
     frame = layers[layers.probe == "frame"]
     pos = picked["position_only"]
     pos_main, pos_uniform = max(p["auc"] for p in pos.values()), max(p["auc_uniform"] for p in pos.values())
@@ -347,13 +365,14 @@ def fig_probe(root, out):
     panels = [
         (ax1, "a  Is this frame from the clipping step?",
          [(frame.test_auc, "main sample", 0), (frame.test_auc_uniform, "32 evenly spaced frames", 1)],
-         [(pos_main, 0), (pos_uniform, 1)], 0.42),
+         [(pos_main, 0), (pos_uniform, 1)], dict(loc="lower left", bbox_to_anchor=(0, 0.2))),
         (ax2, "b  Does the video show clipping?",
          [(layers[layers.probe == "last"].test_auc, "last token, A vs B", 2),
           (layers[layers.probe == "last_swap"].test_auc, "last token, A vs A swapped", 3),
-          (layers[layers.probe == "image_mean_swap"].test_auc, "image tokens, A vs A swapped", 4)], [], 0.92),
+          (layers[layers.probe == "image_mean_swap"].test_auc, "image tokens, A vs A swapped", 4)], [],
+         dict(loc="upper right", bbox_to_anchor=(1, 0.92))),
     ]
-    for ax, title, series, baselines, legend_top in panels:
+    for ax, title, series, baselines, legend_at in panels:
         ax.set_ylim(0.38, 1.03)
         ax.set_yticks([0.5, 0.75, 1.0], ["0.50", "0.75", "1.00"])
         for y in (0.75, 1.0):
@@ -370,13 +389,12 @@ def fig_probe(root, out):
         ax.set_xlim(-0.5, n + 0.5)
         ax.set_xlabel("Layer (0 = the vision encoder's output)", color=P.INK_2)
         ax.set_title(title, fontsize=7.5, fontweight="bold", color=P.INK, loc="left")
-        ax.legend(loc="upper right", bbox_to_anchor=(1, legend_top), frameon=False, fontsize=6.5, handlelength=1.4,
-                  borderaxespad=0.2)
+        ax.legend(**legend_at, frameon=False, fontsize=7, handlelength=1.4, borderaxespad=0.2)
         for side in ("left", "bottom"):
             ax.spines[side].set_visible(False)
     ax1.set_ylabel("AUC on the test videos", color=P.INK_2)
     for y in (pos_main, pos_uniform):
-        ax1.text(n, y - 0.035, "position only", fontsize=6.5, color=P.INK_2, ha="right")
+        ax1.text(n, y - 0.015, "position only", fontsize=7, color=P.INK_2, ha="right", va="top")
     save(fig, out, "report_probe")
 
 

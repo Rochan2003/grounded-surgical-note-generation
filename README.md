@@ -106,9 +106,15 @@ into `data/tmp` to take its frames, so the zip never has to be unpacked. No fram
 
 **Models.** The writer (`mlx-community/Qwen2.5-VL-7B-Instruct-4bit`), the claim extractor and judge
 (`mlx-community/Meta-Llama-3.1-8B-Instruct-4bit`) and HHEM (`vectara/hallucination_evaluation_model`, at the revision
-pinned in `surgnotes/checkers.py`) download from Hugging Face the first time they are used. X3 needs
-`mlx-community/InternVL3-8B-MLX-4bit` in a local folder, set as `writer` in `config_internvl3.toml`, and the
-Qwen3.5-9B trial uses `mlx-community/Qwen3.5-9B-4bit` through `config_qwen35.toml`.
+pinned in `surgnotes/checkers.py`) download from Hugging Face the first time they are used, and the step detector
+starts from torchvision's ImageNet ResNet-50 weights. X3 needs `mlx-community/InternVL3-8B-MLX-4bit` in a local
+folder, with the folder's full path as `writer` in `config_internvl3.toml`. To download it, from `project/`:
+
+```bash
+.venv/bin/hf download mlx-community/InternVL3-8B-MLX-4bit --local-dir models/InternVL3-8B-MLX-4bit
+```
+
+The Qwen3.5-9B trial uses `mlx-community/Qwen3.5-9B-4bit` through `config_qwen35.toml`.
 
 ## Running it
 
@@ -130,24 +136,29 @@ $PY scripts/extract_features.py --tools
 $PY scripts/train_temporal.py --tools          # LoViT-style model, online (past frames only)
 $PY scripts/predict_temporal.py --tools        # timelines for the validation and test videos
 $PY scripts/s2_numbers.py --mode lovit_tools   # the typical and low confidence, and the threshold between them
-$PY scripts/check_detector_40.py               # every detector on all 40 test-pool videos
 
 # 3. Perception check (E0), clips-visible check and the blind note
 $PY scripts/run_perception.py --videos test
 $PY scripts/run_perception.py --videos extra --checks clips
 
-# 4. Notes
+# 4. Notes on the 15 test videos, then setups B and D on the 15 extra videos
 $PY scripts/run_notes.py --setups A,B,C,D,E --safeguards S0,S1,S2,S3 --videos test
 $PY scripts/run_notes.py --setups C,D --safeguards S2L --videos test
 $PY scripts/run_notes.py --setups D --safeguards S12 --videos test
 $PY scripts/run_notes.py --setups A,B,C,D,E --safeguards S4a,S4b --videos test
 $PY scripts/run_notes.py --setups A,C --safeguards S0 --sample uniform --videos test
+$PY scripts/run_notes.py --setups B,D --safeguards S0,S1,S2,S3,S4a,S4b --videos extra
+$PY scripts/run_notes.py --setups D --safeguards S2L,S12 --videos extra
 
-# 5. The checkers and S5, then S6 (write, review, checkers)
+# 5. The checkers, S5 and S5h on the test and extra videos, then S6 (write, review, checkers) on the test videos
 $PY scripts/run_checkers.py --checker hhem --setups A,B,C,D,E --videos test
 $PY scripts/run_checkers.py --checker judge --setups A,B,C,D,E --videos test
 $PY scripts/build_s5.py --setups A,B,C,D,E --videos test                    # S5
 $PY scripts/build_s5.py --setups A,B,C,D,E --videos test --checkers hhem    # S5h
+$PY scripts/run_checkers.py --checker hhem --setups B,D --videos extra
+$PY scripts/run_checkers.py --checker judge --setups B,D --videos extra
+$PY scripts/build_s5.py --setups B,D --videos extra
+$PY scripts/build_s5.py --setups B,D --videos extra --checkers hhem
 $PY scripts/run_notes.py --setups A,B,C,D,E --safeguards S6w,S6r --videos test
 $PY scripts/run_checkers.py --checker hhem --source S6r --setups A,B,C,D,E --videos test
 $PY scripts/run_checkers.py --checker judge --source S6r --setups A,B,C,D,E --videos test
@@ -160,8 +171,35 @@ $PY scripts/score_all.py
 $PY scripts/stats.py
 ```
 
-The 15 extra videos repeat setups B and D under every safeguard but S6 (S12 and S2L on D only), with the same commands
-and `--videos extra`.
+The extra videos only get setups B and D, under every safeguard but S6, so B and D can also be compared on all 30
+videos.
+
+### The other detectors
+
+`lovit_tools` was picked out of six detectors on the validation videos (`check.json` in each folder of
+`outputs/detector/`). The commands below make the other five, then check the detectors on all 40 test-pool videos,
+which needs both ResNet-50s:
+
+```bash
+# the frozen ImageNet ResNet-50 with logistic regression on its features (frozen), then the ResNet-50
+# fine-tuned on the steps only (finetune) and its S2 numbers
+$PY scripts/train_detector.py --mode frozen
+$PY scripts/predict_detector.py --mode frozen
+$PY scripts/train_detector.py
+$PY scripts/predict_detector.py
+$PY scripts/s2_numbers.py --mode finetune
+# LoViT-style models on the finetune features, online and offline (offline also sees the later frames)
+$PY scripts/extract_features.py
+$PY scripts/train_temporal.py
+$PY scripts/predict_temporal.py
+$PY scripts/train_temporal.py --offline
+$PY scripts/predict_temporal.py --offline
+# offline on the tool-aware features from step 2
+$PY scripts/train_temporal.py --offline --tools
+$PY scripts/predict_temporal.py --offline --tools
+# both ResNet-50s and the LoViT-style models on all 40 test-pool videos, to compare with LoViT's 91.5%
+$PY scripts/check_detector_40.py
+```
 
 ### Extra experiments
 
@@ -242,7 +280,13 @@ $PY scripts/report_figures.py   # every figure and the safeguard table in the re
 - A note is only written if no saved note has the same input hash (prompt version, model, frames with their file
   paths, timeline), so a cut-short run picks up where it stopped. Since the frame paths are part of the hash, a new
   machine writes every note again instead of reusing the saved ones.
-- On the M5 an S0 note takes about 30–40 seconds and an S6 note about two and a half minutes.
+- On the M5 an S0 note takes about 30–40 seconds and an S6 note about two and a half minutes. Everything above took
+  about 40 hours of model time: about 27 hours writing the notes, 11 pulling the claims out of them and 1.5 for the
+  checkers, plus a few more for the frames, the detectors (about an hour for each ResNet-50) and the probes.
+- Without the dataset or the models, `stats.py` and `x3_writers.py` rebuild every table under `stats/` from the saved
+  scores in a few seconds, the same as in the repo (`--target packaging` or `--target cleaning` for X7,
+  `SURGNOTES_CONFIG=config_internvl3.toml` for X3). `score_all.py` and `report_figures.py` also read the fact sheets
+  and frames, so they need step 1 first.
 - `config.toml` sets `battery_ok = true`, so long runs keep going on battery. Each run script checks the power and
   the free disk space before it starts.
 

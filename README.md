@@ -131,8 +131,10 @@ $PY scripts/prepare_data.py --videos extra
 # 2. Step detector, for setup E and the S2 confidence numbers. Its timelines and numbers are already in
 #    outputs/detector/lovit_tools/, so this can be skipped unless you want to run X9.
 $PY scripts/extract_detector_frames.py         # one frame per second at 224 px, with step and tool labels
+$PY scripts/extract_detector_frames.py --videos $(seq 41 80)   # videos 41-80 too, for X9 and the 40-video check
 $PY scripts/train_detector.py --tools          # ResNet-50 on videos 1-32, best validation loss on 33-40
 $PY scripts/extract_features.py --tools
+$PY scripts/extract_features.py --tools --videos $(seq 41 80)
 $PY scripts/train_temporal.py --tools          # LoViT-style model, online (past frames only)
 $PY scripts/predict_temporal.py --tools        # timelines for the validation and test videos
 $PY scripts/s2_numbers.py --mode lovit_tools   # the typical and low confidence, and the threshold between them
@@ -190,6 +192,7 @@ $PY scripts/predict_detector.py
 $PY scripts/s2_numbers.py --mode finetune
 # LoViT-style models on the finetune features, online and offline (offline also sees the later frames)
 $PY scripts/extract_features.py
+$PY scripts/extract_features.py --videos $(seq 41 80)
 $PY scripts/train_temporal.py
 $PY scripts/predict_temporal.py
 $PY scripts/train_temporal.py --offline
@@ -242,7 +245,7 @@ for t in packaging cleaning; do
   $PY scripts/run_claims.py --target $t && $PY scripts/score_all.py --target $t && $PY scripts/stats.py --target $t
 done
 
-# X8 (needs X2) and X9 (needs step 2): a frame check on the S0 notes
+# X8 (needs X2) and X9 (needs step 2 and the X2 frames): a frame check on the S0 notes
 $PY scripts/encoder_check.py cutoff
 $PY scripts/encoder_check.py check
 $PY scripts/detector_check.py scores

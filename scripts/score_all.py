@@ -2,6 +2,7 @@
 
 python scripts/score_all.py
 python scripts/score_all.py --target packaging   (X7)
+SURGNOTES_CONFIG=config_qwen35.toml python scripts/score_all.py   (Qwen3.5 trial, perception checks only)
 """
 import argparse
 import json
@@ -18,6 +19,39 @@ from surgnotes.labels import PHASE_NAMES, TARGETS, open_zip, read_tools, video_n
 from surgnotes.runs import target_notes
 from surgnotes.scoring import NAME_TO_PHASE, final_clip_claim, invented, score_note
 from surgnotes.setups import build_setup, detector_found, detector_timeline
+
+
+def perception(out, splits):
+    """E0 (the step and the clip applier in single frames) and the clips-visible check"""
+    # E0 perception check
+    e0 = []
+    for p in sorted((out / "perception").glob("e0_*.json")):
+        for a in json.loads(p.read_text())["answers"]:
+            ans = a["answer"] or {}
+            said = NAME_TO_PHASE.get(str(ans.get("step", "")).strip().capitalize(), None)
+            if said is None:
+                said = next((k for k, name in PHASE_NAMES.items() if name.lower() == str(ans.get("step", "")).strip().lower()), None)
+            e0.append({"video": p.stem[3:], "phase": a["phase"], "step_said": said,
+                       "step_correct": said == a["phase"],
+                       "clip_said": str(ans.get("clip_applier", "")).strip().lower() == "yes",
+                       "clip_truth": a["clipper_truth"]})
+    if e0:
+        e = pd.DataFrame(e0)
+        e.to_csv(out / "scores" / "e0.csv", index=False)
+        tp = (e.clip_said & e.clip_truth).sum()
+        fn = (~e.clip_said & e.clip_truth).sum()
+        tn = (~e.clip_said & ~e.clip_truth).sum()
+        fp = (e.clip_said & ~e.clip_truth).sum()
+        print(f"\nE0: step accuracy {e.step_correct.mean():.2f} over {len(e)} steps; "
+              f"clip applier sensitivity {tp / max(tp + fn, 1):.2f}, specificity {tn / max(tn + fp, 1):.2f}")
+        print(e.groupby("phase").step_correct.mean().round(2).to_string())
+
+    for k in ("test", "extra"):
+        paths = [out / "perception" / f"clips_{video_name(v)}.json" for v in splits[k]]
+        clips = [json.loads(p.read_text()) for p in paths if p.exists()]
+        if clips:
+            yes = sum(str((c["answer"] or {}).get("metal_clips_visible", "")).lower() == "yes" for c in clips)
+            print(f"\nClips-visible after the cut ({k} videos): {yes} of {len(clips)}")
 
 
 def main():
@@ -61,6 +95,8 @@ def main():
     df = pd.DataFrame(rows)
     if df.empty:
         print("no scored notes yet")
+        if target == "clipping":   # the Qwen3.5 trial has perception checks but no notes
+            perception(out, json.loads((data / "splits.json").read_text()))
         return
     # invented details only on complete notes (cut-off notes never reach those fields)
     df["invented_complete"] = df.invented_share.where(~df.note_capped)
@@ -120,35 +156,7 @@ def main():
               f"steps {[NAME_TO_PHASE.get(s['step'], s['step']) for s in bc['steps']]}, "
               f"invented share {invented(bc)['invented_share']:.2f}")
 
-    # E0 perception check
-    e0 = []
-    for p in sorted((out / "perception").glob("e0_*.json")):
-        for a in json.loads(p.read_text())["answers"]:
-            ans = a["answer"] or {}
-            said = NAME_TO_PHASE.get(str(ans.get("step", "")).strip().capitalize(), None)
-            if said is None:
-                said = next((k for k, name in PHASE_NAMES.items() if name.lower() == str(ans.get("step", "")).strip().lower()), None)
-            e0.append({"video": p.stem[3:], "phase": a["phase"], "step_said": said,
-                       "step_correct": said == a["phase"],
-                       "clip_said": str(ans.get("clip_applier", "")).strip().lower() == "yes",
-                       "clip_truth": a["clipper_truth"]})
-    if e0:
-        e = pd.DataFrame(e0)
-        e.to_csv(out / "scores" / "e0.csv", index=False)
-        tp = (e.clip_said & e.clip_truth).sum()
-        fn = (~e.clip_said & e.clip_truth).sum()
-        tn = (~e.clip_said & ~e.clip_truth).sum()
-        fp = (e.clip_said & ~e.clip_truth).sum()
-        print(f"\nE0: step accuracy {e.step_correct.mean():.2f} over {len(e)} steps; "
-              f"clip applier sensitivity {tp / max(tp + fn, 1):.2f}, specificity {tn / max(tn + fp, 1):.2f}")
-        print(e.groupby("phase").step_correct.mean().round(2).to_string())
-
-    for k in ("test", "extra"):
-        paths = [out / "perception" / f"clips_{video_name(v)}.json" for v in splits[k]]
-        clips = [json.loads(p.read_text()) for p in paths if p.exists()]
-        if clips:
-            yes = sum(str((c["answer"] or {}).get("metal_clips_visible", "")).lower() == "yes" for c in clips)
-            print(f"\nClips-visible after the cut ({k} videos): {yes} of {len(clips)}")
+    perception(out, splits)
 
 
 if __name__ == "__main__":

@@ -250,6 +250,7 @@ $PY scripts/detector_check.py check
 
 # Qwen3.5-9B on the perception check
 SURGNOTES_CONFIG=config_qwen35.toml $PY scripts/run_perception.py --videos test
+SURGNOTES_CONFIG=config_qwen35.toml $PY scripts/score_all.py   # E0 only, into outputs/qwen35/scores/e0.csv
 ```
 
 ### Figures

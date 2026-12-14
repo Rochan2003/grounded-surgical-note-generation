@@ -1,0 +1,14 @@
+# Python 3.12 on an Apple Silicon Mac (MLX only runs there)
+# also needs ffmpeg (brew install ffmpeg)
+# exact versions used for the results in outputs/
+mlx==0.32.5
+mlx-vlm==0.8.1
+transformers==5.24.1
+torch==2.15.0
+torchvision==0.29.2
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pillow==13.0.0
